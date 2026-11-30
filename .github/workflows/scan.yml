@@ -1,0 +1,99 @@
+name: Scan GitHub Releases
+
+# Rebuilds the catalogue.  The scan is incremental: it re-reads the curated
+# seed list, asks the GitHub search API for new candidates and refreshes the
+# repositories whose releases may have changed.
+#
+# The workflow commits the new database straight back to the repository, so
+# every change is visible in the history and can be reviewed.
+
+on:
+  schedule:
+    # Every six hours, at a few minutes past the hour so the job does not
+    # start exactly on the hour (GitHub is busiest then).
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      max_repos:
+        description: "Maximum number of repositories to scan in this run"
+        required: false
+        default: "400"
+      discovery:
+        description: "Run auto-discovery of new repositories"
+        required: false
+        default: "true"
+      dry_run:
+        description: "Only report what would change, do not commit"
+        required: false
+        default: "false"
+  push:
+    branches: [main]
+    paths:
+      - "seeds/**"
+      - "scripts/**"
+      - ".github/workflows/scan.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+env:
+  PYTHONIOENCODING: utf-8
+  # GITHUB_TOKEN is available automatically and raises the API limit from
+  # 60 to 5000 requests per hour.  A personal token (secret: GH_TOKEN) is
+  # used as well when it exists.
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  scan:
+    name: Scan releases and update the database
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the classifier tests
+        run: python tests/test_classify.py
+
+      - name: Scan GitHub Releases
+        id: scan
+        run: |
+          ARGS=(--max-repos "${{ inputs.max_repos || '400' }}" --max-seconds 3000)
+          if [ "${{ inputs.discovery || 'true' }}" = "false" ]; then
+            ARGS+=(--no-discovery)
+          fi
+          python scripts/scan.py "${ARGS[@]}" | tee scan.log
+          echo "### Scan result" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          grep -E "^(scanned|added|updated|removed|discovered|skipped|errors|catalogue|duration)" scan.log >> "$GITHUB_STEP_SUMMARY" || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate the catalogue
+        if: inputs.dry_run != 'true'
+        run: python scripts/validate.py
+
+      - name: Commit the updated catalogue
+        if: inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ || true
+          if git diff --cached --quiet; then
+            echo "Nothing changed, skipping the commit."
+          else
+            CHANGED=$(git diff --cached --name-only | wc -l)
+            git commit -m "chore(data): update catalogue (${{ steps.scan.outputs.summary || 'scan' }}) [skip ci]"
+            git push
+            echo "Committed $CHANGED updated file(s)."
+          fi

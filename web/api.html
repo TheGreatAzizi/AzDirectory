@@ -1,0 +1,93 @@
+<!--include:header-->
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">AzDirectory</a> / API</p>
+    <h1>JSON API</h1>
+    <p class="lead">Everything the website shows is available as plain JSON. No key, no rate limit, no registration.</p>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="prose">
+    <h2>Endpoints</h2>
+
+    <h3><code>GET /data/catalog.json</code></h3>
+    <p>The compact catalogue. One entry per application, no release history. This is the file the browser UI loads.</p>
+    <pre><code>[
+  {
+    "slug": "neovim-neovim",
+    "id": "neovim/neovim",
+    "name": "Neovim",
+    "description": "Vim-fork focused on extensibility and usability",
+    "category": "developer-tools",
+    "platforms": ["windows", "linux", "macos"],
+    "formats": ["appimage", "dmg", "exe", "msi", "tar.gz"],
+    "arches": ["arm64", "x86_64"],
+    "stars": 87123,
+    "forks": 5600,
+    "language": "C",
+    "license": "Apache-2.0",
+    "tags": ["vim", "editor", "text-editor"],
+    "repo_url": "https://github.com/neovim/neovim",
+    "icon_url": "https://github.com/neovim/neovim.png?size=200",
+    "releases_count": 60,
+    "assets_count": 412,
+    "total_downloads": 12000000,
+    "last_release_at": "2026-11-20T10:00:00Z",
+    "latest_tag": "v0.11.4"
+  }
+]</code></pre>
+
+    <h3><code>GET /data/apps/<slug>.json</code></h3>
+    <p>
+      The full record of one application, including every release and every classified asset.
+      The slug is the <code>owner-repo</code> pair in lower case, for example
+      <code>/data/apps/neovim-neovim.json</code>.
+    </p>
+    <pre><code>{
+  "slug": "neovim-neovim",
+  "id": "neovim/neovim",
+  "releases": [
+    {
+      "tag": "v0.11.4",
+      "published_at": "2026-11-20T10:00:00Z",
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "nvim-linux-x86_64.tar.gz",
+          "size": 12345678,
+          "downloads": 91234,
+          "url": "https://github.com/neovim/neovim/releases/download/v0.11.4/nvim-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "format": "tar.gz",
+          "platforms": ["linux"],
+          "arches": ["x86_64"],
+          "is_binary": true
+        }
+      ]
+    }
+  ]
+}</code></pre>
+
+    <h3><code>GET /data/stats.json</code></h3>
+    <p>Aggregated counters: applications per platform, per format, per category, per architecture and per language.</p>
+
+    <h3><code>GET /data/meta.json</code></h3>
+    <p>Generation timestamp, version and the category definitions used by the site.</p>
+
+    <h2>Field reference</h2>
+    <ul>
+      <li><code>kind</code> - one of <code>executable</code>, <code>installer</code>, <code>package</code>, <code>archive</code>, <code>script</code>, <code>source</code>, <code>checksum</code>, <code>metadata</code>.</li>
+      <li><code>platforms</code> - <code>windows</code>, <code>linux</code>, <code>macos</code>, <code>android</code>, <code>ios</code>, <code>bsd</code>, <code>java</code>, <code>web</code>, <code>source</code>.</li>
+      <li><code>arches</code> - <code>x86_64</code>, <code>arm64</code>, <code>x86</code>, <code>arm</code>, <code>riscv64</code>, <code>universal</code>, <code>any</code>.</li>
+      <li><code>is_binary</code> - <code>true</code> when the asset is something a user can run or install.</li>
+    </ul>
+
+    <h2>Example</h2>
+    <pre><code>curl -s https://thegreatazizi.github.io/AzDirectory-/data/catalog.json \
+  | jq '[.[] | select(.platforms | index("windows"))] | length'</code></pre>
+  </div>
+</section>
+
+<!--include:footer-->

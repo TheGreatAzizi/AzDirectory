@@ -1,0 +1,33 @@
+name: Add a project to AzDirectory
+description: Suggest a GitHub project that publishes downloadable software in its releases.
+labels: ["add project"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: input
+    id: platforms
+    attributes:
+      label: Operating systems
+      description: Which systems does it publish builds for?
+      placeholder: Windows, Linux, macOS
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: Example release file name
+      description: Optional, but it helps to get the classification right.
+      placeholder: MyApp-1.0.0-x86_64.AppImage
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+    validations:
+      required: false

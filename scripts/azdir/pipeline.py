@@ -1,0 +1,402 @@
+"""The AzDirectory scan pipeline.
+
+One scan does four things:
+
+1. read the curated seed list and the auto-discovery queries,
+2. ask GitHub for the repositories and their releases,
+3. classify every release asset (platform / architecture / format),
+4. write the catalogue (``data/``) and the discovery state.
+
+The pipeline is incremental: a scan only re-reads the repositories whose
+releases may have changed, and it merges the result with the records that are
+already in ``data/apps/`` so the catalogue grows over time.
+"""
+
+from __future__ import annotations
+
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Iterable
+
+from .catalog import build_app_record, compact_record, data_file_name
+from .classify import PLATFORM_LABELS
+from .config import (
+    APPS_DATA_DIR,
+    CATALOG_FILE,
+    CATEGORIES_FILE,
+    DATA_DIR,
+    DISCOVERY_FILE,
+    DISCOVERY_STATE_FILE,
+    META_FILE,
+    SEEDS_FILE,
+    STATS_FILE,
+)
+from .github import GitHubClient, GitHubError, RateLimitError
+from .util import iso_now, load_yaml, read_json, utcnow, write_json
+
+
+@dataclass
+class ScanOptions:
+    seeds_file: Path = SEEDS_FILE
+    categories_file: Path = CATEGORIES_FILE
+    discovery_file: Path = DISCOVERY_FILE
+    data_dir: Path = DATA_DIR
+    state_file: Path = DISCOVERY_STATE_FILE
+    max_repos: int = 500
+    max_seconds: int = 2400
+    discovery_per_query: int = 100
+    rescan_hours: int = 24
+    include_prereleases: bool = True
+    discover: bool = True
+    verbose: bool = True
+
+
+@dataclass
+class ScanReport:
+    scanned: int = 0
+    added: int = 0
+    updated: int = 0
+    removed: int = 0
+    skipped: int = 0
+    errors: int = 0
+    discovered: int = 0
+    releases: int = 0
+    assets: int = 0
+    apps: int = 0
+    duration: float = 0.0
+    messages: list[str] = field(default_factory=list)
+
+
+def log(options: ScanOptions, message: str) -> None:
+    if options.verbose:
+        print(message, flush=True)
+
+
+# --------------------------------------------------------------------------- #
+# Inputs
+# --------------------------------------------------------------------------- #
+
+
+def load_seeds(path: Path) -> dict[str, dict[str, Any]]:
+    """Return ``{owner/repo: {category: ..., tags: [...]}}``."""
+    payload = load_yaml(path) or {}
+    entries = payload.get("repos", payload if isinstance(payload, list) else [])
+    seeds: dict[str, dict[str, Any]] = {}
+    for entry in entries or []:
+        if isinstance(entry, str):
+            entry = {"repo": entry}
+        if not isinstance(entry, dict):
+            continue
+        repo = (entry.get("repo") or "").strip()
+        if not repo or "/" not in repo:
+            continue
+        seeds[repo.lower()] = {
+            "category": entry.get("category"),
+            "tags": list(entry.get("tags") or []),
+        }
+    return seeds
+
+
+def load_discovery_queries(path: Path) -> list[dict[str, Any]]:
+    payload = load_yaml(path) or {}
+    queries = payload.get("queries", []) or []
+    result: list[dict[str, Any]] = []
+    for index, query in enumerate(queries):
+        if isinstance(query, str):
+            query = {"q": query}
+        if not isinstance(query, dict) or not query.get("q"):
+            continue
+        result.append(
+            {
+                "id": query.get("id") or f"query-{index}",
+                "q": query["q"],
+                "sort": query.get("sort", "stars"),
+            }
+        )
+    return result
+
+
+def load_categories(path: Path) -> list[dict[str, Any]]:
+    payload = load_yaml(path) or {}
+    categories = payload.get("categories", []) or []
+    return [entry for entry in categories if isinstance(entry, dict) and entry.get("slug")]
+
+
+# --------------------------------------------------------------------------- #
+# State
+# --------------------------------------------------------------------------- #
+
+
+def load_state(path: Path) -> dict[str, Any]:
+    state = read_json(path, default=None)
+    if not isinstance(state, dict):
+        state = {}
+    state.setdefault("repos", {})            # repo -> metadata
+    state.setdefault("query_cursor", 0)
+    state.setdefault("query_runs", {})
+    state.setdefault("runs", 0)
+    state.setdefault("last_run", None)
+    state.setdefault("last_success", None)
+    return state
+
+
+# --------------------------------------------------------------------------- #
+# Scan
+# --------------------------------------------------------------------------- #
+
+
+def release_fingerprint(releases: Iterable[dict[str, Any]]) -> str:
+    """Cheap fingerprint used to detect changed releases."""
+    parts = []
+    for release in releases:
+        assets = ",".join(sorted(asset.get("name", "") for asset in release.get("assets", []) or []))
+        parts.append(f"{release.get('tag_name', '')}:{assets}")
+    return str(hash("|".join(sorted(parts))))
+
+
+def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
+    """Run one scan and write the catalogue."""
+    started = time.time()
+    report = ScanReport()
+
+    seeds = load_seeds(options.seeds_file)
+    categories = load_categories(options.categories_file)
+    queries = load_discovery_queries(options.discovery_file)
+    state = load_state(options.state_file)
+
+    log(options, f"AzDirectory scan - {len(seeds)} seed repositories, {len(queries)} discovery queries")
+    log(options, f"GitHub API access: {client.describe_auth()}")
+
+    # ------------------------------------------------------------------ #
+    # 1. discovery
+    # ------------------------------------------------------------------ #
+    discovered_now: list[str] = []
+    if options.discover and queries:
+        cursor = int(state.get("query_cursor", 0)) % len(queries)
+        query = queries[cursor]
+        log(options, f"discovering with query [{query['id']}] {query['q']}")
+        try:
+            results = client.search_repositories(
+                query["q"],
+                per_page=min(100, max(10, options.discovery_per_query)),
+                max_pages=1,
+                sort=query.get("sort", "stars"),
+            )
+            for item in results:
+                full_name = (item.get("full_name") or "").lower()
+                if not full_name or full_name in seeds:
+                    continue
+                if full_name in state["repos"] and state["repos"][full_name].get("source") == "discovery":
+                    continue
+                discovered_now.append(full_name)
+            report.discovered = len(discovered_now)
+            log(options, f"  discovered {len(discovered_now)} new candidate repositories")
+        except (GitHubError, RateLimitError) as exc:
+            report.messages.append(f"discovery failed: {exc}")
+            log(options, f"  discovery failed: {exc}")
+        state["query_cursor"] = (cursor + 1) % len(queries)
+        state.setdefault("query_runs", {})[query["id"]] = int(state.get("query_runs", {}).get(query["id"], 0)) + 1
+
+    # ------------------------------------------------------------------ #
+    # 2. build the work list
+    # ------------------------------------------------------------------ #
+    known_repos: dict[str, dict[str, Any]] = state["repos"]
+    now = utcnow().timestamp()
+
+    def is_due(entry: dict[str, Any]) -> bool:
+        last = float(entry.get("scanned_at") or 0)
+        return (now - last) > options.rescan_hours * 3600
+
+    worklist: list[tuple[str, str]] = []  # (repo, source)
+    for repo in sorted(seeds):
+        worklist.append((repo, "seed"))
+    for repo in sorted(discovered_now):
+        worklist.append((repo, "discovery"))
+    for repo, entry in sorted(known_repos.items()):
+        if repo in seeds or repo in discovered_now:
+            continue
+        if is_due(entry):
+            worklist.append((repo, entry.get("source", "discovery")))
+
+    # Prioritise seeds and never-rescanned repositories.
+    worklist.sort(key=lambda item: (item[1] != "seed", item[0]))
+
+    if len(worklist) > options.max_repos:
+        log(options, f"work list truncated to {options.max_repos} repositories ({len(worklist)} candidates)")
+        worklist = worklist[: options.max_repos]
+
+    log(options, f"scanning {len(worklist)} repositories ...")
+
+    # ------------------------------------------------------------------ #
+    # 3. scan
+    # ------------------------------------------------------------------ #
+    apps_dir = options.data_dir / "apps"
+    apps_dir.mkdir(parents=True, exist_ok=True)
+
+    existing: dict[str, dict[str, Any]] = {}
+    for path in sorted(apps_dir.glob("*.json")):
+        record = read_json(path)
+        if isinstance(record, dict) and record.get("id"):
+            existing[record["id"].lower()] = record
+
+    seen_repos: set[str] = set()
+    for repo, source in worklist:
+        if time.time() - started > options.max_seconds:
+            report.messages.append("time budget reached, stopping early")
+            log(options, "time budget reached, stopping the scan early")
+            break
+        if repo in seen_repos:
+            continue
+        seen_repos.add(repo)
+
+        try:
+            meta = client.get_repo(repo)
+            releases = client.list_releases(repo, max_pages=2)
+        except GitHubError as exc:
+            if getattr(exc, "status", None) == 404:
+                known_repos.pop(repo, None)
+                existing.pop(repo, None)
+                report.skipped += 1
+                continue
+            report.errors += 1
+            report.messages.append(f"{repo}: {exc}")
+            log(options, f"  ! {repo}: {exc}")
+            continue
+        except Exception as exc:  # never let one repository break the whole scan
+            report.errors += 1
+            report.messages.append(f"{repo}: unexpected error: {exc}")
+            log(options, f"  ! {repo}: unexpected error: {exc}")
+            continue
+
+        report.scanned += 1
+        fingerprint = release_fingerprint(releases)
+        previous = known_repos.get(repo, {})
+        changed = previous.get("fingerprint") != fingerprint
+
+        if not changed and repo in existing and source != "seed":
+            known_repos[repo] = {
+                **previous,
+                "scanned_at": now,
+                "fingerprint": fingerprint,
+                "stars": int(meta.get("stargazers_count") or 0),
+                "source": source,
+            }
+            continue
+
+        seed_info = seeds.get(repo, {})
+        record = build_app_record(
+            meta,
+            releases,
+            seed_category=seed_info.get("category"),
+            seed_tags=seed_info.get("tags"),
+        )
+
+        known_repos[repo] = {
+            "source": source,
+            "scanned_at": now,
+            "fingerprint": fingerprint,
+            "stars": int(meta.get("stargazers_count") or 0),
+            "has_releases": bool(releases),
+            "in_catalog": bool(record),
+        }
+
+        if record is None:
+            if repo in existing:
+                existing.pop(repo, None)
+                report.removed += 1
+            continue
+
+        report.releases += len(record["releases"])
+        report.assets += record["assets_count"]
+        if repo in existing:
+            report.updated += 1
+        else:
+            report.added += 1
+        existing[repo] = record
+
+    # ------------------------------------------------------------------ #
+    # 4. write the catalogue
+    # ------------------------------------------------------------------ #
+    records = list(existing.values())
+    records.sort(key=lambda item: (-item.get("stars", 0), item.get("id", "").lower()))
+
+    # Remove stale files.
+    keep = {data_file_name(record["id"]) for record in records}
+    for path in sorted(apps_dir.glob("*.json")):
+        if path.name not in keep:
+            path.unlink(missing_ok=True)
+
+    for record in records:
+        write_json(apps_dir / data_file_name(record["id"]), record, indent=1)
+
+    compact = [compact_record(record) for record in records]
+    write_json(CATALOG_FILE, compact)
+
+    stats = build_stats(records)
+    write_json(STATS_FILE, stats)
+
+    meta_payload = {
+        "generated_at": iso_now(),
+        "generator": "AzDirectory",
+        "version": "1.0.0",
+        "apps": len(records),
+        "categories": categories,
+        "platforms": {key: value for key, value in PLATFORM_LABELS.items()},
+        "source_repository": "https://github.com/TheGreatAzizi/AzDirectory-",
+    }
+    write_json(META_FILE, meta_payload)
+
+    state["runs"] = int(state.get("runs", 0)) + 1
+    state["last_run"] = iso_now()
+    state["last_success"] = iso_now()
+    state["repos"] = known_repos
+    write_json(options.state_file, state)
+
+    report.apps = len(records)
+    report.duration = time.time() - started
+    return report
+
+
+def build_stats(records: list[dict[str, Any]]) -> dict[str, Any]:
+    """Aggregate statistics for the dashboard."""
+    by_platform: dict[str, int] = {}
+    by_format: dict[str, int] = {}
+    by_category: dict[str, int] = {}
+    by_arch: dict[str, int] = {}
+    by_language: dict[str, int] = {}
+    by_license: dict[str, int] = {}
+    total_downloads = 0
+    total_assets = 0
+    total_releases = 0
+
+    for record in records:
+        total_downloads += record.get("total_downloads", 0)
+        total_assets += record.get("assets_count", 0)
+        total_releases += record.get("releases_count", 0)
+        for platform in record.get("platforms", []):
+            by_platform[platform] = by_platform.get(platform, 0) + 1
+        for file_format in record.get("formats", []):
+            by_format[file_format] = by_format.get(file_format, 0) + 1
+        category = record.get("category", "other")
+        by_category[category] = by_category.get(category, 0) + 1
+        for arch in record.get("arches", []):
+            by_arch[arch] = by_arch.get(arch, 0) + 1
+        language = record.get("language") or "Other"
+        by_language[language] = by_language.get(language, 0) + 1
+        license_name = record.get("license") or "Unknown"
+        by_license[license_name] = by_license.get(license_name, 0) + 1
+
+    return {
+        "generated_at": iso_now(),
+        "apps": len(records),
+        "releases": total_releases,
+        "assets": total_assets,
+        "total_downloads": total_downloads,
+        "by_platform": dict(sorted(by_platform.items(), key=lambda item: -item[1])),
+        "by_format": dict(sorted(by_format.items(), key=lambda item: -item[1])),
+        "by_category": dict(sorted(by_category.items(), key=lambda item: -item[1])),
+        "by_arch": dict(sorted(by_arch.items(), key=lambda item: -item[1])),
+        "by_language": dict(sorted(by_language.items(), key=lambda item: -item[1])[:40]),
+        "by_license": dict(sorted(by_license.items(), key=lambda item: -item[1])[:40]),
+    }

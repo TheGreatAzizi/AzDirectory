@@ -1,0 +1,59 @@
+<!--include:header-->
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">AzDirectory</a> / About</p>
+    <h1>About AzDirectory</h1>
+    <p class="lead">A complete, automatically maintained reference of the software that developers publish on GitHub Releases.</p>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="prose">
+    <h2>What this is</h2>
+    <p>
+      AzDirectory is a catalogue of <strong>real, downloadable software</strong> that lives in the
+      <a href="https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases" rel="noopener" target="_blank">release pages</a>
+      of GitHub repositories. It is not limited to AppImages: the scanner understands Windows executables
+      and installers, Linux packages, macOS disk images, Android and iOS packages, Java archives,
+      WebAssembly builds and plain source archives.
+    </p>
+    <p>
+      Every asset of every release is inspected and classified by
+      <strong>operating system</strong>, <strong>CPU architecture</strong> and <strong>file format</strong>.
+      The result is a browsable reference where you can ask "which Windows <code>.exe</code> tools exist on
+      GitHub?" and get a real answer.
+    </p>
+
+    <h2>How the classification works</h2>
+    <ul>
+      <li><strong>The extension</strong> gives the first hint: <code>.exe</code> is Windows, <code>.dmg</code> is macOS, <code>.AppImage</code> is Linux, <code>.apk</code> is Android.</li>
+      <li><strong>The file name</strong> refines it: <code>App-1.0-win-x64.zip</code> is a Windows build, <code>App-1.0-linux-arm64.tar.gz</code> is a Linux build, <code>App-1.0-apple-darwin.tar.gz</code> is a macOS build.</li>
+      <li><strong>Architecture tokens</strong> such as <code>x86_64</code>, <code>amd64</code>, <code>arm64</code>, <code>aarch64</code> and <code>riscv64</code> are extracted as well.</li>
+      <li><strong>Noise is removed</strong>: checksums, signatures, SBOM files, debug symbols and source archives never count as a downloadable application.</li>
+    </ul>
+
+    <h2>How it stays up to date</h2>
+    <p>
+      A GitHub Actions workflow scans the catalogue on a schedule. It re-reads the curated seed list,
+      asks the GitHub search API for new candidates, fetches the releases of every repository and rewrites
+      the database. Everything is committed to this repository, so the history shows exactly when a project
+      published a new version.
+    </p>
+
+    <h2>Data licence</h2>
+    <p>
+      The catalogue only stores metadata (names, descriptions, links, file names and counters). The
+      <em>software itself</em> keeps its own licence, and every application links back to the project that
+      publishes it.
+    </p>
+
+    <h2>Source code</h2>
+    <p>
+      The scanner and this website are open source:
+      <a href="https://github.com/TheGreatAzizi/AzDirectory-" rel="noopener" target="_blank">github.com/TheGreatAzizi/AzDirectory-</a>.
+    </p>
+  </div>
+</section>
+
+<!--include:footer-->

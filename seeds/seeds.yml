@@ -1,0 +1,672 @@
+---
+# Curated seed list.
+#
+# These are well known repositories that publish real, downloadable software
+# in their GitHub Releases.  The auto-discovery step (seeds/discovery.yml)
+# adds more on every scan, but this list guarantees that the catalogue always
+# contains the "must have" applications with the correct category.
+#
+# Fields
+#   repo     : owner/name (required)
+#   category : optional category slug, overrides the automatic guess
+#   tags     : optional extra keywords shown on the application page
+repos:
+  # ---------------------------------------------------------------- editors
+  - repo: neovim/neovim
+    category: developer-tools
+  - repo: helix-editor/helix
+    category: developer-tools
+  - repo: zyedidia/micro
+    category: developer-tools
+  - repo: mawww/kakoune
+    category: developer-tools
+  - repo: anthonycarr/lite-xl
+    category: developer-tools
+  - repo: coder/zed
+    category: developer-tools
+  - repo: VSCodium/vscodium
+    category: developer-tools
+  - repo: logseq/logseq
+    category: productivity
+  - repo: joplin/joplin
+    category: productivity
+  - repo: zettlr/ZettLR
+    category: productivity
+  - repo: marktext/marktext
+    category: productivity
+  - repo: obsidianmd/obsidian-releases
+    category: productivity
+  - repo: AppFlowy-IO/AppFlowy
+    category: productivity
+  - repo: TriliumNext/Trilium
+    category: productivity
+  - repo: siyuan-note/siyuan
+    category: productivity
+  - repo: toeverything/AFFiNE
+    category: productivity
+  - repo: standardnotes/app
+    category: productivity
+  - repo: kepano/obsidian-excalidraw-plugin
+    category: productivity
+  - repo: kando-org/kando
+    category: productivity
+  - repo: akari-editor/Akari
+    category: productivity
+  - repo: rustdesk/rustdesk
+    category: productivity
+  # ------------------------------------------------------------- terminals
+  - repo: alacritty/alacritty
+    category: developer-tools
+  - repo: wez/wezterm
+    category: developer-tools
+  - repo: ghostty-org/ghostty
+    category: developer-tools
+  - repo: rio-terminal/rio
+    category: developer-tools
+  - repo: microsoft/terminal
+    category: developer-tools
+  - repo: cmderdev/cmder
+    category: developer-tools
+  - repo: ionuttura/windows-console
+    category: developer-tools
+  - repo: Eugeny/tabby
+    category: developer-tools
+  - repo: zellij-org/zellij
+    category: developer-tools
+  - repo: ohmyzsh/ohmyzsh
+    category: developer-tools
+  - repo: PowerShell/PowerShell
+    category: developer-tools
+  - repo: git-for-windows/git
+    category: developer-tools
+  - repo: git-lfs/git-lfs
+    category: developer-tools
+  - repo: jesseduffield/lazygit
+    category: developer-tools
+  - repo: extrawurst/gitui
+    category: developer-tools
+  - repo: aarzilli/nvim
+    category: developer-tools
+  # -------------------------------------------------------------- cli tools
+  - repo: sharkdp/bat
+    category: developer-tools
+  - repo: ripgrep-rs/ripgrep
+    category: developer-tools
+  - repo: junegunn/fzf
+    category: developer-tools
+  - repo: fd-sh/fd
+    category: developer-tools
+  - repo: eza-community/eza
+    category: developer-tools
+  - repo: ioqk/lsd
+    category: developer-tools
+  - repo: bztsrc/lnav
+    category: developer-tools
+  - repo: dandavison/delta
+    category: developer-tools
+  - repo: Wilfred/difftastic
+    category: developer-tools
+  - repo: atuinsh/atuin
+    category: developer-tools
+  - repo: ajeetdsouza/zoxide
+    category: developer-tools
+  - repo: starship/starship
+    category: developer-tools
+  - repo: JanDeDobbeleer/oh-my-posh
+    category: developer-tools
+  - repo: BurntSushi/ripgrep
+    category: developer-tools
+  - repo: httpie/httpie
+    category: developer-tools
+  - repo: dverite/yq
+    category: developer-tools
+  - repo: mikefarah/yq
+    category: developer-tools
+  - repo: sharkdp/fd
+    category: developer-tools
+  - repo: ryanoasis/nerd-fonts
+    category: developer-tools
+  - repo: fluxcd/flux2
+    category: servers
+  # ------------------------------------------------------------ language runtimes
+  - repo: oven-sh/bun
+    category: developer-tools
+  - repo: denoland/deno
+    category: developer-tools
+  - repo: rust-lang/rustup
+    category: developer-tools
+  - repo: astral-sh/uv
+    category: developer-tools
+  - repo: astral-sh/ruff
+    category: developer-tools
+  - repo: astral-sh/rye
+    category: developer-tools
+  - repo: astral-sh/python-build-standalone
+    category: developer-tools
+  - repo: electron/electron
+    category: developer-tools
+  - repo: nwjs/nwjs
+    category: developer-tools
+  - repo: microsoft/playwright
+    category: developer-tools
+  - repo: rust-lang/rust-analyzer
+    category: developer-tools
+  - repo: clangd/clangd
+    category: developer-tools
+  - repo: hashicorp/terraform
+    category: developer-tools
+  - repo: hashicorp/vault
+    category: developer-tools
+  - repo: hashicorp/packer
+    category: developer-tools
+  - repo: hashicorp/consul
+    category: developer-tools
+  - repo: hashicorp/nomad
+    category: developer-tools
+  - repo: hashicorp/terraform-docs
+    category: developer-tools
+  - repo: terraform-linters/terraform-linters
+    category: developer-tools
+  - repo: golangci/golangci-lint
+    category: developer-tools
+  - repo: bufbuild/buf
+    category: developer-tools
+  - repo: protocolbuffers/protobuf
+    category: developer-tools
+  - repo: jq/jq
+    category: developer-tools
+  - repo: helm/helm
+    category: servers
+  - repo: derailed/k9s
+    category: servers
+  - repo: kubernetes/kubectl
+    category: servers
+  - repo: kubernetes-sigs/kustomize
+    category: servers
+  - repo: pulumi/pulumi
+    category: servers
+  - repo: hashicorp/vagrant
+    category: servers
+  - repo: ansible/ansible
+    category: servers
+  - repo: ansible/awx
+    category: servers
+  - repo: saltstack/salt
+    category: servers
+  - repo: puppetlabs/puppet
+    category: servers
+  - repo: argoproj/argo-cd
+    category: servers
+  - repo: drone/drone
+    category: servers
+  - repo: tektoncd/pipeline
+    category: servers
+  - repo: woodpecker-ci/woodpecker
+    category: servers
+  - repo: go-gitea/gitea
+    category: servers
+  - repo: forgejo/forgejo
+    category: servers
+  - repo: sourcegraph/sourcegraph
+    category: servers
+  # ------------------------------------------------------------------- ai/ml
+  - repo: ollama/ollama
+    category: ai-ml
+  - repo: ggml-org/llama.cpp
+    category: ai-ml
+  - repo: ggerganov/whisper.cpp
+    category: ai-ml
+  - repo: BerriAI/litellm
+    category: ai-ml
+  - repo: oobabooga/text-generation-webui
+    category: ai-ml
+  - repo: AUTOMATIC1111/stable-diffusion-webui
+    category: ai-ml
+  - repo: comfyanonymous/ComfyUI
+    category: ai-ml
+  - repo: InvokeAI/InvokeAI
+    category: ai-ml
+  - repo: LMStudio/lms
+    category: ai-ml
+  - repo: janhq/jan
+    category: ai-ml
+  - repo: open-webui/open-webui
+    category: ai-ml
+  - repo: n8n-io/n8n
+    category: ai-ml
+  - repo: FlowiseAI/Flowise
+    category: ai-ml
+  - repo: mlc-ai/mlc-llm
+    category: ai-ml
+  - repo: vllm-project/vllm
+    category: ai-ml
+  - repo: ggml-org/llama-cpp-python
+    category: ai-ml
+  - repo: huggingface/text-generation-inference
+    category: ai-ml
+  - repo: openai/whisper
+    category: ai-ml
+  - repo: Stability-AI/generative-models
+    category: ai-ml
+  - repo: kohya-ss/sd-scripts
+    category: ai-ml
+  - repo: openai/shap-e
+    category: ai-ml
+  - repo: hiyouga/LLaMA-Factory
+    category: ai-ml
+  # -------------------------------------------------------------- multimedia
+  - repo: obsproject/obs-studio
+    category: multimedia
+  - repo: mifi/lossless-cut
+    category: multimedia
+  - repo: HandBrake/HandBrake
+    category: multimedia
+  - repo: yt-dlp/yt-dlp
+    category: multimedia
+  - repo: nilaoda/N_m3u8DL-RE
+    category: multimedia
+  - repo: MediaElch/MediaElch
+    category: multimedia
+  - repo: jellyfin/jellyfin
+    category: multimedia
+  - repo: jellyfin/jellyfin-web
+    category: multimedia
+  - repo: shaka-project/shaka-player
+    category: multimedia
+  - repo: restic
+  - repo: avidemux/avidemux
+    category: multimedia
+  - repo: gpac/gpac
+    category: multimedia
+  # ---------------------------------------------------------------- graphics
+  - repo: mypaint/mypaint
+    category: graphics
+  - repo: pinta-project/Pinta
+    category: graphics
+  - repo: Pencil2D/pencil
+    category: graphics
+  - repo: synfig/synfigstudio
+    category: graphics
+  - repo: olive-editor/olive
+    category: graphics
+  - repo: xournalpp/xournalpp
+    category: graphics
+  - repo: scoopr/Converseen
+    category: graphics
+  - repo: flathub/Rnote
+    category: graphics
+  - repo: upscayl/upscayl
+    category: graphics
+  - repo: veloren
+  - repo: GPUViewer/gpuviewer
+    category: graphics
+  - repo: bigcat88/picturama
+    category: graphics
+  - repo: photoflow/photoflow
+    category: graphics
+  - repo: FreeCAD/FreeCAD
+    category: science
+  - repo: qgis/QGIS
+    category: science
+  - repo: JOSM/josm
+    category: science
+  - repo: imagej/ImageJ
+    category: science
+  - repo: OpenChemistry/avogadrolibs
+    category: science
+  # ------------------------------------------------------------------ games
+  - repo: godotengine/godot
+    category: games
+  - repo: godotengine/godot-builds
+    category: games
+  - repo: openmw/openmw
+    category: games
+  - repo: OpenTTD/OpenTTD
+    category: games
+  - repo: luanti-org/luanti
+    category: games
+  - repo: supertuxproject/supertux
+    category: games
+  - repo: chocolate-doom/chocolate-doom
+    category: games
+  - repo: ZDoom/zdoom
+    category: games
+  - repo: Cataclysm-DDA/Cataclysm-DDA
+    category: games
+  - repo: Anuken/Mindustry
+    category: games
+  - repo: veloren/veloren
+    category: games
+  - repo: OpenRCT2/OpenRCT2
+    category: games
+  - repo: freeciv/freeciv
+    category: games
+  - repo: Beyond-All-Reason/Beyond-All-Reason
+    category: games
+  - repo: libretro/RetroArch
+    category: games
+  - repo: PCSX2/pcsx2
+    category: games
+  - repo: RPCS3/rpcs3
+    category: games
+  - repo: cemu-project/Cemu
+    category: games
+  - repo: melonDS-emu/melonDS
+    category: games
+  - repo: mgba-emu/mgba
+    category: games
+  - repo: stenzek/duckstation
+    category: games
+  - repo: hrydgard/ppsspp
+    category: games
+  - repo: moonlight-stream/moonlight-embedded
+    category: games
+  - repo: LizardByte/Sunshine
+    category: games
+  - repo: obsidian
+  # --------------------------------------------------------------- internet
+  - repo: MetaCubeX/mihomo
+    category: internet
+  - repo: SagerNet/sing-box
+    category: internet
+  - repo: XTLS/Xray-core
+    category: internet
+  - repo: apernet/hysteria
+    category: internet
+  - repo: klzgrad/naiveproxy
+    category: internet
+  - repo: qbittorrent/qBittorrent
+    category: internet
+  - repo: transmission/transmission
+    category: internet
+  - repo: deluge-torrent/deluge
+    category: internet
+  - repo: aria2/aria2
+    category: internet
+  - repo: Kong/insomnia
+    category: internet
+  - repo: usebruno/bruno
+    category: internet
+  - repo: hoppscotch/hoppscotch
+    category: internet
+  - repo: kiwix/kiwix-desktop
+    category: internet
+  - repo: wireshark/wireshark
+    category: internet
+  - repo: angryip/angryip
+    category: internet
+  - repo: robertdavidgraham/masscan
+    category: internet
+  - repo: tailscale/tailscale
+    category: internet
+  - repo: netbird-io/netbird
+    category: internet
+  - repo: juanfont/headscale
+    category: internet
+  - repo: inconshreveable/ngrok
+    category: internet
+  - repo: fatedier/frp
+    category: internet
+  - repo: alexta69/metube
+    category: internet
+  - repo: Floorp
+    category: internet
+  - repo: zen-linux/zen
+    category: internet
+  - repo: clash-verge-rev/clash-verge-rev
+    category: internet
+  - repo: filebrowser/filebrowser
+    category: servers
+    category: internet
+  - repo: TeamViewer
+  - repo: gitea
+  # ------------------------------------------------------------ communication
+  - repo: element-hq/element-web
+    category: communication
+  - repo: RocketChat/Rocket.Chat
+    category: communication
+  - repo: mattermost/mattermost
+    category: communication
+  - repo: matrix-org/synapse
+    category: communication
+  - repo: matrix-org/dendrite
+    category: communication
+  - repo: keybase/client
+    category: communication
+  - repo: zulip/zulip
+    category: communication
+  - repo: Nextcloud
+    category: servers
+  - repo: Signal
+  - repo: mattermost
+  # --------------------------------------------------------------- security
+  - repo: bitwarden/clients
+    category: security
+  - repo: keepassxreboot/keepassxc
+    category: security
+  - repo: FiloSottile/age
+    category: security
+  - repo: mwouts/AuthPass
+    category: security
+  - repo: sagerlinport/portmaster
+    category: security
+  - repo: DNSCrypt/dnscrypt-proxy
+    category: security
+  - repo: SimpleLoginApp/simple-login-browser-extension
+    category: security
+  - repo: tailscale
+  - repo: yubikey
+  - repo: trufflesecurity/trufflehog
+    category: security
+  - repo: aquasecurity/trivy
+    category: security
+  # -------------------------------------------------------------- utilities
+  - repo: microsoft/PowerToys
+    category: utilities
+  - repo: voidtools/Everything
+    category: utilities
+  - repo: files-community/Files
+    category: utilities
+  - repo: windirstat/windirstat
+    category: utilities
+  - repo: qarmin/czkawka
+    category: utilities
+  - repo: berrange/bleachbit
+    category: utilities
+  - repo: ip7z/7zip
+    category: utilities
+  - repo: M2Team/NanaZip
+    category: utilities
+  - repo: diskusage/diskusage
+    category: utilities
+  - repo: rclone/rclone
+    category: utilities
+  - repo: itzpr3d4t0r/sweep
+    category: utilities
+  - repo: pbatard/rufus
+    category: utilities
+  - repo: balena-io/etcher
+    category: utilities
+  - repo: ventoy/Ventoy
+    category: utilities
+  - repo: ScoopInstaller/Scoop
+    category: utilities
+  - repo: chocolatey/choco
+    category: utilities
+  - repo: chocolatey
+  - repo: AppImageLauncher/AppImageLauncher
+    category: utilities
+  - repo: mijorus/gearlever
+    category: utilities
+  - repo: AppImageCrafters/appimagecrafters
+    category: utilities
+  - repo: borgbackup/borg
+    category: utilities
+  - repo: restic/restic
+    category: utilities
+  - repo: kopia/kopia
+    category: utilities
+  - repo: Duplicati/duplicati
+    category: utilities
+  - repo: syncthing/syncthing
+    category: utilities
+  - repo: M2Team
+  - repo: bmatcuk/doublecmd
+    category: utilities
+  - repo: qarmin
+  - repo: Alex313031/Thorium-MacOS
+    category: internet
+  - repo: Kong
+  - repo: NetBird
+  - repo: ChrisTitusTech/Windows-Optimize-Debloat
+    category: utilities
+  - repo: BurntSushi
+  - repo: sharkdp
+  # ---------------------------------------------------------------- servers
+  - repo: portainer/portainer
+    category: servers
+  - repo: caddyserver/caddy
+    category: servers
+  - repo: traefik/traefik
+    category: servers
+  - repo: grafana/grafana
+    category: servers
+  - repo: prometheus/prometheus
+    category: servers
+  - repo: grafana/loki
+    category: servers
+  - repo: VictoriaMetrics/VictoriaMetrics
+    category: servers
+  - repo: ClickHouse/ClickHouse
+    category: servers
+  - repo: cockroachdb/cockroach
+    category: servers
+  - repo: questdb/questdb
+    category: servers
+  - repo: minio/minio
+    category: servers
+  - repo: netdata/netdata
+    category: servers
+  - repo: home-assistant/core
+    category: servers
+  - repo: sysadminsmedia/homebox
+    category: servers
+  - repo: hay-kot/mealie
+    category: servers
+  - repo: immich-app/immich
+    category: servers
+  - repo: navidrome/navidrome
+    category: servers
+  - repo: janeczku/calibre-web
+    category: servers
+  - repo: advplyr/audiobookshelf
+    category: servers
+  - repo: actualbudget/actual
+    category: servers
+  - repo: firefly-iii/firefly-iii
+    category: servers
+  - repo: bigbluebutton/bigbluebutton
+    category: servers
+  - repo: cryptpad/cryptpad
+    category: servers
+  - repo: jitsi/jitsi-meet
+    category: servers
+  - repo: usememos/memos
+    category: servers
+  - repo: wallabag/wallabag
+    category: servers
+  - repo: paperless-ngx/paperless-ngx
+    category: servers
+  - repo: searxng/searxng
+    category: servers
+  - repo: supabase/supabase
+    category: servers
+  - repo: appwrite/appwrite
+    category: servers
+  - repo: nocodb/nocodb
+    category: servers
+  - repo: directus/directus
+    category: servers
+  - repo: cockpit-project/cockpit
+    category: servers
+  - repo: nextcloud/server
+    category: servers
+  - repo: n8n
+  - repo: penpot/penpot
+    category: graphics
+  - repo: excalidraw/excalidraw
+    category: graphics
+  - repo: draw-io/drawio
+    category: graphics
+  # ----------------------------------------------------------- office/docs
+  - repo: ONLYOFFICE/DesktopEditors
+    category: office
+  - repo: zotero/zotero
+    category: office
+  - repo: kovidgoyal/calibre
+    category: office
+  - repo: sumatrapdfreader/sumatrapdf
+    category: office
+  - repo: kde/okular
+    category: office
+  - repo: pwmt/zathura
+    category: office
+  - repo: d99k/sioyek
+    category: office
+  - repo: johnfactotum/foliate
+    category: office
+  - repo: Sigil-Ebook/Sigil
+    category: office
+  - repo: pdf-arranger/pdf-arranger
+    category: office
+  - repo: cryptomator/cryptomator
+    category: office
+  - repo: jgraph/drawio
+    category: graphics
+  - repo: apache/poi
+    category: office
+  # ----------------------------------------------------------------- audio
+  - repo: audacity/audacity
+    category: audio
+  - repo: LMMS/lmms
+    category: audio
+  - repo: strawberrymusicplayer/strawberry
+    category: audio
+  - repo: quodlibet/quodlibet
+    category: audio
+  - repo: Ardour/ardour
+    category: audio
+  # ----------------------------------------------------------------- video
+  - repo: taurineapp/taurine
+    category: video
+  # -------------------------------------------------------------- education
+  - repo: ankitects/anki
+    category: education
+  - repo: jupyterlab/jupyterlab
+    category: education
+  # --------------------------------------------------------------- science
+  - repo: VirusTotal/yara
+    category: science
+  - repo: SigmaHQ/sigma
+    category: security
+  - repo: MISP/MISP
+    category: security
+  # -------------------------------------------------------------- e-readers
+  - repo: Calibre
+  # ------------------------------------------------------------------ misc
+  - repo: dbeaver
+  - repo: sqlitebrowser/sqlitebrowser
+    category: developer-tools
+  - repo: sqlite/sqlite
+    category: developer-tools
+  - repo: nocodb
+  - repo: noc
+  - repo: volta-cli/volta
+    category: developer-tools
+  - repo: Schniz/fnm
+    category: developer-tools
+  - repo: antfu/ni
+    category: developer-tools
+  - repo: ilammy/msys2
+    category: developer-tools
+  - repo: scoop

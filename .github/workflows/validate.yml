@@ -1,0 +1,39 @@
+name: Validate
+
+# Runs on every push and pull request: the classifier tests, the data
+# validation and a quick sanity check of the generated site.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  validate:
+    name: Tests and data validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Classifier tests
+        run: python tests/test_classify.py
+
+      - name: Validate the catalogue
+        run: python scripts/validate.py
+
+      - name: Render the site (dry run)
+        run: python scripts/build_site.py --quiet

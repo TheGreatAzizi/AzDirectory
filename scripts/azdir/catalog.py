@@ -1,0 +1,305 @@
+"""Turn raw GitHub repositories + releases into catalog entries.
+
+The output of this module is what the website renders:
+
+* ``data/apps/<slug>.json`` - the full record of one application, including
+  every release and every classified asset.
+* ``data/catalog.json``     - a compact list of every application, used by the
+  browser UI (search, filters, sorting) without loading the full records.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import Any, Iterable
+
+from .classify import (
+    KIND_ARCHIVE,
+    KIND_EXECUTABLE,
+    KIND_INSTALLER,
+    KIND_PACKAGE,
+    KIND_SCRIPT,
+    PLATFORM_LABELS,
+    classify_asset,
+    format_label,
+)
+from .config import (
+    CATEGORY_DEFINITIONS,
+    DESCRIPTION_CATEGORY_KEYWORDS,
+    TOPIC_CATEGORY_MAP,
+)
+from .util import app_slug, clip, repo_slug
+
+#: Kinds that make a release genuinely useful for an end user.
+STRONG_KINDS = {KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE}
+
+#: Number of releases kept in the full record.
+MAX_RELEASES = 60
+
+#: Number of releases shown on the compact catalog entry.
+MAX_CATALOG_RELEASES = 3
+
+_ACRONYMS = {
+    "cli": "CLI",
+    "api": "API",
+    "ui": "UI",
+    "ide": "IDE",
+    "sdk": "SDK",
+    "html": "HTML",
+    "css": "CSS",
+    "js": "JS",
+    "sql": "SQL",
+    "os": "OS",
+    "db": "DB",
+    "ai": "AI",
+    "ml": "ML",
+    "llm": "LLM",
+    "vpn": "VPN",
+    "ftp": "FTP",
+    "ssh": "SSH",
+    "pdf": "PDF",
+    "gpu": "GPU",
+    "cpu": "CPU",
+    "ffmpeg": "FFmpeg",
+    "obs": "OBS",
+    "dav": "DAV",
+    "rss": "RSS",
+    "tts": "TTS",
+    "stt": "STT",
+    "ocr": "OCR",
+}
+
+
+def pretty_name(repo_name: str) -> str:
+    """Turn ``my-cool_app`` into ``My Cool App`` (keeping known acronyms)."""
+    words = re.split(r"[-_\s.]+", repo_name.strip())
+    parts: list[str] = []
+    for word in words:
+        if not word:
+            continue
+        lower = word.lower()
+        if lower in _ACRONYMS:
+            parts.append(_ACRONYMS[lower])
+        elif word.isupper() and len(word) > 1:
+            parts.append(word)
+        else:
+            parts.append(word[:1].upper() + word[1:])
+    return " ".join(parts) or repo_name
+
+
+def infer_category(topics: Iterable[str], description: str, seed_category: str | None = None) -> str:
+    """Pick the best matching category for a repository."""
+    if seed_category and seed_category in CATEGORY_DEFINITIONS:
+        return seed_category
+
+    topics = [t.lower() for t in topics]
+    for topic in topics:
+        if topic in TOPIC_CATEGORY_MAP:
+            return TOPIC_CATEGORY_MAP[topic]
+
+    lowered = (description or "").lower()
+    for keyword, category in DESCRIPTION_CATEGORY_KEYWORDS:
+        if keyword in lowered:
+            return category
+
+    for topic in topics:
+        for key, category in TOPIC_CATEGORY_MAP.items():
+            if key in topic:
+                return category
+
+    return "other"
+
+
+def classify_release(release: dict[str, Any]) -> dict[str, Any]:
+    """Classify every asset of one release."""
+    assets: list[dict[str, Any]] = []
+    for raw in release.get("assets", []) or []:
+        info = classify_asset(
+            raw.get("name", ""),
+            size=int(raw.get("size") or 0),
+            downloads=int(raw.get("download_count") or 0),
+            url=raw.get("browser_download_url", ""),
+        )
+        assets.append(info.to_dict())
+    return {
+        "tag": release.get("tag_name", ""),
+        "name": release.get("name") or release.get("tag_name", ""),
+        "published_at": release.get("published_at"),
+        "created_at": release.get("created_at"),
+        "prerelease": bool(release.get("prerelease")),
+        "draft": bool(release.get("draft")),
+        "html_url": release.get("html_url", ""),
+        "body": clip(release.get("body") or "", 4000),
+        "assets": assets,
+    }
+
+
+def build_app_record(
+    repo: dict[str, Any],
+    releases: list[dict[str, Any]],
+    *,
+    seed_category: str | None = None,
+    seed_tags: list[str] | None = None,
+) -> dict[str, Any] | None:
+    """Build the full catalog record of one application.
+
+    Returns ``None`` when the repository does not publish any downloadable
+    software (source only, no releases, ...).
+    """
+    full_name = repo.get("full_name", "")
+    if not full_name:
+        return None
+
+    classified_releases: list[dict[str, Any]] = []
+    for release in releases:
+        classified = classify_release(release)
+        classified_releases.append(classified)
+
+    # Keep the newest releases only.
+    classified_releases.sort(key=lambda item: item.get("published_at") or "", reverse=True)
+    classified_releases = classified_releases[:MAX_RELEASES]
+
+    platforms: set[str] = set()
+    formats: set[str] = set()
+    arches: set[str] = set()
+    platform_formats: dict[str, list[str]] = {}
+    platform_arches: dict[str, list[str]] = {}
+    binary_count = 0
+    total_downloads = 0
+
+    for release in classified_releases:
+        for asset in release["assets"]:
+            if not asset["is_binary"]:
+                continue
+            binary_count += 1
+            total_downloads += asset.get("downloads", 0)
+            formats.add(asset["format"])
+            arches.update(asset["arches"])
+            for platform in asset["platforms"]:
+                if platform == "source":
+                    continue
+                platforms.add(platform)
+                platform_formats.setdefault(platform, [])
+                if asset["format"] not in platform_formats[platform]:
+                    platform_formats[platform].append(asset["format"])
+                for arch in asset["arches"]:
+                    platform_arches.setdefault(platform, [])
+                    if arch not in platform_arches[platform]:
+                        platform_arches[platform].append(arch)
+
+    if binary_count == 0:
+        return None
+
+    # A repository that only publishes a single generic archive is not a
+    # "software release" we want in the catalog.
+    strong = [a for r in classified_releases for a in r["assets"] if a["kind"] in STRONG_KINDS and a["is_binary"]]
+    if not strong:
+        return None
+
+    latest = classified_releases[0] if classified_releases else None
+    first_release = classified_releases[-1] if classified_releases else None
+
+    topics = list(repo.get("topics") or [])
+    tags = sorted(set(topics) | set(seed_tags or []))
+
+    license_info = repo.get("license") or {}
+    license_spdx = license_info.get("spdx_id") or ""
+    if license_spdx in {"NOASSERTION", "", None}:
+        license_spdx = ""
+
+    slug = app_slug(full_name)
+    owner_login = repo.get("owner", {}).get("login", "")
+    # The repository icon endpoint only works for repositories that actually
+    # have a custom icon, the owner avatar always does.
+    icon_url = f"https://github.com/{owner_login}.png?size=200" if owner_login else ""
+    record: dict[str, Any] = {
+        "slug": slug,
+        "id": full_name,
+        "name": pretty_name(repo.get("name") or full_name.split("/")[-1]),
+        "repo_name": repo.get("name", ""),
+        "owner": owner_login,
+        "description": clip(repo.get("description") or "", 400),
+        "homepage": repo.get("homepage") or "",
+        "repo_url": repo.get("html_url", f"https://github.com/{full_name}"),
+        "owner_avatar": repo.get("owner", {}).get("avatar_url", ""),
+        "icon_url": icon_url,
+        "stars": int(repo.get("stargazers_count") or 0),
+        "forks": int(repo.get("forks_count") or 0),
+        "watchers": int(repo.get("subscribers_count") or 0),
+        "open_issues": int(repo.get("open_issues_count") or 0),
+        "language": repo.get("language") or "",
+        "license": license_spdx,
+        "topics": topics,
+        "tags": tags,
+        "category": infer_category(topics, repo.get("description") or "", seed_category),
+        "archived": bool(repo.get("archived")),
+        "created_at": repo.get("created_at"),
+        "updated_at": repo.get("updated_at"),
+        "pushed_at": repo.get("pushed_at"),
+        "releases_count": len(classified_releases),
+        "assets_count": binary_count,
+        "total_downloads": total_downloads,
+        "platforms": sorted(platforms, key=lambda p: list(PLATFORM_LABELS).index(p) if p in PLATFORM_LABELS else 99),
+        "formats": sorted(formats),
+        "arches": sorted(arches),
+        "platform_formats": {key: sorted(value) for key, value in sorted(platform_formats.items())},
+        "platform_arches": {key: sorted(value) for key, value in sorted(platform_arches.items())},
+        "latest_release": None,
+        "first_release_at": first_release.get("published_at") if first_release else None,
+        "last_release_at": latest.get("published_at") if latest else None,
+        "releases": classified_releases,
+    }
+
+    if latest:
+        record["latest_release"] = {
+            "tag": latest["tag"],
+            "name": latest["name"],
+            "published_at": latest["published_at"],
+            "prerelease": latest["prerelease"],
+            "url": latest["html_url"],
+            "assets": latest["assets"],
+        }
+
+    return record
+
+
+def compact_record(record: dict[str, Any]) -> dict[str, Any]:
+    """The compact representation stored in ``data/catalog.json``."""
+    latest = record.get("latest_release") or {}
+    return {
+        "slug": record["slug"],
+        "id": record["id"],
+        "name": record["name"],
+        "description": record["description"],
+        "category": record["category"],
+        "platforms": record["platforms"],
+        "formats": record["formats"],
+        "arches": record["arches"],
+        "stars": record["stars"],
+        "forks": record["forks"],
+        "language": record["language"],
+        "license": record["license"],
+        "tags": record["tags"][:12],
+        "repo_url": record["repo_url"],
+        "homepage": record["homepage"],
+        "icon_url": record["icon_url"],
+        "owner_avatar": record["owner_avatar"],
+        "archived": record["archived"],
+        "releases_count": record["releases_count"],
+        "assets_count": record["assets_count"],
+        "total_downloads": record["total_downloads"],
+        "updated_at": record["updated_at"],
+        "last_release_at": record["last_release_at"],
+        "latest_tag": latest.get("tag", ""),
+        "latest_prerelease": latest.get("prerelease", False),
+    }
+
+
+def data_file_name(full_name: str) -> str:
+    """File name used for the per-application JSON file."""
+    return f"{repo_slug(full_name)}.json"
+
+
+def format_names(formats: Iterable[str]) -> list[str]:
+    """Human readable format names."""
+    return [format_label(item) for item in formats]

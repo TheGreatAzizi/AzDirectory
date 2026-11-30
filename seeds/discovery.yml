@@ -1,0 +1,158 @@
+---
+# Auto-discovery queries.
+#
+# Every scan run picks the next query (round-robin, the cursor lives in
+# data/state/discovery.json) and adds the repositories it finds to the
+# candidate list.  This is how AzDirectory grows beyond the curated seed list
+# without ever asking a human to maintain thousands of entries.
+#
+# Keep the `stars:` threshold meaningful: it keeps the noise low while still
+# surfacing real software.
+queries:
+  - id: topic-appimage
+    q: "topic:appimage archived:false stars:>25"
+    sort: stars
+  - id: topic-windows
+    q: "topic:windows archived:false stars:>500"
+    sort: stars
+  - id: topic-linux
+    q: "topic:linux archived:false stars:>500"
+    sort: stars
+  - id: topic-macos
+    q: "topic:macos archived:false stars:>300"
+    sort: stars
+  - id: topic-portable
+    q: "topic:portable archived:false stars:>200"
+    sort: stars
+  - id: topic-cross-platform
+    q: "topic:cross-platform archived:false stars:>500"
+    sort: stars
+  - id: topic-self-hosted
+    q: "topic:self-hosted archived:false stars:>300"
+    sort: stars
+  - id: topic-release
+    q: "topic:release archived:false stars:>300"
+    sort: stars
+  - id: topic-installer
+    q: "topic:installer archived:false stars:>150"
+    sort: stars
+  - id: topic-electron
+    q: "topic:electron archived:false stars:>200"
+    sort: stars
+  - id: topic-tauri
+    q: "topic:tauri archived:false stars:>100"
+    sort: stars
+  - id: topic-cli
+    q: "topic:cli archived:false stars:>1000"
+    sort: stars
+  - id: topic-terminal
+    q: "topic:terminal archived:false stars:>500"
+    sort: stars
+  - id: topic-password-manager
+    q: "topic:password-manager archived:false stars:>50"
+    sort: stars
+  - id: topic-notes
+    q: "topic:notes archived:false stars:>100"
+    sort: stars
+  - id: topic-video-editor
+    q: "topic:video-editor archived:false stars:>50"
+    sort: stars
+  - id: topic-image-editor
+    q: "topic:image-editor archived:false stars:>50"
+    sort: stars
+  - id: topic-privacy
+    q: "topic:privacy archived:false stars:>200"
+    sort: stars
+  - id: topic-reverse-engineering
+    q: "topic:reverse-engineering archived:false stars:>300"
+    sort: stars
+  - id: topic-game-engine
+    q: "topic:game-engine archived:false stars:>200"
+    sort: stars
+  - id: topic-emulator
+    q: "topic:emulator archived:false stars:>150"
+    sort: stars
+  - id: topic-database
+    q: "topic:database archived:false stars:>1000"
+    sort: stars
+  - id: topic-monitoring
+    q: "topic:monitoring archived:false stars:>500"
+    sort: stars
+  - id: topic-machine-learning
+    q: "topic:machine-learning archived:false stars:>1000"
+    sort: stars
+  - id: topic-llm
+    q: "topic:llm archived:false stars:>200"
+    sort: stars
+  - id: topic-music
+    q: "topic:music archived:false stars:>300"
+    sort: stars
+  - id: topic-screenshot
+    q: "topic:screenshot archived:false stars:>200"
+    sort: stars
+  - id: topic-backup
+    q: "topic:backup archived:false stars:>300"
+    sort: stars
+  - id: topic-vpn
+    q: "topic:vpn archived:false stars:>200"
+    sort: stars
+  - id: topic-editor
+    q: "topic:editor archived:false stars:>1000"
+    sort: stars
+  - id: topic-discord-bot
+    q: "topic:discord-bot archived:false stars:>300"
+    sort: stars
+  - id: topic-podcast
+    q: "topic:podcast archived:false stars:>50"
+    sort: stars
+  - id: topic-photo
+    q: "topic:photo archived:false stars:>200"
+    sort: stars
+  - id: topic-rag
+    q: "topic:rag archived:false stars:>100"
+    sort: stars
+  - id: topic-telegram
+    q: "topic:telegram archived:false stars:>200"
+    sort: stars
+  - id: topic-browser
+    q: "topic:browser archived:false stars:>500"
+    sort: stars
+  - id: topic-webassembly
+    q: "topic:webassembly archived:false stars:>200"
+    sort: stars
+  - id: topic-rust
+    q: "topic:rust archived:false stars:>2000"
+    sort: stars
+  - id: topic-golang
+    q: "topic:golang archived:false stars:>2000"
+    sort: stars
+  - id: topic-python-app
+    q: "topic:python-app archived:false stars:>100"
+    sort: stars
+  - id: topic-awesome
+    q: "topic:awesome archived:false stars:>2000"
+    sort: stars
+  - id: topic-mobile
+    q: "topic:mobile archived:false stars:>300"
+    sort: stars
+  - id: topic-presentation
+    q: "topic:presentation archived:false stars:>100"
+    sort: stars
+  - id: topic-file-manager
+    q: "topic:file-manager archived:false stars:>100"
+    sort: stars
+  - id: topic-remote-desktop
+    q: "topic:remote-desktop archived:false stars:>100"
+    sort: stars
+  - id: topic-web-server
+    q: "topic:web-server archived:false stars:>500"
+    sort: stars
+  - id: topic-static-analysis
+    q: "topic:static-analysis archived:false stars:>500"
+    sort: stars
+  - id: topic-model
+    q: "topic:model archived:false stars:>1000"
+    sort: stars
+  - id: topic-monitoring-system
+    q: "topic:observability archived:false stars:>200"
+    sort: stars

@@ -1,0 +1,24 @@
+name: Bug report
+description: Something on the website does not work.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect and what did you get?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Firefox on Windows 11
+    validations:
+      required: false
