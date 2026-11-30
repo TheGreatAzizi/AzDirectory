@@ -1,0 +1,712 @@
+{
+ "slug": "fmtlib-fmt",
+ "id": "fmtlib/fmt",
+ "name": "Fmt",
+ "repo_name": "fmt",
+ "owner": "fmtlib",
+ "description": "A modern formatting library",
+ "homepage": "https://fmt.dev",
+ "repo_url": "https://github.com/fmtlib/fmt",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7280830?v=4",
+ "icon_url": "https://github.com/fmtlib.png?size=200",
+ "stars": 25989,
+ "forks": 3119,
+ "watchers": 319,
+ "open_issues": 13,
+ "language": "C++",
+ "license": "MIT",
+ "topics": [
+  "c-plus-plus",
+  "chrono",
+  "cpp",
+  "cross-platform",
+  "floating-point",
+  "formatting",
+  "multiplatform",
+  "output",
+  "performance",
+  "printf",
+  "ranges",
+  "unicode"
+ ],
+ "tags": [
+  "c-plus-plus",
+  "chrono",
+  "cpp",
+  "cross-platform",
+  "floating-point",
+  "formatting",
+  "multiplatform",
+  "output",
+  "performance",
+  "printf",
+  "ranges",
+  "unicode"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2012-12-07T16:26:46Z",
+ "updated_at": "2026-11-30T10:17:05Z",
+ "pushed_at": "2026-11-30T10:10:01Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 14749104,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "12.2.1",
+  "name": "12.2.1",
+  "published_at": "2026-11-07T16:45:44Z",
+  "prerelease": false,
+  "url": "https://github.com/fmtlib/fmt/releases/tag/12.2.1",
+  "assets": [
+   {
+    "name": "fmt-12.2.1.intoto.jsonl",
+    "size": 20187,
+    "downloads": 69,
+    "url": "https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.intoto.jsonl",
+    "kind": "metadata",
+    "format": "jsonl",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "fmt-12.2.1.zip",
+    "size": 1487547,
+    "downloads": 90629,
+    "url": "https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2020-07-29T15:50:49Z",
+ "last_release_at": "2026-11-07T16:45:44Z",
+ "releases": [
+  {
+   "tag": "12.2.1",
+   "name": "12.2.1",
+   "published_at": "2026-11-07T16:45:44Z",
+   "created_at": "2026-11-07T16:39:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/12.2.1",
+   "body": "- Fixed a heap buffer overflow on 32-bit targets when the size of a formatting buffer overflows, e.g. `fmt::format(L\"{:>{}}\", s, 1100000000)`. Such allocations now throw `std::bad_alloc`. - Fixed an out-of-bounds read when parsing format specifiers of `std::error_code` (https://github.com/fmtlib/fmt/pull/4934). Thanks @IfkumRfnl. - Fixed a crash when formatting `nullptr` with `FMT_COMPILE` and an exception in `fmt::to_string(nullptr)`; both now format it as `0x0` (https://github.com/fmtlib/fmt/pull/4993). Thanks @INo-xious.",
+   "assets": [
+    {
+     "name": "fmt-12.2.1.intoto.jsonl",
+     "size": 20187,
+     "downloads": 69,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fmt-12.2.1.zip",
+     "size": 1487547,
+     "downloads": 90629,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.2.1/fmt-12.2.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "12.2.0",
+   "name": "12.2.0",
+   "published_at": "2026-06-16T05:30:06Z",
+   "created_at": "2026-06-16T05:05:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/12.2.0",
+   "body": "- Added a C11 API that brings fast, type-safe formatting to C. The new `fmt-c` library and `fmt/fmt-c.h` header use `_Generic` to dispatch on argument types and outperform `printf`/`sprintf`. For example: ```c++ #include <fmt/fmt-c.h> fmt_print(stdout, \"The answer is {}.\\n\", 42); ``` (https://github.com/fmtlib/fmt/issues/4663, https://github.com/fmtlib/fmt/pull/4671, https://github.com/fmtlib/fmt/pull/4696, https://github.com/fmtlib/fmt/issues/4693, https://github.com/fmtlib/fmt/pull/4694, https://github.com/fmtlib/fmt/pull/4712, https://github.com/fmtlib/fmt/pull/4789). Thanks @Soumik15630m, @Ferdi265 and @localspook. - Added a separate `fmt::fmt-module` CMake target for C++20 modules and a CI workflow that exercises module-based builds (https://github.com/fmtlib/fmt/issues/4684, https://github.com/fmtlib/fmt/pull/4685, https://github.com/fmtlib/fmt/issues/4707, https://github.com/fmtlib/fmt/pull/4708, https://github.com/fmtlib/fmt/pull/4702, https://github.com/fmtlib/fmt/pull/4709). Thanks @MathewBensonCode. - Enabled the full Dragonbox lookup cache by default for floating-point formatting unless optimizing for binary size (`__OPTIMIZE_SIZE__`), giving a ~10–25% speedup. Thanks…",
+   "assets": [
+    {
+     "name": "fmt-12.2.0.intoto.jsonl",
+     "size": 19971,
+     "downloads": 167,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.2.0/fmt-12.2.0.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fmt-12.2.0.zip",
+     "size": 1486029,
+     "downloads": 556404,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.2.0/fmt-12.2.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "12.1.0",
+   "name": "12.1.0",
+   "published_at": "2025-10-29T14:58:05Z",
+   "created_at": "2025-10-29T14:40:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/12.1.0",
+   "body": "- Optimized `buffer::append`, resulting in up to ~16% improvement on spdlog benchmarks (https://github.com/fmtlib/fmt/pull/4541). Thanks @fyrsta7. - Worked around an ABI incompatibility in `std::locale_ref` between clang and gcc (https://github.com/fmtlib/fmt/issues/4573). - Made `std::variant` and `std::expected` formatters work with `format_as` (https://github.com/fmtlib/fmt/issues/4574, https://github.com/fmtlib/fmt/pull/4575). Thanks @phprus. - Made `fmt::join<string_view>` work with C++ modules (https://github.com/fmtlib/fmt/issues/4379, https://github.com/fmtlib/fmt/pull/4577). Thanks @Arghnews. - Exported `fmt::is_compiled_string` and `operator\"\"_cf` from the module (https://github.com/fmtlib/fmt/pull/4544). Thanks @CrackedMatter. - Fixed a compatibility issue with C++ modules in clang (https://github.com/fmtlib/fmt/pull/4548). Thanks @tsarn. - Added support for cv-qualified types to the `std::optional` formatter (https://github.com/fmtlib/fmt/issues/4561, https://github.com/fmtlib/fmt/pull/4562). Thanks @OleksandrKvl. - Added demangling support (used in exception and `std::type_info` formatters) for libc++ and clang-cl (https://github.com/fmtlib/fmt/issues/4542, https://gi…",
+   "assets": [
+    {
+     "name": "fmt-12.1.0.intoto.jsonl",
+     "size": 13710,
+     "downloads": 42,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.1.0/fmt-12.1.0.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fmt-12.1.0.zip",
+     "size": 1435256,
+     "downloads": 2639201,
+     "url": "https://github.com/fmtlib/fmt/releases/download/12.1.0/fmt-12.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "12.0.0",
+   "name": "12.0.0",
+   "published_at": "2025-09-17T16:49:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/12.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-12.0.0.zip"
+   ]
+  },
+  {
+   "tag": "11.2.0",
+   "name": "11.2.0",
+   "published_at": "2025-05-03T16:40:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.2.0.zip"
+   ]
+  },
+  {
+   "tag": "11.1.4",
+   "name": "11.1.4",
+   "published_at": "2025-02-26T18:33:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.1.4.zip"
+   ]
+  },
+  {
+   "tag": "11.1.3",
+   "name": "11.1.3",
+   "published_at": "2025-01-26T14:46:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.1.3.zip"
+   ]
+  },
+  {
+   "tag": "11.1.2",
+   "name": "11.1.2",
+   "published_at": "2025-01-12T16:28:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.1.2.zip"
+   ]
+  },
+  {
+   "tag": "11.1.1",
+   "name": "11.1.1",
+   "published_at": "2024-12-27T16:53:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.1.1.zip"
+   ]
+  },
+  {
+   "tag": "11.1.0",
+   "name": "11.1.0",
+   "published_at": "2024-12-25T17:03:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.1.0.zip"
+   ]
+  },
+  {
+   "tag": "11.0.2",
+   "name": "11.0.2",
+   "published_at": "2024-07-20T14:32:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.0.2.zip"
+   ]
+  },
+  {
+   "tag": "11.0.1",
+   "name": "11.0.1",
+   "published_at": "2024-07-05T16:12:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.0.1.zip"
+   ]
+  },
+  {
+   "tag": "11.0.0",
+   "name": "11.0.0",
+   "published_at": "2024-07-01T13:11:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/11.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-11.0.0.zip"
+   ]
+  },
+  {
+   "tag": "10.2.1",
+   "name": "10.2.1",
+   "published_at": "2024-01-04T13:28:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/10.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-10.2.1.zip"
+   ]
+  },
+  {
+   "tag": "10.2.0",
+   "name": "10.2.0",
+   "published_at": "2024-01-01T19:20:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/10.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-10.2.0.zip"
+   ]
+  },
+  {
+   "tag": "10.1.1",
+   "name": "10.1.1",
+   "published_at": "2023-08-28T13:35:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/10.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-10.1.1.zip"
+   ]
+  },
+  {
+   "tag": "10.1.0",
+   "name": "10.1.0",
+   "published_at": "2023-08-12T15:00:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/10.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-10.1.0.zip"
+   ]
+  },
+  {
+   "tag": "10.0.0",
+   "name": "10.0.0",
+   "published_at": "2023-05-10T13:25:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/10.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-10.0.0.zip"
+   ]
+  },
+  {
+   "tag": "9.1.0",
+   "name": "9.1.0",
+   "published_at": "2022-08-27T16:06:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/9.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-9.1.0.zip"
+   ]
+  },
+  {
+   "tag": "9.0.0",
+   "name": "9.0.0",
+   "published_at": "2022-07-05T13:11:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/9.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-9.0.0.zip"
+   ]
+  },
+  {
+   "tag": "8.1.1",
+   "name": "8.1.1",
+   "published_at": "2022-01-06T22:52:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/8.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-8.1.1.zip"
+   ]
+  },
+  {
+   "tag": "8.1.0",
+   "name": "8.1.0",
+   "published_at": "2022-01-02T17:17:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/8.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-8.1.0.zip"
+   ]
+  },
+  {
+   "tag": "8.0.1",
+   "name": "8.0.1",
+   "published_at": "2021-07-02T23:23:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/8.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-8.0.1.zip"
+   ]
+  },
+  {
+   "tag": "8.0.0",
+   "name": "8.0.0",
+   "published_at": "2021-06-21T13:16:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/8.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-8.0.0.zip"
+   ]
+  },
+  {
+   "tag": "7.1.3",
+   "name": "7.1.3",
+   "published_at": "2020-11-25T14:37:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.1.3.zip"
+   ]
+  },
+  {
+   "tag": "7.1.2",
+   "name": "7.1.2",
+   "published_at": "2020-11-04T15:39:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.1.2.zip"
+   ]
+  },
+  {
+   "tag": "7.1.1",
+   "name": "7.1.1",
+   "published_at": "2020-11-02T14:27:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.1.1.zip"
+   ]
+  },
+  {
+   "tag": "7.1.0",
+   "name": "7.1.0",
+   "published_at": "2020-10-26T13:43:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.1.0.zip"
+   ]
+  },
+  {
+   "tag": "7.0.3",
+   "name": "7.0.3",
+   "published_at": "2020-08-07T13:39:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.0.3.zip"
+   ]
+  },
+  {
+   "tag": "7.0.2",
+   "name": "7.0.2",
+   "published_at": "2020-07-29T15:50:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fmtlib/fmt/releases/tag/7.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "fmt-7.0.2.zip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,946 @@
+{
+ "slug": "mozilla-ai-llamafile",
+ "id": "mozilla-ai/llamafile",
+ "name": "Llamafile",
+ "repo_name": "llamafile",
+ "owner": "mozilla-ai",
+ "description": "Distribute and run LLMs with a single file.",
+ "homepage": "https://docs.mozilla.ai/llamafile",
+ "repo_url": "https://github.com/mozilla-ai/llamafile",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/129804596?v=4",
+ "icon_url": "https://github.com/mozilla-ai.png?size=200",
+ "stars": 26754,
+ "forks": 1680,
+ "watchers": 217,
+ "open_issues": 208,
+ "language": "C++",
+ "license": "",
+ "topics": [
+  "cross-platform",
+  "gguf",
+  "llama-cpp",
+  "local-ai",
+  "local-inference",
+  "local-llm",
+  "open-source-ai",
+  "single-file-executable",
+  "speech-to-text"
+ ],
+ "tags": [
+  "cross-platform",
+  "gguf",
+  "llama-cpp",
+  "local-ai",
+  "local-inference",
+  "local-llm",
+  "open-source-ai",
+  "single-file-executable",
+  "speech-to-text"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2023-09-10T21:12:32Z",
+ "updated_at": "2026-11-30T10:17:25Z",
+ "pushed_at": "2026-11-09T00:15:20Z",
+ "releases_count": 30,
+ "assets_count": 33,
+ "total_downloads": 42137,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "0.10.6",
+  "name": "llamafile v0.10.6",
+  "published_at": "2026-09-15T16:02:33Z",
+  "prerelease": false,
+  "url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.6",
+  "assets": [
+   {
+    "name": "diffusionfile-0.10.6",
+    "size": 73943040,
+    "downloads": 5667,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/diffusionfile-0.10.6",
+    "kind": "metadata",
+    "format": "6",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "llamafile-0.10.6",
+    "size": 368094430,
+    "downloads": 46312,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6",
+    "kind": "metadata",
+    "format": "6",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "llamafile-0.10.6-thin",
+    "size": 43856395,
+    "downloads": 4124,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6-thin",
+    "kind": "metadata",
+    "format": "6-thin",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "llamafile-0.10.6.zip",
+    "size": 273654388,
+    "downloads": 5371,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "transcribefile-0.10.6",
+    "size": 7646860,
+    "downloads": 834,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/transcribefile-0.10.6",
+    "kind": "metadata",
+    "format": "6",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "whisperfile-0.10.6",
+    "size": 5467241,
+    "downloads": 1403,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/whisperfile-0.10.6",
+    "kind": "metadata",
+    "format": "6",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "zipalign-0.10.6",
+    "size": 851513,
+    "downloads": 1649,
+    "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/zipalign-0.10.6",
+    "kind": "metadata",
+    "format": "6",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2024-04-19T22:55:04Z",
+ "last_release_at": "2026-09-15T16:02:33Z",
+ "releases": [
+  {
+   "tag": "0.10.6",
+   "name": "llamafile v0.10.6",
+   "published_at": "2026-09-15T16:02:33Z",
+   "created_at": "2026-09-15T10:32:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.6",
+   "body": "## What's Changed * Update llama.cpp to b10441 by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1043 * llamafile_open_zip: validate the zip entry window against the actual file size by @professor-moody in https://github.com/mozilla-ai/llamafile/pull/1039 * fix(zip): guard extra-field header read before bounds are known by @shoemoney in https://github.com/mozilla-ai/llamafile/pull/1044 * fix(build): add missing link recipes for llama-bench, quantize, imatrix and perplexity by @dexhunter in https://github.com/mozilla-ai/llamafile/pull/1034 * fix(build): compile the ggml objects with -DNDEBUG by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1050 * Enable -DGGML_CUDA_USE_GRAPHS / -DGGML_HIP_GRAPHS by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1051 * fix(ggml): use `ggml_time_init()` in `ggml_time_ms` and `ggml_time_us` so that `timer_freq` is initialised by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1054 * Vulkan toolchain by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1055 ## New Contributors * @professor-moody made their first contribution in https://github.com/mozilla-ai/llamafile/pull/1039 * @shoemoney made their…",
+   "assets": [
+    {
+     "name": "diffusionfile-0.10.6",
+     "size": 73943040,
+     "downloads": 5667,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/diffusionfile-0.10.6",
+     "kind": "metadata",
+     "format": "6",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.6",
+     "size": 368094430,
+     "downloads": 46312,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6",
+     "kind": "metadata",
+     "format": "6",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.6-thin",
+     "size": 43856395,
+     "downloads": 4124,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6-thin",
+     "kind": "metadata",
+     "format": "6-thin",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.6.zip",
+     "size": 273654388,
+     "downloads": 5371,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/llamafile-0.10.6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "transcribefile-0.10.6",
+     "size": 7646860,
+     "downloads": 834,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/transcribefile-0.10.6",
+     "kind": "metadata",
+     "format": "6",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "whisperfile-0.10.6",
+     "size": 5467241,
+     "downloads": 1403,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/whisperfile-0.10.6",
+     "kind": "metadata",
+     "format": "6",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "zipalign-0.10.6",
+     "size": 851513,
+     "downloads": 1649,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.6/zipalign-0.10.6",
+     "kind": "metadata",
+     "format": "6",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.10.5",
+   "name": "llamafile v0.10.5",
+   "published_at": "2026-08-03T06:27:13Z",
+   "created_at": "2026-07-31T13:35:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.5",
+   "body": "## What's Changed 0.10.5 is a release that focused on making the \"sync with upstream llama.cpp\" task simpler and better. In the span of 2 weeks we performed three syncs and took advantage of these iterations to improve the llamafile skill/plugin for AI agents. The result is a better process that provides more reliable code, requiring fewer iterations to go from an auto-generated draft PR to the final merged code. As a byproduct, llamafile now supports very recent models such as [Ternary Bonsai 27B](https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf) and [Laguna-S-2.1](https://huggingface.co/poolside/Laguna-S-2.1). Thanks to our community's contributions, this release also brings significant documentation updates clarifying the new help system, the difference between different lllamafile executables, and up-to-date llamafile GPU support. Many thanks everyone for the huge help! * Update llama.cpp to b10052 (b2dd28a) by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1021 * Update llama.cpp to b10083 (846e991) by @aittalam in https://github.com/mozilla-ai/llamafile/pull/1026 * Improve llamacpp update skill by @aittalam in https://github.com/mozilla-ai/llamafile/pull/10…",
+   "assets": [
+    {
+     "name": "diffusionfile-0.10.5",
+     "size": 74031402,
+     "downloads": 4574,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/diffusionfile-0.10.5",
+     "kind": "metadata",
+     "format": "5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.5",
+     "size": 350768862,
+     "downloads": 42021,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/llamafile-0.10.5",
+     "kind": "metadata",
+     "format": "5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.5-thin",
+     "size": 42328074,
+     "downloads": 1589,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/llamafile-0.10.5-thin",
+     "kind": "metadata",
+     "format": "5-thin",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.5.zip",
+     "size": 268098251,
+     "downloads": 2956,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/llamafile-0.10.5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "transcribefile-0.10.5",
+     "size": 7638327,
+     "downloads": 560,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/transcribefile-0.10.5",
+     "kind": "metadata",
+     "format": "5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "whisperfile-0.10.5",
+     "size": 5450323,
+     "downloads": 1121,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/whisperfile-0.10.5",
+     "kind": "metadata",
+     "format": "5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "zipalign-0.10.5",
+     "size": 851513,
+     "downloads": 391,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.5/zipalign-0.10.5",
+     "kind": "metadata",
+     "format": "5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.10.4",
+   "name": "llamafile v0.10.4",
+   "published_at": "2026-07-16T20:33:38Z",
+   "created_at": "2026-07-16T20:16:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.4",
+   "body": "## What's Changed The most exciting feature that this release of llamafile brings is the first version of transcribefile! 🎉 Our transcribefile is nothing more than a cosmocc-build of the CLI tool from [transcribe.cpp](https://github.com/handy-computer/transcribe.cpp), @cjpais' ggml-based Speech-to-Text library that supports 16+ model families 💙 For more details, see CJ's [post](https://workshop.cjpais.com/projects/transcribe-cpp) and Mozilla.ai's [annoucement](https://blog.mozilla.ai/announcing-transcribe-cpp/). In addition to this, a new sync with upstream llama.cpp (which will be soon replaced by a more recent one, as I let too much time pass before the release 😬); few improvements to Vulkan and ROCm acceleration; HTTPS support (both for the server and to download models from HF given their IDs); and pledge/SECCOMP sandboxing. Thanks everyone for improving llamafile with issues and PRs! * Probe GPU device count out-of-process on Windows (#988 follow-up) by @aittalam in https://github.com/mozilla-ai/llamafile/pull/994 * docs: redirect GitHub Pages docs to GitBook by @angpt in https://github.com/mozilla-ai/llamafile/pull/993 * ROCm shell script improvements by @aittalam in https:/…",
+   "assets": [
+    {
+     "name": "diffusionfile-0.10.4",
+     "size": 73978193,
+     "downloads": 812,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/diffusionfile-0.10.4",
+     "kind": "metadata",
+     "format": "4",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.4",
+     "size": 389147358,
+     "downloads": 4525,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/llamafile-0.10.4",
+     "kind": "metadata",
+     "format": "4",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.4-thin",
+     "size": 40205903,
+     "downloads": 438,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/llamafile-0.10.4-thin",
+     "kind": "metadata",
+     "format": "4-thin",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "llamafile-0.10.4.zip",
+     "size": 275232517,
+     "downloads": 705,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/llamafile-0.10.4.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "whisperfile-0.10.4",
+     "size": 5450323,
+     "downloads": 1011,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/whisperfile-0.10.4",
+     "kind": "metadata",
+     "format": "4",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "zipalign-0.10.4",
+     "size": 851513,
+     "downloads": 143,
+     "url": "https://github.com/mozilla-ai/llamafile/releases/download/0.10.4/zipalign-0.10.4",
+     "kind": "metadata",
+     "format": "4",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.10.3",
+   "name": "llamafile v0.10.3",
+   "published_at": "2026-06-02T18:36:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.10.3.zip"
+   ]
+  },
+  {
+   "tag": "0.10.2",
+   "name": "llamafile v0.10.2",
+   "published_at": "2026-05-29T19:13:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.10.2.zip"
+   ]
+  },
+  {
+   "tag": "0.10.1",
+   "name": "llamafile v0.10.1",
+   "published_at": "2026-05-01T17:46:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.10.1.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0",
+   "name": "llamafile v0.10.0",
+   "published_at": "2026-03-19T11:59:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.10.0.zip"
+   ]
+  },
+  {
+   "tag": "0.9.3",
+   "name": "llamafile v0.9.3",
+   "published_at": "2025-05-14T22:23:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.9.3.zip"
+   ]
+  },
+  {
+   "tag": "0.9.2",
+   "name": "llamafile v0.9.2",
+   "published_at": "2025-04-03T16:29:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.9.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "llamafile-0.9.2.zip",
+    "localscore-0.9.2.exe"
+   ]
+  },
+  {
+   "tag": "0.9.1",
+   "name": "llamafile v0.9.1",
+   "published_at": "2025-03-11T01:14:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.9.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "llamafile-0.9.1.exe",
+    "llamafile-0.9.1.zip",
+    "whisperfile-0.9.1.exe"
+   ]
+  },
+  {
+   "tag": "0.9.0",
+   "name": "llamafile v0.9.0",
+   "published_at": "2025-01-06T00:05:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.9.0.zip"
+   ]
+  },
+  {
+   "tag": "0.8.17",
+   "name": "llamafile v0.8.17",
+   "published_at": "2024-12-01T01:00:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.17",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.17.zip"
+   ]
+  },
+  {
+   "tag": "0.8.16",
+   "name": "llamafile v0.8.16",
+   "published_at": "2024-11-02T03:42:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.16.zip"
+   ]
+  },
+  {
+   "tag": "0.8.15",
+   "name": "llamafile v0.8.15",
+   "published_at": "2024-10-30T21:13:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.15.zip"
+   ]
+  },
+  {
+   "tag": "0.8.14",
+   "name": "llamafile v0.8.14",
+   "published_at": "2024-10-14T01:56:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.14.zip"
+   ]
+  },
+  {
+   "tag": "0.8.13",
+   "name": "llamafile v0.8.13",
+   "published_at": "2024-08-18T17:22:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.13.zip"
+   ]
+  },
+  {
+   "tag": "0.8.12",
+   "name": "llamafile v0.8.12",
+   "published_at": "2024-07-28T04:08:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.12.zip"
+   ]
+  },
+  {
+   "tag": "0.8.11",
+   "name": "llamafile v0.8.11",
+   "published_at": "2024-07-23T18:13:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.11.zip"
+   ]
+  },
+  {
+   "tag": "0.8.10",
+   "name": "llamafile v0.8.10",
+   "published_at": "2024-07-23T17:53:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.10.zip"
+   ]
+  },
+  {
+   "tag": "0.8.9",
+   "name": "llamafile v0.8.9",
+   "published_at": "2024-07-01T19:11:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.9.zip"
+   ]
+  },
+  {
+   "tag": "0.8.8",
+   "name": "llamafile v0.8.8",
+   "published_at": "2024-06-29T18:42:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.8.zip"
+   ]
+  },
+  {
+   "tag": "0.8.7",
+   "name": "llamafile v0.8.7",
+   "published_at": "2024-06-24T15:00:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.7.zip"
+   ]
+  },
+  {
+   "tag": "0.8.6",
+   "name": "llamafile v0.8.6",
+   "published_at": "2024-05-25T14:27:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.6.zip"
+   ]
+  },
+  {
+   "tag": "0.8.5",
+   "name": "llamafile v0.8.5",
+   "published_at": "2024-05-25T09:06:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.5.zip"
+   ]
+  },
+  {
+   "tag": "0.8.4",
+   "name": "llamafile v0.8.4",
+   "published_at": "2024-05-10T09:30:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.4.zip"
+   ]
+  },
+  {
+   "tag": "0.8.2",
+   "name": "llamafile v0.8.2",
+   "published_at": "2024-05-09T23:20:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.2.zip"
+   ]
+  },
+  {
+   "tag": "0.8.1",
+   "name": "llamafile v0.8.1",
+   "published_at": "2024-04-26T20:33:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.1.zip"
+   ]
+  },
+  {
+   "tag": "0.8",
+   "name": "llamafile v0.8",
+   "published_at": "2024-04-24T22:05:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.8.zip"
+   ]
+  },
+  {
+   "tag": "0.7.4",
+   "name": "llamafile v0.7.4",
+   "published_at": "2024-04-24T17:08:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.7.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.7.4.zip"
+   ]
+  },
+  {
+   "tag": "0.7.3",
+   "name": "llamafile v0.7.3",
+   "published_at": "2024-04-19T22:55:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mozilla-ai/llamafile/releases/tag/0.7.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "llamafile-0.7.3.zip"
+   ]
+  }
+ ]
+}

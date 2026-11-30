@@ -1,0 +1,494 @@
+{
+ "slug": "libevent-libevent",
+ "id": "libevent/libevent",
+ "name": "Libevent",
+ "repo_name": "libevent",
+ "owner": "libevent",
+ "description": "Event notification library",
+ "homepage": "https://libevent.org",
+ "repo_url": "https://github.com/libevent/libevent",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/833750?v=4",
+ "icon_url": "https://github.com/libevent.png?size=200",
+ "stars": 11993,
+ "forks": 3465,
+ "watchers": 446,
+ "open_issues": 185,
+ "language": "C",
+ "license": "",
+ "topics": [
+  "async",
+  "c",
+  "cross-platform",
+  "networking"
+ ],
+ "tags": [
+  "async",
+  "c",
+  "cross-platform",
+  "networking"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2011-06-06T21:42:50Z",
+ "updated_at": "2026-11-30T09:15:23Z",
+ "pushed_at": "2026-11-01T14:13:38Z",
+ "releases_count": 22,
+ "assets_count": 11,
+ "total_downloads": 16469177,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "release-2.1.13-stable",
+  "name": "Libevent 2.1.13-stable",
+  "published_at": "2026-07-01T12:25:09Z",
+  "prerelease": false,
+  "url": "https://github.com/libevent/libevent/releases/tag/release-2.1.13-stable",
+  "assets": [
+   {
+    "name": "libevent-2.1.13-stable.tar.gz",
+    "size": 1126525,
+    "downloads": 314945,
+    "url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "libevent-2.1.13-stable.tar.gz.asc",
+    "size": 833,
+    "downloads": 2810,
+    "url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2015-05-28T16:13:02Z",
+ "last_release_at": "2026-07-01T12:25:09Z",
+ "releases": [
+  {
+   "tag": "release-2.1.13-stable",
+   "name": "Libevent 2.1.13-stable",
+   "published_at": "2026-07-01T12:25:09Z",
+   "created_at": "2026-07-01T12:21:48Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.13-stable",
+   "body": "Changes in version 2.1.13-stable (01 July 2026) This release contains several security fixes, affecting users of the following modules: evbuffer, bufferevent, evtag, evrpc, evdns, evhttp. If you have a program that uses one of those modules, or if you distribute libevent, you should upgrade. Additionally, this release backports some small modernizations to the libevent codebase, to aid in compiling with the compilers released over the last few years. Security Fixes (evtag, evrpc): - Fix an out-of-bounds read in decode_tag_internal. (Found by @Brubbish. GHSA-fj29-64w6-73h6) - Fix an integer overflow in evtag_unmarshal_header. (Found by @Brubbish. GHSA-45c6-qx49-89m8) Security Fixes (evhttp): - Discard HTTP trailers, to prevent header smuggling attacks. (Found by @sebastianosrt. GHSA-2gmv-p5m7-98p6) - Restrict HTTP header parsing to prevent request smuggling. (Originally reported by @xclow3n; and then by @kodareef5, @nstaller0490, @AsafMeizneer, and @yaotushaozhu. GHSA-q39v-w2g7-gr8j.) - Treat CRLF and %00 more strictly in HTTP headers, to prevent parser mismatch attacks. (Reported by @xclow3n and @AsafMeizner. See GHSA-q39v-w2g7-gr8j, GHSA-jcwh-pvf2-73p2.) - Fix a heap out-of-bound…",
+   "assets": [
+    {
+     "name": "libevent-2.1.13-stable.tar.gz",
+     "size": 1126525,
+     "downloads": 314945,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "libevent-2.1.13-stable.tar.gz.asc",
+     "size": 833,
+     "downloads": 2810,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "release-2.2.2-alpha",
+   "name": "Libevent 2.2.2-alpha",
+   "published_at": "2026-07-01T12:24:08Z",
+   "created_at": "2026-07-01T12:22:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.2.2-alpha",
+   "body": "Changes in version 2.2.2-alpha (01 July 2026) This release contains several security fixes, affecting users of the following modules: evbuffer, bufferevent, evtag, evrpc, evdns, evhttp, and evws. If you have a program that uses one of those modules, or if you distribute libevent, you should upgrade. (Note: the latest stable release as of this writing is 2.1.13.) Security fixes (evws): - Fix a null dereference in the error path of evws_new_session(). (Found by @DarkaMaul. GHSA-3rpf-frgx-xq34) - Prevent unbounded memory accumulation in websockets via frame fragmentation. (Found by @sectroyer. GHSA-qx89-wf2v-vgmx) Security Fixes, also in 2.1.13 (evtag, evrpc): - Fix an out-of-bounds read in decode_tag_internal. (Found by @Brubbish. GHSA-fj29-64w6-73h6) - Fix an integer overflow in evtag_unmarshal_header. (Found by @Brubbish. GHSA-45c6-qx49-89m8) Security Fixes, also in 2.1.13 (evhttp): - Discard HTTP trailers, to prevent header smuggling attacks. (Found by @sebastianosrt. GHSA-2gmv-p5m7-98p6) - Restrict HTTP header parsing to prevent request smuggling. (Originally reported by @xclow3n; and then by @kodareef5, @nstaller0490, @AsafMeizneer, and @yaotushaozhu. GHSA-q39v-w2g7-gr8j.) - Tr…",
+   "assets": [
+    {
+     "name": "libevent-2.2.2-alpha.tar.gz",
+     "size": 1263578,
+     "downloads": 5165,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.2.2-alpha/libevent-2.2.2-alpha.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "libevent-2.2.2-alpha.tar.gz.asc",
+     "size": 833,
+     "downloads": 64,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.2.2-alpha/libevent-2.2.2-alpha.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "release-2.2.1-alpha",
+   "name": "release-2.2.1-alpha",
+   "published_at": "2023-05-21T07:06:51Z",
+   "created_at": "2023-05-21T06:54:29Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.2.1-alpha",
+   "body": "Libevent 2.2.1-alpha includes a number of new features and performance improvements. The log below tries to organize them by rough area of effect. This release contains around _1000 patches_ (without merges) with [**151 new contributors**](https://github.com/libevent/libevent/commit/6ce568c38c93e2516f953640ccfde7761f6f771c)! Some keywords highlights of this major release: - wepoll backend (by Nick Grifka, @nigriMSFT, #1006) - signalfd backend (by Dmitry Antipov, @dmantipov, #1342) - DNS over TCP for evdns (by ayuseleznev, @seleznevae, #1004) - websockets layer (by Dmitry Ilyin, @widgetii, #1322) - \"prepare\" and \"check\" watchers (by Dan Rosen, @mergeconflict, #793) - MbedTLS support (by okhowang, @okhowang, #1028) - unix domain sockets for HTTP (by Sean Young, @seanyoung, #322) - cmake over autotools/automake - extensive CI (significant work by converting to github actions had been done by @ygj6, #951) - documentation deploy - https://libevent.org/doc/ More descriptive changelog you will find in [Changelog](https://github.com/libevent/libevent/blob/master/ChangeLog), and there are some documentation about newly added features in [whatsnew-2.2.txt](https://github.com/libevent/libeve…",
+   "assets": [
+    {
+     "name": "libevent-2.2.1-alpha-dev.tar.gz",
+     "size": 1166550,
+     "downloads": 20794,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.2.1-alpha/libevent-2.2.1-alpha-dev.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "libevent-2.2.1-alpha-dev.tar.gz.asc",
+     "size": 488,
+     "downloads": 4196,
+     "url": "https://github.com/libevent/libevent/releases/download/release-2.2.1-alpha/libevent-2.2.1-alpha-dev.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "release-2.1.12-stable",
+   "name": "release-2.1.12-stable",
+   "published_at": "2020-07-05T13:33:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.12-stable",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.12-stable.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.1.11-stable",
+   "name": "release-2.1.11-stable",
+   "published_at": "2019-08-01T21:50:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.11-stable",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.11-stable.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.1.10-stable",
+   "name": "release-2.1.10-stable",
+   "published_at": "2019-05-25T21:21:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.10-stable",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.10-stable.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.1.9-beta",
+   "name": "release-2.1.9-beta",
+   "published_at": "2019-02-10T14:19:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.9-beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.9-beta.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.0.23-beta",
+   "name": "penultimate 2.0.x release",
+   "published_at": "2019-01-20T20:38:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.23-beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.0.23-beta.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.1.8-stable",
+   "name": "release-2.1.8-stable",
+   "published_at": "2017-01-25T23:40:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.8-stable",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.8-stable.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.1.7-rc",
+   "name": "release-2.1.7-rc",
+   "published_at": "2017-01-22T15:12:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.7-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.1.6-beta",
+   "name": "release-2.1.6-beta",
+   "published_at": "2016-08-26T22:56:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.6-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.16-stable",
+   "name": "v2.0.16",
+   "published_at": "2016-01-09T23:55:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.16-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.17-stable",
+   "name": "v2.0.17",
+   "published_at": "2016-01-09T23:44:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.17-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.18-stable",
+   "name": "v2.0.18",
+   "published_at": "2016-01-09T23:39:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.18-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.5-beta",
+   "name": "v2.0.5-beta",
+   "published_at": "2016-01-09T23:31:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.5-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.3-alpha",
+   "name": "v2.0.3-alpha",
+   "published_at": "2016-01-09T23:15:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.3-alpha",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.20-stable",
+   "name": "v2.0.20",
+   "published_at": "2016-01-09T22:46:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.20-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.21-stable",
+   "name": "v2.0.21",
+   "published_at": "2016-01-09T22:22:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.21-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.0.19-stable",
+   "name": "v2.0.19",
+   "published_at": "2016-01-09T00:08:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.19-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-1.4.15-stable",
+   "name": "v1.4.15",
+   "published_at": "2016-01-08T23:58:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-1.4.15-stable",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "release-2.1.5-beta",
+   "name": "v2.1.5-beta",
+   "published_at": "2015-05-28T16:17:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.1.5-beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.1.5-beta.tar.gz"
+   ]
+  },
+  {
+   "tag": "release-2.0.22-stable",
+   "name": "v2.0.22-stable",
+   "published_at": "2015-05-28T16:13:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libevent/libevent/releases/tag/release-2.0.22-stable",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libevent-2.0.22-stable.tar.gz"
+   ]
+  }
+ ]
+}
