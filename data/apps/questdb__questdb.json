@@ -1,0 +1,955 @@
+{
+ "slug": "questdb-questdb",
+ "id": "questdb/questdb",
+ "name": "Questdb",
+ "repo_name": "questdb",
+ "owner": "questdb",
+ "description": "QuestDB is a high performance, open-source, time-series database",
+ "homepage": "https://questdb.com",
+ "repo_url": "https://github.com/questdb/questdb",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/52297642?v=4",
+ "icon_url": "https://github.com/questdb.png?size=200",
+ "stars": 17560,
+ "forks": 1712,
+ "watchers": 135,
+ "open_issues": 1643,
+ "language": "Java",
+ "license": "Apache-2.0",
+ "topics": [
+  "apache-arrow",
+  "capital-markets",
+  "database",
+  "historian",
+  "kdb",
+  "low-latency",
+  "market-data",
+  "parquet",
+  "quantitative-finance",
+  "questdb",
+  "real-time-analytics",
+  "robotics",
+  "scada",
+  "sql",
+  "stream-processing",
+  "telemetry",
+  "tick-data",
+  "time-series",
+  "time-series-database",
+  "tsdb"
+ ],
+ "tags": [
+  "apache-arrow",
+  "capital-markets",
+  "database",
+  "historian",
+  "kdb",
+  "low-latency",
+  "market-data",
+  "parquet",
+  "quantitative-finance",
+  "questdb",
+  "real-time-analytics",
+  "robotics",
+  "scada",
+  "sql",
+  "stream-processing",
+  "telemetry",
+  "tick-data",
+  "time-series",
+  "time-series-database",
+  "tsdb"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2014-04-28T23:29:15Z",
+ "updated_at": "2026-11-30T01:57:14Z",
+ "pushed_at": "2026-11-30T07:47:42Z",
+ "releases_count": 30,
+ "assets_count": 91,
+ "total_downloads": 76140,
+ "platforms": [
+  "windows",
+  "linux",
+  "java"
+ ],
+ "formats": [
+  "jar",
+  "tar.gz"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "java": [
+   "jar",
+   "tar.gz"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "windows": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "10.2.0",
+  "name": "10.2.0",
+  "published_at": "2026-11-10T10:22:14Z",
+  "prerelease": false,
+  "url": "https://github.com/questdb/questdb/releases/tag/10.2.0",
+  "assets": [
+   {
+    "name": "questdb-10.2.0-no-jre-bin.tar.gz",
+    "size": 35037842,
+    "downloads": 831,
+    "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-no-jre-bin.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "questdb-10.2.0-rt-linux-x86-64.tar.gz",
+    "size": 96435860,
+    "downloads": 606,
+    "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-linux-x86-64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "questdb-10.2.0-rt-windows-x86-64.tar.gz",
+    "size": 91212280,
+    "downloads": 539,
+    "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-windows-x86-64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-01-29T14:47:53Z",
+ "last_release_at": "2026-11-10T10:22:14Z",
+ "releases": [
+  {
+   "tag": "10.2.0",
+   "name": "10.2.0",
+   "published_at": "2026-11-10T10:22:14Z",
+   "created_at": "2026-11-10T09:59:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/10.2.0",
+   "body": "# QuestDB 10.2.0 QuestDB 10.2.0 adds `GROUPING SETS`, `ROLLUP` and `CUBE`, row-level retention for materialized views, a `DEDUP SKIP` mode that keeps the first-written row, and opt-in power-loss durability for WAL tables, enabled with `cairo.commit.mode=adaptive`. QWP ingestion of small messages is much faster, and this release fixes a large batch of wrong-result, crash and hang bugs in queries, out-of-order ingestion and Parquet partitions. This release contains **a few breaking changes**. Read the [Breaking changes](#breaking-changes-boom) section before you upgrade, especially if you create materialized views with `LIMIT` or window functions, send the designated timestamp twice over QWP, or may need to downgrade after using `DEDUP SKIP`. For any questions or feedback, please join us on [Slack](https://slack.questdb.com/) or on [Discourse](https://community.questdb.com/). See also our _prettier_ [release notes](https://questdb.com/release-notes/) page. ## Breaking changes :boom: - **`CREATE MATERIALIZED VIEW` rejects `LIMIT` in queries that read the base table, and base-table window functions nested in expressions or `SAMPLE BY` subqueries.** Replaying older `SHOW CREATE` output…",
+   "assets": [
+    {
+     "name": "questdb-10.2.0-no-jre-bin.tar.gz",
+     "size": 35037842,
+     "downloads": 831,
+     "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-no-jre-bin.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.2.0-rt-linux-x86-64.tar.gz",
+     "size": 96435860,
+     "downloads": 606,
+     "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-linux-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.2.0-rt-windows-x86-64.tar.gz",
+     "size": 91212280,
+     "downloads": 539,
+     "url": "https://github.com/questdb/questdb/releases/download/10.2.0/questdb-10.2.0-rt-windows-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "10.1.0",
+   "name": "10.1.0",
+   "published_at": "2026-10-22T11:48:11Z",
+   "created_at": "2026-10-22T10:56:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/10.1.0",
+   "body": "# QuestDB 10.1.0 QuestDB 10.1.0 adds new SQL features, makes several query shapes faster, and fixes a large batch of correctness and reliability bugs. New SQL includes `SUBSAMPLE` for server-side downsampling, the `percentile_disc` / `percentile_cont` functions, right-hand filters in `HORIZON JOIN`, and audited views. Parallel `GROUP BY` now runs over hash joins, and `LATEST ON`, symbol `LIKE`/regex filters, `SAMPLE BY ... TIME ZONE` and out-of-order ingestion on XFS are faster. This release contains **several breaking changes**. Read the [Breaking changes](#breaking-changes-boom) section before you upgrade, especially if you use `HORIZON JOIN`, `dateadd()` timestamps, INT arithmetic, interval strings such as `'1min'`, or Intel macOS. For any questions or feedback, please join us on [Slack](https://slack.questdb.com/) or on [Discourse](https://community.questdb.com/). See also our _prettier_ [release notes](https://questdb.com/release-notes/) page. ## Breaking changes :boom: - **`HORIZON JOIN` without aggregates no longer de-duplicates its output.** Add `SELECT DISTINCT` or an explicit `GROUP BY` to get the old result. Materialized views over such queries need `REFRESH MATERIALIZE…",
+   "assets": [
+    {
+     "name": "questdb-10.1.0-no-jre-bin.tar.gz",
+     "size": 34276936,
+     "downloads": 740,
+     "url": "https://github.com/questdb/questdb/releases/download/10.1.0/questdb-10.1.0-no-jre-bin.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.1.0-rt-linux-x86-64.tar.gz",
+     "size": 95654357,
+     "downloads": 1543,
+     "url": "https://github.com/questdb/questdb/releases/download/10.1.0/questdb-10.1.0-rt-linux-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.1.0-rt-windows-x86-64.tar.gz",
+     "size": 86488172,
+     "downloads": 640,
+     "url": "https://github.com/questdb/questdb/releases/download/10.1.0/questdb-10.1.0-rt-windows-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "10.0.1",
+   "name": "10.0.1",
+   "published_at": "2026-08-24T13:55:02Z",
+   "created_at": "2026-08-24T13:45:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/10.0.1",
+   "body": "# QuestDB 10.0.1 QuestDB 10.0.1 is a maintenance release that builds on 10.0.0 with improvements across SQL, QWP, Live Views, DECIMAL, storage, and the Web Console. Expanded fuzz, fault-injection, and concurrency coverage strengthens a number of less-common execution and failure paths. The release also improves high-cardinality window queries and Live View refreshes, streams eligible ordered `UNION ALL` queries without a full sort, reduces idle-worker allocation on JDK 24+, and bundles Web Console 2.0.3. For any questions or feedback, please join us on [Slack](https://slack.questdb.com/) or on [Discourse](https://community.questdb.com/). See also our _prettier_ [release notes](https://questdb.com/release-notes/) page. ## Highlights ### Reliability and protocol hardening - **QWP table-update caching now follows table lifecycle and schema changes more closely**, including `DROP`/recreate, rename, and column-type changes. Durable acknowledgement accounting also covers transactions committed at the append-time row threshold. [#7383](https://github.com/questdb/questdb/pull/7383), [#7484](https://github.com/questdb/questdb/pull/7484) - **Partition squash and POSTING-index lifecycle path…",
+   "assets": [
+    {
+     "name": "questdb-10.0.1-no-jre-bin.tar.gz",
+     "size": 36656884,
+     "downloads": 2356,
+     "url": "https://github.com/questdb/questdb/releases/download/10.0.1/questdb-10.0.1-no-jre-bin.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.0.1-rt-linux-x86-64.tar.gz",
+     "size": 98016278,
+     "downloads": 2273,
+     "url": "https://github.com/questdb/questdb/releases/download/10.0.1/questdb-10.0.1-rt-linux-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "questdb-10.0.1-rt-windows-x86-64.tar.gz",
+     "size": 88871519,
+     "downloads": 1897,
+     "url": "https://github.com/questdb/questdb/releases/download/10.0.1/questdb-10.0.1-rt-windows-x86-64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "10.0.0",
+   "name": "10.0.0",
+   "published_at": "2026-08-06T15:36:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/10.0.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-10.0.0-no-jre-bin.tar.gz",
+    "questdb-10.0.0-rt-linux-x86-64.tar.gz",
+    "questdb-10.0.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.4.3",
+   "name": "9.4.3",
+   "published_at": "2026-06-15T17:01:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.4.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.4.3-no-jre-bin.tar.gz",
+    "questdb-9.4.3-rt-linux-x86-64.tar.gz",
+    "questdb-9.4.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.4.2",
+   "name": "9.4.2",
+   "published_at": "2026-06-09T13:30:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.4.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.4.2-no-jre-bin.tar.gz",
+    "questdb-9.4.2-rt-linux-x86-64.tar.gz",
+    "questdb-9.4.2-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.4.1",
+   "name": "9.4.1",
+   "published_at": "2026-06-03T08:03:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.4.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.4.1-no-jre-bin.tar.gz",
+    "questdb-9.4.1-rt-linux-x86-64.tar.gz",
+    "questdb-9.4.1-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.4.0",
+   "name": "9.4.0",
+   "published_at": "2026-05-18T12:56:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.4.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.4.0-no-jre-bin.tar.gz",
+    "questdb-9.4.0-rt-linux-x86-64.tar.gz",
+    "questdb-9.4.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.5",
+   "name": "9.3.5",
+   "published_at": "2026-04-13T17:21:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.5",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.5-no-jre-bin.tar.gz",
+    "questdb-9.3.5-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.5-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.4",
+   "name": "9.3.4",
+   "published_at": "2026-03-26T16:16:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.4",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.4-no-jre-bin.tar.gz",
+    "questdb-9.3.4-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.4-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.3",
+   "name": "9.3.3",
+   "published_at": "2026-02-25T14:23:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.3-no-jre-bin.tar.gz",
+    "questdb-9.3.3-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.2",
+   "name": "9.3.2",
+   "published_at": "2026-01-28T15:23:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.2-no-jre-bin.tar.gz",
+    "questdb-9.3.2-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.2-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.1",
+   "name": "9.3.1",
+   "published_at": "2026-01-14T16:41:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.1-no-jre-bin.tar.gz",
+    "questdb-9.3.1-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.1-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.3.0",
+   "name": "9.3.0",
+   "published_at": "2026-01-09T13:08:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.3.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.3.0-no-jre-bin.tar.gz",
+    "questdb-9.3.0-rt-linux-x86-64.tar.gz",
+    "questdb-9.3.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.2.3",
+   "name": "9.2.3",
+   "published_at": "2025-12-18T12:13:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.2.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.2.3-no-jre-bin.tar.gz",
+    "questdb-9.2.3-rt-linux-x86-64.tar.gz",
+    "questdb-9.2.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.2.2",
+   "name": "9.2.2",
+   "published_at": "2025-12-01T12:48:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.2.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.2.2-no-jre-bin.tar.gz",
+    "questdb-9.2.2-rt-linux-x86-64.tar.gz",
+    "questdb-9.2.2-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.2.1",
+   "name": "9.2.1",
+   "published_at": "2025-11-25T14:38:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.2.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.2.1-no-jre-bin.tar.gz",
+    "questdb-9.2.1-rt-linux-x86-64.tar.gz",
+    "questdb-9.2.1-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.2.0",
+   "name": "9.2.0",
+   "published_at": "2025-11-13T16:13:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.2.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.2.0-no-jre-bin.tar.gz",
+    "questdb-9.2.0-rt-linux-x86-64.tar.gz",
+    "questdb-9.2.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.1.1",
+   "name": "9.1.1",
+   "published_at": "2025-11-03T15:25:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.1.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.1.1-no-jre-bin.tar.gz",
+    "questdb-9.1.1-rt-linux-x86-64.tar.gz",
+    "questdb-9.1.1-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.1.0",
+   "name": "9.1.0",
+   "published_at": "2025-10-03T13:54:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.1.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.1.0-no-jre-bin.tar.gz",
+    "questdb-9.1.0-rt-linux-x86-64.tar.gz",
+    "questdb-9.1.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.0.3",
+   "name": "9.0.3",
+   "published_at": "2025-08-29T18:32:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.0.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.0.3-no-jre-bin.tar.gz",
+    "questdb-9.0.3-rt-linux-x86-64.tar.gz",
+    "questdb-9.0.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.0.2",
+   "name": "9.0.2",
+   "published_at": "2025-08-15T16:34:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.0.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.0.2-no-jre-bin.tar.gz",
+    "questdb-9.0.2-rt-linux-x86-64.tar.gz",
+    "questdb-9.0.2-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.0.1",
+   "name": "9.0.1",
+   "published_at": "2025-07-23T13:36:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.0.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.0.1-no-jre-bin.tar.gz",
+    "questdb-9.0.1-rt-linux-x86-64.tar.gz",
+    "questdb-9.0.1-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "9.0.0",
+   "name": "9.0.0",
+   "published_at": "2025-07-11T10:25:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/9.0.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-9.0.0-no-jre-bin.tar.gz",
+    "questdb-9.0.0-rt-linux-x86-64.tar.gz",
+    "questdb-9.0.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.3",
+   "name": "8.3.3",
+   "published_at": "2025-05-30T12:23:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.3.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-8.3.3-no-jre-bin.tar.gz",
+    "questdb-8.3.3-rt-linux-x86-64.tar.gz",
+    "questdb-8.3.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.2",
+   "name": "8.3.2",
+   "published_at": "2025-05-23T21:14:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.3.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-8.3.2-no-jre-bin.tar.gz",
+    "questdb-8.3.2-rt-linux-x86-64.tar.gz",
+    "questdb-8.3.2-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.1",
+   "name": "8.3.1",
+   "published_at": "2025-04-28T12:00:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.3.1",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "jar"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "questdb-8.3.1-no-jre-bin.tar.gz",
+    "questdb-8.3.1-rt-linux-x86-64.tar.gz",
+    "questdb-8.3.1-rt-windows-x86-64.tar.gz",
+    "utils-8.3.1.jar"
+   ]
+  },
+  {
+   "tag": "8.3.0",
+   "name": "8.3.0",
+   "published_at": "2025-04-16T19:17:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.3.0",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-8.3.0-no-jre-bin.tar.gz",
+    "questdb-8.3.0-rt-linux-x86-64.tar.gz",
+    "questdb-8.3.0-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.2.3",
+   "name": "8.2.3",
+   "published_at": "2025-03-20T16:40:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.2.3",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-8.2.3-no-jre-bin.tar.gz",
+    "questdb-8.2.3-rt-linux-x86-64.tar.gz",
+    "questdb-8.2.3-rt-windows-x86-64.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.2.2",
+   "name": "8.2.2",
+   "published_at": "2025-01-29T14:47:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/questdb/questdb/releases/tag/8.2.2",
+   "platforms": [
+    "java",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "questdb-8.2.2-no-jre-bin.tar.gz",
+    "questdb-8.2.2-rt-linux-x86-64.tar.gz",
+    "questdb-8.2.2-rt-windows-x86-64.tar.gz"
+   ]
+  }
+ ]
+}

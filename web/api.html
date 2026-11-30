@@ -39,11 +39,12 @@
   }
 ]</code></pre>
 
-    <h3><code>GET /data/apps/<slug>.json</code></h3>
+    <h3><code>GET /data/apps/<owner>__<repo>.json</code></h3>
     <p>
       The full record of one application, including every release and every classified asset.
-      The slug is the <code>owner-repo</code> pair in lower case, for example
-      <code>/data/apps/neovim-neovim.json</code>.
+      The file name is the <code>owner</code> and <code>repo</code> joined with a double underscore,
+      for example <code>/data/apps/neovim__neovim.json</code>. The pretty URL of the same
+      application uses a single dash: <code>/app/neovim-neovim/</code>.
     </p>
     <pre><code>{
   "slug": "neovim-neovim",
@@ -79,9 +80,10 @@
     <h2>Field reference</h2>
     <ul>
       <li><code>kind</code> - one of <code>executable</code>, <code>installer</code>, <code>package</code>, <code>archive</code>, <code>script</code>, <code>source</code>, <code>checksum</code>, <code>metadata</code>.</li>
-      <li><code>platforms</code> - <code>windows</code>, <code>linux</code>, <code>macos</code>, <code>android</code>, <code>ios</code>, <code>bsd</code>, <code>java</code>, <code>web</code>, <code>source</code>.</li>
+      <li><code>platforms</code> - <code>windows</code>, <code>linux</code>, <code>macos</code>, <code>android</code>, <code>ios</code>, <code>bsd</code>, <code>java</code>, <code>web</code>, <code>source</code>, <code>any</code> (a portable build without any operating system in the file name).</li>
       <li><code>arches</code> - <code>x86_64</code>, <code>arm64</code>, <code>x86</code>, <code>arm</code>, <code>riscv64</code>, <code>universal</code>, <code>any</code>.</li>
       <li><code>is_binary</code> - <code>true</code> when the asset is something a user can run or install.</li>
+      <li><code>format</code> - <code>exe</code>, <code>msi</code>, <code>appimage</code>, <code>deb</code>, <code>rpm</code>, <code>dmg</code>, <code>pkg</code>, <code>apk</code>, <code>ipa</code>, <code>whl</code>, <code>tar.gz</code>, <code>zip</code> and more.</li>
     </ul>
 
     <h2>Example</h2>

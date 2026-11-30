@@ -1,0 +1,638 @@
+{
+ "slug": "shaka-project-shaka-player",
+ "id": "shaka-project/shaka-player",
+ "name": "Shaka Player",
+ "repo_name": "shaka-player",
+ "owner": "shaka-project",
+ "description": "JavaScript player library / DASH & HLS client / MSE-EME player",
+ "homepage": "http://shaka-project.github.io/shaka-player/",
+ "repo_url": "https://github.com/shaka-project/shaka-player",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/99903801?v=4",
+ "icon_url": "https://github.com/shaka-project.png?size=200",
+ "stars": 8288,
+ "forks": 1608,
+ "watchers": 208,
+ "open_issues": 55,
+ "language": "JavaScript",
+ "license": "Apache-2.0",
+ "topics": [],
+ "tags": [],
+ "category": "multimedia",
+ "archived": false,
+ "created_at": "2014-12-19T21:12:18Z",
+ "updated_at": "2026-11-30T07:32:22Z",
+ "pushed_at": "2026-11-27T14:05:05Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 445,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tgz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tgz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v5.3.6",
+  "name": "v5.3.6",
+  "published_at": "2026-11-20T12:03:00Z",
+  "prerelease": false,
+  "url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.6",
+  "assets": [
+   {
+    "name": "shaka-player-5.3.6.tgz",
+    "size": 26822006,
+    "downloads": 56,
+    "url": "https://github.com/shaka-project/shaka-player/releases/download/v5.3.6/shaka-player-5.3.6.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-10-09T10:07:09Z",
+ "last_release_at": "2026-11-20T12:03:00Z",
+ "releases": [
+  {
+   "tag": "v5.3.6",
+   "name": "v5.3.6",
+   "published_at": "2026-11-20T12:03:00Z",
+   "created_at": "2026-11-20T12:02:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.6",
+   "body": "## [5.3.6](https://github.com/shaka-project/shaka-player/compare/v5.3.5...v5.3.6) (2026-11-20) ### Bug Fixes * **Ads:** Don't send a HEAD request for a DASH alternative MPD ([#10977](https://github.com/shaka-project/shaka-player/issues/10977)) ([be75884](https://github.com/shaka-project/shaka-player/commit/be75884882b0e8adb827833b3a3f481dbcde8431)) * **Cast:** Preserve live getter methods and Date results ([#10996](https://github.com/shaka-project/shaka-player/issues/10996)) ([db71af1](https://github.com/shaka-project/shaka-player/commit/db71af1a92fb37a7542bf4e0f0c47120018c35ca)) * **DASH:** Don't fail MPD Patch updates on 425 Too Early ([#10989](https://github.com/shaka-project/shaka-player/issues/10989)) ([13a92e4](https://github.com/shaka-project/shaka-player/commit/13a92e41a64ff501d427493efe2ddbe0fc594142)) * **DASH:** Don't request LL-DASH segments before they are available ([#10988](https://github.com/shaka-project/shaka-player/issues/10988)) ([d17e56d](https://github.com/shaka-project/shaka-player/commit/d17e56d2dc590d2e3fff703c0ec6fcec67ba15a5)) * **DASH:** Ignore SegmentTimeline segments starting after the Period end ([#10993](https://github.com/shaka-project/shaka-player…",
+   "assets": [
+    {
+     "name": "shaka-player-5.3.6.tgz",
+     "size": 26822006,
+     "downloads": 56,
+     "url": "https://github.com/shaka-project/shaka-player/releases/download/v5.3.6/shaka-player-5.3.6.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.19",
+   "name": "v5.2.19",
+   "published_at": "2026-11-20T11:42:30Z",
+   "created_at": "2026-11-20T11:42:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.19",
+   "body": "## [5.2.19](https://github.com/shaka-project/shaka-player/compare/v5.2.18...v5.2.19) (2026-11-20) ### Bug Fixes * **Cast:** Preserve live getter methods and Date results ([#10996](https://github.com/shaka-project/shaka-player/issues/10996)) ([ccd1c21](https://github.com/shaka-project/shaka-player/commit/ccd1c21866a08ea9c28890171204ae8667baff0f)) * **DASH:** Don't fail MPD Patch updates on 425 Too Early ([#10989](https://github.com/shaka-project/shaka-player/issues/10989)) ([854446b](https://github.com/shaka-project/shaka-player/commit/854446b228e4c3b0ae784dfbaacf81953b0cda8d)) * **DASH:** Don't request LL-DASH segments before they are available ([#10988](https://github.com/shaka-project/shaka-player/issues/10988)) ([26da283](https://github.com/shaka-project/shaka-player/commit/26da283160efce61c0f7c1c868be7da75046df28)) * **DASH:** Ignore SegmentTimeline segments starting after the Period end ([#10993](https://github.com/shaka-project/shaka-player/issues/10993)) ([b162612](https://github.com/shaka-project/shaka-player/commit/b162612db538a0d97224d8f8db18f0cf403d9fa4)) * **DASH:** Insert the unknown values of Annex I player state parameters ([#10978](https://github.com/shaka-project/…",
+   "assets": [
+    {
+     "name": "shaka-player-5.2.19.tgz",
+     "size": 24350709,
+     "downloads": 3,
+     "url": "https://github.com/shaka-project/shaka-player/releases/download/v5.2.19/shaka-player-5.2.19.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.16.58",
+   "name": "v4.16.58",
+   "published_at": "2026-11-20T11:31:37Z",
+   "created_at": "2026-11-20T11:31:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.58",
+   "body": "## [4.16.58](https://github.com/shaka-project/shaka-player/compare/v4.16.57...v4.16.58) (2026-11-20) ### Bug Fixes * **DASH:** Don't request LL-DASH segments before they are available ([#10988](https://github.com/shaka-project/shaka-player/issues/10988)) ([4d5d5f3](https://github.com/shaka-project/shaka-player/commit/4d5d5f316b33b85401116bd74b4e8db6103795fd)) * **DASH:** Ignore SegmentTimeline segments starting after the Period end ([#10993](https://github.com/shaka-project/shaka-player/issues/10993)) ([58805fe](https://github.com/shaka-project/shaka-player/commit/58805feb48697055d1fbcb9b6315b12379ae08d0)) * Don't leak an enabled AbrManager when saving a preload ([#10992](https://github.com/shaka-project/shaka-player/issues/10992)) ([0275982](https://github.com/shaka-project/shaka-player/commit/0275982cceb86d853bc61bf7fb5b51afe4b404f6)) * **DRM:** Recheck key statuses after stream DRM discovery ([#11009](https://github.com/shaka-project/shaka-player/issues/11009)) ([c86a927](https://github.com/shaka-project/shaka-player/commit/c86a92785c3e323e8c7a39479f1092b1884fa935)), closes [#11008](https://github.com/shaka-project/shaka-player/issues/11008) * **SRT:** Split cues on blank lines…",
+   "assets": [
+    {
+     "name": "shaka-player-4.16.58.tgz",
+     "size": 16305868,
+     "downloads": 4,
+     "url": "https://github.com/shaka-project/shaka-player/releases/download/v4.16.58/shaka-player-4.16.58.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.15.69",
+   "name": "v4.15.69",
+   "published_at": "2026-11-20T11:20:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.69",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.69.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.5",
+   "name": "v5.3.5",
+   "published_at": "2026-11-13T13:06:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.5.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.18",
+   "name": "v5.2.18",
+   "published_at": "2026-11-13T12:54:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.18",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.18.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.57",
+   "name": "v4.16.57",
+   "published_at": "2026-11-13T12:32:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.57",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.57.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.68",
+   "name": "v4.15.68",
+   "published_at": "2026-11-13T12:21:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.68",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.68.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.4",
+   "name": "v5.3.4",
+   "published_at": "2026-11-06T11:47:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.4.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.17",
+   "name": "v5.2.17",
+   "published_at": "2026-11-06T11:37:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.17",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.17.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.56",
+   "name": "v4.16.56",
+   "published_at": "2026-11-06T11:26:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.56",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.56.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.67",
+   "name": "v4.15.67",
+   "published_at": "2026-11-06T11:15:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.67",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.67.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.3",
+   "name": "v5.3.3",
+   "published_at": "2026-10-29T15:38:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.3.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.16",
+   "name": "v5.2.16",
+   "published_at": "2026-10-29T15:11:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.16.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.55",
+   "name": "v4.16.55",
+   "published_at": "2026-10-29T14:46:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.55",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.55.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.66",
+   "name": "v4.15.66",
+   "published_at": "2026-10-29T14:27:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.66",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.66.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.2",
+   "name": "v5.3.2",
+   "published_at": "2026-10-23T08:26:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.2.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.15",
+   "name": "v5.2.15",
+   "published_at": "2026-10-23T08:13:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.15.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.54",
+   "name": "v4.16.54",
+   "published_at": "2026-10-23T08:01:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.54",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.54.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.65",
+   "name": "v4.15.65",
+   "published_at": "2026-10-23T07:54:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.65",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.65.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.1",
+   "name": "v5.3.1",
+   "published_at": "2026-10-19T12:39:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.1.tgz"
+   ]
+  },
+  {
+   "tag": "v5.3.0",
+   "name": "v5.3.0",
+   "published_at": "2026-10-16T12:56:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.3.0.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.14",
+   "name": "v5.2.14",
+   "published_at": "2026-10-16T08:55:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.14.tgz"
+   ]
+  },
+  {
+   "tag": "v5.1.27",
+   "name": "v5.1.27",
+   "published_at": "2026-10-16T08:42:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.1.27",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.1.27.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.53",
+   "name": "v4.16.53",
+   "published_at": "2026-10-16T08:28:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.53",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.53.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.64",
+   "name": "v4.15.64",
+   "published_at": "2026-10-16T08:19:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.64",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.64.tgz"
+   ]
+  },
+  {
+   "tag": "v5.2.13",
+   "name": "v5.2.13",
+   "published_at": "2026-10-09T10:37:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.2.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.2.13.tgz"
+   ]
+  },
+  {
+   "tag": "v5.1.26",
+   "name": "v5.1.26",
+   "published_at": "2026-10-09T10:24:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v5.1.26",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-5.1.26.tgz"
+   ]
+  },
+  {
+   "tag": "v4.16.52",
+   "name": "v4.16.52",
+   "published_at": "2026-10-09T10:14:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.16.52",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.16.52.tgz"
+   ]
+  },
+  {
+   "tag": "v4.15.63",
+   "name": "v4.15.63",
+   "published_at": "2026-10-09T10:07:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shaka-project/shaka-player/releases/tag/v4.15.63",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "shaka-player-4.15.63.tgz"
+   ]
+  }
+ ]
+}

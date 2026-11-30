@@ -1,0 +1,731 @@
+{
+ "slug": "gvisor-gvisor",
+ "id": "gvisor/gvisor",
+ "name": "Gvisor",
+ "repo_name": "gvisor",
+ "owner": "gvisor",
+ "description": "Application Kernel for Containers",
+ "homepage": "https://gvisor.dev",
+ "repo_url": "https://github.com/gvisor/gvisor",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/351898307?v=4",
+ "icon_url": "https://github.com/gvisor.png?size=200",
+ "stars": 20162,
+ "forks": 2125,
+ "watchers": 310,
+ "open_issues": 1216,
+ "language": "Go",
+ "license": "Apache-2.0",
+ "topics": [
+  "cncf",
+  "containers",
+  "docker",
+  "kernel",
+  "kubernetes",
+  "linux",
+  "oci",
+  "sandbox"
+ ],
+ "tags": [
+  "cncf",
+  "containers",
+  "docker",
+  "kernel",
+  "kubernetes",
+  "linux",
+  "oci",
+  "sandbox"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2018-04-26T21:28:49Z",
+ "updated_at": "2026-11-30T06:29:54Z",
+ "pushed_at": "2026-11-29T20:28:17Z",
+ "releases_count": 16,
+ "assets_count": 32,
+ "total_downloads": 167745,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.bz2"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.bz2"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "release-20261123.2",
+  "name": "gVisor 20261123.2",
+  "published_at": "2026-11-28T23:22:15Z",
+  "prerelease": false,
+  "url": "https://github.com/gvisor/gvisor/releases/tag/release-20261123.2",
+  "assets": [
+   {
+    "name": "gvisor-aarch64.tar.bz2",
+    "size": 77924157,
+    "downloads": 15,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-aarch64.tar.bz2",
+    "kind": "archive",
+    "format": "tar.bz2",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gvisor-aarch64.tar.zstd",
+    "size": 60669468,
+    "downloads": 13,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-aarch64.tar.zstd",
+    "kind": "metadata",
+    "format": "zstd",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gvisor-x86_64.tar.bz2",
+    "size": 84940627,
+    "downloads": 238,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-x86_64.tar.bz2",
+    "kind": "archive",
+    "format": "tar.bz2",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gvisor-x86_64.tar.zstd",
+    "size": 65167815,
+    "downloads": 83,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-x86_64.tar.zstd",
+    "kind": "metadata",
+    "format": "zstd",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 356,
+    "downloads": 156,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA512SUMS",
+    "size": 612,
+    "downloads": 151,
+    "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/SHA512SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-25T03:42:49Z",
+ "last_release_at": "2026-11-28T23:22:15Z",
+ "releases": [
+  {
+   "tag": "release-20261123.2",
+   "name": "gVisor 20261123.2",
+   "published_at": "2026-11-28T23:22:15Z",
+   "created_at": "2026-11-28T22:58:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261123.2",
+   "body": "## gVisor release 20261123.2 Binaries are also available from the apt repository and the release bucket; see [Installation](https://gvisor.dev/docs/user_guide/install/). ### Changes since `release-20261123.1` ```text [release/20261123] Cherry-pick from master (#18055) (de7dc4736) ``` **Full changelog**: https://github.com/gvisor/gvisor/compare/release-20261123.1...release-20261123.2",
+   "assets": [
+    {
+     "name": "gvisor-aarch64.tar.bz2",
+     "size": 77924157,
+     "downloads": 15,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-aarch64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-aarch64.tar.zstd",
+     "size": 60669468,
+     "downloads": 13,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-aarch64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gvisor-x86_64.tar.bz2",
+     "size": 84940627,
+     "downloads": 238,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-x86_64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-x86_64.tar.zstd",
+     "size": 65167815,
+     "downloads": 83,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/gvisor-x86_64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 356,
+     "downloads": 156,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA512SUMS",
+     "size": 612,
+     "downloads": 151,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.2/SHA512SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-20261123.1",
+   "name": "gVisor 20261123.1",
+   "published_at": "2026-11-26T06:25:54Z",
+   "created_at": "2026-11-26T06:03:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261123.1",
+   "body": "## gVisor release 20261123.1 Binaries are also available from the apt repository and the release bucket; see [Installation](https://gvisor.dev/docs/user_guide/install/). ### Changes since `release-20261123.0` ```text release: Don't block on interactive prompts during apt package upgrades (#18004) (81f68cb7d) runsc: apply recursive attributes to Gofer bind trees (#17957) (5dd9c4df5) github: run the runsc do tests in GitHub Actions (#17914) (1d84e05b8) systrap: Zero out otherwise-unspecified syscall arguments in stubs (#17953) (50740132a) gofer: Allow unlinkat when the gofer can create host sockets. (#17996) (16159b25e) systrap arm64: fix futex address reload upon spurious wakeup (#17951) (53da5fc46) Move `go_library_srcs` rule to `bazeldefs`. (#17997) (7391dbbdc) runsc: Record in GoferMountConf that a mount is not a directory. (#17882) (2bea40c35) systrap: Make stub seccomp failures loud. (#17952) (77f3b7089) runsc: Track Sentry host filesystem filter level and add mount guards. (#17936) (d03020f53) Enable `--oci-seccomp` by default. (#17846) (36c484096) OCI seccomp filters: Support `SECCOMP_RET_KILL_{THREAD,KILL_PROCESS}`. (#17849) (ab2421257) kernfs: Synchronize dentry parent and…",
+   "assets": [
+    {
+     "name": "gvisor-aarch64.tar.bz2",
+     "size": 77920389,
+     "downloads": 238,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/gvisor-aarch64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-aarch64.tar.zstd",
+     "size": 60667527,
+     "downloads": 47,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/gvisor-aarch64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gvisor-x86_64.tar.bz2",
+     "size": 84944091,
+     "downloads": 580,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/gvisor-x86_64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-x86_64.tar.zstd",
+     "size": 65167809,
+     "downloads": 200,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/gvisor-x86_64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 356,
+     "downloads": 196,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA512SUMS",
+     "size": 612,
+     "downloads": 335,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.1/SHA512SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-20261123.0",
+   "name": "gVisor 20261123.0",
+   "published_at": "2026-11-24T21:32:59Z",
+   "created_at": "2026-11-24T21:01:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261123.0",
+   "body": "## gVisor release 20261123.0 Binaries are also available from the apt repository and the release bucket; see [Installation](https://gvisor.dev/docs/user_guide/install/). ### Changes since `release-20261116.0` ```text Keep `nosuid,nodev,noexec` flags on Sentry chroot root mount. (#17743) (6abe42f82) runsc: Fix trace session creation for sinks without an endpoint FD (#16280) (f146ea385) Close `--log` FD before applying seccomp filters. (#17794) (1c93c21d9) rdmaproxy: Return EPROTONOSUPPORT for unsupported verbs requests (#17512) (3d9b2d5e7) Reuse seccomp caches across tasks if unchanged. (#17852) (424a27388) Skip unused receive flow parsing with one worker (#17188) (601097c2c) docs: fix leave-running checkpoint description (#17857) (4f8c693a9) overlay: limit stacking depth to two, as Linux does (#17440) (bac43e01d) vfs: allow recursive bind mounts of nsfs files (#16872) (aced2da54) Read exec file capabilities without user namespace conversion (#17771) (663e77eb8) Improve heap profile sampling and capture (#17058) (12c31610b) Expose NUMA sysfs in all sandboxes (#15766) (04a201dd7) `control`: Remove `State.Save` RPC. (#17740) (ac13dc80d) Map tail-packed inline data in EROFS (#17772) (…",
+   "assets": [
+    {
+     "name": "gvisor-aarch64.tar.bz2",
+     "size": 77800558,
+     "downloads": 39,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/gvisor-aarch64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-aarch64.tar.zstd",
+     "size": 60600732,
+     "downloads": 24,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/gvisor-aarch64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gvisor-x86_64.tar.bz2",
+     "size": 84852781,
+     "downloads": 384,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/gvisor-x86_64.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gvisor-x86_64.tar.zstd",
+     "size": 65078517,
+     "downloads": 122,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/gvisor-x86_64.tar.zstd",
+     "kind": "metadata",
+     "format": "zstd",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 356,
+     "downloads": 115,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA512SUMS",
+     "size": 612,
+     "downloads": 212,
+     "url": "https://github.com/gvisor/gvisor/releases/download/release-20261123.0/SHA512SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-20261116.0",
+   "name": "gVisor 20261116.0",
+   "published_at": "2026-11-17T10:37:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261116.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261109.0",
+   "name": "gVisor 20261109.0",
+   "published_at": "2026-11-11T19:34:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261109.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261102.0",
+   "name": "gVisor 20261102.0",
+   "published_at": "2026-11-02T22:00:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261102.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261026.0",
+   "name": "gVisor 20261026.0",
+   "published_at": "2026-10-28T00:10:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261026.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261019.0",
+   "name": "gVisor 20261019.0",
+   "published_at": "2026-10-22T18:36:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261019.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261012.0",
+   "name": "gVisor 20261012.0",
+   "published_at": "2026-10-16T20:53:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261012.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20261005.0",
+   "name": "gVisor 20261005.0",
+   "published_at": "2026-10-08T18:06:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20261005.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260928.0",
+   "name": "gVisor 20260928.0",
+   "published_at": "2026-09-30T17:45:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260928.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260921.0",
+   "name": "gVisor 20260921.0",
+   "published_at": "2026-09-23T23:19:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260921.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260914.0",
+   "name": "gVisor 20260914.0",
+   "published_at": "2026-09-16T21:31:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260914.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260907.0",
+   "name": "gVisor 20260907.0",
+   "published_at": "2026-09-11T01:19:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260907.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260831.0",
+   "name": "gVisor 20260831.0",
+   "published_at": "2026-09-04T18:07:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260831.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  },
+  {
+   "tag": "release-20260817.0",
+   "name": "gVisor 20260817.0",
+   "published_at": "2026-08-25T03:42:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/gvisor/gvisor/releases/tag/release-20260817.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "gvisor-aarch64.tar.bz2",
+    "gvisor-x86_64.tar.bz2"
+   ]
+  }
+ ]
+}

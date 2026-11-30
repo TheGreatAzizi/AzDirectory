@@ -1,0 +1,797 @@
+{
+ "slug": "davatorium-rofi",
+ "id": "davatorium/rofi",
+ "name": "Rofi",
+ "repo_name": "rofi",
+ "owner": "davatorium",
+ "description": "Rofi: A window switcher, application launcher and dmenu replacement",
+ "homepage": "https://davatorium.github.io/rofi/",
+ "repo_url": "https://github.com/davatorium/rofi",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/48837683?v=4",
+ "icon_url": "https://github.com/davatorium.png?size=200",
+ "stars": 16574,
+ "forks": 707,
+ "watchers": 94,
+ "open_issues": 120,
+ "language": "C",
+ "license": "",
+ "topics": [
+  "application-launcher",
+  "c",
+  "dmenu",
+  "dmenu-replacement",
+  "i3",
+  "linux",
+  "rofi",
+  "window-switcher",
+  "x11"
+ ],
+ "tags": [
+  "application-launcher",
+  "c",
+  "dmenu",
+  "dmenu-replacement",
+  "i3",
+  "linux",
+  "rofi",
+  "window-switcher",
+  "x11"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2013-01-20T11:54:45Z",
+ "updated_at": "2026-11-30T02:04:13Z",
+ "pushed_at": "2026-11-29T12:12:45Z",
+ "releases_count": 30,
+ "assets_count": 60,
+ "total_downloads": 101197,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "tar.xz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "tar.xz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.1.2",
+  "name": "2.1.2",
+  "published_at": "2026-11-29T12:12:57Z",
+  "prerelease": false,
+  "url": "https://github.com/davatorium/rofi/releases/tag/2.1.2",
+  "assets": [
+   {
+    "name": "rofi-2.1.2.tar.gz",
+    "size": 849967,
+    "downloads": 45,
+    "url": "https://github.com/davatorium/rofi/releases/download/2.1.2/rofi-2.1.2.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rofi-2.1.2.tar.xz",
+    "size": 698984,
+    "downloads": 58,
+    "url": "https://github.com/davatorium/rofi/releases/download/2.1.2/rofi-2.1.2.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2016-06-14T18:43:23Z",
+ "last_release_at": "2026-11-29T12:12:57Z",
+ "releases": [
+  {
+   "tag": "2.1.2",
+   "name": "2.1.2",
+   "published_at": "2026-11-29T12:12:57Z",
+   "created_at": "2026-11-29T12:10:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/2.1.2",
+   "body": "Another small bug-fix release. ## Contributors Big thanks to everybody contributing to this release. - SardemFF - Lbonn - Rasi - oa6nick ## Changelog - Wayland: Fix click-to-exit location offset signs - [DMenu] Do not change selection when quitting dmenu Thanks to oa6nick for finding this issue. - [IconFetcher] When a query gets aborted, and re-requested actually start it again. (#2363) - [RofiIconFetcher] Secure for a possible race condition. The current machines memory model does not guarantee ordering. Use atomic operations to force this. Not sure this is a fix for the issue. - wayland: fix race with wlr layer configuration A single wl_display_roundtrip does not guarantee that the layer will be ready after that. In some conditions we would then start the view without a layer which led to hangs or crashes (observed on somewm) - Fix compilation warnings - benign memory leak - include ordering that cause macro redefinition warnings - [DOC] Explain drun launching process better. (#2355)",
+   "assets": [
+    {
+     "name": "rofi-2.1.2.tar.gz",
+     "size": 849967,
+     "downloads": 45,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.2/rofi-2.1.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rofi-2.1.2.tar.xz",
+     "size": 698984,
+     "downloads": 58,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.2/rofi-2.1.2.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2.1.1",
+   "name": "2.1.1",
+   "published_at": "2026-11-10T17:09:50Z",
+   "created_at": "2026-11-10T17:07:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/2.1.1",
+   "body": "A small bug-fix release. ## Contributors Big thanks to everybody contributing to this release. - SardemFF - Lbonn - Rasi - Rui Chen ## Changelog - [nkutils] Update to latest version, to allow asan build - [DMenu] Possible fix for rows always being shown. (#2352) - [CI] Use distro check, not custom build - [GIOLaunch] Make gio-launch and compile time option.",
+   "assets": [
+    {
+     "name": "rofi-2.1.1.tar.gz",
+     "size": 848942,
+     "downloads": 168,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.1/rofi-2.1.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rofi-2.1.1.tar.xz",
+     "size": 697096,
+     "downloads": 214,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.1/rofi-2.1.1.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2.1.0",
+   "name": "2.1.0",
+   "published_at": "2026-11-07T16:56:31Z",
+   "created_at": "2026-11-07T16:47:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/2.1.0",
+   "body": "# 2.1.0 This release mainly includes small improvements and bug fixes. Some highlights: ## GIO launch This version tries to launch a desktop applications using glib's built-in launching method. This should improve launching of applications and should handle multiple methods transparently. Issue: #2275 ## FZF-V2 Milad Alizadeh added an improved of version of the fzf sorting method. This should closer match fzf's FuzzyMatchV2 scorer. The sorter is called `fzf-v2`. ## Wayland: click-to-exit Click-to-exit is finally enabled in Wayland by default. Due to the way it is implemented, it has some side-effects in multi-monitor setup: rofi windows will not spill into other screens but be cropped out. Thanks to @benny-e for helping out with this feature! ## Wayland: improved wayland window mode Thanks to Lucas Ritzdorf the window mode for wayland has improved to closer match the functionality offered by the X11 version. It adds 'accept-custom', 'window-command' and the 'close-on-delete' option. ## Contributors Big thanks to everybody contributing to this release. * SardemFF * Lbonn * Rasi * Zebra2711 * Tomoron * Ruedoux * Rokokol * Prithveerarya345 * Nick H * MToon * Milad Alizadeh * Lucas Ri…",
+   "assets": [
+    {
+     "name": "rofi-2.1.0.tar.gz",
+     "size": 848697,
+     "downloads": 78,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.0/rofi-2.1.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rofi-2.1.0.tar.xz",
+     "size": 696976,
+     "downloads": 88,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.0/rofi-2.1.0.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rofi-2.1.0.tar.xz.sha256sum",
+     "size": 84,
+     "downloads": 6,
+     "url": "https://github.com/davatorium/rofi/releases/download/2.1.0/rofi-2.1.0.tar.xz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2.0.0",
+   "name": "2.0.0",
+   "published_at": "2025-09-01T18:26:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/2.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-2.0.0.tar.gz",
+    "rofi-2.0.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "2.0.0-beta1",
+   "name": "2.0.0 - beta 1",
+   "published_at": "2025-08-16T16:13:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/2.0.0-beta1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-2.0.0-beta1.tar.gz",
+    "rofi-2.0.0-beta1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.9.1",
+   "name": "Fix tarballs",
+   "published_at": "2025-06-02T21:16:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.9.1.tar.gz",
+    "rofi-1.7.9.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.9",
+   "name": "1.7.9",
+   "published_at": "2025-05-18T17:04:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.9.1.tar.gz",
+    "rofi-1.7.9.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.8",
+   "name": "1.7.8",
+   "published_at": "2025-01-19T09:47:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.8.tar.gz",
+    "rofi-1.7.8.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.7",
+   "name": "1.7.7: Time Dilation",
+   "published_at": "2025-01-04T19:03:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.7.tar.gz",
+    "rofi-1.7.7.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.6",
+   "name": "1.7.6: Traveling Time",
+   "published_at": "2024-12-27T10:14:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.6.tar.gz",
+    "rofi-1.7.6.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.5",
+   "name": "We shell overcome",
+   "published_at": "2022-08-19T20:40:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.5.tar.gz",
+    "rofi-1.7.5.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.4",
+   "name": "Preshellected Optimizations",
+   "published_at": "2022-08-14T10:57:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.4.tar.gz",
+    "rofi-1.7.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.3",
+   "name": "1.7.3: Sturtled!",
+   "published_at": "2022-01-29T12:31:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.3.tar.gz",
+    "rofi-1.7.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.2",
+   "name": "1.7.2: Shellebrations!",
+   "published_at": "2021-11-30T18:01:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.2.tar.gz",
+    "rofi-1.7.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.1",
+   "name": "1.7.1: Turtley amazing!",
+   "published_at": "2021-11-26T20:45:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.1.tar.gz",
+    "rofi-1.7.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.7.0",
+   "name": "Iggy 2024",
+   "published_at": "2021-08-29T09:21:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.7.0.tar.gz",
+    "rofi-1.7.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.6.1",
+   "name": "Tortoise Power",
+   "published_at": "2020-11-22T21:07:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.6.1.tar.gz",
+    "rofi-1.6.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.6.0",
+   "name": "The Masked Launcher",
+   "published_at": "2020-09-06T18:42:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.6.0.tar.gz",
+    "rofi-1.6.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.5.4",
+   "name": "Painful tardiness",
+   "published_at": "2019-06-26T19:33:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.5.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.5.4.tar.gz",
+    "rofi-1.5.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.5.3",
+   "name": "Time delayed progress",
+   "published_at": "2019-06-23T13:18:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.5.3.tar.gz",
+    "rofi-1.5.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.5.2",
+   "name": "1.5.2: Procrastination in progress",
+   "published_at": "2018-12-30T12:16:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.5.2.tar.gz",
+    "rofi-1.5.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.5.1",
+   "name": "V1.5.1: ",
+   "published_at": "2018-03-18T12:08:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.5.1.tar.gz",
+    "rofi-1.5.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.5.0",
+   "name": "V1.5.0: The Hoff uses it.",
+   "published_at": "2018-02-01T20:57:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.5.0.tar.gz",
+    "rofi-1.5.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.4.2",
+   "name": "v1.4.2: DuckHunt",
+   "published_at": "2017-10-15T09:02:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.4.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.4.2.tar.gz",
+    "rofi-1.4.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.4.1",
+   "name": "1.4.1: All Hail Rasi",
+   "published_at": "2017-09-26T19:46:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.4.1.tar.gz",
+    "rofi-1.4.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.4.0",
+   "name": "V1.4.0: I reject your truth and trumpstitute my own",
+   "published_at": "2017-09-26T19:15:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.4.0.tar.gz",
+    "rofi-1.4.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.3.1",
+   "name": "Dan vs. Greg: The never ending story, reloaded.",
+   "published_at": "2017-01-08T13:14:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.3.1.tar.gz",
+    "rofi-1.3.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.3.0",
+   "name": "1.3.0",
+   "published_at": "2016-12-25T11:10:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.3.0.tar.gz",
+    "rofi-1.3.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.2.0",
+   "name": "8397",
+   "published_at": "2016-08-12T08:00:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.2.0.tar.gz",
+    "rofi-1.2.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "1.1.0",
+   "name": "A trump card",
+   "published_at": "2016-06-14T18:43:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/davatorium/rofi/releases/tag/1.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "tar.xz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "rofi-1.1.0.tar.gz",
+    "rofi-1.1.0.tar.xz"
+   ]
+  }
+ ]
+}

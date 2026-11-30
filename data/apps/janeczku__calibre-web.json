@@ -1,0 +1,984 @@
+{
+ "slug": "janeczku-calibre-web",
+ "id": "janeczku/calibre-web",
+ "name": "Calibre Web",
+ "repo_name": "calibre-web",
+ "owner": "janeczku",
+ "description": ":books: Web app for browsing, reading and downloading eBooks stored in a Calibre database",
+ "homepage": "",
+ "repo_url": "https://github.com/janeczku/calibre-web",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/3813921?v=4",
+ "icon_url": "https://github.com/janeczku.png?size=200",
+ "stars": 18635,
+ "forks": 1911,
+ "watchers": 168,
+ "open_issues": 415,
+ "language": "Fluent",
+ "license": "GPL-3.0",
+ "topics": [
+  "calibre",
+  "ebook",
+  "ebook-manager",
+  "epub",
+  "mobi"
+ ],
+ "tags": [
+  "calibre",
+  "ebook",
+  "ebook-manager",
+  "epub",
+  "mobi"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2015-08-02T19:01:42Z",
+ "updated_at": "2026-11-30T07:02:23Z",
+ "pushed_at": "2026-11-29T14:21:49Z",
+ "releases_count": 27,
+ "assets_count": 75,
+ "total_downloads": 66171,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "exe",
+  "tar.gz",
+  "whl",
+  "zip"
+ ],
+ "arches": [
+  "any",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "whl",
+   "zip"
+  ],
+  "linux": [
+   "deb"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "0.6.27",
+  "name": "V 0.6.27 - Ludmila",
+  "published_at": "2026-08-08T16:09:50Z",
+  "prerelease": false,
+  "url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.27",
+  "assets": [
+   {
+    "name": "Calibre-Web-V0627.exe",
+    "size": 50498839,
+    "downloads": 1863,
+    "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/Calibre-Web-V0627.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "calibre-web_0.6.27_amd64.deb",
+    "size": 73113812,
+    "downloads": 600,
+    "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibre-web_0.6.27_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "calibre-web_0.6.27_arm64.deb",
+    "size": 66438220,
+    "downloads": 450,
+    "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibre-web_0.6.27_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "calibreweb-0.6.27-py3-none-any.whl",
+    "size": 8114276,
+    "downloads": 495,
+    "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibreweb-0.6.27-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "calibreweb-0.6.27.tar.gz",
+    "size": 7313353,
+    "downloads": 2772,
+    "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibreweb-0.6.27.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2019-04-20T10:09:26Z",
+ "last_release_at": "2026-08-08T16:09:50Z",
+ "releases": [
+  {
+   "tag": "0.6.27",
+   "name": "V 0.6.27 - Ludmila",
+   "published_at": "2026-08-08T16:09:50Z",
+   "created_at": "2026-08-08T14:13:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.27",
+   "body": "!Attention! For this update nh3 has to be installed !Attention! **New features:** - MOBI files now support metadata extraction on upload - Reverse proxy login with shared secret header implemented **Bug Fixes:** - Cover path is now selected based on the correct setting instead of the presence of `split_path` (#3527) - Title sort with \"l'\" now works correctly in French - Exclamation marks removed from HTML strings - Kobo sync behind reverse proxy now works correctly: `library_sync` URL is rewritten in init response - Add-to-shelves dropdown menu now renders correctly - Kobo \"Sync to last page read\" popup no longer appears repeatedly due to float/int mismatch - Kobo \"Return to last page read\" popup when ProgressPercent is 0 now handled correctly - Kobo PUT `/state` response now includes PriorityTimestamp - Downloaded filenames now use native UTF-8 encoding for browsers that support it - Series list view now sorts by the correct sort field, preventing incorrect article-inclusive sorting (#3583) - natsort is now used for comic cover page detection when available - Login failure now returns HTTP 401 - Registration and password reset emails are now sent in the recipient's language - Cra…",
+   "assets": [
+    {
+     "name": "Calibre-Web-V0627.exe",
+     "size": 50498839,
+     "downloads": 1863,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/Calibre-Web-V0627.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.27_amd64.deb",
+     "size": 73113812,
+     "downloads": 600,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibre-web_0.6.27_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.27_arm64.deb",
+     "size": 66438220,
+     "downloads": 450,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibre-web_0.6.27_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibreweb-0.6.27-py3-none-any.whl",
+     "size": 8114276,
+     "downloads": 495,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibreweb-0.6.27-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibreweb-0.6.27.tar.gz",
+     "size": 7313353,
+     "downloads": 2772,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.27/calibreweb-0.6.27.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "0.6.26",
+   "name": "V 0.6.26 - Ismara",
+   "published_at": "2026-02-06T21:17:44Z",
+   "created_at": "2026-02-06T19:40:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.26",
+   "body": "**New features:** * Enabled multi-edit of books in the book list * Added Instapaper configuration to Kobo sync * Renamed Google Books Metadata provider * Renamed environment variable `CACHE_DIR` to `CACHE_DIRECTORY` * Improved performance during certain search operations (#3476) * Added Books button to EPUB reader to return to Calibre-Web * Added page count display in EPUB reader (e.g. `1/1234` locations) + Added an additional EPUB reader theme **Bug Fixes:** * Fixed compatibility with **Calibre 9** * Added `certifi` to requirements on macOS (fixes #3385) * Fixed read status not updating when a book is archived and a custom column is used * Fixed Caliblur theme display issues * Added missing texts to the Caliblur theme * Fixed language icon in Caliblur theme * Fixed issue where the console remains open when started on Windows via console, allowing Calibre-Web to be stopped even after an in-app restart * Fixed inability to download books from Calibre-Web OPDS in Readest 0.9.95 (iOS & macOS) * Replaced archive icon with an open folder instead of a trashcan * Fixed exclusion of shelves in advanced search * Fixed support for route `kobo/auth/refresh` * Fixed public registration not ap…",
+   "assets": [
+    {
+     "name": "calibre-web-0.6.26.tar.gz",
+     "size": 7285901,
+     "downloads": 3860,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/calibre-web-0.6.26.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "calibre-web-0.6.26.zip",
+     "size": 8112146,
+     "downloads": 728,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/calibre-web-0.6.26.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Calibre-Web-Setup_V0626_2.exe",
+     "size": 49062058,
+     "downloads": 1820,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/Calibre-Web-Setup_V0626_2.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.26_amd64.deb",
+     "size": 75644040,
+     "downloads": 295,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/calibre-web_0.6.26_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.26_arm64.deb",
+     "size": 67201084,
+     "downloads": 104,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/calibre-web_0.6.26_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibreweb-0.6.26-py3-none-any.whl",
+     "size": 8056604,
+     "downloads": 99,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.26/calibreweb-0.6.26-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "tar.gz",
+    "whl",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "0.6.25",
+   "name": "V 0.6.25 - Sissel ",
+   "published_at": "2025-08-24T08:51:55Z",
+   "created_at": "2025-08-24T07:50:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.25",
+   "body": "**New features:** * Improved error handling for invalid libraries * Enhanced dependency check and stability for the Windows EXE version * Added binary paths support for FreeBSD * Updated Kobo links to support \"reading_service_host\" * Added <title> tag to OPDS feed * EPUB Reader now supports the Kepub format * Added bulk functions: delete, archive, and mark as read in the book table * Added Storygraph to identifier links * Lazy loading of cover images implemented * Added smashwords.com and ebooks.com to recognized identifiers * Improved error handling for invalid recipient addresses in emails * Improved generation of unique identifiers for sending emails to readers * Logged activities now include IP addresses * Logger output improved: file name is logged instead of responsible logger * Modal dialog in EPUB reader can now be closed on smartphones * Added Arabic translation * Official Support for python 3.12 **Bug Fixes:** * Version detection now works with SQLAlchemy 2.0.36.dev0 (Arch Linux) * Fixed error 500 when uploading metadata with non-numeric series_index (#3230) * Invisible books are no longer counted in the archived page (#3221) * Covers and metadata are now displayed corre…",
+   "assets": [
+    {
+     "name": "Calibre-Web-v0625.exe",
+     "size": 54709508,
+     "downloads": 2156,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.25/Calibre-Web-v0625.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.25_amd64.deb",
+     "size": 74763026,
+     "downloads": 447,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.25/calibre-web_0.6.25_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibre-web_0.6.25_arm64.deb",
+     "size": 65901460,
+     "downloads": 120,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.25/calibre-web_0.6.25_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibreweb-0.6.25-py3-none-any.whl",
+     "size": 8001314,
+     "downloads": 107,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.25/calibreweb-0.6.25-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "calibreweb-0.6.25.tar.gz",
+     "size": 7199153,
+     "downloads": 273,
+     "url": "https://github.com/janeczku/calibre-web/releases/download/0.6.25/calibreweb-0.6.25.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "0.6.24",
+   "name": "V0.6.24 - Nicolette",
+   "published_at": "2024-11-16T06:47:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.24",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "deb",
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Calibre-Web-0624-Ext-Setup.exe",
+    "calibre-web_0.6.24_amd64.deb",
+    "calibre-web_0.6.24_arm64.deb",
+    "calibreweb-0.6.24-py3-none-any.whl",
+    "calibreweb-0.6.24.tar.gz"
+   ]
+  },
+  {
+   "tag": "0.6.23",
+   "name": "V0.6.23 Teofila",
+   "published_at": "2024-08-05T17:10:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.23",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "deb",
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Calibre-Web-0623-Setup.exe",
+    "calibre-web_0.6.23_amd64.deb",
+    "calibre-web_0.6.23_arm64.deb",
+    "calibreweb-0.6.23-py3-none-any.whl",
+    "calibreweb-0.6.23.tar.gz"
+   ]
+  },
+  {
+   "tag": "0.6.22",
+   "name": "V0.6.22 - Oxana",
+   "published_at": "2024-07-06T12:28:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.22",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "calibre-web-0.6.22.tar.gz",
+    "calibre-web-0.6.22.zip",
+    "Calibre-Web-06221-Setup.exe",
+    "calibre-web_0.6.22_amd64.deb",
+    "calibre-web_0.6.22_arm64.deb"
+   ]
+  },
+  {
+   "tag": "0.6.21",
+   "name": "V0.6.21 - Romesa",
+   "published_at": "2023-10-21T11:55:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.21",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "exe",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Calibre-Web-06-21-Setup.exe",
+    "calibre-web_0.6.21_amd64.deb",
+    "calibre-web_0.6.21_arm64.deb"
+   ]
+  },
+  {
+   "tag": "0.6.20",
+   "name": "V0.6.20 - Ella",
+   "published_at": "2023-03-27T18:42:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.20",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "calibre-web-0.6.20.tar.gz",
+    "calibre-web-0.6.20.zip",
+    "Calibre-Web-06-20-Setup.exe",
+    "calibre-web_0.6.20_amd64.deb",
+    "calibre-web_0.6.20_arm64.deb"
+   ]
+  },
+  {
+   "tag": "0.6.19",
+   "name": "V0.6.19 Daria",
+   "published_at": "2022-07-31T15:51:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.19",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "calibre-web-0.6.19.tar.gz",
+    "calibre-web-0.6.19.zip",
+    "Calibre-Web-Setup.exe",
+    "calibre-web_0.6.19_amd64.deb",
+    "calibre-web_0.6.19_arm64.deb"
+   ]
+  },
+  {
+   "tag": "0.6.18",
+   "name": "V0.6.18 Suleika",
+   "published_at": "2022-04-03T18:20:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.18",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.18.tar.gz",
+    "calibre-web-0.6.18.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.17",
+   "name": "V0.6.17 Stefanie",
+   "published_at": "2022-03-06T15:22:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.17",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.17.tar.gz",
+    "calibre-web-0.6.17.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.16",
+   "name": "V0.6.16 Halia",
+   "published_at": "2022-01-24T18:26:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.16",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.16.tar.gz",
+    "calibre-web-0.6.16.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.15",
+   "name": "V0.6.15 Lilith",
+   "published_at": "2022-01-16T11:53:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.15",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.15.zip",
+    "Calibre-Web-Setup.exe",
+    "calibreweb-0.6.15.tar.gz"
+   ]
+  },
+  {
+   "tag": "0.6.14",
+   "name": "V0.6.14 Fanja",
+   "published_at": "2021-10-31T10:54:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.14",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.14.tar.gz",
+    "calibre-web-0.6.14.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.13",
+   "name": "V0.6.13 - Leyla",
+   "published_at": "2021-09-25T08:42:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.13",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.13.tar.gz",
+    "calibre-web-0.6.13.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.12",
+   "name": "V0.6.12 - Pilar",
+   "published_at": "2021-05-22T12:18:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.12",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "calibre-web-0.6.12.tar.gz",
+    "calibre-web-0.6.12.zip",
+    "Calibre-Web-Setup.exe"
+   ]
+  },
+  {
+   "tag": "0.6.11",
+   "name": "V0.6.11 - Jasmin",
+   "published_at": "2021-02-02T18:09:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.11.zip"
+   ]
+  },
+  {
+   "tag": "0.6.10",
+   "name": "V0.6.10 - Florence",
+   "published_at": "2021-01-17T15:35:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.10.zip"
+   ]
+  },
+  {
+   "tag": "0.6.9",
+   "name": "V0.6.9 - Priyā",
+   "published_at": "2020-09-27T05:41:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.9.zip"
+   ]
+  },
+  {
+   "tag": "0.6.8",
+   "name": "V0.6.8 - Honor",
+   "published_at": "2020-06-03T15:47:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.8.zip"
+   ]
+  },
+  {
+   "tag": "0.6.7",
+   "name": "V0.6.7 - Corona",
+   "published_at": "2020-05-05T18:29:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.7.zip"
+   ]
+  },
+  {
+   "tag": "0.6.6",
+   "name": "V0.6.6 - Finia",
+   "published_at": "2020-02-25T16:53:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.6.5",
+   "name": "V0.6.5 - Kira",
+   "published_at": "2020-01-21T06:07:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.5.zip"
+   ]
+  },
+  {
+   "tag": "0.6.4",
+   "name": "V0.6.4 - Monira",
+   "published_at": "2019-08-03T18:26:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.4.zip"
+   ]
+  },
+  {
+   "tag": "0.6.3",
+   "name": "V0.6.3 - Naoko",
+   "published_at": "2019-05-30T07:11:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.3.zip"
+   ]
+  },
+  {
+   "tag": "0.6.2",
+   "name": "V0.6.2 - Bunny",
+   "published_at": "2019-04-20T10:31:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.2.zip"
+   ]
+  },
+  {
+   "tag": "0.6.0",
+   "name": "V0.6.0 - Eve",
+   "published_at": "2019-04-20T10:09:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/janeczku/calibre-web/releases/tag/0.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "calibre-web-0.6.0.zip"
+   ]
+  }
+ ]
+}

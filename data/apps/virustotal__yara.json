@@ -1,0 +1,660 @@
+{
+ "slug": "virustotal-yara",
+ "id": "VirusTotal/yara",
+ "name": "Yara",
+ "repo_name": "yara",
+ "owner": "VirusTotal",
+ "description": "The pattern matching swiss knife",
+ "homepage": "https://virustotal.github.io/yara/",
+ "repo_url": "https://github.com/VirusTotal/yara",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7701252?v=4",
+ "icon_url": "https://github.com/VirusTotal.png?size=200",
+ "stars": 10079,
+ "forks": 1609,
+ "watchers": 319,
+ "open_issues": 167,
+ "language": "C",
+ "license": "BSD-3-Clause",
+ "topics": [],
+ "tags": [],
+ "category": "science",
+ "archived": false,
+ "created_at": "2012-12-06T15:33:08Z",
+ "updated_at": "2026-11-30T07:24:47Z",
+ "pushed_at": "2026-11-24T16:18:04Z",
+ "releases_count": 30,
+ "assets_count": 54,
+ "total_downloads": 880743,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v4.6.0",
+  "name": "YARA v4.6.0",
+  "published_at": "2026-10-27T12:10:10Z",
+  "prerelease": false,
+  "url": "https://github.com/VirusTotal/yara/releases/tag/v4.6.0",
+  "assets": [
+   {
+    "name": "yara-4.6.0-2443-win32.zip",
+    "size": 1556400,
+    "downloads": 897,
+    "url": "https://github.com/VirusTotal/yara/releases/download/v4.6.0/yara-4.6.0-2443-win32.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "yara-4.6.0-2443-win64.zip",
+    "size": 2238893,
+    "downloads": 10876,
+    "url": "https://github.com/VirusTotal/yara/releases/download/v4.6.0/yara-4.6.0-2443-win64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2020-06-26T07:43:13Z",
+ "last_release_at": "2026-10-27T12:10:10Z",
+ "releases": [
+  {
+   "tag": "v4.6.0",
+   "name": "YARA v4.6.0",
+   "published_at": "2026-10-27T12:10:10Z",
+   "created_at": "2026-10-27T11:53:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.6.0",
+   "body": "- Add `yr_get_version` to report the version of the library loaded at runtime (#2247). - Expose nine more `e_machine` values in `elf` module (#2248). - Sync `yara` man page with current CLI options (#2256). - BUGFIX: Validate string, rule, and namespace indices in `yr_rules_from_arena` (c19fa616). - BUGFIX: Fix C-stack overflow on deeply nested regex and hex string ASTs (034623f5). - BUGFIX: Fix integer overflow in `console.log()` string escaping (6de23b4f). - BUGFIX: Fix integer overflows in ELF symbol lowercasing and `SIMPLE_STR` (49088776). - BUGFIX: Fix 32-bit integer overflow when allocating the VM stack (3aa7cd10). - BUGFIX: Fix 32-bit integer overflow in `_yr_compiler_default_include_callback` (b325745a). - BUGFIX: Fix integer overflow and unchecked allocation in Authenticode digest formatting (5fb6a209). - BUGFIX: Fix VM stack corruption when a disabled rule is used inside a rule set (6e6f9968). - BUGFIX: Harden regex anchor and match bounds checks and allow nullable repeats in `_yr_re_fiber_sync` (9f881b2a). - BUGFIX: Fix 32-bit match length truncation and notebook allocation overflow on chained strings (0bf3faf2). - BUGFIX: Fix infinite loop and fiber exhaustion on repea…",
+   "assets": [
+    {
+     "name": "yara-4.6.0-2443-win32.zip",
+     "size": 1556400,
+     "downloads": 897,
+     "url": "https://github.com/VirusTotal/yara/releases/download/v4.6.0/yara-4.6.0-2443-win32.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "yara-4.6.0-2443-win64.zip",
+     "size": 2238893,
+     "downloads": 10876,
+     "url": "https://github.com/VirusTotal/yara/releases/download/v4.6.0/yara-4.6.0-2443-win64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.5.8",
+   "name": "YARA v4.5.8",
+   "published_at": "2026-07-28T07:12:15Z",
+   "created_at": "2026-07-28T07:04:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.8",
+   "body": "- Document the `YR_RE_SCAN_LIMIT` regular expression scan limit (#2223). - BUGFIX: Bound rule table index in `OP_PUSH_RULE` and `OP_INIT_RULE` (#2230). - BUGFIX: Bound tilde stream row-count read in `dotnet` module (#2224). - BUGFIX: Bound repeat stack depth in `_yr_re_fiber_sync` (#2229). - BUGFIX: Fix memory leak in `yr_rules_load_stream` (e13acd3d). - BUGFIX: Add missing `yr_le16toh` byte-swapping in `pe` module (a2ff0db0). - BUGFIX: Validate summary counts in `yr_rules_from_arena` (#2222). - BUGFIX: Cast `e_lfanew` to `int32_t` before sign check in `pe_get_header` (#2228). - BUGFIX: Bound export name count against 32-bit overflow in `pe_parse_exports` (#2227). - BUGFIX: Null-terminate authenticode digest/thumbprint hex buffers in `pe` module (#2221). - BUGFIX: Fix string memory leak in CLI `args_free` (#2220). - BUGFIX: Honor `-w`/`--no-warnings` for the file-too-large skip message in CLI (#2219). - BUGFIX: Avoid pointer wrap for large index in `str_table_entry` (#2217). - BUGFIX: Bound iterator item count against value stack depth in `yr_execute_code` (#2216). - BUGFIX: Byte-swap `sh_entry_count` in ELF symtab/dynsym link check (#2214). - BUGFIX: Validate relocation target re…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.5.7",
+   "name": "YARA v4.5.7",
+   "published_at": "2026-07-28T07:02:36Z",
+   "created_at": "2026-06-01T10:47:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.7",
+   "body": "* BUGFIX: Guard against undersized rich header in while parsing PE files (#2200). * BUGFIX: Abort the collection of resources in `pe` module when `MAX_RESOURCES` is reached (9d09369).",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.5.6",
+   "name": "YARA v4.5.6",
+   "published_at": "2026-07-28T06:59:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v4.5.5",
+   "name": "YARA v4.5.5",
+   "published_at": "2025-10-30T10:49:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-4.5.5-2368-win32.zip",
+    "yara-4.5.5-2368-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.5.4",
+   "name": "YARA v4.5.4",
+   "published_at": "2025-05-27T08:44:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.5.4-2355-win32.zip",
+    "yara-v4.5.4-2355-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.5.3",
+   "name": "YARA v4.5.3",
+   "published_at": "2025-05-23T07:29:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.5.3-2352-win32.zip",
+    "yara-v4.5.3-2352-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.5.2",
+   "name": "YARA v4.5.2",
+   "published_at": "2024-09-10T09:41:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.5.2-2326-win32.zip",
+    "yara-v4.5.2-2326-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.5.1",
+   "name": "YARA v4.5.1",
+   "published_at": "2024-05-25T14:24:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.5.1-2298-win32.zip",
+    "yara-v4.5.1-2298-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.5.0",
+   "name": "YARA v4.5.0",
+   "published_at": "2024-02-13T11:40:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.5.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.5.0-2251-win32.zip",
+    "yara-v4.5.0-2251-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.4.0",
+   "name": "YARA v4.4.0",
+   "published_at": "2024-02-13T11:39:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.4.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.4.0-2250-win32.zip",
+    "yara-v4.4.0-2250-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.3.2",
+   "name": "YARA v4.3.2",
+   "published_at": "2023-06-12T14:28:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.3.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-4.3.2-2150-win32.zip",
+    "yara-4.3.2-2150-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.3.1",
+   "name": "YARA v4.3.1",
+   "published_at": "2023-04-21T08:26:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-4.3.1-2141-win32.zip",
+    "yara-4.3.1-2141-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.3.0",
+   "name": "YARA v4.3.0",
+   "published_at": "2023-03-27T14:36:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.3.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-4.3.0-2120-win32.zip",
+    "yara-4.3.0-2120-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.3.0-rc1",
+   "name": "YARA v4.3.0-rc1",
+   "published_at": "2022-12-30T17:23:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.3.0-rc1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-master-2077-win32.zip",
+    "yara-master-2077-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.2.3",
+   "name": "YARA v4.2.3",
+   "published_at": "2022-08-09T07:43:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.2.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-4.2.3-2029-win32.zip",
+    "yara-4.2.3-2029-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.2.2",
+   "name": "YARA v4.2.2",
+   "published_at": "2022-06-30T09:08:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.2.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.2.2-2012-win32.zip",
+    "yara-v4.2.2-2012-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.2.1",
+   "name": "YARA v4.2.1",
+   "published_at": "2022-04-26T09:11:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.2.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.2.1-1934-win32.zip",
+    "yara-v4.2.1-1934-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.2.0",
+   "name": "YARA v4.2.0",
+   "published_at": "2022-03-10T15:18:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.2.0-1885-win32.zip",
+    "yara-v4.2.0-1885-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.2.0-rc1",
+   "name": "YARA v4.2.0-rc1",
+   "published_at": "2022-01-10T16:41:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.2.0-rc1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-master-1798-win32.zip",
+    "yara-master-1798-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.3",
+   "name": "YARA v4.1.3",
+   "published_at": "2021-10-21T11:17:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.3-1755-win32.zip",
+    "yara-v4.1.3-1755-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.2",
+   "name": "YARA v4.1.2",
+   "published_at": "2021-08-23T14:11:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.2-1693-win32.zip",
+    "yara-v4.1.2-1693-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.1",
+   "name": "YARA v4.1.1",
+   "published_at": "2021-05-24T10:36:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.1-1635-win32.zip",
+    "yara-v4.1.1-1635-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.0",
+   "name": "YARA v4.1.0",
+   "published_at": "2021-04-26T12:06:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.0-1612-win32.zip",
+    "yara-v4.1.0-1612-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.0-rc2",
+   "name": "YARA v4.1.0-rc2",
+   "published_at": "2021-03-22T13:12:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.0-rc2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.0-rc2-1585-win32.zip",
+    "yara-v4.1.0-rc2-1585-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.1.0-rc1",
+   "name": "YARA v4.1.0-rc1",
+   "published_at": "2021-03-18T10:44:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.1.0-rc1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.1.0-rc1-1579-win32.zip",
+    "yara-v4.1.0-rc1-1579-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.5",
+   "name": "YARA v4.0.5",
+   "published_at": "2021-02-05T15:14:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.0.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.0.5-1554-win32.zip",
+    "yara-v4.0.5-1554-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.4",
+   "name": "YARA v4.0.4",
+   "published_at": "2021-01-27T15:35:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.0.4-1544-win32.zip",
+    "yara-v4.0.4-1544-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.3",
+   "name": "YARA v4.0.3",
+   "published_at": "2021-01-27T14:42:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-master-1539-win32.zip",
+    "yara-master-1539-win64.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.2",
+   "name": "YARA v4.0.2",
+   "published_at": "2020-06-26T07:43:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VirusTotal/yara/releases/tag/v4.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "yara-v4.0.2-1347-win32.zip",
+    "yara-v4.0.2-1347-win64.zip"
+   ]
+  }
+ ]
+}

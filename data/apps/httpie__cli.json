@@ -1,0 +1,691 @@
+{
+ "slug": "httpie-cli",
+ "id": "httpie/cli",
+ "name": "CLI",
+ "repo_name": "cli",
+ "owner": "httpie",
+ "description": "🥧 HTTPie CLI — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
+ "homepage": "https://httpie.io",
+ "repo_url": "https://github.com/httpie/cli",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/24454777?v=4",
+ "icon_url": "https://github.com/httpie.png?size=200",
+ "stars": 38774,
+ "forks": 4205,
+ "watchers": 112,
+ "open_issues": 372,
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "topics": [
+  "api",
+  "api-client",
+  "api-testing",
+  "cli",
+  "client",
+  "curl",
+  "debugging",
+  "developer-tools",
+  "development",
+  "devops",
+  "http",
+  "http-client",
+  "httpie",
+  "json",
+  "python",
+  "rest",
+  "rest-api",
+  "terminal",
+  "usability",
+  "web"
+ ],
+ "tags": [
+  "api",
+  "api-client",
+  "api-testing",
+  "cli",
+  "client",
+  "curl",
+  "debugging",
+  "developer-tools",
+  "development",
+  "devops",
+  "http",
+  "http-client",
+  "httpie",
+  "json",
+  "python",
+  "rest",
+  "rest-api",
+  "terminal",
+  "usability",
+  "web"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2012-02-25T12:39:13Z",
+ "updated_at": "2026-11-30T06:52:58Z",
+ "pushed_at": "2024-12-17T17:30:35Z",
+ "releases_count": 40,
+ "assets_count": 4,
+ "total_downloads": 5557,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "deb"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "3.2.4",
+  "name": "3.2.4",
+  "published_at": "2024-11-01T17:33:07Z",
+  "prerelease": false,
+  "url": "https://github.com/httpie/cli/releases/tag/3.2.4",
+  "assets": []
+ },
+ "first_release_at": "2015-02-01T14:03:02Z",
+ "last_release_at": "2024-11-01T17:33:07Z",
+ "releases": [
+  {
+   "tag": "3.2.4",
+   "name": "3.2.4",
+   "published_at": "2024-11-01T17:33:07Z",
+   "created_at": "2024-11-01T17:29:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.2.4",
+   "body": "- Fix default certs loading and unpin `requests`. ([#1596](https://github.com/httpie/cli/issues/1596))",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "3.2.3",
+   "name": "3.2.3",
+   "published_at": "2024-07-10T14:23:37Z",
+   "created_at": "2024-07-10T14:20:38Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.2.3",
+   "body": "- Fix SSL connections by pinning the `requests` version to `2.31.0`. (#1583, #1581) - Make it possible to [unset](https://httpie.io/docs/cli/default-request-headers) the `User-Agent` and `Accept-Encoding` request headers. ([#1502](https://github.com/httpie/cli/issues/1502))",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "3.2.2",
+   "name": "3.2.2",
+   "published_at": "2023-05-19T21:43:34Z",
+   "created_at": "2023-05-19T21:41:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.2.2",
+   "body": "- Fixed compatibility with `urllib3` 2.0.0. ([#1499](https://github.com/httpie/httpie/issues/1499)) --- → Join our Discord community: https://httpie.io/discord → Install HTTPie: https://httpie.io/docs/cli/installation → Learn more: https://httpie.io",
+   "assets": [
+    {
+     "name": "http",
+     "size": 9717632,
+     "downloads": 3766,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.2/http",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "httpie-3.2.2.deb",
+     "size": 27919322,
+     "downloads": 2987,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.2/httpie-3.2.2.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.2.1",
+   "name": "3.2.1",
+   "published_at": "2022-05-06T07:08:58Z",
+   "created_at": "2022-05-06T07:08:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.2.1",
+   "body": "- Improved support for determining auto-streaming when the `Content-Type` header includes encoding information. ([#1383](https://github.com/httpie/httpie/pull/1383)) - Fixed the display of the crash happening in the secondary process for update checks. ([#1388](https://github.com/httpie/httpie/issues/1388)) --- → Join our Discord community: https://httpie.io/discord → Install HTTPie: https://httpie.io/docs/cli/installation → Learn more: https://httpie.io",
+   "assets": [
+    {
+     "name": "http",
+     "size": 9907992,
+     "downloads": 3303,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.1/http",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "httpie-3.2.1.deb",
+     "size": 28216472,
+     "downloads": 2224,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.1/httpie-3.2.1.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.2.0",
+   "name": "HTTPie 3.2.0",
+   "published_at": "2022-05-05T20:34:03Z",
+   "created_at": "2022-05-05T20:32:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.2.0",
+   "body": "- Added a warning for notifying the user about the new updates. ([#1336](https://github.com/httpie/httpie/pull/1336)) - Added support for single binary executables. ([#1330](https://github.com/httpie/httpie/pull/1330)) - Added support for man pages (and auto generation of them from the parser declaration). ([#1317](https://github.com/httpie/httpie/pull/1317)) - Added `http --manual` for man pages & regular manual with pager. ([#1343](https://github.com/httpie/httpie/pull/1343)) - Added support for session persistence of repeated headers with the same name. ([#1335](https://github.com/httpie/httpie/pull/1335)) - Added support for sending `Secure` cookies to the `localhost` (and `.local` suffixed domains). ([#1308](https://github.com/httpie/httpie/issues/1308)) - Improved UI for the progress bars. ([#1324](https://github.com/httpie/httpie/pull/1324)) - Fixed redundant creation of `Content-Length` header on `OPTIONS` requests. ([#1310](https://github.com/httpie/httpie/issues/1310)) - Fixed blocking of warning thread on some use cases. ([#1349](https://github.com/httpie/httpie/issues/1349)) - Changed `httpie plugins` to the new `httpie cli` namespace as `httpie cli plugins` (`httpie p…",
+   "assets": [
+    {
+     "name": "http",
+     "size": 9907848,
+     "downloads": 108,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.0/http",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "httpie-3.2.0.deb",
+     "size": 28209320,
+     "downloads": 58,
+     "url": "https://github.com/httpie/cli/releases/download/3.2.0/httpie-3.2.0.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.1.0",
+   "name": "HTTPie 3.1.0",
+   "published_at": "2022-03-07T22:53:25Z",
+   "created_at": "2022-03-07T22:50:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.1.0",
+   "body": "- **SECURITY** Fixed the [vulnerability](https://github.com/httpie/httpie/security/advisories/GHSA-9w4w-cpc8-h2fq) that caused exposure of cookies on redirects to third party hosts. ([#1312](https://github.com/httpie/httpie/pull/1312)) - Fixed escaping of integer indexes with multiple backslashes in the nested JSON builder. ([#1285](https://github.com/httpie/httpie/issues/1285)) - Fixed displaying of status code without a status message on non-`auto` themes. ([#1300](https://github.com/httpie/httpie/issues/1300)) - Fixed redundant issuance of stdin detection warnings on some rare cases due to underlying implementation. ([#1303](https://github.com/httpie/httpie/pull/1303)) - Fixed double `--quiet` so that it will now suppress all python level warnings. ([#1271](https://github.com/httpie/httpie/issues/1271)) - Added support for specifying certificate private key passphrases through `--cert-key-pass` and prompts. ([#946](https://github.com/httpie/httpie/issues/946)) - Added `httpie cli export-args` command for exposing the parser specification for the `http`/`https` commands. ([#1293](https://github.com/httpie/httpie/pull/1293)) - Improved regulation of top-level arrays. ([#1292](htt…",
+   "assets": [
+    {
+     "name": "http",
+     "size": 9644440,
+     "downloads": 76,
+     "url": "https://github.com/httpie/cli/releases/download/3.1.0/http",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "httpie_3.1.0_amd64.deb",
+     "size": 27632182,
+     "downloads": 288,
+     "url": "https://github.com/httpie/cli/releases/download/3.1.0/httpie_3.1.0_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.2",
+   "name": "HTTPie 3.0.2",
+   "published_at": "2022-01-24T18:21:13Z",
+   "created_at": "2022-01-24T18:20:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.0.2",
+   "body": "✨ [What’s new in HTTPie for Terminal 3.0 →](https://httpie.io/blog/httpie-3.0.0) - Fixed usage of `httpie plugins` when there is a presence of a config with `default_options` ([#1280](https://github.com/httpie/httpie/pull/1280)). --- → Join our Discord community: https://httpie.io/discord → Install HTTPie: https://httpie.io/docs/cli/installation → Learn more: https://httpie.io",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "3.0.1",
+   "name": "HTTPie 3.0.1",
+   "published_at": "2022-01-23T13:04:16Z",
+   "created_at": "2022-01-23T12:58:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.0.1",
+   "body": "✨ [What’s new in HTTPie for Terminal 3.0 →](https://httpie.io/blog/httpie-3.0.0) - Changed the value shown as time elapsed from time-to-read-headers to total exchange time ([#1277](https://github.com/httpie/httpie/issues/1277)) --- → Join our Discord community: https://httpie.io/discord → Install HTTPie: https://httpie.io/docs/cli/installation → Learn more: https://httpie.io",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "3.0.0",
+   "name": "HTTPie 3.0.0",
+   "published_at": "2022-01-21T17:43:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/3.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.6.0",
+   "name": "HTTPie 2.6.0",
+   "published_at": "2021-10-14T09:27:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.5.0",
+   "name": "HTTPie 2.5.0",
+   "published_at": "2021-09-06T18:29:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.0",
+   "name": "HTTPie 2.4.0",
+   "published_at": "2021-02-06T10:23:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.0",
+   "name": "HTTPie 2.3.0",
+   "published_at": "2020-10-25T20:52:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.2.0",
+   "name": "HTTPie 2.2.0",
+   "published_at": "2020-06-18T20:27:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.1.0",
+   "name": "HTTPie 2.1.0",
+   "published_at": "2020-04-18T11:08:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.0.0",
+   "name": "HTTPie 2.0.0",
+   "published_at": "2020-01-12T10:11:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/2.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.0.3",
+   "name": "HTTPie 1.0.3",
+   "published_at": "2019-08-26T10:53:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/1.0.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.0.2",
+   "name": "HTTPie 1.0.2",
+   "published_at": "2018-11-14T15:39:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/1.0.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.0.1",
+   "name": "HTTPie 1.0.1",
+   "published_at": "2018-11-14T11:00:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/1.0.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.0.0",
+   "name": "HTTPie 1.0.0",
+   "published_at": "2018-11-02T15:31:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/1.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.9",
+   "name": "HTTPie 0.9.9",
+   "published_at": "2018-07-22T15:53:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.8",
+   "name": "HTTPie 0.9.8",
+   "published_at": "2016-12-08T04:28:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.6",
+   "name": "HTTPie 0.9.6",
+   "published_at": "2016-08-13T21:04:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.4",
+   "name": "HTTPie 0.9.4",
+   "published_at": "2016-07-01T17:06:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.3",
+   "name": "HTTPie 0.9.3",
+   "published_at": "2016-01-01T22:29:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.2",
+   "name": "HTTPie 0.9.2",
+   "published_at": "2015-02-24T06:55:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.9.1",
+   "name": "HTTPie 0.9.1",
+   "published_at": "2015-02-07T16:08:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.9.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.1.6",
+   "name": "v0.1.6",
+   "published_at": "2015-02-01T14:11:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.1.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.0",
+   "name": "v0.2.0",
+   "published_at": "2015-02-01T14:08:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.1",
+   "name": "v0.2.1",
+   "published_at": "2015-02-01T14:07:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.2",
+   "name": "v0.2.2",
+   "published_at": "2015-02-01T14:07:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.3",
+   "name": "v0.2.3",
+   "published_at": "2015-02-01T14:06:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.4",
+   "name": "v0.2.4",
+   "published_at": "2015-02-01T14:06:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.5",
+   "name": "v0.2.5",
+   "published_at": "2015-02-01T14:05:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.6",
+   "name": "v0.2.6",
+   "published_at": "2015-02-01T14:05:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.7",
+   "name": "v0.2.7",
+   "published_at": "2015-02-01T14:04:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.2.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.3.0",
+   "name": "v0.3.0",
+   "published_at": "2015-02-01T14:04:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.3.1",
+   "name": "v0.3.1",
+   "published_at": "2015-02-01T14:04:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.3.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.4.0",
+   "name": "v0.4.0",
+   "published_at": "2015-02-01T14:03:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.4.1",
+   "name": "v0.4.1",
+   "published_at": "2015-02-01T14:03:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/httpie/cli/releases/tag/0.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

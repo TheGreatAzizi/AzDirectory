@@ -7,6 +7,7 @@ cheap.
 
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import random
@@ -45,7 +46,7 @@ class GitHubClient:
         api_url: str = "https://api.github.com",
         cache_dir: Path | None = None,
         cache_ttl: int = 3600,
-        timeout: int = 30,
+        timeout: int = 60,
         max_retries: int = 4,
         verbose: bool = False,
     ) -> None:
@@ -162,8 +163,9 @@ class GitHubClient:
                 delay = min(delay * 2, 60)
                 if attempt == self.max_retries - 1:
                     raise GitHubError(f"network error for {url}: {exc}", url=url) from exc
-            except (TimeoutError, OSError) as exc:
-                # A socket timeout or a dropped connection: retry with backoff.
+            except (TimeoutError, OSError, http.client.HTTPException) as exc:
+                # A socket timeout, a dropped connection or an incomplete read:
+                # retry with backoff.
                 time.sleep(delay + random.random())
                 delay = min(delay * 2, 60)
                 if attempt == self.max_retries - 1:

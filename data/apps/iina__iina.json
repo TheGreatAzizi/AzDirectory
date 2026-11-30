@@ -1,0 +1,640 @@
+{
+ "slug": "iina-iina",
+ "id": "iina/iina",
+ "name": "Iina",
+ "repo_name": "iina",
+ "owner": "iina",
+ "description": "The modern video player for macOS.",
+ "homepage": "https://iina.io",
+ "repo_url": "https://github.com/iina/iina",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/35151645?v=4",
+ "icon_url": "https://github.com/iina.png?size=200",
+ "stars": 47377,
+ "forks": 3019,
+ "watchers": 526,
+ "open_issues": 2030,
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "topics": [
+  "hacktoberfest",
+  "macos",
+  "mpv",
+  "swift",
+  "video",
+  "video-player"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "macos",
+  "mpv",
+  "swift",
+  "video",
+  "video-player"
+ ],
+ "category": "video",
+ "archived": false,
+ "created_at": "2016-12-19T07:18:45Z",
+ "updated_at": "2026-11-30T07:32:30Z",
+ "pushed_at": "2026-11-30T04:34:05Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 788811,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.5.2",
+  "name": "IINA 1.5.2",
+  "published_at": "2026-11-29T04:58:35Z",
+  "prerelease": false,
+  "url": "https://github.com/iina/iina/releases/tag/v1.5.2",
+  "assets": [
+   {
+    "name": "IINA.v1.5.2.dmg",
+    "size": 112444318,
+    "downloads": 2807,
+    "url": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2019-05-28T05:31:08Z",
+ "last_release_at": "2026-11-29T04:58:35Z",
+ "releases": [
+  {
+   "tag": "v1.5.2",
+   "name": "IINA 1.5.2",
+   "published_at": "2026-11-29T04:58:35Z",
+   "created_at": "2026-11-29T04:55:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.5.2",
+   "body": "IINA 1.5.2 fixes laggy full screen animation and contains an important security fix on a vulnerability in `libjxl` and `libbrotlidec` libraries (CVE-2026-111497). ## New - New localization for Cantonese was added #6470. ## Bug fixes - Fixed laggy full screen transition animation #6443, #6622. - Fixed leading sidebar leaving space for traffic lights in full screen #6430. - Fixed plugin overlay covering OSC. ## Improvements - Apply Liquid Glass style to sidebar tabs. - Adjusted top OSC leading padding. - Refactored UI modules for future maintainability. - You can adjust the height of track selector in the sidebar #6641. - The scroller in the sidebar no longer affects the layout of the sidebar #6642. ## Updates - Upgrade `libjxl` / `libbrotlidec` to fix CVE-2026-111497. ### Deprecation Notice IINA 1.5.2 requires macOS 12 Monterey for both Intel and Apple Silicon Macs.",
+   "assets": [
+    {
+     "name": "IINA.v1.5.2.dmg",
+     "size": 112444318,
+     "downloads": 2807,
+     "url": "https://github.com/iina/iina/releases/download/v1.5.2/IINA.v1.5.2.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.5.1",
+   "name": "IINA 1.5.1",
+   "published_at": "2026-11-06T02:12:25Z",
+   "created_at": "2026-11-06T02:06:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.5.1",
+   "body": "IINA 1.5.1 fixes several important issues in 1.5.0 and improves the overall user experience. ## Bug fixes - Fixed an issue where the player window is taller than expected. - Fixed an issue where thumbnails try to show frame outside of video duration #6423. - Fixed an issue where IINA doesn’t quit if using legacy full screen #6424. - Fixed incorrect OSC size when using “Reduced Motion” #6440. - Fixed quick setting controls not updated correctly #6455. - Fixed Clear Playback History doesn’t work. - Fixed wrong play slider orientation for RTL languages #6504. - Fixed permissions/parsing issues of XMLPRC. - Fixed plugin-managed players don’t prevent sleep #6449. - Fixed Assrt online subtitle search doesn’t work #6564. ## Improvements - Clicking on the titlebar menu now highlights the next level folder/file #6448. - Display more potential metadata as track title when the track title is missing #6453. - Left click with ⌘ pressed on doc icon in titlebar shows path menu #6462. - Non-ASCII keys can be now used as keybindings #6474. - Show permission alert if an update changed allowed domain. ## Plugin API - Expose a new `getTheme()` api to get appearance info. Please see the [type definiti…",
+   "assets": [
+    {
+     "name": "IINA.v1.5.1.dmg",
+     "size": 113092405,
+     "downloads": 20374,
+     "url": "https://github.com/iina/iina/releases/download/v1.5.1/IINA.v1.5.1.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "IINA 1.5.0",
+   "published_at": "2026-10-03T01:50:22Z",
+   "created_at": "2026-10-03T01:47:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.5.0",
+   "body": "IINA 1.5.0 introduces the biggest interface redesign since its launch. In-app auto update will be published within 24 hours. ## Redesigned Website Check out our new website at [iina.io](https://iina.io) and read our [blog post](https://iina.io/blog/150-release/) about the 1.5.0 release! ## New - Added a new Settings window #6016. - Added a confirmation prompt when deleting keybinding config files #5972. - Split the \"Video/Audio\" settings page into two pages #5310. - Added a new plugin store in Settings #6081. - Updated the Quick Settings sidebar and added a new Layout pane #6132. - You can now freely change the window aspect ratio by unlocking it #6100. - In the new Layout pane, options are provided to dock sidebars, the OSC, and the titlebar. - All sidebars are now resizable #6161. - The sidebars no longer blocks top and bottom OSCs. - The standard window buttons are always visible when the leading sidebar is shown. - The mpv option table can now automatically parse pasted mpv options #6203. - Added Liquid Glass support #6001. - We now have a new set of icons which adapts the new liquid glass design #6401. - Added Live Text support #6101. - Added an option to configure thumbnail…",
+   "assets": [
+    {
+     "name": "IINA.v1.5.0.dmg",
+     "size": 113048935,
+     "downloads": 23773,
+     "url": "https://github.com/iina/iina/releases/download/v1.5.0/IINA.v1.5.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.5.0-beta2",
+   "name": "IINA 1.5.0 Beta 2",
+   "published_at": "2026-09-19T02:20:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.5.0-beta2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.5.0-beta2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.5.0-beta1",
+   "name": "IINA 1.5.0 Beta 1",
+   "published_at": "2026-09-04T02:51:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.5.0-beta1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.5.0-beta1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.4",
+   "name": "IINA 1.4.4",
+   "published_at": "2026-06-24T19:34:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.4.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.3",
+   "name": "IINA 1.4.3",
+   "published_at": "2026-05-20T13:44:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.3.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.2-build164",
+   "name": "IINA 1.4.2 (build 164)",
+   "published_at": "2026-04-16T22:50:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.2-build164",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.2-build164.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.2",
+   "name": "IINA 1.4.2",
+   "published_at": "2026-04-16T04:32:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.1",
+   "name": "IINA 1.4.1",
+   "published_at": "2025-09-25T13:35:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.0",
+   "name": "IINA v1.4.0",
+   "published_at": "2025-09-15T02:39:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.0.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4.0-beta1",
+   "name": "IINA 1.4.0 beta 1",
+   "published_at": "2025-04-10T02:17:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.4.0-beta1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.4.0-beta1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.5",
+   "name": "IINA 1.3.5",
+   "published_at": "2024-06-01T04:35:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.5.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.4",
+   "name": "IINA 1.3.4",
+   "published_at": "2023-12-31T22:49:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.4.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.3",
+   "name": "IINA 1.3.3",
+   "published_at": "2023-07-26T15:14:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.3.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.2",
+   "name": "IINA 1.3.2",
+   "published_at": "2023-07-08T08:42:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.1",
+   "name": "IINA 1.3.1",
+   "published_at": "2022-11-07T03:46:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "IINA 1.3.0",
+   "published_at": "2022-05-29T21:30:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.3.0.dmg"
+   ]
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "IINA 1.2.0",
+   "published_at": "2021-02-06T02:10:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.2.0.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "IINA 1.1.2",
+   "published_at": "2020-11-19T17:43:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.1.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.1.2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.1-build125",
+   "name": "IINA 1.1.1",
+   "published_at": "2020-11-09T16:25:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.1.1-build125",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.1.1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "IINA 1.1.0",
+   "published_at": "2020-10-13T10:24:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.1.0.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta2",
+   "name": "IINA 1.1.0 beta 2",
+   "published_at": "2020-10-06T17:50:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.1.0-beta2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.1.0-beta2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.0-beta1",
+   "name": "IINA 1.1.0 beta 1",
+   "published_at": "2020-09-02T12:54:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.1.0-beta1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.1.0-beta1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.7",
+   "name": "IINA 1.0.7",
+   "published_at": "2020-06-11T12:27:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.7.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.7-beta2",
+   "name": "IINA 1.0.7 beta 2",
+   "published_at": "2020-04-15T07:58:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.7-beta2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.7-beta2.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.7-beta1",
+   "name": "IINA 1.0.7 beta 1",
+   "published_at": "2020-03-04T18:57:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.7-beta1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.7-beta1.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.6",
+   "name": "1.0.6",
+   "published_at": "2020-01-13T19:02:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.6.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.5",
+   "name": "1.0.5",
+   "published_at": "2020-01-08T08:17:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.5.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.4",
+   "name": "1.0.4",
+   "published_at": "2019-05-28T05:31:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iina/iina/releases/tag/v1.0.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "IINA.v1.0.4.dmg"
+   ]
+  }
+ ]
+}

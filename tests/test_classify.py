@@ -19,6 +19,7 @@ from azdir.classify import (  # noqa: E402
     KIND_INSTALLER,
     KIND_PACKAGE,
     KIND_SOURCE,
+    ANY,
     LINUX,
     MACOS,
     WINDOWS,
@@ -48,9 +49,17 @@ CASES: list[tuple[str, str, str, str]] = [
     ("app.ipa", "ios", KIND_PACKAGE, ""),
     ("tool.exe.sha256", "", KIND_CHECKSUM, ""),
     ("tool-source.tar.gz", "source", KIND_SOURCE, ""),
-    ("tool.zip", "", "archive", ""),
+    ("tool.zip", ANY, KIND_ARCHIVE, ""),
     ("Tool-v1.0-win32.zip", WINDOWS, "archive", "x86"),
     ("darwin-build.zip", MACOS, "archive", ""),
+    # source distributions and other noise
+    ("retroarch-sourceonly-1.22.2.tar.xz", "source", KIND_SOURCE, ""),
+    ("sigma_all_rules.zip", "", "metadata", ""),
+    ("alacritty.1.gz", "", "metadata", ""),
+    # python wheels
+    ("vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl", LINUX, KIND_PACKAGE, ARCH_X86_64),
+    ("vllm-0.34.0+cpu-cp38-abi3-macosx_11_0_arm64.whl", MACOS, KIND_PACKAGE, ARCH_ARM64),
+    ("numpy-2.0-py3-none-any.whl", ANY, KIND_PACKAGE, ""),
 ]
 
 

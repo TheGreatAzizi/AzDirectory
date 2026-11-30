@@ -1,0 +1,638 @@
+{
+ "slug": "homebrew-brew",
+ "id": "Homebrew/brew",
+ "name": "Brew",
+ "repo_name": "brew",
+ "owner": "Homebrew",
+ "description": "🍺 The Package Manager for Everywhere",
+ "homepage": "https://brew.sh",
+ "repo_url": "https://github.com/Homebrew/brew",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1503512?v=4",
+ "icon_url": "https://github.com/Homebrew.png?size=200",
+ "stars": 50487,
+ "forks": 11459,
+ "watchers": 747,
+ "open_issues": 14,
+ "language": "Ruby",
+ "license": "BSD-2-Clause",
+ "topics": [
+  "brew",
+  "homebrew",
+  "macos",
+  "package-manager",
+  "ruby"
+ ],
+ "tags": [
+  "brew",
+  "homebrew",
+  "macos",
+  "package-manager",
+  "ruby"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2016-03-06T05:08:38Z",
+ "updated_at": "2026-11-30T08:21:04Z",
+ "pushed_at": "2026-11-30T08:32:33Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 932870,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "pkg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "pkg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "7.0.17",
+  "name": "7.0.17",
+  "published_at": "2026-11-27T14:44:12Z",
+  "prerelease": false,
+  "url": "https://github.com/Homebrew/brew/releases/tag/7.0.17",
+  "assets": [
+   {
+    "name": "Homebrew.pkg",
+    "size": 156675459,
+    "downloads": 12604,
+    "url": "https://github.com/Homebrew/brew/releases/download/7.0.17/Homebrew.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-07-14T23:12:25Z",
+ "last_release_at": "2026-11-27T14:44:12Z",
+ "releases": [
+  {
+   "tag": "7.0.17",
+   "name": "7.0.17",
+   "published_at": "2026-11-27T14:44:12Z",
+   "created_at": "2026-11-27T13:21:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.17",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at main --> ## What's Changed * Disallow line breaks inside interpolation by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24742 * Detect managed Homebrew and delayed package feeds by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24739 * Disable all RuboCop extension suggestions by @p-linnane in https://github.com/Homebrew/brew/pull/24748 * Update receipts when a redirect renames a tap by @bevanjkay in https://github.com/Homebrew/brew/pull/24600 * uninstall: skip unavailable cask formula deps by @hyuraku in https://github.com/Homebrew/brew/pull/24738 * info: look up installed kegs once for dependents by @HaraldNordgren in https://github.com/Homebrew/brew/pull/24744 * linkage_checker: fail CI run on undeclared_deps by @cho-m in https://github.com/Homebrew/brew/pull/24741 * brew.sh: reject download domains that look like options by @carlocab in https://github.com/Homebrew/brew/pull/24756 * update-report: validate update revisions by @carlocab in https://github.com/Homebrew/brew/pull/24757 * cleanup: keep downloads of casks named like another cask's URL by @DIYgod in https://github.com/Homebrew/br…",
+   "assets": [
+    {
+     "name": "Homebrew.pkg",
+     "size": 156675459,
+     "downloads": 12604,
+     "url": "https://github.com/Homebrew/brew/releases/download/7.0.17/Homebrew.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "7.0.16",
+   "name": "7.0.16",
+   "published_at": "2026-11-23T12:58:56Z",
+   "created_at": "2026-11-23T09:18:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.16",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at main --> ## What's Changed * Recommend CLT 16.4 on Sequoia by @p-linnane in https://github.com/Homebrew/brew/pull/24686 * dependencies_helpers: key test cache by root by @hyuraku in https://github.com/Homebrew/brew/pull/24670 * Skip runner Docker image jobs on release by @p-linnane in https://github.com/Homebrew/brew/pull/24684 * Add `Homebrew/NoUntypedKeywordRest` cop by @dduugg in https://github.com/Homebrew/brew/pull/24678 * info: list installed build dependents by @HaraldNordgren in https://github.com/Homebrew/brew/pull/24681 * Add shared formula DSL helpers by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24672 * Resolve installed formula prefixes offline by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24692 * Keep prefix libexec optional during post-install by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24691 * Preserve name-only and run-only API services by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24690 * brew.sh: don't source an inherited HOMEBREW_BASH_COMMAND by @carlocab in https://github.com/Homebrew/brew/pull/24693 * Simplify command and tooling type asser…",
+   "assets": [
+    {
+     "name": "Homebrew.pkg",
+     "size": 157041173,
+     "downloads": 23399,
+     "url": "https://github.com/Homebrew/brew/releases/download/7.0.16/Homebrew.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "7.0.15",
+   "name": "7.0.15",
+   "published_at": "2026-11-19T01:53:22Z",
+   "created_at": "2026-11-19T01:25:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.15",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at main --> ## What's Changed * Fetch a bottle's own manifest from the API by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24605 * Verify Sigstore bundles in Ruby by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24611 * Widen portable tests and Linux cask coverage by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24621 * cleanup: warn once about untrusted cache entries by @krehel in https://github.com/Homebrew/brew/pull/24630 * Reduce RuboCop block length to 100 by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24633 * formula_installer: allow postinstall writes to prefix libexec by @adrum in https://github.com/Homebrew/brew/pull/24622 * bump: add crates.io release cooldown by @daeho-ro in https://github.com/Homebrew/brew/pull/24616 * unpack_strategy/dmg: use `diskutil image attach` on macOS 27.2 by @bevanjkay in https://github.com/Homebrew/brew/pull/24632 * autoremove: keep kegs required under an alias by @hyuraku in https://github.com/Homebrew/brew/pull/24636 * Explain disk image filesystem mount failures by @MikeMcQuaid in https://github.com/Homebrew/brew/pull/24643 * Avoid Py…",
+   "assets": [
+    {
+     "name": "Homebrew.pkg",
+     "size": 156549703,
+     "downloads": 21490,
+     "url": "https://github.com/Homebrew/brew/releases/download/7.0.15/Homebrew.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "7.0.14",
+   "name": "7.0.14",
+   "published_at": "2026-11-16T09:31:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.14",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.13",
+   "name": "7.0.13",
+   "published_at": "2026-11-09T08:34:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.13",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.12",
+   "name": "7.0.12",
+   "published_at": "2026-11-02T08:36:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.12",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.11",
+   "name": "7.0.11",
+   "published_at": "2026-10-26T08:20:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.11",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.10",
+   "name": "7.0.10",
+   "published_at": "2026-10-19T13:06:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.10",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.9",
+   "name": "7.0.9",
+   "published_at": "2026-10-08T10:51:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.9",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.8",
+   "name": "7.0.8",
+   "published_at": "2026-10-05T07:48:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.7",
+   "name": "7.0.7",
+   "published_at": "2026-09-28T07:49:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.6",
+   "name": "7.0.6",
+   "published_at": "2026-09-21T16:33:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.5",
+   "name": "7.0.5",
+   "published_at": "2026-09-21T14:32:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.4",
+   "name": "7.0.4",
+   "published_at": "2026-09-17T16:38:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.3",
+   "name": "7.0.3",
+   "published_at": "2026-09-16T18:31:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.2",
+   "name": "7.0.2",
+   "published_at": "2026-09-15T16:44:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.1",
+   "name": "7.0.1",
+   "published_at": "2026-09-13T16:26:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "7.0.0",
+   "name": "7.0.0",
+   "published_at": "2026-09-13T08:30:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/7.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.22",
+   "name": "6.0.22",
+   "published_at": "2026-09-05T07:56:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.22",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.21",
+   "name": "6.0.21",
+   "published_at": "2026-09-01T12:22:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.21",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.20",
+   "name": "6.0.20",
+   "published_at": "2026-08-27T10:26:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.20",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.19",
+   "name": "6.0.19",
+   "published_at": "2026-08-24T07:43:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.19",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.18",
+   "name": "6.0.18",
+   "published_at": "2026-08-17T07:46:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.18",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.17",
+   "name": "6.0.17",
+   "published_at": "2026-08-11T14:37:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.17",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.16",
+   "name": "6.0.16",
+   "published_at": "2026-08-10T13:40:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.16",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.15",
+   "name": "6.0.15",
+   "published_at": "2026-08-03T07:55:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.15",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.14",
+   "name": "6.0.14",
+   "published_at": "2026-07-31T15:10:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.14",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.13",
+   "name": "6.0.13",
+   "published_at": "2026-07-27T12:54:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.13",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.12",
+   "name": "6.0.12",
+   "published_at": "2026-07-20T16:17:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.12",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  },
+  {
+   "tag": "6.0.11",
+   "name": "6.0.11",
+   "published_at": "2026-07-14T23:12:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Homebrew/brew/releases/tag/6.0.11",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Homebrew.pkg"
+   ]
+  }
+ ]
+}

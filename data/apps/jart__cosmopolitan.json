@@ -1,0 +1,835 @@
+{
+ "slug": "jart-cosmopolitan",
+ "id": "jart/cosmopolitan",
+ "name": "Cosmopolitan",
+ "repo_name": "cosmopolitan",
+ "owner": "jart",
+ "description": "build-once run-anywhere c library",
+ "homepage": "",
+ "repo_url": "https://github.com/jart/cosmopolitan",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/49262?v=4",
+ "icon_url": "https://github.com/jart.png?size=200",
+ "stars": 21463,
+ "forks": 790,
+ "watchers": 178,
+ "open_issues": 228,
+ "language": "C",
+ "license": "ISC",
+ "topics": [
+  "bios",
+  "containers",
+  "darwin",
+  "efi",
+  "freebsd",
+  "libc",
+  "linux",
+  "netbsd",
+  "openbsd",
+  "polyglot",
+  "windows",
+  "zip"
+ ],
+ "tags": [
+  "bios",
+  "containers",
+  "darwin",
+  "efi",
+  "freebsd",
+  "libc",
+  "linux",
+  "netbsd",
+  "openbsd",
+  "polyglot",
+  "windows",
+  "zip"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-06-15T14:16:13Z",
+ "updated_at": "2026-11-29T23:57:06Z",
+ "pushed_at": "2026-11-28T22:49:46Z",
+ "releases_count": 30,
+ "assets_count": 71,
+ "total_downloads": 110139,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "4.0.2",
+  "name": "Cosmopolitan v4.0.2",
+  "published_at": "2025-01-06T00:04:15Z",
+  "prerelease": false,
+  "url": "https://github.com/jart/cosmopolitan/releases/tag/4.0.2",
+  "assets": [
+   {
+    "name": "cosmocc-4.0.2.zip",
+    "size": 441763966,
+    "downloads": 53530,
+    "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmocc-4.0.2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "cosmopolitan-4.0.2.tar.gz",
+    "size": 44058183,
+    "downloads": 1482,
+    "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmopolitan-4.0.2.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "cosmos-4.0.2.zip",
+    "size": 402711738,
+    "downloads": 5726,
+    "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmos-4.0.2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2024-05-26T22:36:23Z",
+ "last_release_at": "2025-01-06T00:04:15Z",
+ "releases": [
+  {
+   "tag": "4.0.2",
+   "name": "Cosmopolitan v4.0.2",
+   "published_at": "2025-01-06T00:04:15Z",
+   "created_at": "2025-01-05T22:05:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/4.0.2",
+   "body": "[Cosmopolitan Libc](https://justine.lol/cosmopolitan/index.html) makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX-approved polyglot format that runs natively on Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS with the best performance and reliability. ### Cosmo v4.0.2 Release Notes After testing 4.0.x with various programs and hammering out the remaining issues, this release includes the latest build of Cosmos. We've confirmed bash, emacs, vim, git, links, wget, etc. work well across platforms. - 29eb7e67b Fix fork() regression on Windows - 42a3bb729 Make execve() linger when it can't spoof parent - f0b0f926b Enable sqlite3 serialization in redbean (#1349) - 035b0e2a6 Attempt to fix MODE=dbg Windows execve() flake - 7b67b20da Fix Windows MODE=tiny breakage - c97a85847 Remove missing definitions Read the documentation: - [cosmocc toolchain readme](https://github.com/jart/cosmopolitan/blob/master/tool/cosmocc/README.md) - [cosmos v4.0.2 install guide](https://cosmo.zip/pub/cosmos/v/4.0.2/README.txt) Redundant download URLs are provided: - h…",
+   "assets": [
+    {
+     "name": "cosmocc-4.0.2.zip",
+     "size": 441763966,
+     "downloads": 53530,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmocc-4.0.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cosmopolitan-4.0.2.tar.gz",
+     "size": 44058183,
+     "downloads": 1482,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmopolitan-4.0.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cosmos-4.0.2.zip",
+     "size": 402711738,
+     "downloads": 5726,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.2/cosmos-4.0.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "4.0.1",
+   "name": "Cosmopolitan v4.0.1",
+   "published_at": "2025-01-04T04:04:29Z",
+   "created_at": "2025-01-04T03:51:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/4.0.1",
+   "body": "- fe01642a2 Add missing lock to fork() on Windows - e939659b7 Fix ordering of pthread_create(pthread_t *thread) - ed6d133a2 Use tgkill() on Linux and FreeBSD - b734eec83 Test restricting tests to single cpu",
+   "assets": [
+    {
+     "name": "cosmocc-4.0.1.zip",
+     "size": 441775116,
+     "downloads": 321,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.1/cosmocc-4.0.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cosmopolitan-4.0.1.tar.gz",
+     "size": 44058065,
+     "downloads": 38,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.1/cosmopolitan-4.0.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "4.0.0",
+   "name": "Cosmopolitan v4.0.0",
+   "published_at": "2025-01-03T07:08:30Z",
+   "created_at": "2025-01-03T06:27:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/4.0.0",
+   "body": "[Cosmopolitan Libc](https://justine.lol/cosmopolitan/index.html) makes C a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX-approved polyglot format that runs natively on Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS with the best performance and reliability. For further details, read the [Cosmopolitan Toolchain README](https://github.com/jart/cosmopolitan/blob/master/tool/cosmocc/README.md). Our 3.0.0 release ([published](https://justine.lol/cosmo3/) in Oct 2023) was when things started to work. This 4.0.0 release is when things have started to work _well_. - 98c584772 Fix fork waiter leak in nsync - af7bd8043 Eliminate cyclic locks in runtime - 26c051c29 Spoof PID across execve() on windows - 624573207 Make threads faster and more reliable - f24c854b2 Write more runtime tests and fix bugs - 538ce338f Fix fork thread handle leak on windows - fde03f848 Remove leaf attribute where appropriate - 379cd7707 Improve memory manager and signal handling - 662e7b217 Remove pthread_setcanceltype() from non-dbg strace - 36e5861b0 Reduce stack virtual memory con…",
+   "assets": [
+    {
+     "name": "cosmocc-4.0.0.zip",
+     "size": 441779451,
+     "downloads": 381,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.0/cosmocc-4.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cosmopolitan-4.0.0.tar.gz",
+     "size": 44057563,
+     "downloads": 31,
+     "url": "https://github.com/jart/cosmopolitan/releases/download/4.0.0/cosmopolitan-4.0.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "3.9.7",
+   "name": "Cosmopolitan v3.9.7",
+   "published_at": "2024-11-23T05:49:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.7.zip",
+    "cosmopolitan-3.9.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.6",
+   "name": "Cosmopolitan v3.9.6",
+   "published_at": "2024-11-01T09:45:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.6.zip",
+    "cosmopolitan-3.9.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.5",
+   "name": "Cosmopolitan v3.9.5",
+   "published_at": "2024-11-01T06:22:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.5.zip",
+    "cosmopolitan-3.9.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.4",
+   "name": "Cosmopolitan v3.9.4",
+   "published_at": "2024-10-13T06:53:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.4.zip",
+    "cosmopolitan-3.9.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.3",
+   "name": "Cosmopolitan v3.9.3",
+   "published_at": "2024-10-09T03:25:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.3.zip",
+    "cosmopolitan-3.9.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.2",
+   "name": "Cosmopolitan v3.9.2",
+   "published_at": "2024-09-22T10:27:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cosmocc-3.9.2.zip",
+    "cosmopolitan-3.9.2.tar.gz",
+    "cosmos-3.9.2.zip"
+   ]
+  },
+  {
+   "tag": "3.9.1",
+   "name": "Cosmopolitan v3.9.1",
+   "published_at": "2024-09-17T10:18:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.1.zip",
+    "cosmopolitan-3.9.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.9.0",
+   "name": "Cosmopolitan v3.9.0",
+   "published_at": "2024-09-16T06:18:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.9.0.zip",
+    "cosmopolitan-3.9.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.8.0",
+   "name": "Cosmopolitan v3.8.0",
+   "published_at": "2024-08-31T03:52:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.8.0.zip",
+    "cosmopolitan-3.8.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.7.1",
+   "name": "Cosmopolitan v3.7.1",
+   "published_at": "2024-08-16T19:07:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cosmocc-3.7.1.zip",
+    "cosmopolitan-3.7.1.tar.gz",
+    "cosmos-3.7.1.zip"
+   ]
+  },
+  {
+   "tag": "3.7.0",
+   "name": "Cosmopolitan v3.7.0",
+   "published_at": "2024-08-16T15:09:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.7.0.zip",
+    "cosmopolitan-3.7.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.6.2",
+   "name": "Cosmopolitan v3.6.2",
+   "published_at": "2024-07-28T03:43:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.6.2.zip",
+    "cosmopolitan-3.6.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.6.1",
+   "name": "Cosmopolitan v3.6.1",
+   "published_at": "2024-07-25T21:12:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.6.1.zip",
+    "cosmopolitan-3.6.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.6.0",
+   "name": "Cosmopolitan v3.6.0",
+   "published_at": "2024-07-23T10:35:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.6.0.zip",
+    "cosmopolitan-3.6.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.9",
+   "name": "Cosmopolitan v3.5.9",
+   "published_at": "2024-07-23T04:14:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.9.zip",
+    "cosmopolitan-3.5.9.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.8",
+   "name": "Cosmopolitan v3.5.8",
+   "published_at": "2024-07-22T00:19:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.8.zip",
+    "cosmopolitan-3.5.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.7",
+   "name": "Cosmopolitan v3.5.7",
+   "published_at": "2024-07-20T10:58:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.7.zip",
+    "cosmopolitan-3.5.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.6",
+   "name": "Cosmopolitan v3.5.6",
+   "published_at": "2024-07-20T10:03:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.6.zip",
+    "cosmopolitan-3.5.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.5",
+   "name": "Cosmopolitan v3.5.5",
+   "published_at": "2024-07-20T05:49:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.5.zip",
+    "cosmopolitan-3.5.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.4",
+   "name": "Cosmopolitan v3.5.4",
+   "published_at": "2024-07-01T14:35:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.4.zip",
+    "cosmopolitan-3.5.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.3",
+   "name": "Cosmopolitan v3.5.3",
+   "published_at": "2024-07-01T09:37:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.3.zip",
+    "cosmopolitan-3.5.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.2",
+   "name": "Cosmopolitan v3.5.2",
+   "published_at": "2024-06-29T18:09:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.2.zip",
+    "cosmopolitan-3.5.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.1",
+   "name": "Cosmopolitan v3.5.1",
+   "published_at": "2024-06-24T14:00:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.1.zip",
+    "cosmopolitan-3.5.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.5.0",
+   "name": "Cosmopolitan v3.5.0",
+   "published_at": "2024-06-24T06:42:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.5.0.zip",
+    "cosmopolitan-3.5.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.4.0",
+   "name": "Cosmopolitan v3.4.0",
+   "published_at": "2024-06-05T10:54:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "cosmocc-3.4.0.zip",
+    "cosmopolitan-3.4.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "3.3.10",
+   "name": "Cosmopolitan v3.3.10",
+   "published_at": "2024-05-27T05:20:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.3.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "cosmocc-3.3.10.zip",
+    "cosmopolitan-3.3.10.tar.gz",
+    "cosmopolitan-amalgamation-3.3.10.zip",
+    "cosmopolitan-amalgamation-rel-3.3.10.zip",
+    "cosmopolitan-amalgamation-tiny-3.3.10.zip",
+    "cosmopolitan-amalgamation-tinylinux-3.3.10.zip"
+   ]
+  },
+  {
+   "tag": "3.3.9",
+   "name": "Cosmopolitan v3.3.9",
+   "published_at": "2024-05-26T22:36:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jart/cosmopolitan/releases/tag/3.3.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "cosmocc-3.3.9.zip",
+    "cosmopolitan-3.3.9.tar.gz",
+    "cosmopolitan-amalgamation-3.3.9.zip",
+    "cosmopolitan-amalgamation-rel-3.3.9.zip",
+    "cosmopolitan-amalgamation-tiny-3.3.9.zip",
+    "cosmopolitan-amalgamation-tinylinux-3.3.9.zip"
+   ]
+  }
+ ]
+}

@@ -15,6 +15,15 @@ on:
       - "web/**"
       - "scripts/**"
       - ".github/workflows/pages.yml"
+  schedule:
+    # A push that uses the automatic GITHUB_TOKEN does not start another
+    # workflow, so the site is also rebuilt on a schedule.  The scan runs at
+    # :17, this rebuild at :53 - the new catalogue is then already in place.
+    - cron: "53 */6 * * *"
+  workflow_run:
+    # Deploy right after a successful catalogue scan.
+    workflows: ["Scan GitHub Releases"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -32,6 +41,7 @@ env:
 jobs:
   build:
     name: Render the site
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout the repository
@@ -50,6 +60,10 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # Enables Pages automatically if the repository setting is still on
+          # "Deploy from a branch" - the build then always works.
+          enablement: true
 
       - name: Upload the Pages artifact
         uses: actions/upload-pages-artifact@v3

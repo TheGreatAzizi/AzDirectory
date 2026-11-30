@@ -34,10 +34,19 @@ from .util import app_slug, clip, repo_slug
 STRONG_KINDS = {KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE}
 
 #: Number of releases kept in the full record.
-MAX_RELEASES = 60
+MAX_RELEASES = 30
+
+#: The newest releases keep the full asset metadata (platform, architecture,
+#: kind, download link and counter).  Older releases keep only the file names
+#: plus a release level platform/format summary - the download link of an old
+#: file is always ``<release url>/download/<tag>/<file name>``.
+FULL_ASSET_RELEASES = 3
 
 #: Number of releases shown on the compact catalog entry.
 MAX_CATALOG_RELEASES = 3
+
+#: Maximum length of the release notes that are stored.
+MAX_BODY_LENGTH = 1200
 
 _ACRONYMS = {
     "cli": "CLI",
@@ -129,7 +138,35 @@ def classify_release(release: dict[str, Any]) -> dict[str, Any]:
         "prerelease": bool(release.get("prerelease")),
         "draft": bool(release.get("draft")),
         "html_url": release.get("html_url", ""),
-        "body": clip(release.get("body") or "", 4000),
+        "body": clip(release.get("body") or "", MAX_BODY_LENGTH),
+        "assets": assets,
+    }
+
+
+def trim_release(release: dict[str, Any]) -> dict[str, Any]:
+    """Reduce the size of an older release without losing the file names."""
+    assets: list[str] = []
+    platforms: list[str] = []
+    formats: list[str] = []
+    for asset in release.get("assets", []):
+        if not asset.get("is_binary"):
+            continue
+        for platform in asset.get("platforms", []):
+            if platform not in platforms:
+                platforms.append(platform)
+        file_format = asset.get("format", "")
+        if file_format not in formats:
+            formats.append(file_format)
+        assets.append(asset.get("name", ""))
+    return {
+        "tag": release.get("tag", ""),
+        "name": release.get("name", ""),
+        "published_at": release.get("published_at"),
+        "prerelease": release.get("prerelease", False),
+        "html_url": release.get("html_url", ""),
+        "platforms": platforms,
+        "formats": formats,
+        "asset_count": len(assets),
         "assets": assets,
     }
 
@@ -199,6 +236,14 @@ def build_app_record(
     latest = classified_releases[0] if classified_releases else None
     first_release = classified_releases[-1] if classified_releases else None
 
+    # The newest release is often an empty tag (a maintenance release without
+    # files).  The download matrix has to point at the newest release that
+    # actually contains something.
+    for release in classified_releases:
+        if any(asset.get("is_binary") for asset in release["assets"]):
+            latest = release
+            break
+
     topics = list(repo.get("topics") or [])
     tags = sorted(set(topics) | set(seed_tags or []))
 
@@ -259,6 +304,24 @@ def build_app_record(
             "url": latest["html_url"],
             "assets": latest["assets"],
         }
+
+    # Older releases are trimmed down to the file names and a release level
+    # platform/format summary.
+    trimmed: list[dict[str, Any]] = []
+    for index, release in enumerate(classified_releases):
+        if index < FULL_ASSET_RELEASES:
+            summary = dict(release)
+            summary["platforms"] = sorted(
+                {p for a in release["assets"] if a.get("is_binary") for p in a.get("platforms", [])}
+            )
+            summary["formats"] = sorted(
+                {a.get("format", "") for a in release["assets"] if a.get("is_binary")}
+            )
+            summary["asset_count"] = len([a for a in release["assets"] if a.get("is_binary")])
+            trimmed.append(summary)
+        else:
+            trimmed.append(trim_release(release))
+    record["releases"] = trimmed
 
     return record
 

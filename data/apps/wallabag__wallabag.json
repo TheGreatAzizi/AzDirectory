@@ -1,0 +1,678 @@
+{
+ "slug": "wallabag-wallabag",
+ "id": "wallabag/wallabag",
+ "name": "Wallabag",
+ "repo_name": "wallabag",
+ "owner": "wallabag",
+ "description": "wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.",
+ "homepage": "https://wallabag.org",
+ "repo_url": "https://github.com/wallabag/wallabag",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/4143872?v=4",
+ "icon_url": "https://github.com/wallabag.png?size=200",
+ "stars": 13076,
+ "forks": 924,
+ "watchers": 152,
+ "open_issues": 746,
+ "language": "PHP",
+ "license": "MIT",
+ "topics": [
+  "hacktoberfest",
+  "php",
+  "read-it-later",
+  "self-hosted",
+  "symfony",
+  "symfony-application",
+  "wallabag"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "php",
+  "read-it-later",
+  "self-hosted",
+  "symfony",
+  "symfony-application",
+  "wallabag"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2013-04-03T12:21:14Z",
+ "updated_at": "2026-11-29T19:57:45Z",
+ "pushed_at": "2026-11-30T06:46:35Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 33912,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.7.0-alpha.2",
+  "name": "2.7.0-alpha.2",
+  "published_at": "2026-11-24T08:56:34Z",
+  "prerelease": true,
+  "url": "https://github.com/wallabag/wallabag/releases/tag/2.7.0-alpha.2",
+  "assets": [
+   {
+    "name": "wallabag-2.7.0-alpha.2.tar.gz",
+    "size": 40569510,
+    "downloads": 42,
+    "url": "https://github.com/wallabag/wallabag/releases/download/2.7.0-alpha.2/wallabag-2.7.0-alpha.2.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wallabag-2.7.0-alpha.2.tar.gz.minisig",
+    "size": 284,
+    "downloads": 16,
+    "url": "https://github.com/wallabag/wallabag/releases/download/2.7.0-alpha.2/wallabag-2.7.0-alpha.2.tar.gz.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-01-05T13:59:01Z",
+ "last_release_at": "2026-11-24T08:56:34Z",
+ "releases": [
+  {
+   "tag": "2.7.0-alpha.2",
+   "name": "2.7.0-alpha.2",
+   "published_at": "2026-11-24T08:56:34Z",
+   "created_at": "2026-11-24T08:35:30Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.7.0-alpha.2",
+   "body": "⚠️ This is an alpha release: **do not use it in production, and back up your database before upgrading**. It comes on top of [2.7.0-alpha.1](https://github.com/wallabag/wallabag/releases/tag/2.7.0-alpha.1): see its release notes for the other changes of 2.7.0. To try this release in a new directory, use [wallabin](https://github.com/wallabag/wallabin), our new tool to install and update wallabag: ```bash curl -L -o wallabin.phar https://wallabag.org/wallabin php wallabin.phar install --release=2.7.0-alpha.2 wallabag-test ``` ⚠️ wallabag 2.7 needs PHP 8.2, 8.3 or 8.4. PHP 8.5 is not supported yet: run wallabin with one of these versions, for example php8.4 wallabin.phar install Read more about this release and wallabin in [our blog post](https://wallabag.org/news/20261124-wallabag-270-alpha2/). Please read the documentation if you want to update from 2.6.x to 2.7.0 https://master--wallabag-doc.netlify.app/admin/upgrade/#upgrading-from-26x-to-27x. As explained, `make update` checks out the latest release tag of the repository: pre-releases such as alpha or beta versions are skipped. You have to update manually your wallabag instance. The package is now signed with [minisign](https:/…",
+   "assets": [
+    {
+     "name": "wallabag-2.7.0-alpha.2.tar.gz",
+     "size": 40569510,
+     "downloads": 42,
+     "url": "https://github.com/wallabag/wallabag/releases/download/2.7.0-alpha.2/wallabag-2.7.0-alpha.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wallabag-2.7.0-alpha.2.tar.gz.minisig",
+     "size": 284,
+     "downloads": 16,
+     "url": "https://github.com/wallabag/wallabag/releases/download/2.7.0-alpha.2/wallabag-2.7.0-alpha.2.tar.gz.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.19",
+   "name": "2.6.19",
+   "published_at": "2026-11-24T08:52:30Z",
+   "created_at": "2026-11-24T08:50:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.19",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at 2.6 --> ## What's Changed * Fix Pocket HTML import crash when an entry has no date by @nicosomb in https://github.com/wallabag/wallabag/pull/9222 * Fix EPUB export crash on an element too big to be split by @nicosomb in https://github.com/wallabag/wallabag/pull/9223 * Download the cover of the EPUB export when it is not stored by wallabag by @nicosomb in https://github.com/wallabag/wallabag/pull/9221 * Fix N+1 queries and slow pagination in API entries list by @nicosomb in https://github.com/wallabag/wallabag/pull/9224 * Replace the Guardian article used in the tests by @nicosomb in https://github.com/wallabag/wallabag/pull/9247 * Prepare 2.6.19 release by @nicosomb in https://github.com/wallabag/wallabag/pull/9250 **Full Changelog**: https://github.com/wallabag/wallabag/compare/2.6.18...2.6.19",
+   "assets": [
+    {
+     "name": "wallabag-2.6.19.tar.gz",
+     "size": 66536397,
+     "downloads": 255,
+     "url": "https://github.com/wallabag/wallabag/releases/download/2.6.19/wallabag-2.6.19.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.18",
+   "name": "2.6.18",
+   "published_at": "2026-11-19T17:55:26Z",
+   "created_at": "2026-11-19T17:49:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.18",
+   "body": "⚠️ This is a security release. After upgrading, clear the cache (`var/cache`) and review the tagging rules of your users. Read [the blog post](https://wallabag.org/news/20261119-new-release-wallabag-2618/) about that release. ## What's Changed ### Security fixes * Validate the imported tagging rules, and ignore the invalid rules already stored by @nicosomb, see GHSA-2cfc-5mg3-74jc] * Only link to http(s) URLs on the public share page by @nicosomb, see GHSA-52xm-74j7-7j7f * Do not let the EPUB export read files or fetch URLs found in the content of an entry by @nicosomb, see GHSA-gr83-54pj-xch4 * Update `enshrined/svg-sanitize` to reject SVG images with a root outside the SVG namespace by @nicosomb, see GHSA-rvg4-ph3q-9x5g ### Changes * The EPUB export does not embed remote images anymore, they stay as links. Images stored by wallabag are still embedded. **Full Changelog**: https://github.com/wallabag/wallabag/compare/2.6.17...2.6.18",
+   "assets": [
+    {
+     "name": "wallabag-2.6.18.tar.gz",
+     "size": 66510369,
+     "downloads": 681,
+     "url": "https://github.com/wallabag/wallabag/releases/download/2.6.18/wallabag-2.6.18.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.17",
+   "name": "2.6.17",
+   "published_at": "2026-11-13T19:52:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.17",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.17.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.7.0-alpha.1",
+   "name": "2.7.0-alpha.1",
+   "published_at": "2026-11-13T15:15:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.7.0-alpha.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.7.0-alpha.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.16",
+   "name": "2.6.16",
+   "published_at": "2026-11-13T14:02:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.16.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.15",
+   "name": "2.6.15",
+   "published_at": "2026-10-28T10:01:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.15.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.14",
+   "name": "2.6.14",
+   "published_at": "2025-10-07T08:06:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.14.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.13",
+   "name": "2.6.13",
+   "published_at": "2025-06-04T15:31:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.13.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.12",
+   "name": "2.6.12",
+   "published_at": "2025-04-10T10:06:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.12.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.11",
+   "name": "2.6.11",
+   "published_at": "2025-04-08T20:52:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.11.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.10",
+   "name": "2.6.10",
+   "published_at": "2024-11-03T15:02:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.10.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.9",
+   "name": "2.6.9",
+   "published_at": "2024-04-03T08:56:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.9.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.8",
+   "name": "2.6.8",
+   "published_at": "2024-01-03T08:18:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.7",
+   "name": "2.6.7",
+   "published_at": "2023-10-02T12:21:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.6",
+   "name": "2.6.6",
+   "published_at": "2023-09-07T07:28:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.5",
+   "name": "2.6.5",
+   "published_at": "2023-08-28T08:23:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.4",
+   "name": "2.6.4",
+   "published_at": "2023-08-22T13:44:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.3",
+   "name": "2.6.3",
+   "published_at": "2023-08-21T10:01:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.2",
+   "name": "2.6.2",
+   "published_at": "2023-07-24T11:04:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.1",
+   "name": "2.6.1",
+   "published_at": "2023-06-21T05:23:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.0",
+   "name": "2.6.0",
+   "published_at": "2023-06-20T16:04:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.6.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.4",
+   "name": "2.5.4 - 2023-02-07",
+   "published_at": "2023-02-07T21:20:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.5.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.5.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.3",
+   "name": "2.5.3 - 2023-02-01",
+   "published_at": "2023-02-01T09:16:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.5.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.2",
+   "name": "2.5.2 - 2022-10-21",
+   "published_at": "2022-10-21T11:54:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.5.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.1",
+   "name": "2.5.1 - 2022-06-09",
+   "published_at": "2022-06-09T07:31:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.5.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.0",
+   "name": "2.5.0 - 2022-03-21 ",
+   "published_at": "2022-05-21T19:16:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.5.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.4.3",
+   "name": "2.4.3 - 2022-02-14",
+   "published_at": "2022-02-14T16:00:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.4.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.4.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.4.2",
+   "name": "2.4.2 - 2021-03-16",
+   "published_at": "2021-03-16T11:03:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.4.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.4.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.4.1",
+   "name": "2.4.1 - 2021-01-05",
+   "published_at": "2021-01-05T13:59:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wallabag/wallabag/releases/tag/2.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wallabag-2.4.1.tar.gz"
+   ]
+  }
+ ]
+}

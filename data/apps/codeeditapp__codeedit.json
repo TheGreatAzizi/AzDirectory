@@ -1,0 +1,706 @@
+{
+ "slug": "codeeditapp-codeedit",
+ "id": "CodeEditApp/CodeEdit",
+ "name": "CodeEdit",
+ "repo_name": "CodeEdit",
+ "owner": "CodeEditApp",
+ "description": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
+ "homepage": "https://codeedit.app",
+ "repo_url": "https://github.com/CodeEditApp/CodeEdit",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/101493338?v=4",
+ "icon_url": "https://github.com/CodeEditApp.png?size=200",
+ "stars": 23142,
+ "forks": 1199,
+ "watchers": 229,
+ "open_issues": 216,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "app",
+  "appkit",
+  "apple",
+  "code",
+  "code-edit",
+  "code-editor",
+  "editor",
+  "ide",
+  "ios",
+  "mac",
+  "macos",
+  "open-source",
+  "swift",
+  "swiftui",
+  "xcode"
+ ],
+ "tags": [
+  "app",
+  "appkit",
+  "apple",
+  "code",
+  "code-edit",
+  "code-editor",
+  "editor",
+  "ide",
+  "ios",
+  "mac",
+  "macos",
+  "open-source",
+  "swift",
+  "swiftui",
+  "xcode"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2022-03-10T21:28:14Z",
+ "updated_at": "2026-11-30T08:23:15Z",
+ "pushed_at": "2026-10-17T18:45:36Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 132278,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.3.6",
+  "name": "v0.3.6",
+  "published_at": "2025-08-26T20:35:39Z",
+  "prerelease": false,
+  "url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.6",
+  "assets": [
+   {
+    "name": "appcast.xml",
+    "size": 26362,
+    "downloads": 812047,
+    "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/appcast.xml",
+    "kind": "metadata",
+    "format": "xml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "CodeEdit.dmg",
+    "size": 35962501,
+    "downloads": 48690,
+    "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/CodeEdit.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-01-16T16:38:11Z",
+ "last_release_at": "2025-08-26T20:35:39Z",
+ "releases": [
+  {
+   "tag": "v0.3.6",
+   "name": "v0.3.6",
+   "published_at": "2025-08-26T20:35:39Z",
+   "created_at": "2025-08-26T16:23:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.6",
+   "body": "# Task Output, External File Changes, Invisible Characters This release introduces editor restoration, a new feature that keeps your place across files, tabs, and sessions so you can pick up right where you left off. It also adds a global search shortcut for faster navigation, a major upgrade to task output with a full terminal emulator so you can view and interact with tasks just like a real terminal, and improved task controls with new shortcuts and a dedicated menu. File changes made outside the app are now reflected in open editors automatically, and you can choose to show invisible characters while editing including customizable replacement characters and warning characters for pesky unicode characters. We also have a lot baking in this update, including a new language server install menu in settings. This section is experimental, and we're going to improve upon the existing implementation ASAP. We'll have more information on language servers soon, so expect this feature to change and grow over the next few releases. Expect clearer installation permissions as well as more visible package information before installation. ## ✨ Enhancements * Added global search keyboard shortcu…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 26362,
+     "downloads": 812047,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "CodeEdit.dmg",
+     "size": 35962501,
+     "downloads": 48690,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.6/CodeEdit.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.3.5",
+   "name": "v0.3.5",
+   "published_at": "2025-07-09T20:00:44Z",
+   "created_at": "2025-07-09T15:19:24Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.5",
+   "body": "# Minimap, Line Folding, Hide Interface, Autosave Stability Our editor has gotten a *massive* upgrade in this release. With nearly two dozen bug fixes, and a *ton* of new features, we're so excited to get this in your hands. A new minimap allows you to see a high level overview of your code, and navigate quickly by dragging the minimap preview. The new code folding ribbon gives you the ability to hide large regions of code. Right now it's based on your indentation setting, but syntax-aware folding is planned and coming soon. Finally, a reformatting guide adds a visual guide to a column in your code. Useful for avoiding lint errors! Of course, all of our new editor features come with their own settings options. You can enable, disable, and configure them as you please! We've also packed a whole bunch of workspace enhancements into this release. You can now paste into the file navigator to create a new file with your clipboard contents (thanks to @Syrux64). For those of you who enjoy a zen mode, you can now hide the entire interface with a single command, or using the new menu option (thanks to @SimonKudsk). We've also improved both autosave and file renaming. You shouldn't see any…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 75788,
+     "downloads": 83957,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.5/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "CodeEdit.dmg",
+     "size": 35095199,
+     "downloads": 5693,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.5/CodeEdit.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.3.4",
+   "name": "v0.3.4",
+   "published_at": "2025-04-08T20:37:49Z",
+   "created_at": "2025-04-08T18:51:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.4",
+   "body": "# Find in Editor, Notifications, Quality of Life Included in this version is the ability to find text in the editor and navigate results using our custom find panel. CodeEdit also now has a custom-built notification UI for consistent alert and message management across workspaces. This release also includes numerous quality improvements, including but not limited to: editor over scroll, file management updates, drag and drop to open editors, terminal tab bug fixes, improved word detection, enhanced cursor selection modes, and task bug fixes. ## ✨ Enhancements * Clean Up File Management (#1969) @thecoolwinter * Global Notification System (#1984) @austincondiff * Add indication for externally deleted files (#1999) @pro100filipp * Drag and Drop External Files to Open in Editor (#2000) @austincondiff * Added editor overscroll setting (#2010) @FastestMolasses * Added copy path and copy relative path options in project navigator menu (#2013) @FastestMolasses * Added activity viewer inactive state (#1971) @austincondiff * Workspace Panel View (#1960) @austincondiff ## 🐞 Bug Fixes * Fix: Tasks In Folder With Spaces (#1978) @thecoolwinter * Terminal Tabs Closing Wrong Tab, Terminal Right C…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 33570,
+     "downloads": 142785,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.4/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "CodeEdit.dmg",
+     "size": 33845014,
+     "downloads": 10723,
+     "url": "https://github.com/CodeEditApp/CodeEdit/releases/download/v0.3.4/CodeEdit.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.3.3",
+   "name": "v0.3.3",
+   "published_at": "2024-12-14T17:09:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "v0.3.2",
+   "published_at": "2024-09-16T01:28:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "v0.3.1",
+   "published_at": "2024-08-25T21:31:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "v0.3.0",
+   "published_at": "2024-08-17T17:22:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "v0.2.1",
+   "published_at": "2024-07-27T16:09:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.2.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "v0.2.0",
+   "published_at": "2024-07-20T15:27:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "v0.1.0",
+   "published_at": "2024-03-18T03:34:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/v0.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.37",
+   "name": "0.0.3-alpha.37",
+   "published_at": "2024-01-09T04:28:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.37",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-2ba130d.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.36",
+   "name": "0.0.3-alpha.36",
+   "published_at": "2023-08-02T14:18:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.36",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-5650b45.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.35",
+   "name": "0.0.3-alpha.35",
+   "published_at": "2023-06-15T12:22:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.35",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-8ab7742.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.34",
+   "name": "0.0.3-alpha.34",
+   "published_at": "2023-06-15T05:33:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.34",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-d9db327.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.33",
+   "name": "0.0.3-alpha.33",
+   "published_at": "2023-06-15T04:27:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.33",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-95f7ad5.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.32",
+   "name": "0.0.3-alpha.32",
+   "published_at": "2023-04-04T18:55:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.32",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-8b75b20.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.31",
+   "name": "0.0.3-alpha.31",
+   "published_at": "2023-03-21T01:00:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.31",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-dd7b2ba.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.30",
+   "name": "0.0.3-alpha.30",
+   "published_at": "2023-03-10T16:21:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.30",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-55c45cc.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.3-alpha.29",
+   "name": "0.0.3-alpha.29",
+   "published_at": "2023-03-09T09:19:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.3-alpha.29",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-07e92c1.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.2-alpha.28",
+   "name": "0.0.2-alpha.28",
+   "published_at": "2023-03-07T20:44:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.2-alpha.28",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-a2b225f.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.2-alpha.27",
+   "name": "0.0.2-alpha.27",
+   "published_at": "2023-02-25T13:09:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.2-alpha.27",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-042f8b3.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.2-alpha.26",
+   "name": "0.0.2-alpha.26",
+   "published_at": "2023-02-19T20:08:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.2-alpha.26",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-de40742.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.25",
+   "name": "0.0.1-alpha.25",
+   "published_at": "2023-02-01T11:59:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.25",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-8e438ba.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.24",
+   "name": "0.0.1-alpha.24",
+   "published_at": "2023-01-25T00:03:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.24",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-51f109e.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.23",
+   "name": "0.0.1-alpha.23",
+   "published_at": "2023-01-23T03:06:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.23",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-256ec5c.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.22",
+   "name": "0.0.1-alpha.22",
+   "published_at": "2023-01-23T01:57:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.22",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-0fcdda7.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.21",
+   "name": "0.0.1-alpha.21",
+   "published_at": "2023-01-20T15:04:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.21",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-efd18ec.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.20",
+   "name": "0.0.1-alpha.20",
+   "published_at": "2023-01-18T22:44:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.20",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-585dbb2.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.19",
+   "name": "0.0.1-alpha.19",
+   "published_at": "2023-01-18T11:57:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.19",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-452da17.dmg"
+   ]
+  },
+  {
+   "tag": "0.0.1-alpha.18",
+   "name": "0.0.1-alpha.18",
+   "published_at": "2023-01-16T16:38:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CodeEditApp/CodeEdit/releases/tag/0.0.1-alpha.18",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "CodeEdit-51afc73.dmg"
+   ]
+  }
+ ]
+}

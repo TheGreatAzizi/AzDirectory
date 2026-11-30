@@ -9,8 +9,10 @@
     { id: "android", icon: "\u25B2", href: "browse.html?os=android" },
     { id: "ios", icon: "\u25E6", href: "browse.html?os=ios" },
     { id: "bsd", icon: "\u2696", href: "browse.html?os=bsd" },
+    { id: "solaris", icon: "\u2600", href: "browse.html?os=solaris" },
     { id: "java", icon: "\u2615", href: "browse.html?os=java" },
-    { id: "web", icon: "\u25CE", href: "browse.html?os=web" }
+    { id: "web", icon: "\u25CE", href: "browse.html?os=web" },
+    { id: "any", icon: "\u25C8", href: "browse.html?os=any" }
   ];
 
   function t(key, fallback) {

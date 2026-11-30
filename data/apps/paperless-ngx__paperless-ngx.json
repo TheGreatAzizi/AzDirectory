@@ -1,0 +1,664 @@
+{
+ "slug": "paperless-ngx-paperless-ngx",
+ "id": "paperless-ngx/paperless-ngx",
+ "name": "Paperless Ngx",
+ "repo_name": "paperless-ngx",
+ "owner": "paperless-ngx",
+ "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
+ "homepage": "http://docs.paperless-ngx.com/",
+ "repo_url": "https://github.com/paperless-ngx/paperless-ngx",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/99562962?v=4",
+ "icon_url": "https://github.com/paperless-ngx.png?size=200",
+ "stars": 48810,
+ "forks": 3465,
+ "watchers": 163,
+ "open_issues": 6,
+ "language": "Python",
+ "license": "GPL-3.0",
+ "topics": [
+  "ai",
+  "angular",
+  "archiving",
+  "django",
+  "dms",
+  "document-management",
+  "document-management-system",
+  "llm",
+  "machine-learning",
+  "ocr",
+  "optical-character-recognition",
+  "pdf"
+ ],
+ "tags": [
+  "ai",
+  "angular",
+  "archiving",
+  "django",
+  "dms",
+  "document-management",
+  "document-management-system",
+  "llm",
+  "machine-learning",
+  "ocr",
+  "optical-character-recognition",
+  "pdf"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2022-02-12T21:56:52Z",
+ "updated_at": "2026-11-30T07:06:53Z",
+ "pushed_at": "2026-11-30T05:15:58Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 149506,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.xz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.xz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.5.1",
+  "name": "Paperless-ngx v3.5.1",
+  "published_at": "2026-11-18T05:22:01Z",
+  "prerelease": false,
+  "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.5.1",
+  "assets": [
+   {
+    "name": "paperless-ngx-v3.5.1.tar.xz",
+    "size": 332532564,
+    "downloads": 9056,
+    "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v3.5.1/paperless-ngx-v3.5.1.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-03-04T19:20:57Z",
+ "last_release_at": "2026-11-18T05:22:01Z",
+ "releases": [
+  {
+   "tag": "v3.5.1",
+   "name": "Paperless-ngx v3.5.1",
+   "published_at": "2026-11-18T05:22:01Z",
+   "created_at": "2026-11-18T05:05:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.5.1",
+   "body": "## paperless-ngx 3.5.1 ### Changes - Tweak: adjust chat timing for streaming @shamoon ([#14805](https://github.com/paperless-ngx/paperless-ngx/pull/14805)) ### Bug Fixes - Fix: dont use set\\_actor if audit log disabled in tasks @shamoon ([#14808](https://github.com/paperless-ngx/paperless-ngx/pull/14808)) - Fix: stream AI chat answers under ASGI @stumpylog ([#14803](https://github.com/paperless-ngx/paperless-ngx/pull/14803)) - Tweak/fix: retain bulk edit selection after queuing operation @shamoon ([#14797](https://github.com/paperless-ngx/paperless-ngx/pull/14797)) ### All App Changes <details> <summary>4 changes</summary> - Fix: dont use set\\_actor if audit log disabled in tasks @shamoon ([#14808](https://github.com/paperless-ngx/paperless-ngx/pull/14808)) - Tweak: adjust chat timing for streaming @shamoon ([#14805](https://github.com/paperless-ngx/paperless-ngx/pull/14805)) - Fix: stream AI chat answers under ASGI @stumpylog ([#14803](https://github.com/paperless-ngx/paperless-ngx/pull/14803)) - Tweak/fix: retain bulk edit selection after queuing operation @shamoon ([#14797](https://github.com/paperless-ngx/paperless-ngx/pull/14797)) </details>",
+   "assets": [
+    {
+     "name": "paperless-ngx-v3.5.1.tar.xz",
+     "size": 332532564,
+     "downloads": 9056,
+     "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v3.5.1/paperless-ngx-v3.5.1.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "Paperless-ngx v3.5.0",
+   "published_at": "2026-11-17T03:36:20Z",
+   "created_at": "2026-11-17T03:20:20Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.5.0",
+   "body": "## paperless-ngx 3.5.0 > [!NOTE] > Note that some users may need to adjust their [`PAPERLESS_ALLOWED_HOSTS` setting](https://docs.paperless-ngx.com/configuration/#PAPERLESS_ALLOWED_HOSTS) with this release ### Features / Enhancements - Chorehancement: move all bulk operations to async hand-off @shamoon ([#14773](https://github.com/paperless-ngx/paperless-ngx/pull/14773)) - Enhancement: render document notes as markdown @zwif ([#14626](https://github.com/paperless-ngx/paperless-ngx/pull/14626)) - Feature: manual workflow trigger @shamoon ([#14704](https://github.com/paperless-ngx/paperless-ngx/pull/14704)) - Enhancement: make bulk metadata operations run async @shamoon ([#14711](https://github.com/paperless-ngx/paperless-ngx/pull/14711)) - Fixhancement: add automatic clearing of sessions @shamoon ([#14722](https://github.com/paperless-ngx/paperless-ngx/pull/14722)) - Tweak: chat reference tweaks @shamoon ([#14723](https://github.com/paperless-ngx/paperless-ngx/pull/14723)) - Fixhancement: rework saved view widget queue processing to expected @shamoon ([#14699](https://github.com/paperless-ngx/paperless-ngx/pull/14699)) ### Bug Fixes - Fix: use a constant password mask and consolida…",
+   "assets": [
+    {
+     "name": "paperless-ngx-v3.5.0.tar.xz",
+     "size": 332305560,
+     "downloads": 1983,
+     "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v3.5.0/paperless-ngx-v3.5.0.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.4.2",
+   "name": "Paperless-ngx v3.4.2",
+   "published_at": "2026-11-03T21:57:15Z",
+   "created_at": "2026-11-03T21:37:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.4.2",
+   "body": "## paperless-ngx 3.4.2 ### Bug Fixes - Fix: mobile save button display obsessing @shamoon ([#14676](https://github.com/paperless-ngx/paperless-ngx/pull/14676)) - Fix: make index and llmindex init wait for tesseract language install @stumpylog ([#14670](https://github.com/paperless-ngx/paperless-ngx/pull/14670)) - Fix: prevent loss of save view name on save + close @shamoon ([#14667](https://github.com/paperless-ngx/paperless-ngx/pull/14667)) - Fixhancement: doc detail mobile ux tweaks @shamoon ([#14664](https://github.com/paperless-ngx/paperless-ngx/pull/14664)) - Fix: Bumps filelock to 4.2.6 to pick up ACL related fixes @stumpylog ([#14656](https://github.com/paperless-ngx/paperless-ngx/pull/14656)) - Fix: ensure import bulk\\_edit tasks in Celery workers @shamoon ([#14653](https://github.com/paperless-ngx/paperless-ngx/pull/14653)) - Fixhancement: add tag names to document history list @shamoon ([#14625](https://github.com/paperless-ngx/paperless-ngx/pull/14625)) - Fix: add button type to zoom buttons to prevent form submission @shamoon ([#14624](https://github.com/paperless-ngx/paperless-ngx/pull/14624)) - Fix: move document list preview button to own column @shamoon ([#14610](h…",
+   "assets": [
+    {
+     "name": "paperless-ngx-v3.4.2.tar.xz",
+     "size": 332281520,
+     "downloads": 10357,
+     "url": "https://github.com/paperless-ngx/paperless-ngx/releases/download/v3.4.2/paperless-ngx-v3.4.2.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.4.1",
+   "name": "Paperless-ngx v3.4.1",
+   "published_at": "2026-10-31T05:39:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.4.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "Paperless-ngx v3.4.0",
+   "published_at": "2026-10-29T22:28:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.4.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.4",
+   "name": "Paperless-ngx v3.3.4",
+   "published_at": "2026-10-22T22:26:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.3.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.3.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.3",
+   "name": "Paperless-ngx v3.3.3",
+   "published_at": "2026-10-19T17:24:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.3.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.2",
+   "name": "Paperless-ngx v3.3.2",
+   "published_at": "2026-10-16T06:14:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.3.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.1",
+   "name": "Paperless-ngx v3.3.1",
+   "published_at": "2026-10-12T20:19:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.3.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "Paperless-ngx v3.3.0",
+   "published_at": "2026-10-06T03:55:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.3.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.2.1",
+   "name": "Paperless-ngx v3.2.1",
+   "published_at": "2026-09-20T21:57:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.2.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "Paperless-ngx v3.2.0",
+   "published_at": "2026-09-19T02:36:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.2.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.1.3",
+   "name": "Paperless-ngx v3.1.3",
+   "published_at": "2026-09-04T03:12:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.1.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.1.2",
+   "name": "Paperless-ngx v3.1.2",
+   "published_at": "2026-09-01T15:28:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.1.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.1.1",
+   "name": "Paperless-ngx v3.1.1",
+   "published_at": "2026-08-31T05:55:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.1.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "Paperless-ngx v3.1.0",
+   "published_at": "2026-08-27T01:59:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.1.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.5",
+   "name": "Paperless-ngx v3.0.5",
+   "published_at": "2026-08-01T21:59:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.5.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.4",
+   "name": "Paperless-ngx v3.0.4",
+   "published_at": "2026-07-28T04:14:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.3",
+   "name": "Paperless-ngx v3.0.3",
+   "published_at": "2026-07-25T23:59:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "Paperless-ngx v3.0.2",
+   "published_at": "2026-07-24T01:32:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "Paperless-ngx v3.0.1",
+   "published_at": "2026-07-23T23:18:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "Paperless-ngx v3.0.0",
+   "published_at": "2026-07-22T18:42:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.0-beta.rc2",
+   "name": "Paperless-ngx v3.0.0-beta.rc2",
+   "published_at": "2026-07-17T22:40:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.0-beta.rc2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.0-beta.rc2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.0-beta.rc1",
+   "name": "Paperless-ngx v3.0.0-beta.rc1",
+   "published_at": "2026-05-05T16:20:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.0.0-beta.rc1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v3.0.0-beta.rc1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.15",
+   "name": "Paperless-ngx v2.20.15",
+   "published_at": "2026-04-27T03:00:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.15.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.14",
+   "name": "Paperless-ngx v2.20.14",
+   "published_at": "2026-04-14T20:47:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.14.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.13",
+   "name": "Paperless-ngx v2.20.13",
+   "published_at": "2026-03-21T09:25:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.13.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.12",
+   "name": "Paperless-ngx v2.20.12",
+   "published_at": "2026-03-20T23:30:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.12.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.11",
+   "name": "Paperless-ngx v2.20.11",
+   "published_at": "2026-03-16T01:02:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.11.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.20.10",
+   "name": "Paperless-ngx v2.20.10",
+   "published_at": "2026-03-04T19:20:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v2.20.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "paperless-ngx-v2.20.10.tar.xz"
+   ]
+  }
+ ]
+}

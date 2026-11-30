@@ -1,0 +1,690 @@
+{
+ "slug": "doitsujin-dxvk",
+ "id": "doitsujin/dxvk",
+ "name": "Dxvk",
+ "repo_name": "dxvk",
+ "owner": "doitsujin",
+ "description": "Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine",
+ "homepage": "",
+ "repo_url": "https://github.com/doitsujin/dxvk",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/25567304?v=4",
+ "icon_url": "https://github.com/doitsujin.png?size=200",
+ "stars": 18619,
+ "forks": 1371,
+ "watchers": 286,
+ "open_issues": 258,
+ "language": "C++",
+ "license": "Zlib",
+ "topics": [
+  "d3d11",
+  "d3d9",
+  "dxbc",
+  "gaming",
+  "linux",
+  "spir-v",
+  "vulkan",
+  "wine"
+ ],
+ "tags": [
+  "d3d11",
+  "d3d9",
+  "dxbc",
+  "gaming",
+  "linux",
+  "spir-v",
+  "vulkan",
+  "wine"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2017-10-11T13:34:29Z",
+ "updated_at": "2026-11-30T04:49:30Z",
+ "pushed_at": "2026-11-29T21:09:23Z",
+ "releases_count": 30,
+ "assets_count": 48,
+ "total_downloads": 25409954,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.2",
+  "name": "Version 3.2",
+  "published_at": "2026-11-26T16:01:07Z",
+  "prerelease": false,
+  "url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2",
+  "assets": [
+   {
+    "name": "dxvk-3.2.tar.gz",
+    "size": 18662088,
+    "downloads": 177403,
+    "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2/dxvk-3.2.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-07-26T13:57:04Z",
+ "last_release_at": "2026-11-26T16:01:07Z",
+ "releases": [
+  {
+   "tag": "v3.2",
+   "name": "Version 3.2",
+   "published_at": "2026-11-26T16:01:07Z",
+   "created_at": "2026-11-26T11:02:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.2",
+   "body": "## Present timing If sufficiently supported by the compositor and graphics driver, `VK_EXT_present_timing` can now be used to achieve more consistent frame pacing in the following scenarios: - Running a game in full-screen mode with a non-native refresh rate. Since we cannot perform mode switches on Wayland, we have to emulate the lower refresh rate. - Using the built-in frame rate limiter via the `dxvk.maxFrameRate` config option. Vertical synchronization **must** be enabled for this to work in all cases. If available, timing feedback from the present timing extension will also be used to implement DXGI frame statistics. This feature **requires** using either a recent [Gamescope](https://github.com/ValveSoftware/gamescope) build with `ENABLE_GAMESCOPE_WSI=1`, or a Wayland-enabled Proton build (e.g. Proton-GE) on top of a Wayland compositor with support for the `commit-timing-v1` protocol. Upstream `winewayland` currently does not work properly on all setups, and XWayland as well as Windows do not sufficiently support timing. **Note:** For games that come with their own built-in frame rate limiter to e.g. 60 FPS, it may be useful to manually set e.g. `DXVK_CONFIG=\"dxvk.maxFrameRat…",
+   "assets": [
+    {
+     "name": "dxvk-3.2.tar.gz",
+     "size": 18662088,
+     "downloads": 177403,
+     "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2/dxvk-3.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.1.1",
+   "name": "Version 3.1.1",
+   "published_at": "2026-09-15T17:43:25Z",
+   "created_at": "2026-09-15T17:24:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1.1",
+   "body": "## Bug fixes and Improvements - Implemented `DXGI_SCALING_NONE` and [SetBackgroundColor](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/nf-dxgi1_2-idxgiswapchain1-setbackgroundcolor) methods for DXGI swap chains. This reportedly fixes some Adobe software. (PR #5871) - Fixed shader compiler crash with certain ENB shaders. (PR https://github.com/doitsujin/dxbc-spirv/pull/94) - **Call of Duty: Ghosts**: Fixed vertex explosions on player models. - **Corpse Party**: Fixed regression that would cause part of the screen to be dark. (PR #5904) - **Painkiller: Black Edition**: Fixed an issue with the game window not being sized properly. (#3762) - **Rayman 3**: Fixed regression that would cause flickering graphics. (#5886) - **Skyrim SE**: Worked around poor CPU performance when unlocking frame rate on some setups. (#5885) - **SpellForce 2 Anniversary Edition**: Fixed an issue that could cause deadlocks. (#5874) **Note:** Unfortunately, some anti-virus software has once again started flagging our 32-bit builds.",
+   "assets": [
+    {
+     "name": "dxvk-3.1.1.tar.gz",
+     "size": 18041512,
+     "downloads": 1621981,
+     "url": "https://github.com/doitsujin/dxvk/releases/download/v3.1.1/dxvk-3.1.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "dxvk-native-3.1.1-steamrt-sniper.tar.gz",
+     "size": 18917214,
+     "downloads": 28891,
+     "url": "https://github.com/doitsujin/dxvk/releases/download/v3.1.1/dxvk-native-3.1.1-steamrt-sniper.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.1",
+   "name": "Version 3.1",
+   "published_at": "2026-08-28T16:23:29Z",
+   "created_at": "2026-08-27T17:33:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.1",
+   "body": "## Feature support ### DXGI incremental presentation Added basic support for DXGI [present parameters](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_2/ns-dxgi1_2-dxgi_present_parameters). This fixes UI rendering issues in **VirtualDJ** (#5853), and is also used by various game launchers, such as Ubisoft Connect. If supported by the driver, `VK_KHR_incremental_present` is leveraged to forward dirty rectangles to Vulkan, which *may* reduce the amount of work the compositor has to do, but is not guaranteed to do so. ### D3D11 buffer render targets Implemented support for creating render target views on [buffers](https://learn.microsoft.com/en-us/windows/win32/api/d3d11/ns-d3d11-d3d11_buffer_rtv) directly. This is primarily used by various older Frostbite engine titles, including **Battlefield 3** where it fixes a long-standing issue with clouds misrendering in some situations (#5857). **Note:** This feature is emulated by creating a 1D texture internally. It is *not* meant to be performant. ### Intel vendor extensions Intel-specific extension libraries are now loaded when using an Intel GPU, which is a requirement for Proton to support Intel vendor extensions for D3D11 in…",
+   "assets": [
+    {
+     "name": "dxvk-3.1.tar.gz",
+     "size": 18056721,
+     "downloads": 642299,
+     "url": "https://github.com/doitsujin/dxvk/releases/download/v3.1/dxvk-3.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "Version 3.0.2",
+   "published_at": "2026-07-17T22:38:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-3.0.2.tar.gz",
+    "dxvk-native-3.0.2-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "Version 3.0.1",
+   "published_at": "2026-07-05T18:28:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-3.0.1.tar.gz",
+    "dxvk-native-3.0.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.0",
+   "name": "Version 3.0",
+   "published_at": "2026-06-25T20:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-3.0.tar.gz",
+    "dxvk-native-3.0-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.1",
+   "name": "Version 2.7.1",
+   "published_at": "2025-08-30T10:23:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.7.1.tar.gz",
+    "dxvk-native-2.7.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7",
+   "name": "Version 2.7",
+   "published_at": "2025-07-05T14:23:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.7.tar.gz",
+    "dxvk-native-2.7-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.2",
+   "name": "Version 2.6.2",
+   "published_at": "2025-06-10T12:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.6.2.tar.gz",
+    "dxvk-native-2.6.2-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "Version 2.6.1",
+   "published_at": "2025-04-07T14:04:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.6.1.tar.gz",
+    "dxvk-native-2.6.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6",
+   "name": "Version 2.6",
+   "published_at": "2025-03-13T17:05:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.6.tar.gz",
+    "dxvk-native-2.6-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.5.3",
+   "name": "Version 2.5.3",
+   "published_at": "2025-01-13T15:45:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.5.3.tar.gz",
+    "dxvk-native-2.5.3-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.5.2",
+   "name": "Version 2.5.2",
+   "published_at": "2024-12-20T13:37:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-2.5.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "Version 2.5.1",
+   "published_at": "2024-11-18T11:35:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.5.1.tar.gz",
+    "dxvk-native-2.5.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.5",
+   "name": "Version 2.5",
+   "published_at": "2024-11-11T18:53:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.5.tar.gz",
+    "dxvk-native-2.5-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "Version 2.4.1",
+   "published_at": "2024-09-26T10:11:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.4.1.tar.gz",
+    "dxvk-native-2.4.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.4",
+   "name": "Version 2.4",
+   "published_at": "2024-07-10T10:00:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.4.tar.gz",
+    "dxvk-native-2.4-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "Version 2.3.1",
+   "published_at": "2024-03-20T12:51:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-2.3.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3",
+   "name": "Version 2.3",
+   "published_at": "2023-09-04T16:04:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.3.tar.gz",
+    "dxvk-native-2.3-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2",
+   "name": "Version 2.2",
+   "published_at": "2023-05-12T10:17:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.2.tar.gz",
+    "dxvk-native-2.2-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.1",
+   "name": "Version 2.1",
+   "published_at": "2023-01-24T20:10:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.1.tar.gz",
+    "dxvk-native-2.1-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.0",
+   "name": "Version 2.0",
+   "published_at": "2022-11-10T13:59:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dxvk-2.0.tar.gz",
+    "dxvk-native-2.0-steamrt-sniper.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.10.3",
+   "name": "Version 1.10.3",
+   "published_at": "2022-08-02T15:19:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.10.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.10.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.10.2",
+   "name": "Version 1.10.2",
+   "published_at": "2022-07-13T13:20:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.10.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.10.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.10.1",
+   "name": "Version 1.10.1",
+   "published_at": "2022-03-26T11:55:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.10.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.10",
+   "name": "Version 1.10",
+   "published_at": "2022-03-04T16:32:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.10.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.9.4",
+   "name": "Version 1.9.4",
+   "published_at": "2022-01-24T15:15:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.9.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.9.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.9.3",
+   "name": "Version 1.9.3",
+   "published_at": "2022-01-11T12:40:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.9.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.9.2",
+   "name": "Version 1.9.2",
+   "published_at": "2021-09-20T13:31:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.9.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.9.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "Version 1.9.1",
+   "published_at": "2021-07-26T13:57:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/doitsujin/dxvk/releases/tag/v1.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dxvk-1.9.1.tar.gz"
+   ]
+  }
+ ]
+}

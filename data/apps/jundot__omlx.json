@@ -1,0 +1,1023 @@
+{
+ "slug": "jundot-omlx",
+ "id": "jundot/omlx",
+ "name": "Omlx",
+ "repo_name": "omlx",
+ "owner": "jundot",
+ "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+ "homepage": "https://omlx.ai",
+ "repo_url": "https://github.com/jundot/omlx",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/64250138?v=4",
+ "icon_url": "https://github.com/jundot.png?size=200",
+ "stars": 24096,
+ "forks": 2239,
+ "watchers": 113,
+ "open_issues": 431,
+ "language": "Python",
+ "license": "Apache-2.0",
+ "topics": [
+  "apple-silicon",
+  "inference-server",
+  "llm",
+  "macos",
+  "mlx",
+  "openai-api"
+ ],
+ "tags": [
+  "apple-silicon",
+  "inference-server",
+  "llm",
+  "macos",
+  "mlx",
+  "openai-api"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-02-13T14:13:27Z",
+ "updated_at": "2026-11-30T07:15:17Z",
+ "pushed_at": "2026-11-30T08:26:38Z",
+ "releases_count": 30,
+ "assets_count": 145,
+ "total_downloads": 521144,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg",
+  "whl"
+ ],
+ "arches": [
+  "universal"
+ ],
+ "platform_formats": {
+  "macos": [
+   "dmg",
+   "whl"
+  ]
+ },
+ "platform_arches": {
+  "macos": [
+   "universal"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.8.5.dev1",
+  "name": "0.8.5.dev1",
+  "published_at": "2026-11-28T13:27:20Z",
+  "prerelease": false,
+  "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1",
+  "assets": [
+   {
+    "name": "omlx-0.8.5.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+    "size": 41625008,
+    "downloads": 43,
+    "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "omlx-0.8.5.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+    "size": 41620123,
+    "downloads": 31,
+    "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "omlx-0.8.5.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+    "size": 41620050,
+    "downloads": 16,
+    "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "oMLX-0.8.5.dev1-macos15-sequoia.dmg",
+    "size": 380233885,
+    "downloads": 109,
+    "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos15-sequoia.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "oMLX-0.8.5.dev1-macos26-27.dmg",
+    "size": 392784319,
+    "downloads": 3276,
+    "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos26-27.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-16T14:09:39Z",
+ "last_release_at": "2026-11-28T13:27:20Z",
+ "releases": [
+  {
+   "tag": "v0.8.5.dev1",
+   "name": "0.8.5.dev1",
+   "published_at": "2026-11-28T13:27:20Z",
+   "created_at": "2026-11-28T12:50:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1",
+   "body": "# oMLX 0.8.5.dev1 > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4). oMLX 0.8.5.dev1 adds ERNIE 5.5 Flash Preview and makes Inkling 2 Mini faster when two long requests run at once. **Download:** [macOS 26 / 27](https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos26-27.dmg) | [macOS 15 Sequoia](https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos15-sequoia.dmg) ## ERNIE 5.5 Flash Preview oMLX now runs ERNIE 5.5 Flash Preview straight from Baidu's FP4 and FP8 releases, with no conversion. Lightning MTP uses the bundled DSpark draft head, and long prompts prefill without running out of memory (#5720, with fixes from @arfung in #5656). oQ can build it too, including oQh below oQ4 (#5726). Turn on Trust Remote Code for this model, because its chat template ships as code in the model repository. > FP4 release, Lightning MTP on, temperature 1.0, 512 output tokens, on M5 Ultra. | Prompt | Prefill | Decode | |---|---:|---:| | 4K | 2,201 tok/s | 7…",
+   "assets": [
+    {
+     "name": "omlx-0.8.5.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+     "size": 41625008,
+     "downloads": 43,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.5.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+     "size": 41620123,
+     "downloads": 31,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.5.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+     "size": 41620050,
+     "downloads": 16,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/omlx-0.8.5.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.5.dev1-macos15-sequoia.dmg",
+     "size": 380233885,
+     "downloads": 109,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos15-sequoia.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.5.dev1-macos26-27.dmg",
+     "size": 392784319,
+     "downloads": 3276,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.5.dev1/oMLX-0.8.5.dev1-macos26-27.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "whl"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.8.4",
+   "name": "0.8.4",
+   "published_at": "2026-11-26T13:37:02Z",
+   "created_at": "2026-11-26T12:45:55Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.4",
+   "body": "# oMLX 0.8.4 oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests. **Download:** [macOS 26 / 27](https://github.com/jundot/omlx/releases/download/v0.8.4/oMLX-0.8.4-macos26-27.dmg) | [macOS 15 Sequoia](https://github.com/jundot/omlx/releases/download/v0.8.4/oMLX-0.8.4-macos15-sequoia.dmg) <img width=\"2400\" height=\"1350\" alt=\"omlx_084_p1\" src=\"https://github.com/user-attachments/assets/215da783-8bbf-4465-a82b-39b3aeefe103\" /> ## Faster Inkling 2 Mini Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes 42% faster on a short prompt and twice as fast at 128K. Lightning MTP now also runs when two or more requests decode together, so two requests at once get 2.6x the total speed (#5674). Most of the gain comes from new fused Metal kernels for attention, experts and the loop layers, and M1 and M2 Macs with Float16 Activations get faster expert kernels too. <img width=\"2400\" height=\"1350\" alt=\"omlx_084_p2\" src=\"https://github.com/user-attachments/assets/7b14115d-b…",
+   "assets": [
+    {
+     "name": "omlx-0.8.4-cp311-cp311-macosx_15_0_universal2.whl",
+     "size": 41591672,
+     "downloads": 906,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.4/omlx-0.8.4-cp311-cp311-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.4-cp312-cp312-macosx_15_0_universal2.whl",
+     "size": 41586783,
+     "downloads": 853,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.4/omlx-0.8.4-cp312-cp312-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.4-cp313-cp313-macosx_15_0_universal2.whl",
+     "size": 41586710,
+     "downloads": 366,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.4/omlx-0.8.4-cp313-cp313-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.4-macos15-sequoia.dmg",
+     "size": 378948437,
+     "downloads": 1430,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.4/oMLX-0.8.4-macos15-sequoia.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.4-macos26-27.dmg",
+     "size": 392226048,
+     "downloads": 30985,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.4/oMLX-0.8.4-macos26-27.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "whl"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "0.8.3",
+   "published_at": "2026-11-22T18:23:23Z",
+   "created_at": "2026-11-22T17:57:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.3",
+   "body": "# oMLX 0.8.3 oMLX 0.8.3 is an optimization release for Inkling 2 Mini and the Hy4 family, which got day-0 support in 0.8.1. Inkling 2 Mini prefills about 20% faster and decodes 10-13% faster, Hy4 Flash starts answering sooner and needs less memory, and Claude Code's web search now works with local models. **Download:** [macOS 26 / 27](https://github.com/jundot/omlx/releases/download/v0.8.3/oMLX-0.8.3-macos26-27.dmg) | [macOS 15 Sequoia](https://github.com/jundot/omlx/releases/download/v0.8.3/oMLX-0.8.3-macos15-sequoia.dmg) ## Faster Inkling 2 Mini Inkling 2 Mini prefills about 20% faster and decodes 10-13% faster than in 0.8.2 (#5538). Rewriting a file or other text from the context is more than twice as fast, as Lightning MTP can now copy up to 15 tokens at a time from it (#5528). A long context also needs about a sixth of the KV memory, 18 -> 3 GB at 98K tokens (-83%) (@masterfasa in #5505). > Inkling-2-Mini-oQ4e-mtp, Lightning MTP on, temperature 1.0, on M5 Max. The file rewrite row is on M3 Ultra and compares before and after #5528. | Workload | 0.8.2 | 0.8.3 | |---|---:|---:| | Rewriting a 242-line file, decode | 62.7 tok/s | 158.5 tok/s (+153%) | | Zero-shot coding, decode |…",
+   "assets": [
+    {
+     "name": "omlx-0.8.3-cp311-cp311-macosx_15_0_universal2.whl",
+     "size": 41503044,
+     "downloads": 347,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.3/omlx-0.8.3-cp311-cp311-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.3-cp312-cp312-macosx_15_0_universal2.whl",
+     "size": 41498180,
+     "downloads": 1135,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.3/omlx-0.8.3-cp312-cp312-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omlx-0.8.3-cp313-cp313-macosx_15_0_universal2.whl",
+     "size": 41498050,
+     "downloads": 522,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.3/omlx-0.8.3-cp313-cp313-macosx_15_0_universal2.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.3-macos15-sequoia.dmg",
+     "size": 898724538,
+     "downloads": 1835,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.3/oMLX-0.8.3-macos15-sequoia.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "oMLX-0.8.3-macos26-27.dmg",
+     "size": 945803503,
+     "downloads": 38301,
+     "url": "https://github.com/jundot/omlx/releases/download/v0.8.3/oMLX-0.8.3-macos26-27.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "whl"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "0.8.2",
+   "published_at": "2026-11-21T04:20:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.8.2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.8.2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.8.2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.8.2-macos15-sequoia.dmg",
+    "oMLX-0.8.2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "0.8.1",
+   "published_at": "2026-11-21T01:17:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.8.1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.8.1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.8.1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.8.1-macos15-sequoia.dmg",
+    "oMLX-0.8.1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "0.8.0",
+   "published_at": "2026-11-18T06:40:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.8.0-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.8.0-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.8.0-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.8.0-macos15-sequoia.dmg",
+    "oMLX-0.8.0-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.8.0rc1",
+   "name": "0.8.0rc1",
+   "published_at": "2026-11-12T16:06:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.8.0rc1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.8.0rc1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.8.0rc1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.8.0rc1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.8.0rc1-macos15-sequoia.dmg",
+    "oMLX-0.8.0rc1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.4.dev1",
+   "name": "0.7.4.dev1",
+   "published_at": "2026-11-04T10:13:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.4.dev1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.4.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.4.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.4.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.4.dev1-macos15-sequoia.dmg",
+    "oMLX-0.7.4.dev1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.3",
+   "name": "0.7.3",
+   "published_at": "2026-10-31T16:42:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.3-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.3-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.3-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.3-macos15-sequoia.dmg",
+    "oMLX-0.7.3-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.3rc1",
+   "name": "0.7.3rc1",
+   "published_at": "2026-10-27T09:22:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.3rc1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.3rc1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.3rc1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.3rc1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.3rc1-macos15-sequoia.dmg",
+    "oMLX-0.7.3rc1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.3.dev2",
+   "name": "0.7.3.dev2",
+   "published_at": "2026-10-25T02:14:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.3.dev2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.3.dev2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.3.dev2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.3.dev2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.3.dev2-macos15-sequoia.dmg",
+    "oMLX-0.7.3.dev2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.3.dev1",
+   "name": "0.7.3.dev1",
+   "published_at": "2026-10-24T16:29:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.3.dev1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "0.7.2",
+   "published_at": "2026-10-21T09:07:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.2-macos15-sequoia.dmg",
+    "oMLX-0.7.2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "0.7.1",
+   "published_at": "2026-10-20T14:00:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.1-macos15-sequoia.dmg",
+    "oMLX-0.7.1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.1rc1",
+   "name": "0.7.1rc1",
+   "published_at": "2026-10-15T18:23:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.1rc1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.1rc1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.1rc1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.1rc1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.1rc1-macos15-sequoia.dmg",
+    "oMLX-0.7.1rc1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.1.dev2",
+   "name": "0.7.1.dev2",
+   "published_at": "2026-10-15T08:17:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.1.dev2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.1.dev2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.1.dev2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.1.dev2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.1.dev2-macos15-sequoia.dmg",
+    "oMLX-0.7.1.dev2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.1.dev1",
+   "name": "0.7.1.dev1",
+   "published_at": "2026-10-09T15:24:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.1.dev1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.1.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.1.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.1.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.1.dev1-macos15-sequoia.dmg",
+    "oMLX-0.7.1.dev1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "0.7.0",
+   "published_at": "2026-09-30T15:24:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.0-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.0-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.0-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.0-macos15-sequoia.dmg",
+    "oMLX-0.7.0-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.0rc1",
+   "name": "0.7.0rc1",
+   "published_at": "2026-09-24T20:17:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.0rc1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.0rc1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.0rc1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.0rc1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.0rc1-macos15-sequoia.dmg",
+    "oMLX-0.7.0rc1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.0.dev4",
+   "name": "0.7.0.dev4",
+   "published_at": "2026-09-18T06:42:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.0.dev4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.0.dev4-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev4-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev4-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.0.dev4-macos15-sequoia.dmg",
+    "oMLX-0.7.0.dev4-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.0.dev2",
+   "name": "0.7.0.dev2",
+   "published_at": "2026-09-11T14:42:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.0.dev2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.0.dev2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.0.dev2-macos15-sequoia.dmg",
+    "oMLX-0.7.0.dev2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.7.0.dev1",
+   "name": "0.7.0.dev1",
+   "published_at": "2026-09-10T17:40:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.7.0.dev1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.7.0.dev1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.7.0.dev1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.7.0.dev1-macos15-sequoia.dmg",
+    "oMLX-0.7.0.dev1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "0.6.4",
+   "published_at": "2026-08-29T17:05:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.4-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.4-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.4-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.4-macos15-sequoia.dmg",
+    "oMLX-0.6.4-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "0.6.3",
+   "published_at": "2026-08-27T17:04:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.3-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.3-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.3-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.3-macos15-sequoia.dmg",
+    "oMLX-0.6.3-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.3rc3",
+   "name": "0.6.3rc3",
+   "published_at": "2026-08-24T18:27:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.3rc3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.3rc3-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc3-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc3-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.3rc3-macos15-sequoia.dmg",
+    "oMLX-0.6.3rc3-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.3rc2",
+   "name": "0.6.3rc2",
+   "published_at": "2026-08-20T15:52:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.3rc2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.3rc2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.3rc2-macos15-sequoia.dmg",
+    "oMLX-0.6.3rc2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.3rc1",
+   "name": "0.6.3rc1",
+   "published_at": "2026-08-19T17:51:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.3rc1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.3rc1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.3rc1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.3rc1-macos15-sequoia.dmg",
+    "oMLX-0.6.3rc1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "0.6.2",
+   "published_at": "2026-08-18T16:28:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.2-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.2-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.2-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.2-macos15-sequoia.dmg",
+    "oMLX-0.6.2-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "0.6.1",
+   "published_at": "2026-08-17T18:22:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.1-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.1-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.1-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.1-macos15-sequoia.dmg",
+    "oMLX-0.6.1-macos26-27.dmg"
+   ]
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "0.6.0",
+   "published_at": "2026-08-16T14:09:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jundot/omlx/releases/tag/v0.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "whl",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "omlx-0.6.0-cp311-cp311-macosx_15_0_universal2.whl",
+    "omlx-0.6.0-cp312-cp312-macosx_15_0_universal2.whl",
+    "omlx-0.6.0-cp313-cp313-macosx_15_0_universal2.whl",
+    "oMLX-0.6.0-macos15-sequoia.dmg",
+    "oMLX-0.6.0-macos26-27.dmg"
+   ]
+  }
+ ]
+}

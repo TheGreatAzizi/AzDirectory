@@ -198,6 +198,7 @@ code, pre, .mono { font-family: var(--mono); }
 .os-tile[data-os="android"] { border-left-color: var(--android); }
 .os-tile[data-os="ios"] { border-left-color: var(--ios); }
 .os-tile[data-os="bsd"] { border-left-color: var(--bsd); }
+.os-tile[data-os="solaris"] { border-left-color: var(--yellow); }
 .os-tile[data-os="java"] { border-left-color: var(--java); }
 .os-tile[data-os="web"] { border-left-color: var(--web); }
 
@@ -239,8 +240,11 @@ code, pre, .mono { font-family: var(--mono); }
 .badge-android { color: var(--android); border-color: color-mix(in srgb, var(--android) 45%, transparent); }
 .badge-ios { color: var(--ios); border-color: color-mix(in srgb, var(--ios) 45%, transparent); }
 .badge-bsd { color: var(--bsd); border-color: color-mix(in srgb, var(--bsd) 45%, transparent); }
+.badge-solaris { color: var(--yellow); border-color: color-mix(in srgb, var(--yellow) 45%, transparent); }
 .badge-java { color: var(--java); border-color: color-mix(in srgb, var(--java) 45%, transparent); }
 .badge-web { color: var(--web); border-color: color-mix(in srgb, var(--web) 45%, transparent); }
+.badge-any { color: var(--text-dim); border-color: var(--border-strong); }
+.badge-source { color: var(--source); border-color: color-mix(in srgb, var(--source) 45%, transparent); }
 .badge-format { font-family: var(--mono); font-size: 0.68rem; }
 .badge-pre { color: var(--yellow); border-color: color-mix(in srgb, var(--yellow) 45%, transparent); }
 

@@ -1,0 +1,555 @@
+{
+ "slug": "consolelabs-hidden",
+ "id": "consolelabs/hidden",
+ "name": "Hidden",
+ "repo_name": "hidden",
+ "owner": "consolelabs",
+ "description": "An ultra-light MacOS utility that helps hide menu bar icons",
+ "homepage": "https://d.foundation/opensource",
+ "repo_url": "https://github.com/consolelabs/hidden",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/99280248?v=4",
+ "icon_url": "https://github.com/consolelabs.png?size=200",
+ "stars": 15663,
+ "forks": 554,
+ "watchers": 53,
+ "open_issues": 18,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "macos",
+  "swift",
+  "utilities"
+ ],
+ "tags": [
+  "macos",
+  "swift",
+  "utilities"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2019-02-12T03:22:19Z",
+ "updated_at": "2026-11-30T07:17:21Z",
+ "pushed_at": "2026-11-25T13:49:11Z",
+ "releases_count": 18,
+ "assets_count": 24,
+ "total_downloads": 932473,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.13.4",
+  "name": "v1.13.4: app language, App Store settings restore",
+  "published_at": "2026-11-23T03:55:24Z",
+  "prerelease": false,
+  "url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.4",
+  "assets": [
+   {
+    "name": "appcast.xml",
+    "size": 8205,
+    "downloads": 50109,
+    "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/appcast.xml",
+    "kind": "metadata",
+    "format": "xml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Hidden-Bar-macos.zip",
+    "size": 2757264,
+    "downloads": 2548,
+    "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-macos.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Hidden-Bar-v1.13.4-macos.zip",
+    "size": 2757264,
+    "downloads": 39840,
+    "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-v1.13.4-macos.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2019-02-12T03:39:39Z",
+ "last_release_at": "2026-11-23T03:55:24Z",
+ "releases": [
+  {
+   "tag": "v1.13.4",
+   "name": "v1.13.4: app language, App Store settings restore",
+   "published_at": "2026-11-23T03:55:24Z",
+   "created_at": "2026-11-23T03:30:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.4",
+   "body": "### Added - Settings › General › \"App language\": follow macOS, or pick any language the build ships. The list uses each language's own name, so 简体中文 is findable while the app is in another language. The choice is stored where macOS keeps an app's own language, so it takes effect after Hidden Bar restarts; macOS's per-app language panel writes the same value. The new row is translated in all 13 languages. - Settings › Advanced › \"Restore settings from the App Store version\" (direct build): copies the settings the App Store version saved back into this version, any time, after a confirmation. Hidden Bar also keeps a private copy of those settings in `~/Library/Application Support/Hidden Bar/` the first time it can read them, so they stay reachable if macOS later blocks the App Store container or the App Store copy is removed. ### Fixed - Settings: a long pane no longer cuts off its last rows. The window now measures the pane after its text wraps, and scrolls when the pane is taller than the window. In some languages the Advanced tab hid its bottom row. - Switching from the App Store version: the import offer can no longer be lost for good. It used to appear once, and only while this…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 8205,
+     "downloads": 50109,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Hidden-Bar-macos.zip",
+     "size": 2757264,
+     "downloads": 2548,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Hidden-Bar-v1.13.4-macos.zip",
+     "size": 2757264,
+     "downloads": 39840,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-v1.13.4-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.13.3",
+   "name": "v1.13.3: hidden icons stay hidden, arrow notes, notification banner fix",
+   "published_at": "2026-11-22T17:22:54Z",
+   "created_at": "2026-11-22T17:15:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.3",
+   "body": "### Added - Direct build on macOS 27: when a click on the arrow or the hotkey hides nothing, a short note under the arrow says why and what to do (running outside Applications, an icon macOS cannot keep visible while the pause switch is on, Accessibility missing, or every icon sitting right of the arrow). It shows once per reason per launch, never for auto-hide. ### Fixed - macOS 26: auto-hide no longer waits on a notification banner. A banner puts up the same screen-tall Notification Center window as the panel, and the 26 check took any such window for the open panel, so a run of notifications held auto-hide for as long as they lasted (up to 10 minutes after the last one). Without Accessibility, which macOS 26 does not need for hiding, the window alone is no longer taken for the panel; with it, only the panel's Edit Widgets control counts ([#579](https://github.com/dwarvesf/hidden/issues/579)). - macOS 27 (direct build): when macOS refuses the updated hide list after an app starts, the icons that were hidden stay hidden. The bar used to show every hidden icon with a collapsed arrow and no auto-hide until you clicked the arrow; now it either stays collapsed or shows the expanded a…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 7061,
+     "downloads": 2218,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.3/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Hidden-Bar-macos.zip",
+     "size": 2727233,
+     "downloads": 286,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.3/Hidden-Bar-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Hidden-Bar-v1.13.3-macos.zip",
+     "size": 2727233,
+     "downloads": 3849,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.3/Hidden-Bar-v1.13.3-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.13.2",
+   "name": "v1.13.2: auto-hide fixes, clock clicks, every language complete",
+   "published_at": "2026-11-19T12:11:15Z",
+   "created_at": "2026-11-19T11:14:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.2",
+   "body": "### Fixed - macOS 27 (direct build): icons can hide even when Hidden Bar starts with an already overflowing menu bar. Failed automatic hides stop after three attempts; turning auto-hide off and on allows another three attempts, and popups from newly launched apps hold auto-hide immediately ([#549](https://github.com/consolelabs/hidden/pull/549)). - Auto-hide no longer waits on a screen-edge window one or two points wide, such as the hot border a KVM switch draws, and it now sees a menu bar popup that starts a few points above the bar ([#548](https://github.com/dwarvesf/hidden/issues/548)). - macOS 27 (direct build): clicking the clock while the bar is collapsed no longer moves the pointer to the middle of the clock. Hidden Bar now repeats the click where the pointer already is ([#547](https://github.com/dwarvesf/hidden/issues/547)). - macOS 27 (direct build): clicks just beside the clock, in the padding macOS also treats as the clock, now open Notification Center while the bar is collapsed. They used to highlight the clock and do nothing ([#547](https://github.com/dwarvesf/hidden/issues/547)). - Auto-hide no longer waits on a side panel that is as tall as the screen, such as a not…",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 5907,
+     "downloads": 15812,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.2/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Hidden-Bar-macos.zip",
+     "size": 2705104,
+     "downloads": 1093,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.2/Hidden-Bar-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Hidden-Bar-v1.13.2-macos.zip",
+     "size": 2705104,
+     "downloads": 19569,
+     "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.2/Hidden-Bar-v1.13.2-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.13.1",
+   "name": "v1.13.1: App Store switch keeps your settings, macOS 27 fixes",
+   "published_at": "2026-11-18T08:08:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Hidden-Bar-macos.zip",
+    "Hidden-Bar-v1.13.1-macos.zip"
+   ]
+  },
+  {
+   "tag": "v1.13.0",
+   "name": "v1.13.0: reveal gestures, find a hidden icon, presentation mode",
+   "published_at": "2026-11-16T11:16:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.13.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Hidden-Bar-macos.zip",
+    "Hidden-Bar-v1.13.0-macos.zip"
+   ]
+  },
+  {
+   "tag": "v1.11.2",
+   "name": "v1.11.2: macOS 27 fixes",
+   "published_at": "2026-11-15T06:54:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.11.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Hidden-Bar-macos.zip",
+    "Hidden-Bar-v1.11.2-macos.zip"
+   ]
+  },
+  {
+   "tag": "v1.11.1",
+   "name": "v1.11.1: macOS 27 hiding, for real this time",
+   "published_at": "2026-09-18T11:15:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.11.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden-Bar-v1.11.1-macos.zip"
+   ]
+  },
+  {
+   "tag": "v1.10",
+   "name": "v1.10",
+   "published_at": "2026-03-03T13:49:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.10",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden-Bar-v1.10-macos.zip"
+   ]
+  },
+  {
+   "tag": "v1.9",
+   "name": "V1.9 🎉",
+   "published_at": "2022-01-21T07:48:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.9",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.9.dmg"
+   ]
+  },
+  {
+   "tag": "v1.8",
+   "name": "v1.8 🎉 New version of HiddenBar with new feature, bugs fixed and many languages supported.",
+   "published_at": "2021-06-01T04:33:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.8.dmg"
+   ]
+  },
+  {
+   "tag": "v1.7",
+   "name": "v1.7 🎉 Support Apple Silicon",
+   "published_at": "2021-02-23T05:25:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.7.dmg"
+   ]
+  },
+  {
+   "tag": "v1.6",
+   "name": "Version 1.6 🎉",
+   "published_at": "2020-08-25T04:22:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.6.dmg"
+   ]
+  },
+  {
+   "tag": "v1.5",
+   "name": "Version 1.5 🎉",
+   "published_at": "2020-03-08T06:35:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.5.dmg"
+   ]
+  },
+  {
+   "tag": "v1.4",
+   "name": "Version 1.4 🎉",
+   "published_at": "2020-03-06T05:31:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.4.dmg"
+   ]
+  },
+  {
+   "tag": "v1.3",
+   "name": "Version 1.3 🎉",
+   "published_at": "2019-12-19T07:45:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.1.3.dmg"
+   ]
+  },
+  {
+   "tag": "v1.2",
+   "name": "Version 1.2 🎉",
+   "published_at": "2019-12-10T07:45:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hidden.Bar.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1",
+   "name": "Version 1.1 🎉",
+   "published_at": "2019-12-05T08:15:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "HiddenBar.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0",
+   "name": "Version 1.0",
+   "published_at": "2019-02-12T03:39:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/consolelabs/hidden/releases/tag/v1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hound.1.0.dmg"
+   ]
+  }
+ ]
+}

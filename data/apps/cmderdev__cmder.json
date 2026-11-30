@@ -1,0 +1,1034 @@
+{
+ "slug": "cmderdev-cmder",
+ "id": "cmderdev/cmder",
+ "name": "Cmder",
+ "repo_name": "cmder",
+ "owner": "cmderdev",
+ "description": "Lovely console emulator package for Windows",
+ "homepage": "https://cmder.app",
+ "repo_url": "https://github.com/cmderdev/cmder",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/11646750?v=4",
+ "icon_url": "https://github.com/cmderdev.png?size=200",
+ "stars": 27013,
+ "forks": 2073,
+ "watchers": 542,
+ "open_issues": 78,
+ "language": "PowerShell",
+ "license": "MIT",
+ "topics": [
+  "c-plus-plus",
+  "cmder",
+  "color-scheme",
+  "command-line",
+  "conemu",
+  "mintty",
+  "portable",
+  "powershell",
+  "shell",
+  "ssh-agent",
+  "windows"
+ ],
+ "tags": [
+  "c-plus-plus",
+  "cmder",
+  "color-scheme",
+  "command-line",
+  "conemu",
+  "mintty",
+  "portable",
+  "powershell",
+  "shell",
+  "ssh-agent",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2013-07-09T07:44:22Z",
+ "updated_at": "2026-11-28T21:23:34Z",
+ "pushed_at": "2026-11-24T13:40:36Z",
+ "releases_count": 30,
+ "assets_count": 96,
+ "total_downloads": 10866922,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "7z",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "7z",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.3.26",
+  "name": "Cmder 1.3.26",
+  "published_at": "2026-11-10T02:11:51Z",
+  "prerelease": false,
+  "url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.26",
+  "assets": [
+   {
+    "name": "cmder.7z",
+    "size": 74475832,
+    "downloads": 1532,
+    "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "cmder.zip",
+    "size": 167740063,
+    "downloads": 6075,
+    "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "cmder_mini.zip",
+    "size": 12801331,
+    "downloads": 3846,
+    "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder_mini.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "hashes.txt",
+    "size": 232,
+    "downloads": 237,
+    "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/hashes.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2014-08-26T23:08:17Z",
+ "last_release_at": "2026-11-10T02:11:51Z",
+ "releases": [
+  {
+   "tag": "v1.3.26",
+   "name": "Cmder 1.3.26",
+   "published_at": "2026-11-10T02:11:51Z",
+   "created_at": "2026-11-10T02:04:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.26",
+   "body": "This is the 1.x maintenance release, kept separate from the [Cmder 2.0 release candidate](https://github.com/cmderdev/cmder/releases/tag/v2.0.0-rc.1). It lets existing ConEmu users receive the scoped fixes while current development continues through feature PRs to `main`. Thanks to daxgames, David, Chris, Kobi Hikri, and the other contributors whose work and review history are retained. ## Downloads | Archive | Terminal emulator | Git for Windows | | --- | --- | --- | | `cmder.zip` / `cmder.7z` | ConEmu | Included | | `cmder_mini.zip` | ConEmu | Use an external Git if needed | The old 1.x names and `vendor/init.bat` startup path stay in place. Windows Terminal and the 2.0 generated-cache architecture are not included in these maintenance packages. Back up customized `config/` files before updating an existing installation. ## Fixes - Bound launcher configuration/icon path copies and correct executable-path API capacity/error handling, backported from the current-line fix for #3119. - Reject missing or empty launcher option values safely while preserving explicit `/c` roots and slash-prefixed `/x` arguments forwarded to ConEmu. - Restore the four TCC/TCCLE defaults removed by `e3d9…",
+   "assets": [
+    {
+     "name": "cmder.7z",
+     "size": 74475832,
+     "downloads": 1532,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder.zip",
+     "size": 167740063,
+     "downloads": 6075,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_mini.zip",
+     "size": 12801331,
+     "downloads": 3846,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/cmder_mini.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "hashes.txt",
+     "size": 232,
+     "downloads": 237,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.26/hashes.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.0-rc.1",
+   "name": "Cmder 2.0.0 RC 1",
+   "published_at": "2026-11-10T01:08:38Z",
+   "created_at": "2026-11-10T00:55:08Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v2.0.0-rc.1",
+   "body": "This is a **release candidate for Cmder 2.0**. It makes the accumulated work from #2898 available for community testing while keeping the old 1.x line available separately. Thanks to @daxgames and all contributors for the Windows Terminal, launcher, shell startup, and packaging work. David has moved his unfinished follow-ups into [his execution backlog](https://github.com/cmderdev/cmder/issues/3133), so they can be completed without holding the current line on `development`. ## Choose your download | Package | Terminal emulator | Git for Windows | | --- | --- | --- | | `cmder_full.zip` / `cmder_full.7z` | Windows Terminal | Included | | `cmder_nogit.zip` | Windows Terminal | Use your external Git if needed | | `cmder_conemu_full.zip` / `cmder_conemu_full.7z` | ConEmu | Included | | `cmder_conemu_nogit.zip` | ConEmu | Use your external Git if needed | | `cmder_launcher.zip` / `cmder_launcher.7z` | Your chosen terminal | Included | | `cmder_launcher_nogit.zip` | Your chosen terminal | Use your external Git if needed | `nogit` replaces `mini` in the 2.0 package names. The existing 1.x release assets keep their names. See the [upgrade guide](https://github.com/cmderdev/cmder/blob/v2.0…",
+   "assets": [
+    {
+     "name": "cmder_conemu_full.7z",
+     "size": 77765156,
+     "downloads": 206,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_conemu_full.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_conemu_full.zip",
+     "size": 169819922,
+     "downloads": 162,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_conemu_full.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_conemu_nogit.zip",
+     "size": 12660206,
+     "downloads": 169,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_conemu_nogit.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_full.7z",
+     "size": 76975792,
+     "downloads": 226,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_full.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_full.zip",
+     "size": 172586964,
+     "downloads": 230,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_full.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_launcher.7z",
+     "size": 70741048,
+     "downloads": 132,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_launcher.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_launcher.zip",
+     "size": 161299915,
+     "downloads": 119,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_launcher.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_launcher_nogit.zip",
+     "size": 4140199,
+     "downloads": 156,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_launcher_nogit.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_nogit.zip",
+     "size": 15427248,
+     "downloads": 191,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/cmder_nogit.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "hashes.txt",
+     "size": 869,
+     "downloads": 118,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v2.0.0-rc.1/hashes.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.3.25",
+   "name": "v1.3.25",
+   "published_at": "2024-05-31T15:27:33Z",
+   "created_at": "2024-05-31T15:21:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.25",
+   "body": "# IMPORTANT 🔴 **This release updates another dependency with a known vulnerability, it is suggested that you update as soon as possible.** Please see **additional notes** section below for information about the upcoming changes in Cmder as well. ## What's Changed * Updates to `3` vendored dependencies by @github-actions in https://github.com/cmderdev/cmder/pull/2889 * Fix #2859; script error when cwd name contains `%` by @chrisant996 in https://github.com/cmderdev/cmder/pull/2861 * Create SECURITY.md by @MartiUK in https://github.com/cmderdev/cmder/pull/2866 * Remove Cmder.exe race condition by @daxgames in https://github.com/cmderdev/cmder/pull/2891 * Revert Git update so not to include a release Candidate by @daxgames in https://github.com/cmderdev/cmder/pull/2892 * Enabled `match.expand_envvars` in the default clink settings by @DRSDavidSoft in https://github.com/cmderdev/cmder/commit/c9b77f618a9314d56bb0572d7209c1d02f0e593e * Do CI on development PRs by @daxgames in https://github.com/cmderdev/cmder/pull/2907 * fix: fix some typos in comments by @loselarry in https://github.com/cmderdev/cmder/pull/2932 * Bump actions/upload-artifact from 3 to 4 by @dependabot in https://github…",
+   "assets": [
+    {
+     "name": "cmder.7z",
+     "size": 75236847,
+     "downloads": 63032,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.25/cmder.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder.zip",
+     "size": 165667993,
+     "downloads": 540820,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.25/cmder.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "cmder_mini.zip",
+     "size": 12293846,
+     "downloads": 205758,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.25/cmder_mini.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "hashes.txt",
+     "size": 232,
+     "downloads": 5575,
+     "url": "https://github.com/cmderdev/cmder/releases/download/v1.3.25/hashes.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.3.24",
+   "name": "v1.3.24",
+   "published_at": "2023-07-24T22:40:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.24",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.21",
+   "name": "v1.3.21",
+   "published_at": "2022-12-19T08:47:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.21",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.20",
+   "name": "v1.3.20",
+   "published_at": "2022-10-18T10:55:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.20",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.19",
+   "name": "v1.3.19",
+   "published_at": "2022-01-16T21:05:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.19",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.18",
+   "name": "v1.3.18",
+   "published_at": "2021-03-26T09:46:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.18",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.17",
+   "name": "1.3.17 (2020-12-23)",
+   "published_at": "2020-12-23T13:02:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.17",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.16",
+   "name": "v1.3.16 2020/07/29",
+   "published_at": "2020-07-30T00:49:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.15",
+   "name": "v1.3.15 2020/06/26",
+   "published_at": "2020-06-26T21:00:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.14",
+   "name": "v1.3.14",
+   "published_at": "2020-01-09T02:47:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.13",
+   "name": "v1.3.13",
+   "published_at": "2019-11-23T23:09:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.12",
+   "name": "v1.3.12",
+   "published_at": "2019-08-18T22:35:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.11",
+   "name": "v1.3.11",
+   "published_at": "2018-12-22T22:15:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.10",
+   "name": "v1.3.10",
+   "published_at": "2018-11-30T21:19:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.8",
+   "name": "v1.3.8",
+   "published_at": "2018-11-10T19:02:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.7",
+   "name": "v1.3.7",
+   "published_at": "2018-11-10T15:17:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.6",
+   "name": "v1.3.6",
+   "published_at": "2018-05-29T23:18:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.5",
+   "name": "v1.3.5",
+   "published_at": "2018-02-11T19:00:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.4",
+   "name": "v1.3.4",
+   "published_at": "2017-11-03T13:30:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.3",
+   "name": "v.1.3.3",
+   "published_at": "2017-10-28T11:29:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.1",
+   "name": "v1.3.1",
+   "published_at": "2016-12-02T00:00:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.2",
+   "name": "v1.3.2",
+   "published_at": "2016-12-01T23:15:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "v1.3.0",
+   "published_at": "2016-07-14T07:35:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.0-pre",
+   "name": "v1.3.0 Pre-Release",
+   "published_at": "2016-03-20T16:19:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.3.0-pre",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.2.9",
+   "name": "v1.2.9 - The Anti-PowerShell Pre-Release",
+   "published_at": "2015-10-14T02:56:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.2.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.2",
+   "name": "cmder v1.2 - The PowerShell release.",
+   "published_at": "2015-05-17T22:40:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.4.1",
+   "name": "'Quick' Hotfix",
+   "published_at": "2014-08-31T11:39:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.1.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.4",
+   "name": "Pre Powershell release",
+   "published_at": "2014-08-26T23:08:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/cmderdev/cmder/releases/tag/v1.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "cmder.7z",
+    "cmder.zip",
+    "cmder_mini.zip"
+   ]
+  }
+ ]
+}

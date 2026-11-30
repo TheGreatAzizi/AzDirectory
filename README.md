@@ -21,8 +21,8 @@ browsable, searchable catalogue. Every release file is classified by
 
 | | |
 |---|---|
-| **Operating systems** | Windows, Linux, macOS, Android, iOS, BSD, Java, WebAssembly, source only |
-| **Formats** | EXE, MSI, MSIX, APPX, AppImage, DEB, RPM, Snap, Flatpak, DMG, PKG, APK, IPA, JAR, WASM, ZIP, tar.gz, 7z and more |
+| **Operating systems** | Windows, Linux, macOS, Android, iOS, BSD, Java, WebAssembly, portable builds without an OS marker |
+| **Formats** | EXE, MSI, MSIX, APPX, AppImage, DEB, RPM, Snap, Flatpak, DMG, PKG, APK, IPA, JAR, WASM, Python wheels, ZIP, tar.gz, 7z and more |
 | **Architectures** | x86_64, ARM64, x86, ARM, RISC-V, universal, any |
 | **Languages** | English and Persian, with a light and a dark theme |
 | **Freshness** | The database is rebuilt automatically every six hours by GitHub Actions |
@@ -43,8 +43,10 @@ The scanner never downloads a release file, it only reads the file name.
 3. **Architecture tokens** are extracted as well: `x86_64`, `amd64`, `x64`,
    `arm64`, `aarch64`, `riscv64`, `i686`, `armv7`, `universal`.
 4. **Noise is removed.** Checksums (`.sha256`), signatures (`.sig`, `.asc`),
-   SBOM files, debug symbols and source archives never count as a downloadable
-   application.
+   SBOM files, debug symbols, source archives and rule/schema packages never
+   count as a downloadable application. A file without any operating system in
+   its name is reported as a portable build (`any`) instead of being guessed
+   into the wrong bucket.
 
 The rules live in [`scripts/azdir/classify.py`](scripts/azdir/classify.py) and
 are covered by [`tests/test_classify.py`](tests/test_classify.py).
@@ -69,7 +71,7 @@ seeds/
   discovery.yml     auto-discovery search queries
 data/               the generated database (committed)
   catalog.json      compact list of every application
-  apps/<slug>.json  full record of every application
+  apps/<owner>__<repo>.json  full record of every application
   stats.json        aggregated counters
   meta.json         generation metadata
 web/                the hand written website (HTML, CSS, JS)

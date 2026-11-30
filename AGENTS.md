@@ -24,6 +24,7 @@ scripts/azdir/pages.py      the hand written pages from web/
 scripts/scan.py             CLI: scan
 scripts/build_site.py       CLI: render
 scripts/validate.py         CLI: validate the catalogue
+scripts/show.py             CLI: print the catalogue in a readable way
 seeds/                      curated repositories, categories, search queries
 data/                       the generated database (committed!)
 web/                        hand written HTML / CSS / JS

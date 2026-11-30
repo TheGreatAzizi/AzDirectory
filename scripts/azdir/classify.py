@@ -35,8 +35,10 @@ BSD = "bsd"
 JAVA = "java"
 WEB = "web"
 SOURCE = "source"
+ANY = "any"
+SOLARIS = "solaris"
 
-PLATFORM_ORDER = [WINDOWS, LINUX, MACOS, ANDROID, IOS, BSD, JAVA, WEB, SOURCE]
+PLATFORM_ORDER = [WINDOWS, LINUX, MACOS, ANDROID, IOS, BSD, SOLARIS, JAVA, WEB, SOURCE, ANY]
 
 PLATFORM_LABELS = {
     WINDOWS: "Windows",
@@ -45,9 +47,11 @@ PLATFORM_LABELS = {
     ANDROID: "Android",
     IOS: "iOS",
     BSD: "BSD",
+    SOLARIS: "Solaris",
     JAVA: "Java",
     WEB: "Web / WASM",
     SOURCE: "Source code",
+    ANY: "Any / portable",
 }
 
 PLATFORM_ICONS = {
@@ -57,9 +61,11 @@ PLATFORM_ICONS = {
     ANDROID: "android",
     IOS: "apple",
     BSD: "bsd",
+    SOLARIS: "sun",
     JAVA: "java",
     WEB: "globe",
     SOURCE: "code",
+    ANY: "package",
 }
 
 # --------------------------------------------------------------------------- #
@@ -134,11 +140,16 @@ EXTENSION_RULES: dict[str, tuple[str | None, str]] = {
     "txz": (None, KIND_ARCHIVE),
     "tbz": (None, KIND_ARCHIVE),
     "tbz2": (None, KIND_ARCHIVE),
-    # -- Java / web ---------------------------------------------------------
+    # -- Java / web / other ecosystems --------------------------------------
     "jar": (JAVA, KIND_EXECUTABLE),
     "war": (JAVA, KIND_ARCHIVE),
     "ear": (JAVA, KIND_ARCHIVE),
     "wasm": (WEB, KIND_EXECUTABLE),
+    "whl": (None, KIND_PACKAGE),
+    "nupkg": (None, KIND_PACKAGE),
+    "gem": (None, KIND_PACKAGE),
+    "crate": (None, KIND_ARCHIVE),
+    "rpm": (LINUX, KIND_PACKAGE),
     # -- platform neutral archives -----------------------------------------
     "zip": (None, KIND_ARCHIVE),
     "7z": (None, KIND_ARCHIVE),
@@ -181,7 +192,19 @@ CHECKSUM_PATTERNS = re.compile(
     re.IGNORECASE,
 )
 
-SOURCE_PATTERNS = re.compile(r"(^|[-_.\s])(source[-_.\s]?code|sources|src|source)([-_.\s.]|$)", re.IGNORECASE)
+SOURCE_PATTERNS = re.compile(
+    r"(^|[-_.\s])(source[-_.\s]?code|source[-_.\s]?only|sources?|src|src[-_.\s]?code|"
+    r"sdist|source[-_.\s]?dist|orig[-_.\s]?tar)([-_.\s.]|$)",
+    re.IGNORECASE,
+)
+
+#: File names that are never the software itself (rules, schemas, fixtures...).
+NOISE_PATTERNS = re.compile(
+    r"(^|[-_.\s])(rules?|schemas?|specs?|examples?|samples?|tests?|bench(mark)?s?|"
+    r"fixtures?|locales?|translations?|man[-_.\s]?pages?|documentation|docs?|"
+    r"changelogs?|licenses?|credits?|contributors?)([-_.\s.]|$)",
+    re.IGNORECASE,
+)
 
 DEBUG_PATTERNS = re.compile(r"(^|[-_.\s])(debug|symbols?|dbgsym|debuginfo|dsym)([-_.\s.]|$)", re.IGNORECASE)
 
@@ -220,14 +243,16 @@ PLATFORM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         LINUX,
         re.compile(
             r"(?<![a-z0-9])(linux|gnu-linux|linux-gnu|linux-musl|musl|alpine|ubuntu|debian|fedora|"
+            r"openwrt|nixos|arch-linux|archlinux|manjaro|raspbian|suse|opensuse|gentoo|kali|"
             r"linuxarm|linuxarmhf|linuxarm64|linuxx86|linuxx64|linux-arm|linux-x64)(?![a-z0-9])",
             re.IGNORECASE,
         ),
     ),
-    (ANDROID, re.compile(r"(?<![a-z0-9])(android|android-arm64|android-x86_64)(?![a-z0-9])", re.IGNORECASE)),
+    (ANDROID, re.compile(r"(?<![a-z0-9])(android|android-arm64|android-x86_64|termux)(?![a-z0-9])", re.IGNORECASE)),
     (IOS, re.compile(r"(?<![a-z0-9])(ios|iphone|ipad)(?![a-z0-9])", re.IGNORECASE)),
     (BSD, re.compile(r"(?<![a-z0-9])(freebsd|openbsd|netbsd|dragonflybsd|bsd)(?![a-z0-9])", re.IGNORECASE)),
     (JAVA, re.compile(r"(?<![a-z0-9])(java|jre|jdk)(?![a-z0-9])", re.IGNORECASE)),
+    (SOLARIS, re.compile(r"(?<![a-z0-9])(solaris|illumos|aix|haiku)(?![a-z0-9])", re.IGNORECASE)),
     (WEB, re.compile(r"(?<![a-z0-9])(wasm|webassembly|web-wasm)(?![a-z0-9])", re.IGNORECASE)),
 ]
 
@@ -283,6 +308,39 @@ ARCH_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
 #: Architectures that ship a single build for every CPU.
 GENERIC_ARCH_PATTERNS = re.compile(r"(?<![a-z0-9])(any|all|noarch|generic)(?![a-z0-9])", re.IGNORECASE)
 
+#: Python wheel tags: ``<python>-<abi>-<platform>-<arch>``.
+WHEEL_TAGS = {
+    "win": WINDOWS,
+    "win32": WINDOWS,
+    "win_amd64": WINDOWS,
+    "win_ia64": WINDOWS,
+    "win_arm64": WINDOWS,
+    "manylinux": LINUX,
+    "musllinux": LINUX,
+    "linux": LINUX,
+    "macosx": MACOS,
+    "ios": IOS,
+    "android": ANDROID,
+    "freebsd": BSD,
+    "any": ANY,
+}
+
+WHEEL_ARCHS = {
+    "x86_64": ARCH_X86_64,
+    "amd64": ARCH_X86_64,
+    "x64": ARCH_X86_64,
+    "aarch64": ARCH_ARM64,
+    "arm64": ARCH_ARM64,
+    "i686": ARCH_X86,
+    "i386": ARCH_X86,
+    "x86": ARCH_X86,
+    "ppc64le": "ppc64le",
+    "s390x": "s390x",
+    "riscv64": ARCH_RISCV,
+    "universal2": ARCH_UNIVERSAL,
+    "universal": ARCH_UNIVERSAL,
+}
+
 # --------------------------------------------------------------------------- #
 # Result container
 # --------------------------------------------------------------------------- #
@@ -329,6 +387,50 @@ def split_extension(file_name: str) -> str:
     return name.rsplit(".", 1)[1]
 
 
+def detect_wheel(file_name: str) -> tuple[list[str], list[str]]:
+    """Parse a Python wheel file name into platforms and architectures.
+
+    ``vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl`` becomes
+    ``(["linux"], ["x86_64"])``.
+    """
+    stem = file_name[: -len(".whl")] if file_name.lower().endswith(".whl") else file_name
+    parts = stem.split("-")
+    if len(parts) < 2:
+        return [], []
+
+    # The platform tag is the last part of the wheel name and may carry the
+    # architecture as well (``manylinux_2_39_x86_64``).
+    platform_part = parts[-1].lower()
+    platforms: list[str] = []
+    arches: list[str] = []
+
+    for token in re.split(r"[._]", platform_part):
+        if not token:
+            continue
+        if token in WHEEL_ARCHS:
+            candidate = WHEEL_ARCHS[token]
+            if candidate not in arches:
+                arches.append(candidate)
+            continue
+        if token in WHEEL_TAGS:
+            candidate = WHEEL_TAGS[token]
+            if candidate not in platforms:
+                platforms.append(candidate)
+            continue
+        if token.startswith(("manylinux", "musllinux")):
+            if LINUX not in platforms:
+                platforms.append(LINUX)
+            continue
+        if token.startswith("macosx"):
+            if MACOS not in platforms:
+                platforms.append(MACOS)
+            continue
+
+    if ANY in platforms:
+        platforms = [ANY]
+    return platforms, arches
+
+
 def detect_platforms(file_name: str, extension: str | None = None) -> list[str]:
     """Detect every operating system a file name refers to."""
     extension = extension if extension is not None else split_extension(file_name)
@@ -363,6 +465,12 @@ def detect_platforms(file_name: str, extension: str | None = None) -> list[str]:
 
     if SOURCE in platforms:
         platforms = [p for p in platforms if p != SOURCE]
+
+    if extension == "whl":
+        wheel_platforms, _ = detect_wheel(file_name)
+        for platform in wheel_platforms:
+            if platform not in platforms:
+                platforms.append(platform)
 
     ordered = [p for p in PLATFORM_ORDER if p in platforms]
     return ordered
@@ -431,6 +539,12 @@ def classify_asset(file_name: str, *, size: int = 0, downloads: int = 0, url: st
         info.notes.append("source archive")
         return info
 
+    if NOISE_PATTERNS.search(lowered):
+        info.kind = KIND_METADATA
+        info.is_binary = False
+        info.notes.append("not a software release")
+        return info
+
     if DEBUG_PATTERNS.search(lowered):
         info.kind = KIND_METADATA
         info.is_binary = False
@@ -440,8 +554,18 @@ def classify_asset(file_name: str, *, size: int = 0, downloads: int = 0, url: st
     info.platforms = detect_platforms(file_name, extension)
     info.arches = detect_arches(file_name)
 
-    if not info.platforms and extension in {"zip", "tar.gz", "tar.xz", "tar.bz2", "7z", "rar", "tar", "tgz", "txz", "xz", "gz"}:
-        info.notes.append("platform neutral archive")
+    if extension == "whl":
+        _wheel_platforms, wheel_arches = detect_wheel(file_name)
+        for arch in wheel_arches:
+            if arch not in info.arches:
+                info.arches.append(arch)
+
+    # A binary without any platform information is a portable build (a ZIP
+    # that works everywhere) - it is kept, but it is not counted as Windows,
+    # Linux or macOS.
+    if not info.platforms and info.kind in RUNNABLE_KINDS:
+        info.platforms = [ANY]
+        info.notes.append("platform neutral build")
 
     if info.kind == KIND_ARCHIVE and info.platforms:
         info.notes.append("archive, platform inferred from the file name")
@@ -484,6 +608,10 @@ def format_label(file_format: str) -> str:
         "apk": "APK",
         "aab": "Android App Bundle",
         "ipa": "IPA",
+        "whl": "Python wheel",
+        "nupkg": "NuGet package",
+        "gem": "RubyGem",
+        "crate": "Crate",
         "exe": "EXE",
         "com": "COM",
         "bat": "BAT",

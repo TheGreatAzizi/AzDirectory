@@ -1,0 +1,1146 @@
+{
+ "slug": "schniz-fnm",
+ "id": "Schniz/fnm",
+ "name": "Fnm",
+ "repo_name": "fnm",
+ "owner": "Schniz",
+ "description": "🚀 Fast and simple Node.js version manager, built in Rust",
+ "homepage": "https://fnm.vercel.app",
+ "repo_url": "https://github.com/Schniz/fnm",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/2054772?v=4",
+ "icon_url": "https://github.com/Schniz.png?size=200",
+ "stars": 27544,
+ "forks": 673,
+ "watchers": 66,
+ "open_issues": 263,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "hacktoberfest",
+  "javascript",
+  "nodejs",
+  "nvm",
+  "reasonml",
+  "version"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "javascript",
+  "nodejs",
+  "nvm",
+  "reasonml",
+  "version"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2019-01-16T13:32:14Z",
+ "updated_at": "2026-11-30T02:26:30Z",
+ "pushed_at": "2026-10-26T16:28:14Z",
+ "releases_count": 30,
+ "assets_count": 150,
+ "total_downloads": 7871908,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "zip"
+  ],
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm",
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.39.0",
+  "name": "v1.39.0",
+  "published_at": "2026-03-06T15:23:47Z",
+  "prerelease": false,
+  "url": "https://github.com/Schniz/fnm/releases/tag/v1.39.0",
+  "assets": [
+   {
+    "name": "fnm-arm32.zip",
+    "size": 3446327,
+    "downloads": 2113,
+    "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-arm32.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fnm-arm64.zip",
+    "size": 3685524,
+    "downloads": 699096,
+    "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fnm-linux.zip",
+    "size": 3360953,
+    "downloads": 1505577,
+    "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-linux.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fnm-macos.zip",
+    "size": 6268849,
+    "downloads": 42290,
+    "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-macos.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fnm-windows.zip",
+    "size": 3420688,
+    "downloads": 647135,
+    "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-01-22T11:21:47Z",
+ "last_release_at": "2026-03-06T15:23:47Z",
+ "releases": [
+  {
+   "tag": "v1.39.0",
+   "name": "v1.39.0",
+   "published_at": "2026-03-06T15:23:47Z",
+   "created_at": "2026-03-05T21:50:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.39.0",
+   "body": "**Performance & UX Improvements:** - Shell startup is now faster: `fnm env --use-on-cd` applies the initial version during `fnm env` itself, eliminating an extra `fnm use` subprocess - Improved `--use-on-cd` shell hook robustness (zsh hook deduplication on re-source, Windows CMD fixes for paths with spaces and drive changes) **New Features:** - `fnm install --use` flag to automatically switch to the version after installing - `fnm default` (with no arguments) now returns the current default version **Internal:** - Rust toolchain upgraded to 1.88 **Docs/Maintenance:** - Various README improvements, typo fixes, and CI workflow fixes **Thanks to the new contributors:** @SunsetTechuila, @MangelMaxime, @CodingWithAnxiety, @zeroberry, @isaacl :hat-tip:",
+   "assets": [
+    {
+     "name": "fnm-arm32.zip",
+     "size": 3446327,
+     "downloads": 2113,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-arm32.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-arm64.zip",
+     "size": 3685524,
+     "downloads": 699096,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-linux.zip",
+     "size": 3360953,
+     "downloads": 1505577,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-macos.zip",
+     "size": 6268849,
+     "downloads": 42290,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-windows.zip",
+     "size": 3420688,
+     "downloads": 647135,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.39.0/fnm-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.38.1",
+   "name": "v1.38.1",
+   "published_at": "2024-11-17T10:15:28Z",
+   "created_at": "2024-11-17T09:44:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.38.1",
+   "body": "### Patch Changes - #1326 172fb0a Thanks @Schniz! - fix --use-on-cd failing with newly released default of --resolve-engines when `engines` key didn't exist",
+   "assets": [
+    {
+     "name": "fnm-arm32.zip",
+     "size": 3466135,
+     "downloads": 4007,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.1/fnm-arm32.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-arm64.zip",
+     "size": 3726480,
+     "downloads": 123198,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.1/fnm-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-linux.zip",
+     "size": 3345149,
+     "downloads": 1319723,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.1/fnm-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-macos.zip",
+     "size": 6067639,
+     "downloads": 14119,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.1/fnm-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-windows.zip",
+     "size": 3408263,
+     "downloads": 861700,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.1/fnm-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.38.0",
+   "name": "v1.38.0",
+   "published_at": "2024-11-14T13:43:57Z",
+   "created_at": "2024-11-13T15:57:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.38.0",
+   "body": "### Minor Changes - #1265 186e4bb Thanks @Schniz! - enable `--resolve-engines` by default. out of experimental phase. to disable it, add a `--resolve-engines=false` flag, and make sure to open an issue describing _why_. It might feel like a breaking change but .nvmrc and .node-version have precedence so it should not. I am all in favor of better experience and I believe supporting engines.node is a good direction. ### Patch Changes - #1310 9273981 Thanks @Schniz! - make github releases of macos to be a universal macos executable (both m1 and x64) as github changed the workers to be m1 - #1277 12cf977 Thanks @deanshub! - Having install and uninstall aliases - #1318 65f7a22 Thanks @Schniz! - better error handling for malformed json",
+   "assets": [
+    {
+     "name": "fnm-arm32.zip",
+     "size": 3465624,
+     "downloads": 66,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.0/fnm-arm32.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-arm64.zip",
+     "size": 3721761,
+     "downloads": 538,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.0/fnm-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-linux.zip",
+     "size": 3343523,
+     "downloads": 4027,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.0/fnm-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-macos.zip",
+     "size": 6065765,
+     "downloads": 230,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.0/fnm-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fnm-windows.zip",
+     "size": 3409824,
+     "downloads": 15639,
+     "url": "https://github.com/Schniz/fnm/releases/download/v1.38.0/fnm-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.37.2",
+   "name": "v1.37.2",
+   "published_at": "2024-10-06T13:38:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.37.2",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.37.1",
+   "name": "v1.37.1",
+   "published_at": "2024-06-13T12:51:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.37.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.37.0",
+   "name": "v1.37.0",
+   "published_at": "2024-05-30T06:56:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.37.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.36.0",
+   "name": "v1.36.0",
+   "published_at": "2024-05-28T06:05:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.36.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.35.1",
+   "name": "v1.35.1",
+   "published_at": "2023-08-16T06:13:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.35.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.35.0",
+   "name": "v1.35.0: experimental `package.json#engines` support",
+   "published_at": "2023-07-11T07:31:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.35.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.34.0",
+   "name": "v1.34.0 -- experimental corepack support",
+   "published_at": "2023-07-01T18:18:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.34.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.33.1",
+   "name": "v1.33.1",
+   "published_at": "2022-12-06T09:08:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.33.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.32.0",
+   "name": "v1.32.0",
+   "published_at": "2022-11-17T17:39:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.32.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.31.1",
+   "name": "v1.31.1",
+   "published_at": "2022-07-19T05:46:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.31.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.31.0",
+   "name": "v1.31.0",
+   "published_at": "2022-02-16T08:52:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.31.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.30.1",
+   "name": "v1.30.1",
+   "published_at": "2022-01-30T17:49:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.30.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.30.0",
+   "name": "v1.30.0",
+   "published_at": "2022-01-30T14:36:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.30.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.29.2",
+   "name": "v1.29.2",
+   "published_at": "2022-01-08T12:49:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.29.2",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.29.1",
+   "name": "v1.29.1",
+   "published_at": "2021-12-28T15:18:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.29.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.29.0",
+   "name": "v1.29.0",
+   "published_at": "2021-12-28T11:48:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.29.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.28.2",
+   "name": "v1.28.2",
+   "published_at": "2021-12-05T11:56:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.28.2",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.28.1",
+   "name": "v1.28.1",
+   "published_at": "2021-11-17T07:28:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.28.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.28.0",
+   "name": "v1.28.0",
+   "published_at": "2021-11-16T12:13:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.28.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.27.0",
+   "name": "v1.27.0",
+   "published_at": "2021-09-16T22:31:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.27.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.26.0",
+   "name": "v1.26.0",
+   "published_at": "2021-07-17T06:56:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.26.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.25.0",
+   "name": "v1.25.0 — with M1 builds!",
+   "published_at": "2021-05-18T07:41:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.25.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.24.0",
+   "name": "v1.24.0 (M1 support)",
+   "published_at": "2021-04-02T15:38:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.24.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.23.2",
+   "name": "v1.23.2",
+   "published_at": "2021-03-24T08:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.23.2",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.23.1",
+   "name": "v1.23.1",
+   "published_at": "2021-03-21T10:03:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.23.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.23.0",
+   "name": "v1.23.0",
+   "published_at": "2021-03-02T10:38:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.23.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.22.9",
+   "name": "v1.22.9",
+   "published_at": "2021-01-22T11:21:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Schniz/fnm/releases/tag/v1.22.9",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fnm-arm32.zip",
+    "fnm-arm64.zip",
+    "fnm-linux.zip",
+    "fnm-macos.zip",
+    "fnm-windows.zip"
+   ]
+  }
+ ]
+}

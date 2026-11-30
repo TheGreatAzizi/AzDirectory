@@ -1,0 +1,434 @@
+{
+ "slug": "invoke-ai-invokeai",
+ "id": "invoke-ai/InvokeAI",
+ "name": "InvokeAI",
+ "repo_name": "InvokeAI",
+ "owner": "invoke-ai",
+ "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
+ "homepage": "https://invoke-ai.github.io/InvokeAI/",
+ "repo_url": "https://github.com/invoke-ai/InvokeAI",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/113954515?v=4",
+ "icon_url": "https://github.com/invoke-ai.png?size=200",
+ "stars": 29195,
+ "forks": 3135,
+ "watchers": 211,
+ "open_issues": 299,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "ai-art",
+  "artificial-intelligence",
+  "generative-art",
+  "image-generation",
+  "img2img",
+  "inpainting",
+  "latent-diffusion",
+  "linux",
+  "macos",
+  "outpainting",
+  "stable-diffusion",
+  "txt2img",
+  "windows"
+ ],
+ "tags": [
+  "ai-art",
+  "artificial-intelligence",
+  "generative-art",
+  "image-generation",
+  "img2img",
+  "inpainting",
+  "latent-diffusion",
+  "linux",
+  "macos",
+  "outpainting",
+  "stable-diffusion",
+  "txt2img",
+  "windows"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2022-08-17T01:04:27Z",
+ "updated_at": "2026-11-30T07:30:13Z",
+ "pushed_at": "2026-11-30T08:15:43Z",
+ "releases_count": 30,
+ "assets_count": 3,
+ "total_downloads": 6552,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "whl"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "whl"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v7.0.0-beta.3",
+  "name": "InvokeAI 7.0.0 (beta 3)",
+  "published_at": "2026-11-27T16:37:06Z",
+  "prerelease": true,
+  "url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-beta.3",
+  "assets": []
+ },
+ "first_release_at": "2026-01-04T15:50:17Z",
+ "last_release_at": "2026-11-27T16:37:06Z",
+ "releases": [
+  {
+   "tag": "v7.0.0-beta.3",
+   "name": "InvokeAI 7.0.0 (beta 3)",
+   "published_at": "2026-11-27T16:37:06Z",
+   "created_at": "2026-11-27T15:10:38Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-beta.3",
+   "body": "> [!CAUTION] > ## ⚠️ Please read this before you install > > **If you point v7 at your existing InvokeAI root directory, it will upgrade your database, and that database will no longer work with InvokeAI v6.** The migrations only go one way, and v6 refuses to open a database that contains migrations it doesn't recognise. > > **To try v7, create a brand-new InvokeAI root directory and experiment there.** In the [Invoke Launcher](https://v7.invoke.ai/start-here/installation/), choose a new, empty install location. When prompted for the version, select *Manual* and enter version `v7.0.0-beta.3`. For a [manual install](https://v7.invoke.ai/start-here/manual/), pass `--root /path/to/new/folder` or set `INVOKEAI_ROOT`. Keep your v6 install and its root directory exactly where they are. > > Upgraded your v6 database by accident? Don't panic. Invoke makes a backup before it migrates anything, and the startup log names that backup before the upgrade begins. See **[Restoring your v6 database](#-addendum-restoring-your-v6-database)** at the bottom of these notes, or the **[Upgrading to v7](https://v7.invoke.ai/start-here/upgrading/)** guide. > [!IMPORTANT] > ## 🔐 Sign-in is now on by default…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v7.0.0-beta.2",
+   "name": "InvokeAI 7.0.0 (beta 2)",
+   "published_at": "2026-11-20T00:07:10Z",
+   "created_at": "2026-11-19T22:50:29Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-beta.2",
+   "body": "> [!CAUTION] > ## ⚠️ Please read this before you install > > **If you point v7 at your existing InvokeAI root directory, it will upgrade your database, and that database will no longer work with InvokeAI v6.** The migrations only go one way, and v6 refuses to open a database that contains migrations it doesn't recognise. > > **To try v7, create a brand-new InvokeAI root directory and experiment there.** In the [Invoke Launcher](https://v7.invoke.ai/start-here/installation/), choose a new, empty install location. When prompted for the version, select *Manual* and enter version `v7.0.0-beta.2`. For a [manual install](https://v7.invoke.ai/start-here/manual/), pass `--root /path/to/new/folder` or set `INVOKEAI_ROOT`. Keep your v6 install and its root directory exactly where they are. > > Upgraded your v6 database by accident? Don't panic. Invoke makes a backup before it migrates anything, and the startup log names that backup before the upgrade begins. See **[Restoring your v6 database](#-addendum-restoring-your-v6-database)** at the bottom of these notes, or the **[Upgrading to v7](https://v7.invoke.ai/start-here/upgrading/)** guide. > [!WARNING] > **This is beta software.** Please k…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v7.0.0-beta.1",
+   "name": "v7.0.0 (beta 1)",
+   "published_at": "2026-11-09T04:40:19Z",
+   "created_at": "2026-11-09T03:40:16Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-beta.1",
+   "body": "> [!CAUTION] > ## ⚠️ Please read this before you install > > **If you point v7 at your existing InvokeAI root directory, it will upgrade your database, and that database will no longer work with InvokeAI v6.** The migrations only go one way, and v6 refuses to open a database that contains migrations it doesn't recognise. > > **To try v7, create a brand-new InvokeAI root directory and experiment there.** In the [Invoke Launcher](https://v7.invoke.ai/start-here/installation/), choose a new, empty install location. When prompted for the version, select *Manual* and enter version `v7.0.0-beta.1`. For a [manual install](https://v7.invoke.ai/start-here/manual/), pass `--root /path/to/new/folder` or set `INVOKEAI_ROOT`. Keep your v6 install and its root directory exactly where they are. > > Upgraded your v6 database by accident? Don't panic. Invoke makes a backup before it migrates anything, and the startup log names that backup before the upgrade begins. See **[Restoring your v6 database](#-addendum-restoring-your-v6-database)** at the bottom of these notes, or the **[Upgrading to v7](https://v7.invoke.ai/start-here/upgrading/)** guide. > [!WARNING] > **This is beta software.** All the…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v6.14.4",
+   "name": "InvokeAI 6.14.4",
+   "published_at": "2026-11-03T02:30:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v7.0.0-alpha.4",
+   "name": "InvokeAI 7.0.0 (alpha 4)",
+   "published_at": "2026-11-02T00:44:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-alpha.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.3",
+   "name": "InvokeAI 6.14.3",
+   "published_at": "2026-11-01T23:58:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v7.0.0-alpha.3",
+   "name": "InvokeAI 7.0.0 (alpha 3)",
+   "published_at": "2026-10-19T02:03:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-alpha.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "win-arm64-wheels-v1",
+   "name": "Windows ARM64 wheels (win-arm64-wheels-v1)",
+   "published_at": "2026-10-15T03:11:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/win-arm64-wheels-v1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "blake3-1.0.9-cp312-cp312-win_arm64.whl",
+    "opencv_contrib_python-4.11.0.86-cp312-cp312-win_arm64.whl",
+    "tiktoken-0.13.0-cp312-cp312-win_arm64.whl"
+   ]
+  },
+  {
+   "tag": "v7.0.0-alpha.2",
+   "name": "InvokeAI 7.0.0 (alpha 2)",
+   "published_at": "2026-10-11T02:06:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-alpha.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v7.0.0-alpha.1",
+   "name": "InvokeAI 7.0.0 (alpha 1)",
+   "published_at": "2026-10-04T15:06:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.0-alpha.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.2",
+   "name": "Version 6.14.2",
+   "published_at": "2026-09-27T18:31:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.1",
+   "name": "Version 6.14.1",
+   "published_at": "2026-09-06T17:16:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.0",
+   "name": "InvokeAI 6.14.0",
+   "published_at": "2026-08-25T23:12:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.0-rc2",
+   "name": "InvokeAI 6.14.0 (release candidate 2)",
+   "published_at": "2026-08-16T22:50:49Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.0-rc2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.8",
+   "name": "v6.13.8",
+   "published_at": "2026-08-13T21:35:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.14.0-rc1",
+   "name": "InvokeAI 6.14.0 (release candidate 1)",
+   "published_at": "2026-07-31T17:38:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.14.0-rc1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.7",
+   "name": "v6.13.7",
+   "published_at": "2026-07-21T23:48:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.6",
+   "name": "InvokeAI v6.13.6",
+   "published_at": "2026-07-05T19:49:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.5",
+   "name": "InvokeAI v6.13.5",
+   "published_at": "2026-07-04T22:53:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.5.rc1",
+   "name": "InvokeAI v6.13.5 (release candidate 1)",
+   "published_at": "2026-06-30T01:22:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.5.rc1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.0",
+   "name": "InvokeAI 6.13.0",
+   "published_at": "2026-05-27T12:30:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.0.rc3",
+   "name": "Version 6.13.0.rc3",
+   "published_at": "2026-05-16T00:47:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.0.rc3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.0.rc2",
+   "name": "Version 6.13.0.rc2",
+   "published_at": "2026-05-09T00:46:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.0.rc2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.13.0.rc1",
+   "name": "v6.13.0rc1",
+   "published_at": "2026-04-30T21:42:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.13.0.rc1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.12.0",
+   "name": "v6.12.0",
+   "published_at": "2026-03-22T03:14:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.12.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.12.0rc1",
+   "name": "v6.12.0rc1",
+   "published_at": "2026-03-09T20:36:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.12.0rc1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.11.1",
+   "name": "v6.11.1",
+   "published_at": "2026-02-06T14:09:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.11.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.11.0",
+   "name": "v6.11.0",
+   "published_at": "2026-01-27T16:49:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.11.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.10.0",
+   "name": "v6.10.0",
+   "published_at": "2026-01-06T03:54:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.10.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v6.10.0rc2",
+   "name": "v6.10.0rc2",
+   "published_at": "2026-01-04T15:50:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/invoke-ai/InvokeAI/releases/tag/v6.10.0rc2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

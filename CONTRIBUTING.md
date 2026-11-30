@@ -59,6 +59,17 @@ has to be made in [`scripts/azdir/catalog.py`](scripts/azdir/catalog.py) and
 * [ ] `python scripts/build_site.py` renders without errors
 * [ ] the pull request description explains *why* the change is needed
 
+## Repository secrets
+
+The workflows work without any secret - the automatic `GITHUB_TOKEN` already
+allows 5000 API requests per hour. One optional secret improves the setup:
+
+| Secret | Purpose |
+| --- | --- |
+| `GH_PAT` | A personal access token (`repo` + `workflow` scope). The scan workflow uses it for the commit it pushes, because a push that uses the automatic `GITHUB_TOKEN` does not start other workflows. The site is rebuilt by a schedule as well, so the deploy happens either way. |
+
+The website itself is a plain static site and needs no secret at runtime.
+
 ## Code style
 
 * Python: standard library only, type hints, docstrings on public functions.

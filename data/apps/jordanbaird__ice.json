@@ -1,0 +1,660 @@
+{
+ "slug": "jordanbaird-ice",
+ "id": "jordanbaird/Ice",
+ "name": "Ice",
+ "repo_name": "Ice",
+ "owner": "jordanbaird",
+ "description": "Powerful menu bar manager for macOS",
+ "homepage": "https://icemenubar.app",
+ "repo_url": "https://github.com/jordanbaird/Ice",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/90936861?v=4",
+ "icon_url": "https://github.com/jordanbaird.png?size=200",
+ "stars": 30134,
+ "forks": 1067,
+ "watchers": 80,
+ "open_issues": 453,
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "topics": [
+  "macos",
+  "macos-app",
+  "menu-bar",
+  "menubar",
+  "menubar-app",
+  "status-bar",
+  "statusbar",
+  "swift",
+  "swiftui",
+  "utility"
+ ],
+ "tags": [
+  "macos",
+  "macos-app",
+  "menu-bar",
+  "menubar",
+  "menubar-app",
+  "status-bar",
+  "statusbar",
+  "swift",
+  "swiftui",
+  "utility"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2023-08-04T22:51:56Z",
+ "updated_at": "2026-11-30T08:03:13Z",
+ "pushed_at": "2026-10-06T20:43:59Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 727710,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "0.11.13-dev.2",
+  "name": "Ice 0.11.13 (macOS Tahoe Beta 2)",
+  "published_at": "2025-09-16T19:27:57Z",
+  "prerelease": true,
+  "url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.13-dev.2",
+  "assets": [
+   {
+    "name": "Ice.zip",
+    "size": 3833231,
+    "downloads": 468354,
+    "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.13-dev.2/Ice.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2024-06-24T05:55:33Z",
+ "last_release_at": "2025-09-16T19:27:57Z",
+ "releases": [
+  {
+   "tag": "0.11.13-dev.2",
+   "name": "Ice 0.11.13 (macOS Tahoe Beta 2)",
+   "published_at": "2025-09-16T19:27:57Z",
+   "created_at": "2025-09-16T17:14:39Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.13-dev.2",
+   "body": "> [!NOTE] > ### This beta release fixes a majority of known issues introduced in macOS 26 Tahoe. ## What's New * Adopted liquid glass design. * Reorganized settings interface for more intuitive navigation. * More helpful descriptions and tips throughout the app. * Added an option to disable the context menu that appears when right clicking the menu bar. * Combined or removed some redundant/unused settings. ## Known Issues * __macOS Tahoe Only__: When using the new transparent menu bar, the area behind the bar may have a noticeably different brightness when Ice's \"Menu Bar Appearance\" settings are enabled. __Workaround__: Enable the `Show menu bar background` option in `System Settings > Menu Bar`. **Full Changelog**: https://github.com/jordanbaird/Ice/compare/0.11.13-dev.1...0.11.13-dev.2",
+   "assets": [
+    {
+     "name": "Ice.zip",
+     "size": 3833231,
+     "downloads": 468354,
+     "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.13-dev.2/Ice.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.11.13-dev.1",
+   "name": "Ice 0.11.13 (macOS Tahoe Beta 1)",
+   "published_at": "2025-06-20T18:00:50Z",
+   "created_at": "2025-06-20T17:22:37Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.13-dev.1",
+   "body": "> [!IMPORTANT] > ### This is a beta build that provides limited support for macOS 26 Tahoe Developer Beta 1. > * Apple made significant changes to the menu bar that require new solutions. This release contains some preliminary fixes and workarounds to restore a basic subset of features. Not everything works the way it should. > * This build is intended for users who have already updated to the Developer Beta. It has not been tested on macOS Sequoia or below. There is also no guarantee that these fixes will continue to work in the next macOS beta release. > * As such, it is strongly recommend to wait until the official release of macOS 26 Tahoe later this year. ## What Works * Showing and hiding menu bar items. * The Ice Bar. * Menu bar layout. * Menu bar appearance. * Hotkeys. * Show on click/hover/scroll. * Auto rehide (all modes). ## What Needs Fixing * Item movement may become sluggish and start to fail intermittently. Possible fixes: * Run `killall ControlCenter` in Terminal. * Restart Ice. * Restart your computer. * Temporarily shown items are rehidden without checking if the item's menu is still open. * Temporarily shown items may not be returned to the correct positions whe…",
+   "assets": [
+    {
+     "name": "Ice.zip",
+     "size": 3435772,
+     "downloads": 9813,
+     "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.13-dev.1/Ice.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.11.12",
+   "name": "Ice 0.11.12",
+   "published_at": "2024-10-29T19:29:03Z",
+   "created_at": "2024-10-29T12:42:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.12",
+   "body": "## What's New * Ice can now work in a limited mode without screen recording permissions. ## Bug Fixes * Fixes a bug where Ice would think a modifier key was pressed and mistakenly prevent some users from moving items. ## New Contributors * @michyprima made their first contribution in https://github.com/jordanbaird/Ice/pull/412 **Full Changelog**: https://github.com/jordanbaird/Ice/compare/0.11.11...0.11.12",
+   "assets": [
+    {
+     "name": "Ice.zip",
+     "size": 3497507,
+     "downloads": 199740,
+     "url": "https://github.com/jordanbaird/Ice/releases/download/0.11.12/Ice.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.11.11",
+   "name": "Ice 0.11.11",
+   "published_at": "2024-10-19T18:28:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.10",
+   "name": "Ice 0.11.10",
+   "published_at": "2024-10-14T20:41:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.9",
+   "name": "Ice 0.11.9",
+   "published_at": "2024-10-08T16:43:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.8.1",
+   "name": "Ice 0.11.8.1",
+   "published_at": "2024-10-05T06:47:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.8",
+   "name": "Ice 0.11.8",
+   "published_at": "2024-10-05T04:33:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.7",
+   "name": "Ice 0.11.7",
+   "published_at": "2024-10-02T10:39:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.6",
+   "name": "Ice 0.11.6",
+   "published_at": "2024-10-01T01:20:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.5",
+   "name": "Ice 0.11.5",
+   "published_at": "2024-09-26T03:47:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.4",
+   "name": "Ice 0.11.4",
+   "published_at": "2024-09-23T20:04:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.3",
+   "name": "Ice 0.11.3",
+   "published_at": "2024-09-19T14:56:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.2",
+   "name": "Ice 0.11.2",
+   "published_at": "2024-09-17T10:31:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.1",
+   "name": "Ice 0.11.1",
+   "published_at": "2024-09-16T12:49:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.0",
+   "name": "Ice 0.11.0",
+   "published_at": "2024-09-16T03:01:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.0-beta.3",
+   "name": "Ice 0.11.0 (Beta 3)",
+   "published_at": "2024-09-12T14:32:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.0-beta.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.0-beta.2",
+   "name": "Ice 0.11.0 (Beta 2)",
+   "published_at": "2024-09-01T10:58:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.0-beta.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.11.0-beta.1",
+   "name": "Ice 0.11.0 (Beta 1)",
+   "published_at": "2024-08-22T16:46:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.11.0-beta.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.5",
+   "name": "Ice 0.10.5",
+   "published_at": "2024-08-17T02:35:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.4",
+   "name": "Ice 0.10.4",
+   "published_at": "2024-07-31T23:56:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.3",
+   "name": "Ice 0.10.3",
+   "published_at": "2024-07-20T21:13:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.2",
+   "name": "Ice 0.10.2",
+   "published_at": "2024-07-11T01:03:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.1",
+   "name": "Ice 0.10.1",
+   "published_at": "2024-07-09T11:59:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0",
+   "name": "Ice 0.10.0",
+   "published_at": "2024-07-09T02:17:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0-beta.6",
+   "name": "Ice 0.10.0 (Beta 6)",
+   "published_at": "2024-07-02T01:05:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0-beta.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0-beta.5",
+   "name": "Ice 0.10.0 (Beta 5)",
+   "published_at": "2024-06-24T06:28:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0-beta.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0-beta.4",
+   "name": "Ice 0.10.0 (Beta 4)",
+   "published_at": "2024-06-24T05:56:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0-beta.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0-beta.3",
+   "name": "Ice 0.10.0 (Beta 3)",
+   "published_at": "2024-06-24T05:56:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0-beta.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0-beta.2",
+   "name": "Ice 0.10.0 (Beta 2)",
+   "published_at": "2024-06-24T05:55:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jordanbaird/Ice/releases/tag/0.10.0-beta.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Ice.zip"
+   ]
+  }
+ ]
+}

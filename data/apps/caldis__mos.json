@@ -1,0 +1,654 @@
+{
+ "slug": "caldis-mos",
+ "id": "Caldis/Mos",
+ "name": "Mos",
+ "repo_name": "Mos",
+ "owner": "Caldis",
+ "description": "一个用于在 macOS 上平滑你的鼠标滚动效果或单独设置滚动方向的小工具, 让你的滚轮爽如触控板 | A lightweight tool used to smooth scrolling and set scroll direction independently for your mouse on macOS",
+ "homepage": "http://mos.caldis.me",
+ "repo_url": "https://github.com/Caldis/Mos",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/3529490?v=4",
+ "icon_url": "https://github.com/Caldis.png?size=200",
+ "stars": 22020,
+ "forks": 721,
+ "watchers": 95,
+ "open_issues": 431,
+ "language": "Swift",
+ "license": "",
+ "topics": [
+  "homebrew",
+  "macos",
+  "mouse",
+  "osx",
+  "reverse",
+  "scroll",
+  "smooth",
+  "smooth-scrolling",
+  "smoothscroll",
+  "swift"
+ ],
+ "tags": [
+  "homebrew",
+  "macos",
+  "mouse",
+  "osx",
+  "reverse",
+  "scroll",
+  "smooth",
+  "smooth-scrolling",
+  "smoothscroll",
+  "swift"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2017-01-27T12:12:48Z",
+ "updated_at": "2026-11-30T06:34:32Z",
+ "pushed_at": "2026-11-26T07:34:15Z",
+ "releases_count": 30,
+ "assets_count": 29,
+ "total_downloads": 3789766,
+ "platforms": [
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "4.3.0-beta-20260820.1",
+  "name": "4.3.0-beta-20260820.1",
+  "published_at": "2026-08-20T16:22:22Z",
+  "prerelease": true,
+  "url": "https://github.com/Caldis/Mos/releases/tag/4.3.0-beta-20260820.1",
+  "assets": [
+   {
+    "name": "Mos.Versions.4.3.0-beta-20260820.1.zip",
+    "size": 11727082,
+    "downloads": 17888,
+    "url": "https://github.com/Caldis/Mos/releases/download/4.3.0-beta-20260820.1/Mos.Versions.4.3.0-beta-20260820.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-02-10T14:47:20Z",
+ "last_release_at": "2026-08-20T16:22:22Z",
+ "releases": [
+  {
+   "tag": "4.3.0-beta-20260820.1",
+   "name": "4.3.0-beta-20260820.1",
+   "published_at": "2026-08-20T16:22:22Z",
+   "created_at": "2026-08-20T15:51:08Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.3.0-beta-20260820.1",
+   "body": "> 如果应用无法启动或遇到权限问题, 请参考 [Wiki: 如果应用无法正常运行](https://github.com/Caldis/Mos/wiki/%E5%A6%82%E6%9E%9C%E5%BA%94%E7%94%A8%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C) > ⚠️ 行为变更: 「目标应用程序」列表中未勾选「继承全局设定」的应用, 其平滑滚动与翻转方向设置现在独立生效, 不再受全局开关限制。如有需要, 请在升级后检查相关配置。 ## 新功能 - 同一个接收器连接的多只罗技鼠标, 现在可以同时使用按键功能, 换手即用, 无需手动切换 - 新增泰语界面, 感谢 @atomsbaza ## 优化 - 精简按键绑定面板的文案, 界面更紧凑 - 大量内部优化, 运行更稳定 ## 修复 - 修复休眠后的罗技鼠标唤醒时, 按键功能不生效的问题, 感谢 @LJAYi - 修复在 After Effects 等应用中左键可能卡住的问题, 感谢 @denizercealagoz - 修复「目标应用程序」的独立设置在全局开关关闭时不生效的问题, 感谢 @YuriNachos - 修复外接显示器唤醒或重新连接后, 滚动变卡的问题, 感谢 @wiskiiii - 修复特定情况下配置丢失导致滚动完全失效的问题, 感谢 @YuriNachos - 修复名称中带有 emoji 的应用在列表中显示异常的问题, 感谢 @YuriNachos - 修复侧键与系统原生快捷键 (如调度中心) 被同时触发的问题, 感谢 @Luizz14 - 修复罗技键盘无法进入休眠的问题, 感谢 @MohammedAlmajhali - 修复长时间运行时的若干稳定性问题, 感谢 @MrMage 注: 本次为修复侧键与系统快捷键的冲突, 调整了按键监听的层级。如果你在与 BetterTouchTool 等按键映射工具同时使用时遇到按键冲突, 欢迎通过 issue 反馈。 --- > If the application fails to start or encounters permission issues, please refer [Wiki: If the App not work properly](https://github.com/Caldis/Mos/wiki/If-the-App-not-work-properly) > ⚠️ Behavior change: applications in the target-application list with \"Inherit global settings\" unchecked now apply their smooth-scrolling and reverse…",
+   "assets": [
+    {
+     "name": "Mos.Versions.4.3.0-beta-20260820.1.zip",
+     "size": 11727082,
+     "downloads": 17888,
+     "url": "https://github.com/Caldis/Mos/releases/download/4.3.0-beta-20260820.1/Mos.Versions.4.3.0-beta-20260820.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.2.1",
+   "name": "4.2.1",
+   "published_at": "2026-05-31T14:49:55Z",
+   "created_at": "2026-05-31T14:37:50Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.2.1",
+   "body": "> 如果应用无法启动或遇到权限问题, 请参考 [Wiki: 如果应用无法正常运行](https://github.com/Caldis/Mos/wiki/%E5%A6%82%E6%9E%9C%E5%BA%94%E7%94%A8%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C) ## 修复 - 修复由于应用热键的输入检查导致的部分情况下的性能问题。 --- > If the application fails to start or encounters permission issues, please refer [Wiki: If the App not work properly](https://github.com/Caldis/Mos/wiki/If-the-App-not-work-properly) ## Fixes - Fixed a performance issue in some cases caused by input checks for app hotkeys.",
+   "assets": [
+    {
+     "name": "Mos.Versions.4.2.1-20260531.1.zip",
+     "size": 12127893,
+     "downloads": 360160,
+     "url": "https://github.com/Caldis/Mos/releases/download/4.2.1/Mos.Versions.4.2.1-20260531.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.2.0",
+   "name": "4.2.0",
+   "published_at": "2026-05-05T07:20:34Z",
+   "created_at": "2026-05-04T18:20:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.2.0",
+   "body": "<img width=\"1600\" height=\"855\" alt=\"HHE1srza8AAw3hF\" src=\"https://github.com/user-attachments/assets/93a0505a-359d-4478-8098-b60fb944454b\" /> 《The Boys》 --- > 如果应用无法启动或遇到权限问题, 请参考 [Wiki: 如果应用无法正常运行](https://github.com/Caldis/Mos/wiki/%E5%A6%82%E6%9E%9C%E5%BA%94%E7%94%A8%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C) ## 新功能 - 新增 Logi/HID++ 原生支持, 可识别 Bolt/Unifying 接收器与蓝牙直连设备按钮, 并支持分配 Logi 专有事件 - 相关协议参考了大量项目的逆向工程, 感谢 https://github.com/pwr-Solaar/Solaar 等项目的开源 - 按钮绑定新增「打开…」动作, 可启动 App、运行脚本或打开任意文件, 支持拖拽选择与启动参数 - 按钮绑定新增「自定义…」录制、可更灵活的鼠标按键动作 - 滚动功能现在支持绑定任意自定义按键 ## 优化 - 新增捷克语本地化, 感谢 @karelfh ## 修复 - 修复滚动选项等值比较方向错误, 感谢 @seng1e - 修复辅助功能权限在运行中被撤销后, 可能阻断系统输入的问题 - 修复按键映射功能导致在部分应用中左键点击异常的问题 https://github.com/Caldis/Mos/issues/890 - 改进 DisplayLink 异常和屏幕变化后的平滑滚动恢复路径, 降低滚动异常或卡住的风险 - 修复自定义按键录制、纯修饰键显示、同时松开修饰键识别和录制期间误触发动作的问题 --- > If the application fails to start or encounters permission issues, please refer [Wiki: If the App not work properly](https://github.com/Caldis/Mos/wiki/If-the-App-not-work-properly) ## New Features - Added native Logi/HID++ support for Bolt/Unifying receivers and Bluetooth direct-connected device buttons, with support for assigning Logi-specific events. - The relat…",
+   "assets": [
+    {
+     "name": "Mos.Versions.4.2.0-20260505.1.zip",
+     "size": 12114928,
+     "downloads": 81202,
+     "url": "https://github.com/Caldis/Mos/releases/download/4.2.0/Mos.Versions.4.2.0-20260505.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.0.2",
+   "name": "4.0.2",
+   "published_at": "2026-03-08T14:33:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.2-20260308.2.zip"
+   ]
+  },
+  {
+   "tag": "4.0.1",
+   "name": "4.0.1",
+   "published_at": "2026-03-07T17:21:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.1-20260308.1.zip"
+   ]
+  },
+  {
+   "tag": "4.0.0",
+   "name": "4.0.0「NEW BORN」",
+   "published_at": "2026-02-22T13:35:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.0-20260220.1.zip"
+   ]
+  },
+  {
+   "tag": "4.0.0-beta-20260201.1",
+   "name": "4.0.0-beta-20260201.1",
+   "published_at": "2026-02-01T17:29:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.0-beta-20260201.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.0-beta-20260201.1.zip"
+   ]
+  },
+  {
+   "tag": "4.0.0-beta-1201",
+   "name": "4.0.0-beta-20251201",
+   "published_at": "2025-12-01T04:40:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.0-beta-1201",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.0-beta-1201-123826.zip"
+   ]
+  },
+  {
+   "tag": "4.0.0-beta-1105",
+   "name": "4.0.0-beta-20251105",
+   "published_at": "2025-11-05T07:49:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.0-beta-1105",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.0-beta-1105-100331.zip"
+   ]
+  },
+  {
+   "tag": "4.0.0-beta-1102",
+   "name": "4.0.0-beta-20251102",
+   "published_at": "2025-11-01T18:08:24Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/4.0.0-beta-1102",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.4.0.0-beta-1102-221754.zip"
+   ]
+  },
+  {
+   "tag": "3.5.0",
+   "name": "3.5.0",
+   "published_at": "2025-01-11T09:32:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.3.5.0.dmg"
+   ]
+  },
+  {
+   "tag": "3.4.1",
+   "name": "3.4.1",
+   "published_at": "2022-10-08T07:28:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.4.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.3.4.1.dmg"
+   ]
+  },
+  {
+   "tag": "3.4.0",
+   "name": "3.4.0",
+   "published_at": "2022-10-01T14:25:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.4.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Mos.Versions.3.4.0.dmg",
+    "Mos.Versions.3.4.1.dmg"
+   ]
+  },
+  {
+   "tag": "3.3.2",
+   "name": "3.3.2",
+   "published_at": "2021-02-21T06:11:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.3.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.3.3.2.dmg"
+   ]
+  },
+  {
+   "tag": "3.3.1",
+   "name": "3.3.1",
+   "published_at": "2021-02-20T08:09:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.3.3.1.dmg"
+   ]
+  },
+  {
+   "tag": "3.1.0",
+   "name": "实在是鸽的太久了 | Long Time No See",
+   "published_at": "2020-07-08T07:35:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/3.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.3.1.0.dmg"
+   ]
+  },
+  {
+   "tag": "2.4.0-beta",
+   "name": "2.4.0-beta",
+   "published_at": "2018-11-06T06:10:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.4.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.2.4.0-beta.dmg"
+   ]
+  },
+  {
+   "tag": "2.3.0",
+   "name": "2.3.0",
+   "published_at": "2018-07-10T15:18:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.2.3.0.dmg"
+   ]
+  },
+  {
+   "tag": "2.2.6",
+   "name": "2.2.6",
+   "published_at": "2018-06-03T07:12:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.2.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.2.2.6.dmg"
+   ]
+  },
+  {
+   "tag": "2.2.2",
+   "name": "2.2.2",
+   "published_at": "2018-05-10T15:00:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.2.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.2.2.2.dmg"
+   ]
+  },
+  {
+   "tag": "2.2.0",
+   "name": "2.2.0",
+   "published_at": "2018-04-06T07:00:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Versions.2.2.0.dmg"
+   ]
+  },
+  {
+   "tag": "2.0.0",
+   "name": "2.0.0",
+   "published_at": "2018-03-25T16:31:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/2.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.2.0.0.dmg"
+   ]
+  },
+  {
+   "tag": "1.7.0",
+   "name": "1.7.0",
+   "published_at": "2017-11-05T09:25:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.7.0.dmg"
+   ]
+  },
+  {
+   "tag": "1.6.1",
+   "name": "1.6.1",
+   "published_at": "2017-09-02T04:47:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.6.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.6.1.dmg"
+   ]
+  },
+  {
+   "tag": "1.6.0",
+   "name": "1.6.0",
+   "published_at": "2017-08-20T13:50:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.6.0.dmg"
+   ]
+  },
+  {
+   "tag": "1.0",
+   "name": "1.0",
+   "published_at": "2017-03-24T14:30:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.4.1",
+   "name": "1.4.1",
+   "published_at": "2017-03-24T14:30:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.5.0",
+   "name": "1.5.0",
+   "published_at": "2017-03-24T14:27:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.5.0.dmg"
+   ]
+  },
+  {
+   "tag": "1.4.4",
+   "name": "1.4.4",
+   "published_at": "2017-02-21T15:31:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.4.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.4.4.dmg"
+   ]
+  },
+  {
+   "tag": "1.4.2",
+   "name": "1.4.2",
+   "published_at": "2017-02-10T14:47:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Caldis/Mos/releases/tag/1.4.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Mos.Version.1.4.2.dmg"
+   ]
+  }
+ ]
+}

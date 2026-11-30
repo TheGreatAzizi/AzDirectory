@@ -1,0 +1,1378 @@
+{
+ "slug": "trufflesecurity-trufflehog",
+ "id": "trufflesecurity/trufflehog",
+ "name": "Trufflehog",
+ "repo_name": "trufflehog",
+ "owner": "trufflesecurity",
+ "description": "Find, verify, and analyze leaked credentials",
+ "homepage": "https://trufflesecurity.com",
+ "repo_url": "https://github.com/trufflesecurity/trufflehog",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/79229934?v=4",
+ "icon_url": "https://github.com/trufflesecurity.png?size=200",
+ "stars": 29807,
+ "forks": 2828,
+ "watchers": 216,
+ "open_issues": 642,
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "topics": [
+  "credentials",
+  "devsecops",
+  "dynamic-analysis",
+  "precommit",
+  "scanning",
+  "secret",
+  "secret-management",
+  "secrets",
+  "security",
+  "security-tools",
+  "trufflehog",
+  "verification"
+ ],
+ "tags": [
+  "credentials",
+  "devsecops",
+  "dynamic-analysis",
+  "precommit",
+  "scanning",
+  "secret",
+  "secret-management",
+  "secrets",
+  "security",
+  "security-tools",
+  "trufflehog",
+  "verification"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2016-12-31T05:08:12Z",
+ "updated_at": "2026-11-30T07:34:10Z",
+ "pushed_at": "2026-11-30T02:13:00Z",
+ "releases_count": 30,
+ "assets_count": 174,
+ "total_downloads": 12190721,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v3.100.1",
+  "name": "v3.100.1",
+  "published_at": "2026-11-23T18:17:54Z",
+  "prerelease": false,
+  "url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.100.1",
+  "assets": [
+   {
+    "name": "trufflehog_3.100.1_checksums.txt",
+    "size": 630,
+    "downloads": 47967,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "trufflehog_3.100.1_checksums.txt.pem",
+    "size": 3360,
+    "downloads": 1043,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt.pem",
+    "kind": "checksum",
+    "format": "pem",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "trufflehog_3.100.1_checksums.txt.sig",
+    "size": 96,
+    "downloads": 1019,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "trufflehog_3.100.1_darwin_amd64.tar.gz",
+    "size": 80963599,
+    "downloads": 1061,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trufflehog_3.100.1_darwin_arm64.tar.gz",
+    "size": 76691916,
+    "downloads": 7557,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trufflehog_3.100.1_linux_amd64.tar.gz",
+    "size": 36720105,
+    "downloads": 195155,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trufflehog_3.100.1_linux_arm64.tar.gz",
+    "size": 30841989,
+    "downloads": 25521,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trufflehog_3.100.1_windows_amd64.tar.gz",
+    "size": 78370088,
+    "downloads": 8200,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_windows_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trufflehog_3.100.1_windows_arm64.tar.gz",
+    "size": 71705859,
+    "downloads": 123,
+    "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_windows_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-06-02T06:20:51Z",
+ "last_release_at": "2026-11-23T18:17:54Z",
+ "releases": [
+  {
+   "tag": "v3.100.1",
+   "name": "v3.100.1",
+   "published_at": "2026-11-23T18:17:54Z",
+   "created_at": "2026-11-20T19:05:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.100.1",
+   "body": "## What's Changed * Update aws-sdk-go-v2 monorepo by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5535 * Update module cloud.google.com/go/secretmanager to v1.24.0 by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5537 * Make PrivateKey passphrase cracking respect its context timeout by @martinlocklear in https://github.com/trufflesecurity/trufflehog/pull/5558 **Full Changelog**: https://github.com/trufflesecurity/trufflehog/compare/v3.100.0...v3.100.1",
+   "assets": [
+    {
+     "name": "trufflehog_3.100.1_checksums.txt",
+     "size": 630,
+     "downloads": 47967,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.1_checksums.txt.pem",
+     "size": 3360,
+     "downloads": 1043,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt.pem",
+     "kind": "checksum",
+     "format": "pem",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.1_checksums.txt.sig",
+     "size": 96,
+     "downloads": 1019,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_checksums.txt.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.1_darwin_amd64.tar.gz",
+     "size": 80963599,
+     "downloads": 1061,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.1_darwin_arm64.tar.gz",
+     "size": 76691916,
+     "downloads": 7557,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.1_linux_amd64.tar.gz",
+     "size": 36720105,
+     "downloads": 195155,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.1_linux_arm64.tar.gz",
+     "size": 30841989,
+     "downloads": 25521,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.1_windows_amd64.tar.gz",
+     "size": 78370088,
+     "downloads": 8200,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_windows_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.1_windows_arm64.tar.gz",
+     "size": 71705859,
+     "downloads": 123,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.1/trufflehog_3.100.1_windows_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.100.0",
+   "name": "v3.100.0",
+   "published_at": "2026-11-19T22:17:48Z",
+   "created_at": "2026-11-19T22:07:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.100.0",
+   "body": "## What's Changed * Clean up Stdin source logging for per-source debug by @kashifkhan0771 in https://github.com/trufflesecurity/trufflehog/pull/5542 * Add metrics and a follow-up log for detectors that ignore their timeout by @martinlocklear in https://github.com/trufflesecurity/trufflehog/pull/5550 * Update module go.opentelemetry.io/otel/sdk to v1.47.0 [SECURITY] by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5559 * Clean up JSON enumerator source logging for per-source debug by @kashifkhan0771 in https://github.com/trufflesecurity/trufflehog/pull/5554 * Lukem ts/update digitaloceanv2 detector by @lukem-ts in https://github.com/trufflesecurity/trufflehog/pull/5545 * Add upsert_error to AWSSecretsManager source metadata by @Ahmer-Zuberi in https://github.com/trufflesecurity/trufflehog/pull/5566 * Make result ordering more deterministic and scope dedupe to the job by @LavishGent in https://github.com/trufflesecurity/trufflehog/pull/5540 * only treat HubSpot MISSING_SCOPES 403s as live tokens by @jordanTunstill in https://github.com/trufflesecurity/trufflehog/pull/5582 * feat(detectors): add Baseten API key detector by @sp3nx0r in https://github.com/truffle…",
+   "assets": [
+    {
+     "name": "trufflehog_3.100.0_checksums.txt",
+     "size": 630,
+     "downloads": 42836,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.0_checksums.txt.pem",
+     "size": 3360,
+     "downloads": 11355,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_checksums.txt.pem",
+     "kind": "checksum",
+     "format": "pem",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.0_checksums.txt.sig",
+     "size": 96,
+     "downloads": 11337,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_checksums.txt.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.100.0_darwin_amd64.tar.gz",
+     "size": 80281314,
+     "downloads": 378,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.0_darwin_arm64.tar.gz",
+     "size": 76030284,
+     "downloads": 5592,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.0_linux_amd64.tar.gz",
+     "size": 36340720,
+     "downloads": 130380,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.0_linux_arm64.tar.gz",
+     "size": 30522614,
+     "downloads": 13182,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.0_windows_amd64.tar.gz",
+     "size": 77651025,
+     "downloads": 6989,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_windows_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.100.0_windows_arm64.tar.gz",
+     "size": 71043318,
+     "downloads": 103,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.100.0/trufflehog_3.100.0_windows_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.99.9",
+   "name": "v3.99.9",
+   "published_at": "2026-11-12T21:05:01Z",
+   "created_at": "2026-11-12T20:55:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.9",
+   "body": "## What's Changed * Update module github.com/go-jose/go-jose/v4 to v4.1.6 [SECURITY] by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5490 * Update module golang.org/x/net to v0.62.0 [SECURITY] by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5492 * Add Interrupt and UserActionable errors by @mcastorina in https://github.com/trufflesecurity/trufflehog/pull/5491 * Clean up Postman source logging for per-source debug by @kashifkhan0771 in https://github.com/trufflesecurity/trufflehog/pull/5510 * Clean up GCS source logging for per-source debug by @kashifkhan0771 in https://github.com/trufflesecurity/trufflehog/pull/5509 * Use shared logtest helpers in source debug logging tests by @kashifkhan0771 in https://github.com/trufflesecurity/trufflehog/pull/5519 * Fix Git diff scans at shallow clone boundaries by @bIackr0se in https://github.com/trufflesecurity/trufflehog/pull/5360 * Update github-actions by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5478 * Update module go.mongodb.org/mongo-driver to v1.17.10 by @renovate[bot] in https://github.com/trufflesecurity/trufflehog/pull/5505 * Update module github.com/ulikuni…",
+   "assets": [
+    {
+     "name": "trufflehog_3.99.9_checksums.txt",
+     "size": 624,
+     "downloads": 77105,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.99.9_checksums.txt.pem",
+     "size": 3352,
+     "downloads": 7456,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_checksums.txt.pem",
+     "kind": "checksum",
+     "format": "pem",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.99.9_checksums.txt.sig",
+     "size": 96,
+     "downloads": 7413,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_checksums.txt.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "trufflehog_3.99.9_darwin_amd64.tar.gz",
+     "size": 80126609,
+     "downloads": 1332,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.99.9_darwin_arm64.tar.gz",
+     "size": 75911687,
+     "downloads": 10114,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.99.9_linux_amd64.tar.gz",
+     "size": 36283707,
+     "downloads": 267726,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.99.9_linux_arm64.tar.gz",
+     "size": 30473247,
+     "downloads": 33494,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.99.9_windows_amd64.tar.gz",
+     "size": 77546391,
+     "downloads": 14305,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_windows_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trufflehog_3.99.9_windows_arm64.tar.gz",
+     "size": 70930593,
+     "downloads": 116,
+     "url": "https://github.com/trufflesecurity/trufflehog/releases/download/v3.99.9/trufflehog_3.99.9_windows_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.99.8",
+   "name": "v3.99.8",
+   "published_at": "2026-11-02T18:38:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.8",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.8_darwin_amd64.tar.gz",
+    "trufflehog_3.99.8_darwin_arm64.tar.gz",
+    "trufflehog_3.99.8_linux_amd64.tar.gz",
+    "trufflehog_3.99.8_linux_arm64.tar.gz",
+    "trufflehog_3.99.8_windows_amd64.tar.gz",
+    "trufflehog_3.99.8_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.7",
+   "name": "v3.99.7",
+   "published_at": "2026-10-24T06:04:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.7",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.7_darwin_amd64.tar.gz",
+    "trufflehog_3.99.7_darwin_arm64.tar.gz",
+    "trufflehog_3.99.7_linux_amd64.tar.gz",
+    "trufflehog_3.99.7_linux_arm64.tar.gz",
+    "trufflehog_3.99.7_windows_amd64.tar.gz",
+    "trufflehog_3.99.7_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.6",
+   "name": "v3.99.6",
+   "published_at": "2026-10-24T04:27:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.6_darwin_amd64.tar.gz",
+    "trufflehog_3.99.6_darwin_arm64.tar.gz",
+    "trufflehog_3.99.6_linux_amd64.tar.gz",
+    "trufflehog_3.99.6_linux_arm64.tar.gz",
+    "trufflehog_3.99.6_windows_amd64.tar.gz",
+    "trufflehog_3.99.6_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.4",
+   "name": "v3.99.4",
+   "published_at": "2026-10-22T15:02:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.4_darwin_amd64.tar.gz",
+    "trufflehog_3.99.4_darwin_arm64.tar.gz",
+    "trufflehog_3.99.4_linux_amd64.tar.gz",
+    "trufflehog_3.99.4_linux_arm64.tar.gz",
+    "trufflehog_3.99.4_windows_amd64.tar.gz",
+    "trufflehog_3.99.4_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.3",
+   "name": "v3.99.3",
+   "published_at": "2026-10-19T18:21:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.3_darwin_amd64.tar.gz",
+    "trufflehog_3.99.3_darwin_arm64.tar.gz",
+    "trufflehog_3.99.3_linux_amd64.tar.gz",
+    "trufflehog_3.99.3_linux_arm64.tar.gz",
+    "trufflehog_3.99.3_windows_amd64.tar.gz",
+    "trufflehog_3.99.3_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.2",
+   "name": "v3.99.2",
+   "published_at": "2026-10-08T13:54:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.2_darwin_amd64.tar.gz",
+    "trufflehog_3.99.2_darwin_arm64.tar.gz",
+    "trufflehog_3.99.2_linux_amd64.tar.gz",
+    "trufflehog_3.99.2_linux_arm64.tar.gz",
+    "trufflehog_3.99.2_windows_amd64.tar.gz",
+    "trufflehog_3.99.2_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.1",
+   "name": "v3.99.1",
+   "published_at": "2026-10-08T10:19:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.1_darwin_amd64.tar.gz",
+    "trufflehog_3.99.1_darwin_arm64.tar.gz",
+    "trufflehog_3.99.1_linux_amd64.tar.gz",
+    "trufflehog_3.99.1_linux_arm64.tar.gz",
+    "trufflehog_3.99.1_windows_amd64.tar.gz",
+    "trufflehog_3.99.1_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.99.0",
+   "name": "v3.99.0",
+   "published_at": "2026-10-06T17:44:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.99.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.99.0_darwin_amd64.tar.gz",
+    "trufflehog_3.99.0_darwin_arm64.tar.gz",
+    "trufflehog_3.99.0_linux_amd64.tar.gz",
+    "trufflehog_3.99.0_linux_arm64.tar.gz",
+    "trufflehog_3.99.0_windows_amd64.tar.gz",
+    "trufflehog_3.99.0_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.98.1",
+   "name": "v3.98.1",
+   "published_at": "2026-10-06T11:57:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.98.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.98.1_darwin_amd64.tar.gz",
+    "trufflehog_3.98.1_darwin_arm64.tar.gz",
+    "trufflehog_3.98.1_linux_amd64.tar.gz",
+    "trufflehog_3.98.1_linux_arm64.tar.gz",
+    "trufflehog_3.98.1_windows_amd64.tar.gz",
+    "trufflehog_3.98.1_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.98.0",
+   "name": "v3.98.0",
+   "published_at": "2026-10-05T17:39:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.98.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.98.0_darwin_amd64.tar.gz",
+    "trufflehog_3.98.0_darwin_arm64.tar.gz",
+    "trufflehog_3.98.0_linux_amd64.tar.gz",
+    "trufflehog_3.98.0_linux_arm64.tar.gz",
+    "trufflehog_3.98.0_windows_amd64.tar.gz",
+    "trufflehog_3.98.0_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.9",
+   "name": "v3.97.9",
+   "published_at": "2026-09-24T09:11:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.9",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.9_darwin_amd64.tar.gz",
+    "trufflehog_3.97.9_darwin_arm64.tar.gz",
+    "trufflehog_3.97.9_linux_amd64.tar.gz",
+    "trufflehog_3.97.9_linux_arm64.tar.gz",
+    "trufflehog_3.97.9_windows_amd64.tar.gz",
+    "trufflehog_3.97.9_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.8",
+   "name": "v3.97.8",
+   "published_at": "2026-09-23T18:11:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.8",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.8_darwin_amd64.tar.gz",
+    "trufflehog_3.97.8_darwin_arm64.tar.gz",
+    "trufflehog_3.97.8_linux_amd64.tar.gz",
+    "trufflehog_3.97.8_linux_arm64.tar.gz",
+    "trufflehog_3.97.8_windows_amd64.tar.gz",
+    "trufflehog_3.97.8_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.7",
+   "name": "v3.97.7",
+   "published_at": "2026-09-23T16:44:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.7",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.7_darwin_amd64.tar.gz",
+    "trufflehog_3.97.7_darwin_arm64.tar.gz",
+    "trufflehog_3.97.7_linux_amd64.tar.gz",
+    "trufflehog_3.97.7_linux_arm64.tar.gz",
+    "trufflehog_3.97.7_windows_amd64.tar.gz",
+    "trufflehog_3.97.7_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.6",
+   "name": "v3.97.6",
+   "published_at": "2026-09-22T15:08:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.6_darwin_amd64.tar.gz",
+    "trufflehog_3.97.6_darwin_arm64.tar.gz",
+    "trufflehog_3.97.6_linux_amd64.tar.gz",
+    "trufflehog_3.97.6_linux_arm64.tar.gz",
+    "trufflehog_3.97.6_windows_amd64.tar.gz",
+    "trufflehog_3.97.6_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.5",
+   "name": "v3.97.5",
+   "published_at": "2026-09-16T17:37:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.5_darwin_amd64.tar.gz",
+    "trufflehog_3.97.5_darwin_arm64.tar.gz",
+    "trufflehog_3.97.5_linux_amd64.tar.gz",
+    "trufflehog_3.97.5_linux_arm64.tar.gz",
+    "trufflehog_3.97.5_windows_amd64.tar.gz",
+    "trufflehog_3.97.5_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.4",
+   "name": "v3.97.4",
+   "published_at": "2026-09-03T20:01:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.4_darwin_amd64.tar.gz",
+    "trufflehog_3.97.4_darwin_arm64.tar.gz",
+    "trufflehog_3.97.4_linux_amd64.tar.gz",
+    "trufflehog_3.97.4_linux_arm64.tar.gz",
+    "trufflehog_3.97.4_windows_amd64.tar.gz",
+    "trufflehog_3.97.4_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.3",
+   "name": "v3.97.3",
+   "published_at": "2026-09-03T16:52:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.3_darwin_amd64.tar.gz",
+    "trufflehog_3.97.3_darwin_arm64.tar.gz",
+    "trufflehog_3.97.3_linux_amd64.tar.gz",
+    "trufflehog_3.97.3_linux_arm64.tar.gz",
+    "trufflehog_3.97.3_windows_amd64.tar.gz",
+    "trufflehog_3.97.3_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.2",
+   "name": "v3.97.2",
+   "published_at": "2026-09-02T16:55:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.2_darwin_amd64.tar.gz",
+    "trufflehog_3.97.2_darwin_arm64.tar.gz",
+    "trufflehog_3.97.2_linux_amd64.tar.gz",
+    "trufflehog_3.97.2_linux_arm64.tar.gz",
+    "trufflehog_3.97.2_windows_amd64.tar.gz",
+    "trufflehog_3.97.2_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.1",
+   "name": "v3.97.1",
+   "published_at": "2026-08-24T16:53:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.1_darwin_amd64.tar.gz",
+    "trufflehog_3.97.1_darwin_arm64.tar.gz",
+    "trufflehog_3.97.1_linux_amd64.tar.gz",
+    "trufflehog_3.97.1_linux_arm64.tar.gz",
+    "trufflehog_3.97.1_windows_amd64.tar.gz",
+    "trufflehog_3.97.1_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.97.0",
+   "name": "v3.97.0",
+   "published_at": "2026-08-14T18:35:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.97.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.97.0_darwin_amd64.tar.gz",
+    "trufflehog_3.97.0_darwin_arm64.tar.gz",
+    "trufflehog_3.97.0_linux_amd64.tar.gz",
+    "trufflehog_3.97.0_linux_arm64.tar.gz",
+    "trufflehog_3.97.0_windows_amd64.tar.gz",
+    "trufflehog_3.97.0_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.96.0",
+   "name": "v3.96.0",
+   "published_at": "2026-07-24T18:23:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.96.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.96.0_darwin_amd64.tar.gz",
+    "trufflehog_3.96.0_darwin_arm64.tar.gz",
+    "trufflehog_3.96.0_linux_amd64.tar.gz",
+    "trufflehog_3.96.0_linux_arm64.tar.gz",
+    "trufflehog_3.96.0_windows_amd64.tar.gz",
+    "trufflehog_3.96.0_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.9",
+   "name": "v3.95.9",
+   "published_at": "2026-07-09T23:09:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.9",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.95.9_darwin_amd64.tar.gz",
+    "trufflehog_3.95.9_darwin_arm64.tar.gz",
+    "trufflehog_3.95.9_linux_amd64.tar.gz",
+    "trufflehog_3.95.9_linux_arm64.tar.gz",
+    "trufflehog_3.95.9_windows_amd64.tar.gz",
+    "trufflehog_3.95.9_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.8",
+   "name": "v3.95.8",
+   "published_at": "2026-07-02T18:54:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.8",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.95.8_darwin_amd64.tar.gz",
+    "trufflehog_3.95.8_darwin_arm64.tar.gz",
+    "trufflehog_3.95.8_linux_amd64.tar.gz",
+    "trufflehog_3.95.8_linux_arm64.tar.gz",
+    "trufflehog_3.95.8_windows_amd64.tar.gz",
+    "trufflehog_3.95.8_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.7",
+   "name": "v3.95.7",
+   "published_at": "2026-06-29T15:50:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.7",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.95.7_darwin_amd64.tar.gz",
+    "trufflehog_3.95.7_darwin_arm64.tar.gz",
+    "trufflehog_3.95.7_linux_amd64.tar.gz",
+    "trufflehog_3.95.7_linux_arm64.tar.gz",
+    "trufflehog_3.95.7_windows_amd64.tar.gz",
+    "trufflehog_3.95.7_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.6",
+   "name": "v3.95.6",
+   "published_at": "2026-06-18T14:38:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.95.6_darwin_amd64.tar.gz",
+    "trufflehog_3.95.6_darwin_arm64.tar.gz",
+    "trufflehog_3.95.6_linux_amd64.tar.gz",
+    "trufflehog_3.95.6_linux_arm64.tar.gz",
+    "trufflehog_3.95.6_windows_amd64.tar.gz",
+    "trufflehog_3.95.6_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.5",
+   "name": "v3.95.5",
+   "published_at": "2026-06-02T16:10:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "trufflehog_3.95.5_darwin_amd64.tar.gz",
+    "trufflehog_3.95.5_darwin_arm64.tar.gz",
+    "trufflehog_3.95.5_linux_amd64.tar.gz",
+    "trufflehog_3.95.5_linux_arm64.tar.gz",
+    "trufflehog_3.95.5_windows_amd64.tar.gz",
+    "trufflehog_3.95.5_windows_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.95.4",
+   "name": "v3.95.4",
+   "published_at": "2026-06-02T06:20:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/trufflesecurity/trufflehog/releases/tag/v3.95.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

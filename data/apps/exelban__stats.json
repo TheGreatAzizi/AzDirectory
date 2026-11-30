@@ -1,0 +1,656 @@
+{
+ "slug": "exelban-stats",
+ "id": "exelban/stats",
+ "name": "Stats",
+ "repo_name": "stats",
+ "owner": "exelban",
+ "description": "macOS system monitor in your menu bar",
+ "homepage": "https://mac-stats.com",
+ "repo_url": "https://github.com/exelban/stats",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13332412?v=4",
+ "icon_url": "https://github.com/exelban.png?size=200",
+ "stars": 43755,
+ "forks": 1657,
+ "watchers": 149,
+ "open_issues": 19,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "battery",
+  "bluetooth",
+  "clock",
+  "cpu",
+  "disk",
+  "fans",
+  "gpu",
+  "macos",
+  "menubar",
+  "monitor",
+  "network",
+  "sensors",
+  "stats",
+  "temperature"
+ ],
+ "tags": [
+  "battery",
+  "bluetooth",
+  "clock",
+  "cpu",
+  "disk",
+  "fans",
+  "gpu",
+  "macos",
+  "menubar",
+  "monitor",
+  "network",
+  "sensors",
+  "stats",
+  "temperature"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2019-05-29T19:24:56Z",
+ "updated_at": "2026-11-30T08:13:41Z",
+ "pushed_at": "2026-11-29T10:42:53Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 4583271,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.1.2",
+  "name": "v3.1.2",
+  "published_at": "2026-11-29T10:42:53Z",
+  "prerelease": false,
+  "url": "https://github.com/exelban/stats/releases/tag/v3.1.2",
+  "assets": [
+   {
+    "name": "Stats.dmg",
+    "size": 8762918,
+    "downloads": 32525,
+    "url": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-06-07T09:39:58Z",
+ "last_release_at": "2026-11-29T10:42:53Z",
+ "releases": [
+  {
+   "tag": "v3.1.2",
+   "name": "v3.1.2",
+   "published_at": "2026-11-29T10:42:53Z",
+   "created_at": "2026-11-29T10:38:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.1.2",
+   "body": "## Bug fixes - fix: fixed not locking popup view when moving - fix: added pie chart line width support ## New features - feat: redesigned Clock popup view - feat: redesigned Network popup view - feat: redesigned Sensors popup view - feat: redesigned Battery popup view - feat: redesigned Disk popup view - feat: redesigned RAM popup view - feat: redesigned GPU popup view - feat: redesigned CPU popup view ## Localization - lang: fixed translations",
+   "assets": [
+    {
+     "name": "Stats.dmg",
+     "size": 8762918,
+     "downloads": 32525,
+     "url": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.1.1",
+   "name": "v3.1.1",
+   "published_at": "2026-11-22T11:18:48Z",
+   "created_at": "2026-11-22T11:18:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.1.1",
+   "body": "## Bug fixes - fix: fixed popup staying open after clicking the button/link that should close popup after - fix: fixed fan helper removal when the helper fails to respond - fix: fixed zero memory formatting to show 0 KB (#3750) ## New features - feat: added SwiftLint rules and fixed the resulting warnings - feat: shared Remote snapshots and reduced sensor payload size - feat: added a gradient fill option to the Network chart widget (#3755) - feat: optimized widget previews and database operations - feat: loaded module previews on demand while preserving readings and chart history - feat: reduced memory usage by loading windows on demand and releasing hidden popup content ## Localization - lang: added missing translations",
+   "assets": [
+    {
+     "name": "Stats.dmg",
+     "size": 8386915,
+     "downloads": 191385,
+     "url": "https://github.com/exelban/stats/releases/download/v3.1.1/Stats.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "v3.1.0",
+   "published_at": "2026-11-15T12:14:20Z",
+   "created_at": "2026-11-15T12:14:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.1.0",
+   "body": "## Bug fixes - fix: fixed localized thousands and decimal separators in memory values (#3722) ## New features - feat: added an option to open a full popup view in combined mode with key - feat: added an option to disable gradient fill in the Line chart widget (#3732) - feat: added an option to have one widget in the menu bar when combined option is enabled - feat: dropped render and tiler utilization from the GPU module - feat: initialized memory usage in the GPU module ## Localization - lang: added translations for Memory usage history and Menu bar and removed the unused Show icon instead of widgets key - lang: fixed missing/old translations",
+   "assets": [
+    {
+     "name": "Stats.dmg",
+     "size": 8257600,
+     "downloads": 194697,
+     "url": "https://github.com/exelban/stats/releases/download/v3.1.0/Stats.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.0.26",
+   "name": "v3.0.26",
+   "published_at": "2026-11-08T11:43:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.26",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.25",
+   "name": "v3.0.25",
+   "published_at": "2026-11-04T09:57:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.25",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.24",
+   "name": "v3.0.24",
+   "published_at": "2026-11-01T12:01:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.24",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.23",
+   "name": "v3.0.23",
+   "published_at": "2026-10-25T11:10:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.23",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.22",
+   "name": "v3.0.22",
+   "published_at": "2026-10-18T09:39:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.22",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.21",
+   "name": "v3.0.21",
+   "published_at": "2026-10-11T10:15:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.21",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.20",
+   "name": "v3.0.20",
+   "published_at": "2026-10-04T10:53:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.20",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.19",
+   "name": "v3.0.19",
+   "published_at": "2026-09-29T15:08:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.19",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.18",
+   "name": "v3.0.18",
+   "published_at": "2026-09-27T09:25:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.18",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.17",
+   "name": "v3.0.17",
+   "published_at": "2026-09-20T17:42:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.17",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.16",
+   "name": "v3.0.16",
+   "published_at": "2026-09-13T09:28:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.16",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.15",
+   "name": "v3.0.15",
+   "published_at": "2026-09-06T11:06:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.15",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.14",
+   "name": "v3.0.14",
+   "published_at": "2026-08-30T08:54:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.14",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.13",
+   "name": "v3.0.13",
+   "published_at": "2026-08-23T21:33:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.13",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.12",
+   "name": "v3.0.12",
+   "published_at": "2026-08-23T12:39:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.12",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.11",
+   "name": "v3.0.11",
+   "published_at": "2026-08-09T10:06:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.11",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.10",
+   "name": "v3.0.10",
+   "published_at": "2026-08-02T11:59:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.10",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.9",
+   "name": "v3.0.9",
+   "published_at": "2026-07-19T11:47:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.9",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.8",
+   "name": "v3.0.8",
+   "published_at": "2026-07-12T16:52:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.7",
+   "name": "v3.0.7",
+   "published_at": "2026-07-07T16:37:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.6",
+   "name": "v3.0.6",
+   "published_at": "2026-07-05T10:51:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.5",
+   "name": "v3.0.5",
+   "published_at": "2026-06-28T15:34:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.4",
+   "name": "v3.0.4",
+   "published_at": "2026-06-21T12:52:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.3",
+   "name": "v3.0.3",
+   "published_at": "2026-06-14T15:28:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "v3.0.2",
+   "published_at": "2026-06-14T14:59:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1",
+   "published_at": "2026-06-07T18:51:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "v3.0.0",
+   "published_at": "2026-06-07T09:39:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/exelban/stats/releases/tag/v3.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Stats.dmg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "slug": "mawww-kakoune",
+ "id": "mawww/kakoune",
+ "name": "Kakoune",
+ "repo_name": "kakoune",
+ "owner": "mawww",
+ "description": "mawww's experiment for a better code editor",
+ "homepage": "http://kakoune.org",
+ "repo_url": "https://github.com/mawww/kakoune",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/51221?v=4",
+ "icon_url": "https://github.com/mawww.png?size=200",
+ "stars": 11162,
+ "forks": 787,
+ "watchers": 107,
+ "open_issues": 928,
+ "language": "C++",
+ "license": "Unlicense",
+ "topics": [
+  "c-plus-plus",
+  "console-application",
+  "kakoune",
+  "modal-editing",
+  "text-editor",
+  "vim"
+ ],
+ "tags": [
+  "c-plus-plus",
+  "console-application",
+  "kakoune",
+  "modal-editing",
+  "text-editor",
+  "vim"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2011-11-03T12:43:55Z",
+ "updated_at": "2026-11-30T04:03:04Z",
+ "pushed_at": "2026-11-25T09:09:52Z",
+ "releases_count": 21,
+ "assets_count": 27,
+ "total_downloads": 39616,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "tar.bz2"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.bz2"
+  ],
+  "linux": [
+   "tar.bz2"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2026.05.21",
+  "name": "Kakoune 2026.05.21",
+  "published_at": "2026-05-21T01:32:00Z",
+  "prerelease": false,
+  "url": "https://github.com/mawww/kakoune/releases/tag/v2026.05.21",
+  "assets": [
+   {
+    "name": "kakoune-2026.05.21.tar.bz2",
+    "size": 639744,
+    "downloads": 976,
+    "url": "https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-2026.05.21.tar.bz2",
+    "kind": "archive",
+    "format": "tar.bz2",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kakoune-v2026.05.21-linux.tar.bz2",
+    "size": 1609777,
+    "downloads": 1265,
+    "url": "https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-v2026.05.21-linux.tar.bz2",
+    "kind": "archive",
+    "format": "tar.bz2",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2018-04-09T07:15:57Z",
+ "last_release_at": "2026-05-21T01:32:00Z",
+ "releases": [
+  {
+   "tag": "v2026.05.21",
+   "name": "Kakoune 2026.05.21",
+   "published_at": "2026-05-21T01:32:00Z",
+   "created_at": "2026-05-21T01:23:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2026.05.21",
+   "body": "* Support the `\\N` escape sequence in regex (like in PCRE, matches `[^\\n]`). * `enter-user-mode` support the `-count` and `-register` switches to forward those parameters to the underlying normal mode * `arrange-buffers -back` switch to arrange provided buffers to the back of the buffer list * Some bug and portability fixes reported since latest release",
+   "assets": [
+    {
+     "name": "kakoune-2026.05.21.tar.bz2",
+     "size": 639744,
+     "downloads": 976,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-2026.05.21.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kakoune-v2026.05.21-linux.tar.bz2",
+     "size": 1609777,
+     "downloads": 1265,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-v2026.05.21-linux.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2026.04.12",
+   "name": "Kakoune 2026.04.12",
+   "published_at": "2026-04-12T02:29:23Z",
+   "created_at": "2026-04-12T02:24:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2026.04.12",
+   "body": "* `finaleol` option to support writing files that do not end with an final end-of-line byte * `FocusIn`/`FocusOut` events on suspend * `%val{buffile}` is now empty for scratch buffers * Reworked Json UI draw_status call to give UI implementation more control, added cursor pos to the draw call and removed the set_cursor call * `number-lines -full-relative` switch to keep a smaller line number gutter. * `<a-I>` and `<a-A>` to select nested text objects * `kak -C <session>` connects to a session or creates it if it does not exist.",
+   "assets": [
+    {
+     "name": "kakoune-2026.04.12.tar.bz2",
+     "size": 638734,
+     "downloads": 559,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2026.04.12/kakoune-2026.04.12.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kakoune-v2026.04.12-linux.tar.bz2",
+     "size": 1616928,
+     "downloads": 207,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2026.04.12/kakoune-v2026.04.12-linux.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2025.06.03",
+   "name": "Kakoune 2025.06.03",
+   "published_at": "2025-06-03T04:26:38Z",
+   "created_at": "2025-06-03T04:21:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2025.06.03",
+   "body": "* Expose env vars that are mentioned in the arguments passed to shell expansions * Support for colored double underlines * `git apply` can now operate on selected changes in the current buffer's file (useful for quick (un)staging and reverting) * `exec/eval -client` switch accepts '*' for all clients and comma separated list of client names.",
+   "assets": [
+    {
+     "name": "kakoune-2025.06.03.tar.bz2",
+     "size": 603942,
+     "downloads": 2993,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2025.06.03/kakoune-2025.06.03.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kakoune-v2025.06.03-linux.tar.bz2",
+     "size": 1565603,
+     "downloads": 708,
+     "url": "https://github.com/mawww/kakoune/releases/download/v2025.06.03/kakoune-v2025.06.03-linux.tar.bz2",
+     "kind": "archive",
+     "format": "tar.bz2",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2024.05.18",
+   "name": " Kakoune 2024.05.18",
+   "published_at": "2024-05-18T04:46:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2024.05.18",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2024.05.18.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2024.05.09",
+   "name": "Kakoune 2024.05.09",
+   "published_at": "2024-05-09T10:19:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2024.05.09",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2024.05.09.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2023.08.05",
+   "name": "Kakoune 2023.08.05",
+   "published_at": "2023-08-05T01:07:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2023.08.05",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "kakoune-2023.08.05.tar.bz2",
+    "kakoune-v2023.08.05-linux.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2023.07.29",
+   "name": "Kakoune 2023.07.29",
+   "published_at": "2023-07-29T09:05:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2023.07.29",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "kakoune-2023.07.29.tar.bz2",
+    "kakoune-v2023.07.29-linux.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2022.10.31",
+   "name": "Kakoune 2022.10.31",
+   "published_at": "2022-10-30T22:13:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2022.10.31",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "kakoune-2022.10.31.tar.bz2",
+    "kakoune-v2022.10.31-linux.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2021.11.08",
+   "name": "Kakoune 2021.11.08",
+   "published_at": "2021-11-07T05:56:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2021.11.08",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2021.11.08.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2021.10.28",
+   "name": "Kakoune 2021.10.28",
+   "published_at": "2021-10-27T22:20:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2021.10.28",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2021.10.28.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2021.08.28",
+   "name": "Kakoune v2021.08.28",
+   "published_at": "2021-08-28T04:13:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2021.08.28",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2021.08.28.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2020.09.01",
+   "name": "Kakoune v2020.09.01",
+   "published_at": "2020-09-01T10:52:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2020.09.01",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2020.09.01.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2020.08.04",
+   "name": "Kakoune v2020.08.04",
+   "published_at": "2020-08-04T09:49:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2020.08.04",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2020.08.04.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2020.01.16",
+   "name": "Kakoune v2020.01.16",
+   "published_at": "2020-01-16T10:02:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2020.01.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2020.01.16.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2019.12.10",
+   "name": "Kakoune v2019.12.10",
+   "published_at": "2019-12-10T10:43:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2019.12.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2019.12.10.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2019.07.01",
+   "name": "Kakoune v2019.07.01",
+   "published_at": "2019-07-01T12:11:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2019.07.01",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2019.07.01.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2019.01.20",
+   "name": "v2019.01.20",
+   "published_at": "2019-01-20T11:57:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2019.01.20",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2019.01.20.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2018.10.27",
+   "name": "v2018.10.27",
+   "published_at": "2018-10-26T22:31:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2018.10.27",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2018.10.27.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2018.09.04",
+   "name": "v2018.09.04",
+   "published_at": "2018-09-03T22:31:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2018.09.04",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2018.09.04.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v2018.04.13",
+   "name": "v2018.04.13",
+   "published_at": "2018-04-12T22:10:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v2018.04.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-2018.04.13.tar.bz2"
+   ]
+  },
+  {
+   "tag": "v20180409",
+   "name": "Kakoune 20180409 Prerelease",
+   "published_at": "2018-04-09T07:15:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/mawww/kakoune/releases/tag/v20180409",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.bz2"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "kakoune-20180409.tar.bz2"
+   ]
+  }
+ ]
+}

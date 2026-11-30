@@ -54,9 +54,11 @@ PLATFORM_BLURB = {
     "android": "APK and Android App Bundle packages.",
     "ios": "IPA packages for iPhone and iPad.",
     "bsd": "FreeBSD, OpenBSD and NetBSD packages.",
+    "solaris": "Solaris, illumos and AIX packages.",
     "java": "Cross platform JAR builds.",
     "web": "WebAssembly builds that run inside a browser.",
     "source": "Source archives, useful for building from scratch.",
+    "any": "Portable builds without any operating system in the file name.",
 }
 
 FORMAT_BLURB = {
@@ -315,7 +317,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
     latest_assets = latest.get("assets", [])
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for asset in latest_assets:
-        if not asset.get("is_binary"):
+        if not isinstance(asset, dict) or not asset.get("is_binary"):
             continue
         for platform in asset.get("platforms", []) or ["other"]:
             grouped[platform].append(asset)
@@ -350,18 +352,25 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
     # --- release history -------------------------------------------------- #
     release_rows: list[str] = []
     for release in releases:
-        release_assets = [a for a in release.get("assets", []) if a.get("is_binary")]
-        if not release_assets:
+        raw_assets = release.get("assets", [])
+        # Older releases only store the file names, the newest ones the full
+        # asset metadata.
+        release_assets = [a for a in raw_assets if isinstance(a, dict) and a.get("is_binary")]
+        rel_platforms: list[str] = list(release.get("platforms", []))
+        rel_formats: list[str] = list(release.get("formats", []))
+        if not rel_platforms:
+            for asset in release_assets:
+                for platform in asset.get("platforms", []):
+                    if platform not in rel_platforms:
+                        rel_platforms.append(platform)
+        if not rel_formats:
+            for asset in release_assets:
+                file_format = asset.get("format", "")
+                if file_format not in rel_formats:
+                    rel_formats.append(file_format)
+        asset_count = release.get("asset_count") or len(release_assets) or len(raw_assets)
+        if not asset_count and not rel_platforms:
             continue
-        rel_platforms: list[str] = []
-        rel_formats: list[str] = []
-        for asset in release_assets:
-            for platform in asset.get("platforms", []):
-                if platform not in rel_platforms:
-                    rel_platforms.append(platform)
-            file_format = asset.get("format", "")
-            if file_format not in rel_formats:
-                rel_formats.append(file_format)
         published = (release.get("published_at") or "")[:10]
         tag = release.get("tag", "")
         prerelease = ' <span class="badge badge-pre">pre-release</span>' if release.get("prerelease") else ""
@@ -371,7 +380,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
         <td class="num">{esc(published)}</td>
         <td>{' '.join(platform_badge(p) for p in rel_platforms)}</td>
         <td>{' '.join(format_badge(f) for f in rel_formats)}</td>
-        <td class="num">{len(release_assets)}</td>
+        <td class="num">{asset_count}</td>
       </tr>"""
         )
 
@@ -384,7 +393,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
     # --- assets of the latest release ------------------------------------- #
     asset_rows: list[str] = []
     for asset in latest.get("assets", []):
-        if not asset.get("is_binary"):
+        if not isinstance(asset, dict) or not asset.get("is_binary"):
             continue
         asset_rows.append(asset_row(asset))
     asset_table = (
@@ -621,9 +630,12 @@ def build_site(
     if target_data.exists():
         shutil.rmtree(target_data)
     target_data.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(data_dir / "catalog.json", target_data / "catalog.json")
-    shutil.copy2(data_dir / "stats.json", target_data / "stats.json")
-    shutil.copy2(data_dir / "meta.json", target_data / "meta.json")
+    for name in ("catalog.json", "stats.json", "meta.json"):
+        source = data_dir / name
+        if source.exists():
+            shutil.copy2(source, target_data / name)
+        else:
+            write_text(target_data / name, "{}\n" if name != "catalog.json" else "[]\n")
     target_apps = target_data / "apps"
     target_apps.mkdir(parents=True, exist_ok=True)
     for path in sorted((data_dir / "apps").glob("*.json")):

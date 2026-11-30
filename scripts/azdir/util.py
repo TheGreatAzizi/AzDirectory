@@ -46,8 +46,15 @@ def slugify(value: str, *, fallback: str = "unknown", max_length: int = 80) -> s
 
 
 def repo_slug(full_name: str) -> str:
-    """``owner/repo`` -> ``owner__repo`` (safe for one-file-per-app layout)."""
-    return slugify(full_name.replace("/", "__"), fallback="repo", max_length=120)
+    """``owner/repo`` -> ``owner__repo`` (safe for one-file-per-app layout).
+
+    The ``__`` separator is deliberate: slugifying the whole path would make
+    ``owner/repo`` and ``owner-repo/repo`` collide.
+    """
+    owner, _, repo = full_name.partition("/")
+    if not repo:
+        return slugify(full_name.replace("/", "__"), fallback="repo", max_length=120)
+    return f"{slugify(owner, fallback='owner', max_length=60)}__{slugify(repo, fallback='repo', max_length=60)}"
 
 
 def app_slug(full_name: str) -> str:

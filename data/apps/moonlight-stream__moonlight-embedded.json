@@ -1,0 +1,638 @@
+{
+ "slug": "moonlight-stream-moonlight-embedded",
+ "id": "moonlight-stream/moonlight-embedded",
+ "name": "Moonlight Embedded",
+ "repo_name": "moonlight-embedded",
+ "owner": "moonlight-stream",
+ "description": "Gamestream client for embedded systems",
+ "homepage": "https://github.com/moonlight-stream/moonlight-embedded/wiki",
+ "repo_url": "https://github.com/moonlight-stream/moonlight-embedded",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/6118379?v=4",
+ "icon_url": "https://github.com/moonlight-stream.png?size=200",
+ "stars": 1678,
+ "forks": 411,
+ "watchers": 80,
+ "open_issues": 121,
+ "language": "C",
+ "license": "GPL-3.0",
+ "topics": [
+  "gamestream",
+  "moonlight"
+ ],
+ "tags": [
+  "gamestream",
+  "moonlight"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2014-01-07T00:51:19Z",
+ "updated_at": "2026-11-29T06:57:09Z",
+ "pushed_at": "2026-11-11T07:41:12Z",
+ "releases_count": 30,
+ "assets_count": 29,
+ "total_downloads": 32712,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.xz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.xz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.7.1",
+  "name": "Moonlight Embedded v2.7.1",
+  "published_at": "2025-11-30T22:52:47Z",
+  "prerelease": false,
+  "url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.7.1",
+  "assets": [
+   {
+    "name": "moonlight-embedded-2.7.1.tar.xz",
+    "size": 342576,
+    "downloads": 1529,
+    "url": "https://github.com/moonlight-stream/moonlight-embedded/releases/download/v2.7.1/moonlight-embedded-2.7.1.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2015-08-15T09:41:51Z",
+ "last_release_at": "2025-11-30T22:52:47Z",
+ "releases": [
+  {
+   "tag": "v2.7.1",
+   "name": "Moonlight Embedded v2.7.1",
+   "published_at": "2025-11-30T22:52:47Z",
+   "created_at": "2025-11-30T22:38:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.7.1",
+   "body": "To install Moonlight Embedded on your Raspberry Pi, [follow the installation steps](https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages). New Features: - Raspberry Pi OS Trixie is now supported Breaking Changes: - Support for Buster and OpenSSL 1.0.2 are dropped Bugfixes: - Increased packet size when streaming remotely over IPv6 - Improved reliability on high latency connections - Improved gamepad input batching - Fixed build on 32-bit platforms using 64-bit time - Fixed several compiler warnings - Updated included gamepad mappings -- [^1]: Requires upcoming Sunshine v0.22.0 release or a recent Sunshine nightly build",
+   "assets": [
+    {
+     "name": "moonlight-embedded-2.7.1.tar.xz",
+     "size": 342576,
+     "downloads": 1529,
+     "url": "https://github.com/moonlight-stream/moonlight-embedded/releases/download/v2.7.1/moonlight-embedded-2.7.1.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "Moonlight Embedded v2.7.0",
+   "published_at": "2024-02-20T04:07:33Z",
+   "created_at": "2024-02-20T04:01:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.7.0",
+   "body": "To install Moonlight Embedded on your Raspberry Pi, [follow the installation steps](https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages). Breaking Changes: - Adjusted bitrate calculation logic to be consistent across SDR/HDR, codecs, and local/remote. In some cases, you may need to adjust your bitrate to get the same effective bitrate as before. New features: - Added support for full end-to-end stream encryption [^1] - Added support for connection correlation to resolve immediate \"connection terminated\" errors when streaming over the Internet in certain scenarios [^1] - Added support for hosts that don't use RSA-2048 certificates [^1] - Added support for `rotate` option on Rockchip devices with kernel support for plane rotation Bugfixes: - Fixed gamepad detection logic to handle arcade pads with a hat instead of an analog stick - Fixed inability to stream on Rockchip devices that set `cursor-win-id` in their DeviceTree files - Improved error logging for Rockchip video decoder and renderer - Rewrote SDL keyboard mapping code to fix a number of incorrect key mappings - Incorporated FreeBSD patches for OSS support and other fixes - Updated included gamepad mappings -…",
+   "assets": [
+    {
+     "name": "moonlight-embedded-2.7.0.tar.xz",
+     "size": 335984,
+     "downloads": 2166,
+     "url": "https://github.com/moonlight-stream/moonlight-embedded/releases/download/v2.7.0/moonlight-embedded-2.7.0.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.6.2",
+   "name": "Moonlight Embedded v2.6.2",
+   "published_at": "2023-11-03T06:44:34Z",
+   "created_at": "2023-11-03T06:08:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.6.2",
+   "body": "To install Moonlight Embedded on your Raspberry Pi, [follow the installation steps](https://github.com/moonlight-stream/moonlight-embedded/wiki/Packages). Changes: - Added packages for Raspberry Pi OS Bookworm - Fixed connection issue streaming from some hosts running GeForce Experience or Sunshine v0.20 and earlier",
+   "assets": [
+    {
+     "name": "moonlight-embedded-2.6.2.tar.xz",
+     "size": 328660,
+     "downloads": 441,
+     "url": "https://github.com/moonlight-stream/moonlight-embedded/releases/download/v2.6.2/moonlight-embedded-2.6.2.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "Moonlight Embedded v2.6.1",
+   "published_at": "2023-10-08T02:20:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.6.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "Moonlight Embedded v2.6.0",
+   "published_at": "2023-09-02T00:01:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.6.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.3",
+   "name": "Moonlight Embedded v2.5.3",
+   "published_at": "2022-09-24T04:20:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.5.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.2",
+   "name": "Moonlight Embedded v2.5.2",
+   "published_at": "2021-12-20T00:42:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.5.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "Moonlight Embedded v2.5.1",
+   "published_at": "2021-08-08T17:49:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.5.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "Moonlight Embedded v2.5.0",
+   "published_at": "2021-07-26T00:50:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.5.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.11",
+   "name": "Moonlight Embedded 2.4.11",
+   "published_at": "2020-03-09T21:20:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.11.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.10",
+   "name": "Moonlight Embedded 2.4.10",
+   "published_at": "2019-05-27T18:12:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.10.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.9",
+   "name": "Moonlight Embedded 2.4.9",
+   "published_at": "2019-05-01T21:32:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.9.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.8",
+   "name": "Moonlight Embedded 2.4.8",
+   "published_at": "2019-04-29T17:35:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.8.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.7",
+   "name": "Moonlight Embedded 2.4.7",
+   "published_at": "2018-08-11T16:29:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.7.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.6",
+   "name": "Moonlight Embedded 2.4.6",
+   "published_at": "2018-01-14T17:19:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.6.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.5",
+   "name": "Moonlight Embedded 2.4.5",
+   "published_at": "2018-01-13T15:39:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.4.4",
+   "name": "Moonlight Embedded 2.4.4",
+   "published_at": "2017-11-03T22:51:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.3",
+   "name": "Moonlight Embedded 2.4.3",
+   "published_at": "2017-08-16T18:26:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.2",
+   "name": "Moonlight Embedded 2.4.2",
+   "published_at": "2017-07-02T12:03:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "Moonlight Embedded 2.4.1",
+   "published_at": "2017-06-19T21:20:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "Moonlight Embedded 2.4.0",
+   "published_at": "2017-06-11T19:35:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.4.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "Moonlight Embedded 2.3.0",
+   "published_at": "2017-03-18T17:34:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.3.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.2.3",
+   "name": "Moonlight Embedded 2.2.3",
+   "published_at": "2016-12-20T14:44:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.2.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.2.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "Moonlight Embedded 2.2.2",
+   "published_at": "2016-10-06T15:54:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.2.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.2.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "Moonlight Embedded 2.2.1",
+   "published_at": "2016-05-17T18:30:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.2.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "Moonlight Embedded 2.2.0",
+   "published_at": "2016-04-03T14:15:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.2.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.1.4",
+   "name": "Moonlight Embedded 2.1.4",
+   "published_at": "2016-03-01T20:03:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.1.4.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "Moonlight Embedded 2.1.3",
+   "published_at": "2016-02-19T21:30:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.1.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "Moonlight Embedded 2.1.2",
+   "published_at": "2015-11-24T20:20:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.1.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "Moonlight Embedded 2.1.1",
+   "published_at": "2015-08-15T09:41:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/moonlight-stream/moonlight-embedded/releases/tag/v2.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "moonlight-embedded-2.1.1.tar.xz"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,656 @@
+{
+ "slug": "hammerspoon-hammerspoon",
+ "id": "Hammerspoon/hammerspoon",
+ "name": "Hammerspoon",
+ "repo_name": "hammerspoon",
+ "owner": "Hammerspoon",
+ "description": "Staggeringly powerful macOS desktop automation with Lua",
+ "homepage": "http://www.hammerspoon.org",
+ "repo_url": "https://github.com/Hammerspoon/hammerspoon",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/9214848?v=4",
+ "icon_url": "https://github.com/Hammerspoon.png?size=200",
+ "stars": 16505,
+ "forks": 742,
+ "watchers": 121,
+ "open_issues": 709,
+ "language": "Objective-C",
+ "license": "MIT",
+ "topics": [
+  "automation",
+  "hammerspoon",
+  "irc",
+  "lua",
+  "macos",
+  "mjolnir",
+  "objective-c",
+  "osx"
+ ],
+ "tags": [
+  "automation",
+  "hammerspoon",
+  "irc",
+  "lua",
+  "macos",
+  "mjolnir",
+  "objective-c",
+  "osx"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2014-10-08T19:24:44Z",
+ "updated_at": "2026-11-30T06:36:47Z",
+ "pushed_at": "2026-11-22T21:43:13Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 1235757,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "1.1.1",
+  "name": "1.1.1",
+  "published_at": "2026-02-26T10:52:34Z",
+  "prerelease": false,
+  "url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/1.1.1",
+  "assets": [
+   {
+    "name": "Hammerspoon-1.1.1.zip",
+    "size": 9704557,
+    "downloads": 355358,
+    "url": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2019-05-03T05:00:14Z",
+ "last_release_at": "2026-02-26T10:52:34Z",
+ "releases": [
+  {
+   "tag": "1.1.1",
+   "name": "1.1.1",
+   "published_at": "2026-02-26T10:52:34Z",
+   "created_at": "2026-02-26T10:43:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/1.1.1",
+   "body": "--- layout: post title: 1.1.1 permalink: /releasenotes/1.1.1.html --- Minimum macOS version: 13.0 ## Fixed - Download archive of Hammerspoon should no longer contain spurious resource forks that can confuse macOS Gatekeeper",
+   "assets": [
+    {
+     "name": "Hammerspoon-1.1.1.zip",
+     "size": 9704557,
+     "downloads": 355358,
+     "url": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.1/Hammerspoon-1.1.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.1.0",
+   "name": "1.1.0",
+   "published_at": "2025-12-24T11:16:08Z",
+   "created_at": "2025-12-24T10:49:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/1.1.0",
+   "body": "## Fixed - Validate that all arguments provided for an hs.task, are strings [#3664](https://github.com/Hammerspoon/hammerspoon/pull/3664) - Fixes for Xcode 16 [#3690](https://github.com/Hammerspoon/hammerspoon/pull/3690) - hs.urlevent callback parameters are now lowercase [#3691](https://github.com/Hammerspoon/hammerspoon/pull/3691) - Fix `package.path`s under `userruntime` w/ unexpanded tilde [#3703](https://github.com/Hammerspoon/hammerspoon/pull/3703) - Fixed websocket support in `hs.httpserver:start()` [#3665](https://github.com/Hammerspoon/hammerspoon/pull/3665) - hs.ipc: Avoid reentrance when in printReplacement [#3718](https://github.com/Hammerspoon/hammerspoon/pull/3718) - Fix Lua stack corruption in window:application() when process terminated [#3827](https://github.com/Hammerspoon/hammerspoon/pull/3827) - Reuse [statusItem menu] if possible (fixes #1923) [#3812](https://github.com/Hammerspoon/hammerspoon/pull/3812) - The window_filter event handler might receive an invalid pid [#3814](https://github.com/Hammerspoon/hammerspoon/pull/3814) - hs.mouse - fixes setMouseSpeed and adds trackpad support [#3758](https://github.com/Hammerspoon/hammerspoon/pull/3758) ## Added - Lua…",
+   "assets": [
+    {
+     "name": "Hammerspoon-1.1.0.zip",
+     "size": 9879298,
+     "downloads": 93007,
+     "url": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.1.0/Hammerspoon-1.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.0.0",
+   "name": "1.0.0",
+   "published_at": "2024-08-06T02:46:47Z",
+   "created_at": "2024-08-06T02:19:50Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/1.0.0",
+   "body": "## Fixed - [READY] hs.battery -- Fix for systems that report an empty array for powerSources [#3449](https://github.com/Hammerspoon/hammerspoon/pull/3449) - add exit call to fix empty space issue #3465 [#3466](https://github.com/Hammerspoon/hammerspoon/pull/3466) - Include docs.css in build for built in web help [#3476](https://github.com/Hammerspoon/hammerspoon/pull/3476) - fix `attempt to index a nil value (local 'child')` #3481 [#3485](https://github.com/Hammerspoon/hammerspoon/pull/3485) - Fix hs.network.ping to always call didFinish callback [#3531](https://github.com/Hammerspoon/hammerspoon/pull/3531) - Allow passing nil as name to hs.pasteboard.callbackWhenChanged [#3616](https://github.com/Hammerspoon/hammerspoon/pull/3616) - [Review] Fix moving window to space in Sonoma 14.5 [#3638](https://github.com/Hammerspoon/hammerspoon/pull/3638) - Improve Console window performance and RAM usage [#3659](https://github.com/Hammerspoon/hammerspoon/pull/3659) ## Changed - Fix blockAlert documentation [#3484](https://github.com/Hammerspoon/hammerspoon/pull/3484) - Rewrite of hs.hash to simplify adding new hashes [#3483](https://github.com/Hammerspoon/hammerspoon/pull/3483) ## Added - […",
+   "assets": [
+    {
+     "name": "Hammerspoon-1.0.0.zip",
+     "size": 9232752,
+     "downloads": 169994,
+     "url": "https://github.com/Hammerspoon/hammerspoon/releases/download/1.0.0/Hammerspoon-1.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.9.100",
+   "name": "0.9.100",
+   "published_at": "2023-03-14T17:52:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.100",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.100.zip"
+   ]
+  },
+  {
+   "tag": "0.9.99",
+   "name": "0.9.99",
+   "published_at": "2023-03-13T14:59:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.99",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.99.zip"
+   ]
+  },
+  {
+   "tag": "0.9.98",
+   "name": "0.9.98",
+   "published_at": "2023-03-12T15:47:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.98",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.98.zip"
+   ]
+  },
+  {
+   "tag": "0.9.97",
+   "name": "0.9.97",
+   "published_at": "2022-03-30T15:09:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.97",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.97.zip"
+   ]
+  },
+  {
+   "tag": "0.9.96",
+   "name": "0.9.96",
+   "published_at": "2022-03-28T22:30:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.96",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.96.zip"
+   ]
+  },
+  {
+   "tag": "0.9.95",
+   "name": "0.9.95",
+   "published_at": "2022-03-09T00:21:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.95",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.95.zip"
+   ]
+  },
+  {
+   "tag": "0.9.94",
+   "name": "0.9.94",
+   "published_at": "2022-02-25T14:22:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.94",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.94.zip"
+   ]
+  },
+  {
+   "tag": "0.9.93",
+   "name": "0.9.93",
+   "published_at": "2021-12-13T16:00:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.93",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.93.zip"
+   ]
+  },
+  {
+   "tag": "0.9.92",
+   "name": "0.9.92",
+   "published_at": "2021-12-12T22:50:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.92",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.92.zip"
+   ]
+  },
+  {
+   "tag": "0.9.91",
+   "name": "0.9.91",
+   "published_at": "2021-10-27T11:51:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.91",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.91.zip"
+   ]
+  },
+  {
+   "tag": "0.9.90",
+   "name": "0.9.90",
+   "published_at": "2021-05-08T23:07:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.90",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.90.zip"
+   ]
+  },
+  {
+   "tag": "0.9.89",
+   "name": "0.9.89",
+   "published_at": "2021-05-03T10:29:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.89",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.89.zip"
+   ]
+  },
+  {
+   "tag": "0.9.88",
+   "name": "0.9.88",
+   "published_at": "2021-04-27T11:07:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.88",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.88.zip"
+   ]
+  },
+  {
+   "tag": "0.9.87",
+   "name": "0.9.87",
+   "published_at": "2021-04-10T12:47:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.87",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.87.zip"
+   ]
+  },
+  {
+   "tag": "0.9.86",
+   "name": "0.9.86",
+   "published_at": "2021-03-15T01:04:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.86",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.86.zip"
+   ]
+  },
+  {
+   "tag": "0.9.85",
+   "name": "0.9.85",
+   "published_at": "2021-03-11T23:35:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.85",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.85.zip"
+   ]
+  },
+  {
+   "tag": "0.9.84",
+   "name": "0.9.84",
+   "published_at": "2021-03-04T16:34:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.84",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.84.zip"
+   ]
+  },
+  {
+   "tag": "0.9.83",
+   "name": "0.9.83",
+   "published_at": "2021-03-04T00:58:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.83",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.83.zip"
+   ]
+  },
+  {
+   "tag": "0.9.82",
+   "name": "0.9.82",
+   "published_at": "2020-11-17T10:34:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.82",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.82.zip"
+   ]
+  },
+  {
+   "tag": "0.9.81",
+   "name": "0.9.81",
+   "published_at": "2020-09-29T10:34:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.81",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.81.zip"
+   ]
+  },
+  {
+   "tag": "0.9.80",
+   "name": "0.9.80",
+   "published_at": "2020-09-21T08:29:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.80",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.80.zip"
+   ]
+  },
+  {
+   "tag": "0.9.79",
+   "name": "0.9.79",
+   "published_at": "2020-09-20T16:41:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.79",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.79.zip"
+   ]
+  },
+  {
+   "tag": "0.9.78",
+   "name": "0.9.78",
+   "published_at": "2020-01-13T21:31:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.78",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.78.zip"
+   ]
+  },
+  {
+   "tag": "0.9.77",
+   "name": "0.9.77",
+   "published_at": "2019-12-29T19:42:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.77",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.77.zip"
+   ]
+  },
+  {
+   "tag": "0.9.76",
+   "name": "0.9.76",
+   "published_at": "2019-10-07T12:39:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.76",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.76.zip"
+   ]
+  },
+  {
+   "tag": "0.9.75",
+   "name": "0.9.75",
+   "published_at": "2019-05-03T16:44:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.75",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.75.zip"
+   ]
+  },
+  {
+   "tag": "0.9.74",
+   "name": "0.9.74",
+   "published_at": "2019-05-03T05:00:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Hammerspoon/hammerspoon/releases/tag/0.9.74",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Hammerspoon-0.9.74.zip"
+   ]
+  }
+ ]
+}

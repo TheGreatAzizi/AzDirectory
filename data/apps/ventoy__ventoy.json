@@ -1,0 +1,1000 @@
+{
+ "slug": "ventoy-ventoy",
+ "id": "ventoy/Ventoy",
+ "name": "Ventoy",
+ "repo_name": "Ventoy",
+ "owner": "ventoy",
+ "description": "A new bootable USB solution.",
+ "homepage": "https://www.ventoy.net",
+ "repo_url": "https://github.com/ventoy/Ventoy",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/59477474?v=4",
+ "icon_url": "https://github.com/ventoy.png?size=200",
+ "stars": 81247,
+ "forks": 5089,
+ "watchers": 718,
+ "open_issues": 1023,
+ "language": "C",
+ "license": "GPL-3.0",
+ "topics": [
+  "arm64",
+  "auto-install",
+  "bootable-usb",
+  "bsd",
+  "chromeos",
+  "iso-files",
+  "legacy",
+  "linux",
+  "multiboot",
+  "persistence",
+  "secure-boot",
+  "uefi",
+  "unattended",
+  "unix",
+  "usb",
+  "windows",
+  "x86",
+  "x86-64"
+ ],
+ "tags": [
+  "arm64",
+  "auto-install",
+  "bootable-usb",
+  "bsd",
+  "chromeos",
+  "iso-files",
+  "legacy",
+  "linux",
+  "multiboot",
+  "persistence",
+  "secure-boot",
+  "uefi",
+  "unattended",
+  "unix",
+  "usb",
+  "windows",
+  "x86",
+  "x86-64"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2020-03-10T15:19:19Z",
+ "updated_at": "2026-11-30T07:43:06Z",
+ "pushed_at": "2026-11-24T02:22:06Z",
+ "releases_count": 30,
+ "assets_count": 81,
+ "total_downloads": 8988213,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "iso",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "iso"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.1.18",
+  "name": "Ventoy 1.1.18 release",
+  "published_at": "2026-10-09T05:20:45Z",
+  "prerelease": false,
+  "url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
+  "assets": [
+   {
+    "name": "ventoy-1.1.18-windows.zip",
+    "size": 16680699,
+    "downloads": 225068,
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "sha256.txt",
+    "size": 276,
+    "downloads": 30120,
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/sha256.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ventoy-1.1.18-linux.tar.gz",
+    "size": 20320548,
+    "downloads": 152827,
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ventoy-1.1.18-livecd.iso",
+    "size": 195989504,
+    "downloads": 17483,
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-livecd.iso",
+    "kind": "archive",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2023-03-07T11:45:35Z",
+ "last_release_at": "2026-10-09T05:20:45Z",
+ "releases": [
+  {
+   "tag": "v1.1.18",
+   "name": "Ventoy 1.1.18 release",
+   "published_at": "2026-10-09T05:20:45Z",
+   "created_at": "2026-10-09T04:03:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
+   "body": "**Changelog** 1. Experimental support for SteamOS recovery images. (#3712 #2875 #1815) 2. Improve the Linux remount feature to make the ISO partition mountable out of the box on mainstream desktop distros. ([Notes](https://www.ventoy.net/en/doc_linux_remount.html)) 3. Suppress the duplicate disk icons in the sidebar on some Linux desktop distros. 4. Change the ISO partition dm name to stable /dev/mapper/VentoyPart, please refer [Notes](https://www.ventoy.net/en/doc_linux_remount.html) 5. Make the ISO partition mountable for CloneZilla. (#3274) 6. Fix Fedora 45 beta boot issue. 7. Fix the Windows/WinPE secure boot version check failed issue. 8. Fix Persistence intermittently fails on Ubuntu desktop. (#3718) 9. Fix the boot issue for Grml 2026.09. (#3751) 10. Add support for custom Syslinux-based ISO. (#3760) 11. Improvement for latest LinuxConsole release. (#3745) 12. Add check for Boot Conf Replace entries in VentoyPlugson. (#3727 #3593) **SHA256** ``` d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54 ventoy-1.1.18-linux.tar.gz ee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5 ventoy-1.1.18-livecd.iso 082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5dd…",
+   "assets": [
+    {
+     "name": "ventoy-1.1.18-windows.zip",
+     "size": 16680699,
+     "downloads": 225068,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 276,
+     "downloads": 30120,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ventoy-1.1.18-linux.tar.gz",
+     "size": 20320548,
+     "downloads": 152827,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ventoy-1.1.18-livecd.iso",
+     "size": 195989504,
+     "downloads": 17483,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-livecd.iso",
+     "kind": "archive",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.1.17",
+   "name": "Ventoy 1.1.17 release",
+   "published_at": "2026-07-24T13:20:17Z",
+   "created_at": "2026-07-24T12:56:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.17",
+   "body": "**Changelog** 1. Optimization for Secure Boot process. 2. Fix the boot issue for some UOS release. 3. Add support for some EulerOS release. 4. Fix the disk_write logic error (#3693) 5. Add log for live injection process. 6. Add support for Athena OS (#3689) 7. Fix the boot issue for latest GhostBSD (#3664) 8. Fix the PATH broken in Ventoy2Disk.sh (#3615) 9. Fix fdisk detection on BusyBox systems (#3614) 10. Fix the issue that proxmox-ve can not boot after install in grub2 mode. 11. Languages update. <br/> <br/> ================================================================ Wana boot and install OS through network (PXE)? Welcome to my new project iVentoy. About iVentoy https://www.iventoy.com/ iVentoy is an enhanced version of the PXE server. Extremely easy to use Many advanced features x86 Legacy BIOS, IA32 UEFI, x86_64 UEFI and ARM64 UEFI mode supported 110+ common types of OS supported (Windows/WinPE/Linux/VMware) Turn any PC, laptop, server, NAS, or Raspberry Pi into a PXE server instantly! ...... [![Download Ventoy](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/ventoy/files/v1.1.17/)",
+   "assets": [
+    {
+     "name": "sha256.txt",
+     "size": 276,
+     "downloads": 23422,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ventoy-1.1.17-windows.zip",
+     "size": 16650853,
+     "downloads": 272910,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ventoy-1.1.17-linux.tar.gz",
+     "size": 20291141,
+     "downloads": 175931,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ventoy-1.1.17-livecd.iso",
+     "size": 195956736,
+     "downloads": 22068,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-livecd.iso",
+     "kind": "archive",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.1.16",
+   "name": "Ventoy 1.1.16 release",
+   "published_at": "2026-06-25T12:37:57Z",
+   "created_at": "2026-06-25T11:46:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.16",
+   "body": "**Changelog** 1. Fix the boot issue with old UEFI version firmware when secure boot is disabled. 2. Fix the latest Kicksecure boot issue. (#3651) 3. Fix the issue that `VTOY_WIN_UEFI_RES_LOCK` option reset when enter VentoyPlugson. 4. Languages update. **Attention** Ventoy use a new UEFI secure boot CA since v1.1.14, so you need to enroll the new key for the first boot time. If you want to delete the key used in old release, please refer: [https://www.ventoy.net/en/doc_delete_key.html](https://www.ventoy.net/en/doc_delete_key.html) <br/> <br/> ================================================================ Wana boot and install OS through network (PXE)? Welcome to my new project iVentoy. About iVentoy https://www.iventoy.com/ iVentoy is an enhanced version of the PXE server. Extremely easy to use Many advanced features x86 Legacy BIOS, IA32 UEFI, x86_64 UEFI and ARM64 UEFI mode supported 110+ common types of OS supported (Windows/WinPE/Linux/VMware) **Turn any PC, laptop, server, NAS, or Raspberry Pi into a PXE server instantly!** ...... **SHA-256** ``` a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572 ventoy-1.1.16-linux.tar.gz 6bf8e53de52289b8281705610a6a2c47c731…",
+   "assets": [
+    {
+     "name": "sha256.txt",
+     "size": 276,
+     "downloads": 5657,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ventoy-1.1.16-windows.zip",
+     "size": 16652563,
+     "downloads": 105600,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ventoy-1.1.16-linux.tar.gz",
+     "size": 20292474,
+     "downloads": 67538,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ventoy-1.1.16-livecd.iso",
+     "size": 195960832,
+     "downloads": 13122,
+     "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-livecd.iso",
+     "kind": "archive",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.1.15",
+   "name": "Ventoy 1.1.15 release",
+   "published_at": "2026-06-25T01:20:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.15",
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.15-livecd.iso",
+    "ventoy-1.1.15-linux.tar.gz",
+    "ventoy-1.1.15-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.14",
+   "name": "Ventoy 1.1.14 release",
+   "published_at": "2026-06-24T13:28:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.14",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.14-windows.zip",
+    "ventoy-1.1.14-linux.tar.gz",
+    "ventoy-1.1.14-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.13",
+   "name": "Ventoy 1.1.13 release",
+   "published_at": "2026-06-24T11:10:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.13",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.1.12",
+   "name": "Ventoy 1.1.12 release",
+   "published_at": "2026-04-23T10:27:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.12",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.12-windows.zip",
+    "ventoy-1.1.12-linux.tar.gz",
+    "ventoy-1.1.12-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.11",
+   "name": "Ventoy 1.1.11 release  (6th Anniversary Ver.)",
+   "published_at": "2026-04-05T15:50:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.11",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.11-windows.zip",
+    "ventoy-1.1.11-linux.tar.gz",
+    "ventoy-1.1.11-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.10",
+   "name": "Ventoy 1.1.10 release",
+   "published_at": "2025-12-21T13:13:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.10",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.10-windows.zip",
+    "ventoy-1.1.10-linux.tar.gz",
+    "ventoy-1.1.10-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.09",
+   "name": "Ventoy 1.1.09 release",
+   "published_at": "2025-12-12T13:06:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.09",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.09-windows.zip",
+    "ventoy-1.1.09-linux.tar.gz",
+    "ventoy-1.1.09-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.08",
+   "name": "Ventoy 1.1.08 release",
+   "published_at": "2025-12-08T10:13:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.08",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.08-windows.zip",
+    "ventoy-1.1.08-linux.tar.gz",
+    "ventoy-1.1.08-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.07",
+   "name": "Ventoy 1.1.07 release",
+   "published_at": "2025-08-18T16:13:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.07",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.07-windows.zip",
+    "ventoy-1.1.07-linux.tar.gz",
+    "ventoy-1.1.07-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.06",
+   "name": "Ventoy 1.1.06 release",
+   "published_at": "2025-08-18T03:35:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.06",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.06-windows.zip",
+    "ventoy-1.1.06-linux.tar.gz",
+    "ventoy-1.1.06-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.05",
+   "name": "Ventoy 1.1.05 release",
+   "published_at": "2025-02-24T11:53:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.05",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.05-windows.zip",
+    "ventoy-1.1.05-linux.tar.gz",
+    "ventoy-1.1.05-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.04",
+   "name": "Ventoy 1.1.04 release",
+   "published_at": "2025-02-22T03:33:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.04",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.04-windows.zip",
+    "ventoy-1.1.04-linux.tar.gz",
+    "ventoy-1.1.04-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.03",
+   "name": "Ventoy 1.1.03 release",
+   "published_at": "2025-02-21T14:08:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.03",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.1.02",
+   "name": "Ventoy 1.1.02 release",
+   "published_at": "2025-02-12T15:29:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.02",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.02-windows.zip",
+    "ventoy-1.1.02-linux.tar.gz",
+    "ventoy-1.1.02-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.01",
+   "name": "Ventoy 1.1.01 release",
+   "published_at": "2025-02-10T13:40:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.01",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.01-windows.zip",
+    "ventoy-1.1.01-linux.tar.gz",
+    "ventoy-1.1.01-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.1.00",
+   "name": "Ventoy 1.1.00 release",
+   "published_at": "2025-01-22T12:27:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.00",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.1.00-windows.zip",
+    "ventoy-1.1.00-linux.tar.gz",
+    "ventoy-1.1.00-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.99",
+   "name": "Ventoy 1.0.99 release",
+   "published_at": "2024-06-08T09:50:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.99",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.99-windows.zip",
+    "ventoy-1.0.99-linux.tar.gz",
+    "ventoy-1.0.99-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.98",
+   "name": "Ventoy 1.0.98 release",
+   "published_at": "2024-05-19T15:32:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.98",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.98-windows.zip",
+    "ventoy-1.0.98-linux.tar.gz",
+    "ventoy-1.0.98-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.97",
+   "name": "Ventoy 1.0.97 release",
+   "published_at": "2024-01-24T07:07:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.97",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.97-windows.zip",
+    "ventoy-1.0.97-linux.tar.gz",
+    "ventoy-1.0.97-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.96",
+   "name": "Ventoy 1.0.96 release",
+   "published_at": "2023-10-06T14:57:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.96",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.96-windows.zip",
+    "ventoy-1.0.96-linux.tar.gz",
+    "ventoy-1.0.96-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.95",
+   "name": "Ventoy 1.0.95 release",
+   "published_at": "2023-08-23T01:42:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.95",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.95-windows.zip",
+    "ventoy-1.0.95-linux.tar.gz",
+    "ventoy-1.0.95-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.94",
+   "name": "Ventoy 1.0.94 release",
+   "published_at": "2023-07-20T04:05:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.94",
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "iso",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.94-linux.tar.gz",
+    "ventoy-1.0.94-livecd.iso",
+    "ventoy-1.0.94-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.93",
+   "name": "Ventoy 1.0.93 release",
+   "published_at": "2023-06-23T15:12:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.93",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.93-windows.zip",
+    "ventoy-1.0.93-linux.tar.gz",
+    "ventoy-1.0.93-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.92",
+   "name": "Ventoy 1.0.92 release",
+   "published_at": "2023-06-23T13:41:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.92",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.0.91",
+   "name": "Ventoy 1.0.91 release",
+   "published_at": "2023-04-05T13:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.91",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.91-windows.zip",
+    "ventoy-1.0.91-linux.tar.gz",
+    "ventoy-1.0.91-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.90",
+   "name": "Ventoy 1.0.90 release",
+   "published_at": "2023-03-26T11:11:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.90",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.90-windows.zip",
+    "ventoy-1.0.90-linux.tar.gz",
+    "ventoy-1.0.90-livecd.iso"
+   ]
+  },
+  {
+   "tag": "v1.0.89",
+   "name": "Ventoy 1.0.89 release",
+   "published_at": "2023-03-07T11:45:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ventoy/Ventoy/releases/tag/v1.0.89",
+   "platforms": [
+    "windows",
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "tar.gz",
+    "iso"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ventoy-1.0.89-windows.zip",
+    "ventoy-1.0.89-linux.tar.gz",
+    "ventoy-1.0.89-livecd.iso"
+   ]
+  }
+ ]
+}

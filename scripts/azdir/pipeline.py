@@ -33,7 +33,7 @@ from .config import (
     STATS_FILE,
 )
 from .github import GitHubClient, GitHubError, RateLimitError
-from .util import iso_now, load_yaml, read_json, utcnow, write_json
+from .util import clip, iso_now, load_yaml, read_json, utcnow, write_json
 
 
 @dataclass
@@ -282,6 +282,17 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
                 "stars": int(meta.get("stargazers_count") or 0),
                 "source": source,
             }
+            # Nothing changed in the releases, but the repository metadata may
+            # have (stars, description, topics).
+            record = existing[repo]
+            record["stars"] = int(meta.get("stargazers_count") or 0)
+            record["forks"] = int(meta.get("forks_count") or 0)
+            record["watchers"] = int(meta.get("subscribers_count") or 0)
+            record["open_issues"] = int(meta.get("open_issues_count") or 0)
+            record["description"] = clip(meta.get("description") or "", 400)
+            record["topics"] = list(meta.get("topics") or [])
+            record["tags"] = sorted(set(record["topics"]) | set(seeds.get(repo, {}).get("tags") or []))
+            record["icon_url"] = f"https://github.com/{meta.get('owner', {}).get('login', '')}.png?size=200"
             continue
 
         seed_info = seeds.get(repo, {})
@@ -318,7 +329,22 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
     # ------------------------------------------------------------------ #
     # 4. write the catalogue
     # ------------------------------------------------------------------ #
-    records = list(existing.values())
+    # A repository can be renamed on GitHub.  The old name and the new name
+    # then both point at the same releases, so the catalogue is deduplicated
+    # by the canonical repository id.
+    deduplicated: dict[str, dict[str, Any]] = {}
+    for record in existing.values():
+        key = str(record.get("id", "")).lower()
+        current = deduplicated.get(key)
+        if current is None:
+            deduplicated[key] = record
+            continue
+        candidate_rank = (record.get("releases_count", 0), record.get("stars", 0), record.get("assets_count", 0))
+        current_rank = (current.get("releases_count", 0), current.get("stars", 0), current.get("assets_count", 0))
+        if candidate_rank > current_rank:
+            deduplicated[key] = record
+
+    records = list(deduplicated.values())
     records.sort(key=lambda item: (-item.get("stars", 0), item.get("id", "").lower()))
 
     # Remove stale files.

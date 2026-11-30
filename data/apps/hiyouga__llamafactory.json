@@ -1,0 +1,640 @@
+{
+ "slug": "hiyouga-llamafactory",
+ "id": "hiyouga/LlamaFactory",
+ "name": "LlamaFactory",
+ "repo_name": "LlamaFactory",
+ "owner": "hiyouga",
+ "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+ "homepage": "https://llamafactory.readthedocs.io",
+ "repo_url": "https://github.com/hiyouga/LlamaFactory",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/16256802?v=4",
+ "icon_url": "https://github.com/hiyouga.png?size=200",
+ "stars": 76322,
+ "forks": 9425,
+ "watchers": 340,
+ "open_issues": 1277,
+ "language": "Python",
+ "license": "Apache-2.0",
+ "topics": [
+  "agent",
+  "ai",
+  "deepseek",
+  "fine-tuning",
+  "gemma",
+  "gpt",
+  "instruction-tuning",
+  "large-language-models",
+  "llama",
+  "llama3",
+  "llm",
+  "lora",
+  "moe",
+  "nlp",
+  "peft",
+  "qlora",
+  "quantization",
+  "qwen",
+  "rlhf",
+  "transformers"
+ ],
+ "tags": [
+  "agent",
+  "ai",
+  "deepseek",
+  "fine-tuning",
+  "gemma",
+  "gpt",
+  "instruction-tuning",
+  "large-language-models",
+  "llama",
+  "llama3",
+  "llm",
+  "lora",
+  "moe",
+  "nlp",
+  "peft",
+  "qlora",
+  "quantization",
+  "qwen",
+  "rlhf",
+  "transformers"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2023-05-28T10:09:12Z",
+ "updated_at": "2026-11-30T07:30:32Z",
+ "pushed_at": "2026-11-28T06:26:36Z",
+ "releases_count": 36,
+ "assets_count": 6,
+ "total_downloads": 5505,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "whl"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "whl"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.9.5",
+  "name": "v0.9.5: Qwen3.5/3.6, Gemma 4, Transformers v5",
+  "published_at": "2026-05-30T15:57:58Z",
+  "prerelease": false,
+  "url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5",
+  "assets": []
+ },
+ "first_release_at": "2023-07-15T17:02:48Z",
+ "last_release_at": "2026-05-30T15:57:58Z",
+ "releases": [
+  {
+   "tag": "v0.9.5",
+   "name": "v0.9.5: Qwen3.5/3.6, Gemma 4, Transformers v5",
+   "published_at": "2026-05-30T15:57:58Z",
+   "created_at": "2026-05-30T15:57:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5",
+   "body": "Added primary support for Qwen3.5/Qwen3.6/Gemma4 models and compatibility with Transformers v5. ## What's Changed * [misc] set dev version by @hiyouga in https://github.com/hiyouga/LlamaFactory/pull/9703 * fix(fp8): add Transformer Engine backend support by @sbhavani in https://github.com/hiyouga/LlamaFactory/pull/9705 * [misc] Compatible with an empty architectures field in config.json by @tangefly in https://github.com/hiyouga/LlamaFactory/pull/9709 * [model] support Youtu-LLM-2B by @isLinXu in https://github.com/hiyouga/LlamaFactory/pull/9707 * [misc] lint by @hiyouga in https://github.com/hiyouga/LlamaFactory/pull/9710 * Update pyproject.toml and requirements by @jiaqiw09 in https://github.com/hiyouga/LlamaFactory/pull/9714 * [v1] add init plugin by @hiyouga in https://github.com/hiyouga/LlamaFactory/pull/9716 * [misc] Add a PyTorch version warning for Conv3D. by @tangefly in https://github.com/hiyouga/LlamaFactory/pull/9715 * [feature] add support for EAFT loss by @ymxyll in https://github.com/hiyouga/LlamaFactory/pull/9720 * [v1] add cli sampler by @hiyouga in https://github.com/hiyouga/LlamaFactory/pull/9721 * [v1] add renderer ut by @hiyouga in https://github.com/hiyouga/L…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.9.4",
+   "name": "v0.9.4: Goodbye 2025",
+   "published_at": "2025-12-31T15:00:14Z",
+   "created_at": "2025-12-31T14:22:40Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.4",
+   "body": "### Farewell to 2025. Thank you to all contributors and supporters. We will continue to deliver an easy and efficient LLM fine-tuning framework to the community in 2026. Stay tuned. ### Breaking - Repository name updated: LLaMA-Factory → **LlamaFactory** - Python 3.9–3.10 have been deprecated; LlamaFactory now requires **Python 3.11–3.13** - Migrated from pip to **[uv](https://github.com/astral-sh/uv)**; use `uv pip install llamafactory` - The official LlamaFactory **blog** is now live: https://blog.llamafactory.net/en/ ### New features - 🔥 Support **[Orthogononal Fine-Tuning (OFT)](https://arxiv.org/abs/2506.19847)** by @zqiu24 in #8623 - 🔥 Support **Semantic Initialization** for new added tokens by @ximinng in #9267 - 🔥 Support **Megatron-LM** training via [MCoreAdapter](https://github.com/alibaba/ROLL/tree/main/mcore_adapter) by @Kuangdd01 in #9237 - 🔥 Support **[KTransformers](https://github.com/kvcache-ai/ktransformers)** backend by @JimmyPeilinLi in #9400 - Support [MPO](https://arxiv.org/abs/2403.19443) algorithm by @Kuangdd01 in #8930 - Support FP8 training by @penfever in #8960 - Support [Transformers v5](https://huggingface.co/blog/transformers-v5) by @tangefly in #9569…",
+   "assets": [
+    {
+     "name": "llamafactory-0.9.4-py3-none-any.whl",
+     "size": 398470,
+     "downloads": 624,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.4/llamafactory-0.9.4-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "llamafactory-0.9.4.tar.gz",
+     "size": 5111523,
+     "downloads": 988,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.4/llamafactory-0.9.4.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.3",
+   "name": "v0.9.3: Llama4, Gemma3, Qwen3, InternVL3, Qwen2.5-Omni",
+   "published_at": "2025-06-16T17:21:46Z",
+   "created_at": "2025-06-16T17:08:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.3",
+   "body": "### We will attend the **AWS Summit Shanghai 2025** on June 20th! See you in Shanghai 👋 - Event info: https://aws.amazon.com/cn/events/summits/shanghai/ ### New features - 🔥 InternVL2.5/InternVL3 model by @Kuangdd01 in #7258 - 🔥 Qwen2.5-Omni model by @Kuangdd01 in #7537 - 🔥 Llama 4 and Gemma 3 multimodal model by @hiyouga in #7273 and #7611 - 🔥 [Official GPU docker image](https://hub.docker.com/r/hiyouga/llamafactory/tags) by @yzoaim in #8181 - 🔥 SGLang inference by @Qiaolin-Yu and @jhinpan in #7278 - GLM-4-0414 and GLM-Z1 model by @zRzRzRzRzRzRzR in #7695 - Kimi-VL model by @Kuangdd01 in #7719 - Qwen3 model by @hiyouga in #7885 - MiMo and MiMo-VL model by @Kuangdd01 in #7946 #8249 - SmolLM/SmolLM2 model by @akshatsehgal in #8050 #8220 - MiniCPM4 model by @LDLINGLINGLING in #8314 - Mistral-Small-3.1 model by @Kuangdd01 in #8335 - Add `scripts/eval_bleu_rouge.py` by @SnowFox4004 in #7419 - Add Muon optimizer by @tianshijing in #7749 - Support video/audio inference with vLLM by @hiyouga in #7566 - Support S3/GCS cloud data by @erictang000 in #7567 - Support vLLM-ascend by @leo-pony in #7739 - Support OmegaConf by @hiyouga in #7793 - Support early-stopping by @hiyouga in #7797 - Add…",
+   "assets": [
+    {
+     "name": "llamafactory-0.9.3-py3-none-any.whl",
+     "size": 305320,
+     "downloads": 908,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.3/llamafactory-0.9.3-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "llamafactory-0.9.3.tar.gz",
+     "size": 259943,
+     "downloads": 1362,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.3/llamafactory-0.9.3.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.2",
+   "name": "v0.9.2: MiniCPM-o, SwanLab, APOLLO",
+   "published_at": "2025-03-11T13:47:35Z",
+   "created_at": "2025-03-11T07:28:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.2",
+   "body": "### We will attend the **vLLM Beijing Meetup** on Mar 16th! See you in Beijing 👋 - Event info: https://mp.weixin.qq.com/s/viPRDlhnzS3qO9-96fMeeA ### New features - 🔥 **[APOLLO optimizer](https://arxiv.org/abs/2412.05270)** by @zhuhanqing in #6617 - 🔥 **[SwanLab](https://github.com/SwanHubX/SwanLab)** experiment tracker by @Zeyi-Lin in #6401 - 🔥 **[Ray Trainer](https://docs.ray.io/en/latest/train/train.html)** by @erictang000 in #6542 - Batch inference with **vLLM** TP by @JieShenAI in #6190 - QLoRA on Ascend NPU by @codemayq in #6601 - Yarn and Llama3 rope scaling by @hiyouga in #6693 - Support `uv run` by @erictang000 in #6907 - Ollama modelfile auto-generation by @codemayq in #4686 - Mistral tool prompt by @AlongWY in #5473 - Llama3 and Qwen2 tool prompt by @hiyouga in #6367 and #6369 ### New models - Base models - GPT2 (0.1B/0.4B/0.8B/1.5B) 📄 - Granite 3.0-3.1 (1B/2B/3B/8B) 📄 - PaliGemma2 (3B/10B/28B) 📄🖼️ - Moonlight (16B) 📄 - DeepSeek V2-V2.5 Base (236B) 📄 - DeepSeek V3 Base (671B) 📄 - Instruct/Chat models - Granite 3.0-3.1 (1B/2B/3B/8B) by @Tuyohai in #5922 📄🤖 - DeepSeek R1 (1.5B/7B/8B/14B/32B/70B/671B) by @Qwtdgh in #6767 📄🤖 - TeleChat2 (3B/7B/12B/35B/115B) @ge-xing in #6313…",
+   "assets": [
+    {
+     "name": "llamafactory-0.9.2-py3-none-any.whl",
+     "size": 279792,
+     "downloads": 747,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.2/llamafactory-0.9.2-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "llamafactory-0.9.2.tar.gz",
+     "size": 235123,
+     "downloads": 876,
+     "url": "https://github.com/hiyouga/LlamaFactory/releases/download/v0.9.2/llamafactory-0.9.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "v0.9.1: Many Vision Models, Qwen2.5 Coder, Gradient Fix",
+   "published_at": "2024-11-24T17:17:33Z",
+   "created_at": "2024-11-24T16:20:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.1",
+   "body": "### New features - 🔥Support **Llama-3.2** and **Llama-3.2-Vision** by @marko1616 in #5547 and #5555 - 🔥Support **LLaVA-NeXT**, **LLaVA-NeXT-Video** and **Video-LLaVA** by @BUAADreamer in #5574 - 🔥Support **Pixtral** model by @Kuangdd01 in #5581 - Support EXAONE3.0 by @shing100 in #5585 - Support Index-series models by @Cuiyn in #5910 - Support Liger-Kernel for Qwen2-VL by @aliencaocao in #5438 - Support download models from ModelHub by @huniu20 in #5642 - Fix abnormal loss values in transformers 4.46 by @hiyouga in #5852 #5871 - Support multi-image inference by @hiyouga in #5895 - Support calculating effective tokens for SFT and DPO by @wtmlon in #6078 Note: now you can install `transformers>=4.46.0,<=4.46.1` to make the [gradient accumulation fix](https://github.com/huggingface/transformers/pull/34191) enabled. ### New models - Base models - Qwen2.5 (0.5B/1.5B/3B/7B/14B/32B/72B) 📄 - Qwen2.5-Coder (0.5B/1.5B/3B/7B/14B/32B) 📄🖥️ - Llama-3.2 (1B/3B) 📄 - OpenCoder (1.5B/8B) 📄🖥️ - Index (1.9B) 📄 - Instruct/Chat models - Qwen2.5-Instruct (0.5B/1.5B/3B/7B/14B/32B/72B) 📄🤖 - Qwen2.5-Coder-Instruct (0.5B/1.5B/3B/7B/14B/32B) 📄🤖🖥️ - Llama-3.2-Instruct (1B/3B) 📄🤖 - OpenCoder-Instruct (1.5B/8B)…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0: Qwen2-VL, Liger-Kernel, Adam-mini",
+   "published_at": "2024-09-08T17:14:03Z",
+   "created_at": "2024-09-08T17:00:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.0",
+   "body": "### Congratulations on 30,000 stars 🎉 Follow us at *[X (twitter)](https://twitter.com/llamafactory_ai)* ### New features - 🔥Support fine-tuning **[Qwen2-VL](https://github.com/QwenLM/Qwen2-VL)** model on multi-image datasets by @simonJJJ in #5290 - 🔥Support time&memory-efficient **[Liger-Kernel](https://github.com/linkedin/Liger-Kernel)** via the `enable_liger_kernel` argument by @hiyouga - 🔥Support memory-efficient **[Adam-mini](https://github.com/zyushun/Adam-mini)** optimizer via the `use_adam_mini` argument by @relic-yuexi in #5095 - Support fine-tuning Qwen2-VL model on video datasets by @hiyouga in #5365 and @BUAADreamer in #4136 (needs patch https://github.com/huggingface/transformers/pull/33307) - Support fine-tuning vision language models (VLMs) using RLHF/DPO/ORPO/SimPO approaches by @hiyouga - Support [Unsloth](https://unsloth.ai/blog/long-context)'s asynchronous activation offloading method via the `use_unsloth_gc` argument - Support [vLLM](https://github.com/vllm-project/vllm) 0.6.0 version - Support MFU calculation by @yzoaim in #5388 ### New models - Base models - Qwen2-Math (1.5B/7B/72B) 📄🔢 - Yi-Coder (1.5B/9B) 📄🖥️ - InternLM2.5 (1.8B/7B/20B) 📄 - Gemma-2-2B 📄 - Met…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "v0.8.3: Neat Packing, Split Evaluation",
+   "published_at": "2024-07-18T18:00:06Z",
+   "created_at": "2024-07-18T17:36:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.8.3",
+   "body": "### New features - 🔥Support [contamination-free packing](https://github.com/MeetKai/functionary/tree/main/functionary/train/packing) via the `neat_packing` argument by @chuan298 in #4224 - 🔥Support split evaluation via the `eval_dataset` argument by @codemayq in #4691 - 🔥Support HQQ/EETQ quantization via the `quantization_method` argument by @hiyouga - 🔥Support ZeRO-3 when using BAdam by @Ledzy in #4352 - Support train on the last turn via the `mask_history` argument by @aofengdaxia in #4878 - Add NPU Dockerfile by @MengqingCao in #4355 - Support building FlashAttention2 in Dockerfile by @hzhaoy in #4461 - Support `batch_eval_metrics` at evaluation by @hiyouga ### New models - Base models - InternLM2.5-7B 📄 - Gemma2 (9B/27B) 📄 - Instruct/Chat models - TeleChat-1B-Chat by @hzhaoy in #4651 📄🤖 - InternLM2.5-7B-Chat 📄🤖 - CodeGeeX4-9B-Chat 📄🤖 - Gemma2-it (9B/27B) 📄🤖 ### Changes - Fix DPO cutoff len and deprecate `reserved_label_len` argument - Improve loss function for reward modeling ### Bug fix - Fix numpy version by @MengqingCao in #4382 - Improve cli by @kno10 in #4409 - Add `tool_format` parameter to control prompt by @mMrBun in #4417 - Automatically label npu issue by @MengqingCa…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "v0.8.2: PiSSA, Parallel Functions",
+   "published_at": "2024-06-19T13:06:16Z",
+   "created_at": "2024-06-19T12:46:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.8.2",
+   "body": "### New features - Support GLM-4 tools and parallel function calling by @mMrBun in #4173 - Support **PiSSA** fine-tuning by @hiyouga in #4307 ### New models - Base models - DeepSeek-Coder-V2 (16B MoE/236B MoE) 📄 - Instruct/Chat models - MiniCPM-2B 📄🤖 - DeepSeek-Coder-V2-Instruct (16B MoE/236B MoE) 📄🤖 ### New datasets - Supervised fine-tuning datasets - Neo-sft (zh) - Magpie-Pro-300K-Filtered (en) by @EliMCosta in #4309 - WebInstruct (en) by @EliMCosta in #4309 ### Bug fix - Fix DPO+ZeRO3 problem by @hiyouga - Add MANIFEST.in by @iamthebot in #4191 - Fix eos_token in llama3 pretrain by @dignfei in #4204 - Fix vllm version by @kimdwkimdw and @hzhaoy in #4234 and #4246 - Fix Dockerfile by @EliMCosta in #4314 - Fix pandas version by @zzxzz12345 in #4334 - Fix #3162 #3196 #3778 #4198 #4209 #4221 #4227 #4238 #4242 #4271 #4292 #4295 #4326 #4346 #4357 #4362",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "v0.8.1: Patch release",
+   "published_at": "2024-06-10T16:50:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.8.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0: GLM-4, Qwen2, PaliGemma, KTO, SimPO",
+   "published_at": "2024-06-07T22:26:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.8.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "v0.7.1: Ascend NPU Support, Yi-VL Models",
+   "published_at": "2024-05-15T18:16:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.7.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "v0.7.0: LLaVA Multimodal LLM Support",
+   "published_at": "2024-04-27T20:24:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.7.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "v0.6.3: Llama-3 and 3x Longer QLoRA",
+   "published_at": "2024-04-21T15:43:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.6.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "v0.6.2: ORPO and Qwen1.5-32B",
+   "published_at": "2024-04-11T12:27:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.6.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "v0.6.1: Patch release",
+   "published_at": "2024-03-29T04:07:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.6.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "v0.6.0: Paper Release, GaLore and FSDP+QLoRA",
+   "published_at": "2024-03-25T15:50:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.3",
+   "name": "v0.5.3: DoRA and AWQ/AQLM QLoRA",
+   "published_at": "2024-02-28T17:01:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.5.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.2",
+   "name": "v0.5.2: Block Expansion, Qwen1.5 Models",
+   "published_at": "2024-02-20T07:32:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.5.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "v0.5.0: Agent Tuning, Unsloth Integration",
+   "published_at": "2024-01-20T18:37:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "v0.4.0: Mixtral-8x7B, DPO-ftx, AutoGPTQ Integration",
+   "published_at": "2023-12-16T13:48:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.3.3",
+   "name": "v0.3.3: ModelScope Integration, Reward Server",
+   "published_at": "2023-12-03T14:17:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.3.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "v0.3.2: Patch release",
+   "published_at": "2023-11-21T05:41:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.3.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "v0.3.0: Full-Parameter RLHF",
+   "published_at": "2023-11-16T08:24:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "v0.2.2: Patch release",
+   "published_at": "2023-11-13T15:16:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.2.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "v0.2.1: Variant Models, NEFTune Trick",
+   "published_at": "2023-11-09T08:30:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "v0.2.0: Web UI Refactor, LongLoRA",
+   "published_at": "2023-10-15T13:06:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.8",
+   "name": "v0.1.8: FlashAttention-2 and Baichuan2",
+   "published_at": "2023-09-11T09:55:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.7",
+   "name": "v0.1.7: Script Preview and RoPE Scaling",
+   "published_at": "2023-08-18T09:39:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.6",
+   "name": "v0.1.6: DPO Training and Qwen-7B",
+   "published_at": "2023-08-11T15:43:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.5",
+   "name": "v0.1.5: Patch release",
+   "published_at": "2023-08-02T08:13:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.4",
+   "name": "v0.1.4: Dataset Streaming",
+   "published_at": "2023-08-01T04:20:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.3",
+   "name": "v0.1.3: Patch release",
+   "published_at": "2023-07-21T08:49:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.2",
+   "name": "v0.1.2: LLaMA-2 Models",
+   "published_at": "2023-07-20T14:42:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.1",
+   "name": "v0.1.1",
+   "published_at": "2023-07-18T13:05:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "v0.1.0: All-in-one Web UI",
+   "published_at": "2023-07-17T16:35:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.0.9",
+   "name": "v0.0.9",
+   "published_at": "2023-07-15T17:02:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/hiyouga/LlamaFactory/releases/tag/v0.0.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

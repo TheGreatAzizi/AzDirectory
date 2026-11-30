@@ -1,0 +1,1959 @@
+{
+ "slug": "fluxcd-flux2",
+ "id": "fluxcd/flux2",
+ "name": "Flux2",
+ "repo_name": "flux2",
+ "owner": "fluxcd",
+ "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+ "homepage": "https://fluxcd.io",
+ "repo_url": "https://github.com/fluxcd/flux2",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/52158677?v=4",
+ "icon_url": "https://github.com/fluxcd.png?size=200",
+ "stars": 8566,
+ "forks": 832,
+ "watchers": 84,
+ "open_issues": 256,
+ "language": "Go",
+ "license": "Apache-2.0",
+ "topics": [
+  "continuous-delivery",
+  "gitops",
+  "gitops-toolkit",
+  "helm",
+  "kubernetes",
+  "kustomize"
+ ],
+ "tags": [
+  "continuous-delivery",
+  "gitops",
+  "gitops-toolkit",
+  "helm",
+  "kubernetes",
+  "kustomize"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2020-04-24T09:38:21Z",
+ "updated_at": "2026-11-30T06:22:09Z",
+ "pushed_at": "2026-11-25T11:17:24Z",
+ "releases_count": 30,
+ "assets_count": 270,
+ "total_downloads": 21506266,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v2.10.1",
+  "name": "v2.10.1",
+  "published_at": "2026-11-20T13:08:41Z",
+  "prerelease": false,
+  "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1",
+  "assets": [
+   {
+    "name": "crd-schemas.tar.gz",
+    "size": 94489,
+    "downloads": 57152,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/crd-schemas.tar.gz",
+    "kind": "metadata",
+    "format": "tar.gz",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "not a software release"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_checksums.txt",
+    "size": 1208,
+    "downloads": 143427,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "flux_2.10.1_checksums.txt.sigstore.json",
+    "size": 10167,
+    "downloads": 419,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "flux_2.10.1_darwin_amd64.tar.gz",
+    "size": 26835746,
+    "downloads": 243,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_darwin_arm64.tar.gz",
+    "size": 24599090,
+    "downloads": 6706,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_linux_amd64.tar.gz",
+    "size": 26179766,
+    "downloads": 180390,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_linux_arm.tar.gz",
+    "size": 24596155,
+    "downloads": 69,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_linux_arm64.tar.gz",
+    "size": 23334380,
+    "downloads": 8563,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_sbom.spdx.json",
+    "size": 1132697,
+    "downloads": 88,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_sbom.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "flux_2.10.1_source_code.tar.gz",
+    "size": 1508547,
+    "downloads": 32,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_source_code.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_windows_386.zip",
+    "size": 25681353,
+    "downloads": 84,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_windows_amd64.zip",
+    "size": 26880893,
+    "downloads": 1798,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "flux_2.10.1_windows_arm64.zip",
+    "size": 23556502,
+    "downloads": 119,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "install.yaml",
+    "size": 383901,
+    "downloads": 31981,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/install.yaml",
+    "kind": "metadata",
+    "format": "yaml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "manifests.tar.gz",
+    "size": 54800,
+    "downloads": 6305,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/manifests.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provenance.intoto.jsonl",
+    "size": 25379,
+    "downloads": 1116,
+    "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/provenance.intoto.jsonl",
+    "kind": "metadata",
+    "format": "jsonl",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-02-25T16:26:12Z",
+ "last_release_at": "2026-11-20T13:08:41Z",
+ "releases": [
+  {
+   "tag": "v2.10.1",
+   "name": "v2.10.1",
+   "published_at": "2026-11-20T13:08:41Z",
+   "created_at": "2026-11-20T12:59:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1",
+   "body": "## Highlights Flux v2.10.1 is a patch release that fixes credential caching across the controllers, so changes to the `credential.auth.fluxcd.io/username` and `gcp.auth.fluxcd.io/workload-identity-provider` ServiceAccount annotations take effect on the next reconcile instead of continuing to use the previously cached authenticator until it expires or the controller restarts. It also resolves the default decryption ServiceAccount lazily for Kustomizations that only use Age or PGP keys, restores authentication to registries whose token service runs on a private address and after same-host HTTP to HTTPS redirects by updating ORAS to v2.7.0, and fixes Git checkouts that deleted the target of a relative symlink or got permanently stuck when the push branch removed a file that relative symlinks point to. Users are encouraged to upgrade for the best experience. ℹ️ Please follow the [Upgrade Procedure for Flux v2.7+](https://github.com/fluxcd/flux2/discussions/5572) for a smooth upgrade from Flux v2.6 to the latest version. Fixes: - Fix the credentials cache key so changes to the credential username or the GCP workload identity provider take effect on the next reconcile (helm-controller,…",
+   "assets": [
+    {
+     "name": "crd-schemas.tar.gz",
+     "size": 94489,
+     "downloads": 57152,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/crd-schemas.tar.gz",
+     "kind": "metadata",
+     "format": "tar.gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_checksums.txt",
+     "size": 1208,
+     "downloads": 143427,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.1_checksums.txt.sigstore.json",
+     "size": 10167,
+     "downloads": 419,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_checksums.txt.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.1_darwin_amd64.tar.gz",
+     "size": 26835746,
+     "downloads": 243,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_darwin_arm64.tar.gz",
+     "size": 24599090,
+     "downloads": 6706,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_linux_amd64.tar.gz",
+     "size": 26179766,
+     "downloads": 180390,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_linux_arm.tar.gz",
+     "size": 24596155,
+     "downloads": 69,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_linux_arm64.tar.gz",
+     "size": 23334380,
+     "downloads": 8563,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_sbom.spdx.json",
+     "size": 1132697,
+     "downloads": 88,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_sbom.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.1_source_code.tar.gz",
+     "size": 1508547,
+     "downloads": 32,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_source_code.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_windows_386.zip",
+     "size": 25681353,
+     "downloads": 84,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_windows_amd64.zip",
+     "size": 26880893,
+     "downloads": 1798,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.1_windows_arm64.zip",
+     "size": 23556502,
+     "downloads": 119,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_windows_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "install.yaml",
+     "size": 383901,
+     "downloads": 31981,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/install.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "manifests.tar.gz",
+     "size": 54800,
+     "downloads": 6305,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/manifests.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provenance.intoto.jsonl",
+     "size": 25379,
+     "downloads": 1116,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.1/provenance.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v2.10.0",
+   "name": "v2.10.0",
+   "published_at": "2026-10-26T15:37:42Z",
+   "created_at": "2026-10-26T15:31:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.0",
+   "body": "## Highlights Flux v2.10.0 is a feature release. Users are encouraged to upgrade for the best experience. Overview of the new features: - Object identity is generally available; the `ObjectLevelWorkloadIdentity` feature gate is retired - SPIFFE mTLS for inter-controller communication - Notification `Event`, `Alert` and `Provider` APIs promoted to `v1` - `OCIRepository` as a chart source for `HelmRelease` - SOPS decryption for files encrypted with comment regexes, and `--override-manager-before-dry-run` (`Kustomization`) - Image update batching with `.spec.policyChangeDelay`, retry on rejected pushes, and `.Changed.Summary` (`ImageUpdateAutomation`) - Flux artifact storage backend enabled by default for `ImageRepository` tags - Cross-namespace artifacts, tenant namespace provisioning, and path-pattern discovery (`ArtifactGenerator`) - New Zoom, incident.io and Mastodon notification providers - Built with Kubernetes 1.37 and Go 1.27 ❤️ Big thanks to all the Flux contributors that helped us with this release! ### Kubernetes compatibility This release is compatible with the following Kubernetes versions: | Kubernetes version | Minimum required | |--------------------|-----------------…",
+   "assets": [
+    {
+     "name": "crd-schemas.tar.gz",
+     "size": 94870,
+     "downloads": 195836,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/crd-schemas.tar.gz",
+     "kind": "metadata",
+     "format": "tar.gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_checksums.txt",
+     "size": 1208,
+     "downloads": 507084,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.0_checksums.txt.sigstore.json",
+     "size": 10083,
+     "downloads": 1673,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_checksums.txt.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.0_darwin_amd64.tar.gz",
+     "size": 26820943,
+     "downloads": 517,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_darwin_arm64.tar.gz",
+     "size": 24582429,
+     "downloads": 20603,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_linux_amd64.tar.gz",
+     "size": 26167712,
+     "downloads": 716464,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_linux_arm.tar.gz",
+     "size": 24576488,
+     "downloads": 81,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_linux_arm.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_linux_arm64.tar.gz",
+     "size": 23334552,
+     "downloads": 37118,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_sbom.spdx.json",
+     "size": 1132697,
+     "downloads": 137,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_sbom.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.10.0_source_code.tar.gz",
+     "size": 1504452,
+     "downloads": 203,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_source_code.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_windows_386.zip",
+     "size": 25671102,
+     "downloads": 148,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_windows_386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_windows_amd64.zip",
+     "size": 26871403,
+     "downloads": 3329,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.10.0_windows_arm64.zip",
+     "size": 23544052,
+     "downloads": 220,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/flux_2.10.0_windows_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "install.yaml",
+     "size": 383901,
+     "downloads": 145966,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/install.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "manifests.tar.gz",
+     "size": 54818,
+     "downloads": 20719,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/manifests.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provenance.intoto.jsonl",
+     "size": 25079,
+     "downloads": 5068,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.10.0/provenance.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v2.9.6",
+   "name": "v2.9.6",
+   "published_at": "2026-10-01T09:56:48Z",
+   "created_at": "2026-10-01T09:49:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.6",
+   "body": "## Highlights Flux v2.9.6 is a patch release that stops helm-controller from reapplying chart CRDs on every upgrade when server-side apply is enabled, and recovers HelmReleases left with a drifted `Ready=Unknown` condition after a failed status patch. source-controller normalizes Azure Blob listing ETags so unchanged containers are no longer re-downloaded on every reconcile, and evicts stale Helm repository index entries from the cache so repositories with frequently changing indexes no longer fail with \"Cache is full\". kustomize-controller extends SOPS decryption error redaction to `spec.postBuild.substituteFrom` values, so substituted secrets echoed back in API validation errors are masked out of status conditions and events, and adds the opt-in `DisableCommitStatusEvent` feature gate. Users are encouraged to upgrade for the best experience. ℹ️ Please follow the [Upgrade Procedure for Flux v2.7+](https://github.com/fluxcd/flux2/discussions/5572) for a smooth upgrade from Flux v2.6 to the latest version. Fixes: - Stop reapplying chart CRDs on upgrades when using server-side apply with the default `Create` policy (helm-controller) - Recover HelmReleases stranded with a drifted `Re…",
+   "assets": [
+    {
+     "name": "crd-schemas.tar.gz",
+     "size": 82597,
+     "downloads": 203653,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/crd-schemas.tar.gz",
+     "kind": "metadata",
+     "format": "tar.gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_checksums.txt",
+     "size": 1198,
+     "downloads": 547620,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.9.6_checksums.txt.pem",
+     "size": 3212,
+     "downloads": 1160,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_checksums.txt.pem",
+     "kind": "checksum",
+     "format": "pem",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.9.6_checksums.txt.sig",
+     "size": 96,
+     "downloads": 1085,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_checksums.txt.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.9.6_darwin_amd64.tar.gz",
+     "size": 25305668,
+     "downloads": 634,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_darwin_arm64.tar.gz",
+     "size": 23304920,
+     "downloads": 13558,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_linux_amd64.tar.gz",
+     "size": 24737429,
+     "downloads": 847609,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_linux_arm.tar.gz",
+     "size": 23211716,
+     "downloads": 119,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_linux_arm.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_linux_arm64.tar.gz",
+     "size": 22177871,
+     "downloads": 39980,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_sbom.spdx.json",
+     "size": 1083861,
+     "downloads": 153,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_sbom.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "flux_2.9.6_source_code.tar.gz",
+     "size": 1436910,
+     "downloads": 32,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_source_code.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_windows_386.zip",
+     "size": 24233420,
+     "downloads": 167,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_windows_386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_windows_amd64.zip",
+     "size": 25397173,
+     "downloads": 3821,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "flux_2.9.6_windows_arm64.zip",
+     "size": 22347398,
+     "downloads": 222,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/flux_2.9.6_windows_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "install.yaml",
+     "size": 341661,
+     "downloads": 400392,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/install.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "manifests.tar.gz",
+     "size": 47959,
+     "downloads": 33076,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/manifests.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provenance.intoto.jsonl",
+     "size": 25107,
+     "downloads": 20605,
+     "url": "https://github.com/fluxcd/flux2/releases/download/v2.9.6/provenance.intoto.jsonl",
+     "kind": "metadata",
+     "format": "jsonl",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v2.9.5",
+   "name": "v2.9.5",
+   "published_at": "2026-08-31T17:05:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.5_darwin_amd64.tar.gz",
+    "flux_2.9.5_darwin_arm64.tar.gz",
+    "flux_2.9.5_linux_amd64.tar.gz",
+    "flux_2.9.5_linux_arm.tar.gz",
+    "flux_2.9.5_linux_arm64.tar.gz",
+    "flux_2.9.5_windows_386.zip",
+    "flux_2.9.5_windows_amd64.zip",
+    "flux_2.9.5_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.9.4",
+   "name": "v2.9.4",
+   "published_at": "2026-08-07T14:31:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.4_darwin_amd64.tar.gz",
+    "flux_2.9.4_darwin_arm64.tar.gz",
+    "flux_2.9.4_linux_amd64.tar.gz",
+    "flux_2.9.4_linux_arm.tar.gz",
+    "flux_2.9.4_linux_arm64.tar.gz",
+    "flux_2.9.4_windows_386.zip",
+    "flux_2.9.4_windows_amd64.zip",
+    "flux_2.9.4_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.9.3",
+   "name": "v2.9.3",
+   "published_at": "2026-07-23T15:31:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.3_darwin_amd64.tar.gz",
+    "flux_2.9.3_darwin_arm64.tar.gz",
+    "flux_2.9.3_linux_amd64.tar.gz",
+    "flux_2.9.3_linux_arm.tar.gz",
+    "flux_2.9.3_linux_arm64.tar.gz",
+    "flux_2.9.3_windows_386.zip",
+    "flux_2.9.3_windows_amd64.zip",
+    "flux_2.9.3_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.9.2",
+   "name": "v2.9.2",
+   "published_at": "2026-07-13T13:21:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.2_darwin_amd64.tar.gz",
+    "flux_2.9.2_darwin_arm64.tar.gz",
+    "flux_2.9.2_linux_amd64.tar.gz",
+    "flux_2.9.2_linux_arm.tar.gz",
+    "flux_2.9.2_linux_arm64.tar.gz",
+    "flux_2.9.2_windows_386.zip",
+    "flux_2.9.2_windows_amd64.zip",
+    "flux_2.9.2_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.9.1",
+   "name": "v2.9.1",
+   "published_at": "2026-07-07T13:54:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.1_darwin_amd64.tar.gz",
+    "flux_2.9.1_darwin_arm64.tar.gz",
+    "flux_2.9.1_linux_amd64.tar.gz",
+    "flux_2.9.1_linux_arm.tar.gz",
+    "flux_2.9.1_linux_arm64.tar.gz",
+    "flux_2.9.1_windows_386.zip",
+    "flux_2.9.1_windows_amd64.zip",
+    "flux_2.9.1_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "v2.9.0",
+   "published_at": "2026-06-30T15:48:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.9.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.9.0_darwin_amd64.tar.gz",
+    "flux_2.9.0_darwin_arm64.tar.gz",
+    "flux_2.9.0_linux_amd64.tar.gz",
+    "flux_2.9.0_linux_arm.tar.gz",
+    "flux_2.9.0_linux_arm64.tar.gz",
+    "flux_2.9.0_windows_386.zip",
+    "flux_2.9.0_windows_amd64.zip",
+    "flux_2.9.0_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.8",
+   "name": "v2.8.8",
+   "published_at": "2026-05-20T11:53:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.8",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.8_darwin_amd64.tar.gz",
+    "flux_2.8.8_darwin_arm64.tar.gz",
+    "flux_2.8.8_linux_amd64.tar.gz",
+    "flux_2.8.8_linux_arm.tar.gz",
+    "flux_2.8.8_linux_arm64.tar.gz",
+    "flux_2.8.8_windows_386.zip",
+    "flux_2.8.8_windows_amd64.zip",
+    "flux_2.8.8_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.7",
+   "name": "v2.8.7",
+   "published_at": "2026-05-12T11:42:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.7",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.7_darwin_amd64.tar.gz",
+    "flux_2.8.7_darwin_arm64.tar.gz",
+    "flux_2.8.7_linux_amd64.tar.gz",
+    "flux_2.8.7_linux_arm.tar.gz",
+    "flux_2.8.7_linux_arm64.tar.gz",
+    "flux_2.8.7_windows_386.zip",
+    "flux_2.8.7_windows_amd64.zip",
+    "flux_2.8.7_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.6",
+   "name": "v2.8.6",
+   "published_at": "2026-04-21T11:45:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.6_darwin_amd64.tar.gz",
+    "flux_2.8.6_darwin_arm64.tar.gz",
+    "flux_2.8.6_linux_amd64.tar.gz",
+    "flux_2.8.6_linux_arm.tar.gz",
+    "flux_2.8.6_linux_arm64.tar.gz",
+    "flux_2.8.6_windows_386.zip",
+    "flux_2.8.6_windows_amd64.zip",
+    "flux_2.8.6_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.5",
+   "name": "v2.8.5",
+   "published_at": "2026-04-07T17:38:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.5_darwin_amd64.tar.gz",
+    "flux_2.8.5_darwin_arm64.tar.gz",
+    "flux_2.8.5_linux_amd64.tar.gz",
+    "flux_2.8.5_linux_arm.tar.gz",
+    "flux_2.8.5_linux_arm64.tar.gz",
+    "flux_2.8.5_windows_386.zip",
+    "flux_2.8.5_windows_amd64.zip",
+    "flux_2.8.5_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.4",
+   "name": "v2.8.4",
+   "published_at": "2026-04-07T15:21:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.4_darwin_amd64.tar.gz",
+    "flux_2.8.4_darwin_arm64.tar.gz",
+    "flux_2.8.4_linux_amd64.tar.gz",
+    "flux_2.8.4_linux_arm.tar.gz",
+    "flux_2.8.4_linux_arm64.tar.gz",
+    "flux_2.8.4_windows_386.zip",
+    "flux_2.8.4_windows_amd64.zip",
+    "flux_2.8.4_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.3",
+   "name": "v2.8.3",
+   "published_at": "2026-03-16T13:51:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.3_darwin_amd64.tar.gz",
+    "flux_2.8.3_darwin_arm64.tar.gz",
+    "flux_2.8.3_linux_amd64.tar.gz",
+    "flux_2.8.3_linux_arm.tar.gz",
+    "flux_2.8.3_linux_arm64.tar.gz",
+    "flux_2.8.3_windows_386.zip",
+    "flux_2.8.3_windows_amd64.zip",
+    "flux_2.8.3_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.2",
+   "name": "v2.8.2",
+   "published_at": "2026-03-12T14:47:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.2_darwin_amd64.tar.gz",
+    "flux_2.8.2_darwin_arm64.tar.gz",
+    "flux_2.8.2_linux_amd64.tar.gz",
+    "flux_2.8.2_linux_arm.tar.gz",
+    "flux_2.8.2_linux_arm64.tar.gz",
+    "flux_2.8.2_windows_386.zip",
+    "flux_2.8.2_windows_amd64.zip",
+    "flux_2.8.2_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.1",
+   "name": "v2.8.1",
+   "published_at": "2026-02-27T12:37:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.1_darwin_amd64.tar.gz",
+    "flux_2.8.1_darwin_arm64.tar.gz",
+    "flux_2.8.1_linux_amd64.tar.gz",
+    "flux_2.8.1_linux_arm.tar.gz",
+    "flux_2.8.1_linux_arm64.tar.gz",
+    "flux_2.8.1_windows_386.zip",
+    "flux_2.8.1_windows_amd64.zip",
+    "flux_2.8.1_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "v2.8.0",
+   "published_at": "2026-02-24T13:24:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.8.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.8.0_darwin_amd64.tar.gz",
+    "flux_2.8.0_darwin_arm64.tar.gz",
+    "flux_2.8.0_linux_amd64.tar.gz",
+    "flux_2.8.0_linux_arm.tar.gz",
+    "flux_2.8.0_linux_arm64.tar.gz",
+    "flux_2.8.0_windows_386.zip",
+    "flux_2.8.0_windows_amd64.zip",
+    "flux_2.8.0_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.5",
+   "name": "v2.7.5",
+   "published_at": "2025-11-27T11:42:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.5_darwin_amd64.tar.gz",
+    "flux_2.7.5_darwin_arm64.tar.gz",
+    "flux_2.7.5_linux_amd64.tar.gz",
+    "flux_2.7.5_linux_arm.tar.gz",
+    "flux_2.7.5_linux_arm64.tar.gz",
+    "flux_2.7.5_windows_386.zip",
+    "flux_2.7.5_windows_amd64.zip",
+    "flux_2.7.5_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.4",
+   "name": "v2.7.4",
+   "published_at": "2025-11-24T15:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.4_darwin_amd64.tar.gz",
+    "flux_2.7.4_darwin_arm64.tar.gz",
+    "flux_2.7.4_linux_amd64.tar.gz",
+    "flux_2.7.4_linux_arm.tar.gz",
+    "flux_2.7.4_linux_arm64.tar.gz",
+    "flux_2.7.4_windows_386.zip",
+    "flux_2.7.4_windows_amd64.zip",
+    "flux_2.7.4_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.3",
+   "name": "v2.7.3",
+   "published_at": "2025-10-28T16:45:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.3_darwin_amd64.tar.gz",
+    "flux_2.7.3_darwin_arm64.tar.gz",
+    "flux_2.7.3_linux_amd64.tar.gz",
+    "flux_2.7.3_linux_arm.tar.gz",
+    "flux_2.7.3_linux_arm64.tar.gz",
+    "flux_2.7.3_windows_386.zip",
+    "flux_2.7.3_windows_amd64.zip",
+    "flux_2.7.3_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.2",
+   "name": "v2.7.2",
+   "published_at": "2025-10-08T18:20:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.2_darwin_amd64.tar.gz",
+    "flux_2.7.2_darwin_arm64.tar.gz",
+    "flux_2.7.2_linux_amd64.tar.gz",
+    "flux_2.7.2_linux_arm.tar.gz",
+    "flux_2.7.2_linux_arm64.tar.gz",
+    "flux_2.7.2_windows_386.zip",
+    "flux_2.7.2_windows_amd64.zip",
+    "flux_2.7.2_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.1",
+   "name": "v2.7.1",
+   "published_at": "2025-10-06T16:08:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.1_darwin_amd64.tar.gz",
+    "flux_2.7.1_darwin_arm64.tar.gz",
+    "flux_2.7.1_linux_amd64.tar.gz",
+    "flux_2.7.1_linux_arm.tar.gz",
+    "flux_2.7.1_linux_arm64.tar.gz",
+    "flux_2.7.1_windows_386.zip",
+    "flux_2.7.1_windows_amd64.zip",
+    "flux_2.7.1_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "v2.7.0",
+   "published_at": "2025-09-30T08:42:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.7.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.7.0_darwin_amd64.tar.gz",
+    "flux_2.7.0_darwin_arm64.tar.gz",
+    "flux_2.7.0_linux_amd64.tar.gz",
+    "flux_2.7.0_linux_arm.tar.gz",
+    "flux_2.7.0_linux_arm64.tar.gz",
+    "flux_2.7.0_windows_386.zip",
+    "flux_2.7.0_windows_amd64.zip",
+    "flux_2.7.0_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.4",
+   "name": "v2.6.4",
+   "published_at": "2025-07-08T09:55:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.6.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.6.4_darwin_amd64.tar.gz",
+    "flux_2.6.4_darwin_arm64.tar.gz",
+    "flux_2.6.4_linux_amd64.tar.gz",
+    "flux_2.6.4_linux_arm.tar.gz",
+    "flux_2.6.4_linux_arm64.tar.gz",
+    "flux_2.6.4_windows_386.zip",
+    "flux_2.6.4_windows_amd64.zip",
+    "flux_2.6.4_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.3",
+   "name": "v2.6.3",
+   "published_at": "2025-06-27T11:07:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.6.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.6.3_darwin_amd64.tar.gz",
+    "flux_2.6.3_darwin_arm64.tar.gz",
+    "flux_2.6.3_linux_amd64.tar.gz",
+    "flux_2.6.3_linux_arm.tar.gz",
+    "flux_2.6.3_linux_arm64.tar.gz",
+    "flux_2.6.3_windows_386.zip",
+    "flux_2.6.3_windows_amd64.zip",
+    "flux_2.6.3_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.2",
+   "name": "v2.6.2",
+   "published_at": "2025-06-16T12:24:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.6.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.6.2_darwin_amd64.tar.gz",
+    "flux_2.6.2_darwin_arm64.tar.gz",
+    "flux_2.6.2_linux_amd64.tar.gz",
+    "flux_2.6.2_linux_arm.tar.gz",
+    "flux_2.6.2_linux_arm64.tar.gz",
+    "flux_2.6.2_windows_386.zip",
+    "flux_2.6.2_windows_amd64.zip",
+    "flux_2.6.2_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "v2.6.1",
+   "published_at": "2025-06-02T06:24:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.6.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.6.1_darwin_amd64.tar.gz",
+    "flux_2.6.1_darwin_arm64.tar.gz",
+    "flux_2.6.1_linux_amd64.tar.gz",
+    "flux_2.6.1_linux_arm.tar.gz",
+    "flux_2.6.1_linux_arm64.tar.gz",
+    "flux_2.6.1_windows_386.zip",
+    "flux_2.6.1_windows_amd64.zip",
+    "flux_2.6.1_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "v2.6.0",
+   "published_at": "2025-05-29T13:11:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.6.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.6.0_darwin_amd64.tar.gz",
+    "flux_2.6.0_darwin_arm64.tar.gz",
+    "flux_2.6.0_linux_amd64.tar.gz",
+    "flux_2.6.0_linux_arm.tar.gz",
+    "flux_2.6.0_linux_arm64.tar.gz",
+    "flux_2.6.0_windows_386.zip",
+    "flux_2.6.0_windows_amd64.zip",
+    "flux_2.6.0_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "v2.5.1",
+   "published_at": "2025-02-25T16:26:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fluxcd/flux2/releases/tag/v2.5.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "flux_2.5.1_darwin_amd64.tar.gz",
+    "flux_2.5.1_darwin_arm64.tar.gz",
+    "flux_2.5.1_linux_amd64.tar.gz",
+    "flux_2.5.1_linux_arm.tar.gz",
+    "flux_2.5.1_linux_arm64.tar.gz",
+    "flux_2.5.1_windows_386.zip",
+    "flux_2.5.1_windows_amd64.zip",
+    "flux_2.5.1_windows_arm64.zip",
+    "manifests.tar.gz"
+   ]
+  }
+ ]
+}

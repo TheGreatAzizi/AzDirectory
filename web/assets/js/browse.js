@@ -118,7 +118,7 @@
 
   function renderFilters() {
     var osCounts = countsFor("platforms");
-    var osOrder = ["windows", "linux", "macos", "android", "ios", "bsd", "java", "web", "source"];
+    var osOrder = ["windows", "linux", "macos", "android", "ios", "bsd", "solaris", "java", "web", "source", "any"];
     var osValues = Object.keys(osCounts).sort(function (a, b) {
       var ia = osOrder.indexOf(a), ib = osOrder.indexOf(b);
       if (ia === -1) ia = 99;
@@ -319,9 +319,9 @@
           var query = quick.value.trim();
           window.location.href = window.Az.base + "browse.html" +
             (query ? "?q=" + encodeURIComponent(query) : "") +
-            (kind === "os" ? "&#38;os=" + encodeURIComponent(value) : "") +
-            (kind === "format" ? "&#38;format=" + encodeURIComponent(value) : "") +
-            (kind === "category" ? "&#38;category=" + encodeURIComponent(value) : "");
+            (kind === "os" ? "&os=" + encodeURIComponent(value) : "") +
+            (kind === "format" ? "&format=" + encodeURIComponent(value) : "") +
+            (kind === "category" ? "&category=" + encodeURIComponent(value) : "");
         }
       });
     }
