@@ -1,0 +1,660 @@
+{
+ "slug": "oipoistar-tinta",
+ "id": "oipoistar/tinta",
+ "name": "Tinta",
+ "repo_name": "tinta",
+ "owner": "oipoistar",
+ "description": "Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode.",
+ "homepage": "https://tinta.cc",
+ "repo_url": "https://github.com/oipoistar/tinta",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/167404?v=4",
+ "icon_url": "https://github.com/oipoistar.png?size=200",
+ "stars": 460,
+ "forks": 50,
+ "watchers": 5,
+ "open_issues": 2,
+ "language": "C++",
+ "license": "MIT",
+ "topics": [
+  "cpp",
+  "desktop-app",
+  "direct2d",
+  "directwrite",
+  "lightweight",
+  "markdown",
+  "markdown-editor",
+  "markdown-preview",
+  "markdown-reader",
+  "markdown-viewer",
+  "native",
+  "portable",
+  "viewer",
+  "win32",
+  "windows",
+  "windows-app"
+ ],
+ "tags": [
+  "cpp",
+  "desktop-app",
+  "direct2d",
+  "directwrite",
+  "lightweight",
+  "markdown",
+  "markdown-editor",
+  "markdown-preview",
+  "markdown-reader",
+  "markdown-viewer",
+  "native",
+  "portable",
+  "viewer",
+  "win32",
+  "windows",
+  "windows-app"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2025-12-05T21:47:49Z",
+ "updated_at": "2026-11-30T08:46:02Z",
+ "pushed_at": "2026-11-21T21:28:02Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 13886,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v4.1.3",
+  "name": "Tinta v4.1.3",
+  "published_at": "2026-11-21T22:04:19Z",
+  "prerelease": false,
+  "url": "https://github.com/oipoistar/tinta/releases/tag/v4.1.3",
+  "assets": [
+   {
+    "name": "tinta.exe",
+    "size": 5396480,
+    "downloads": 1112,
+    "url": "https://github.com/oipoistar/tinta/releases/download/v4.1.3/tinta.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-22T15:07:50Z",
+ "last_release_at": "2026-11-21T22:04:19Z",
+ "releases": [
+  {
+   "tag": "v4.1.3",
+   "name": "Tinta v4.1.3",
+   "published_at": "2026-11-21T22:04:19Z",
+   "created_at": "2026-11-21T21:27:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.1.3",
+   "body": "## Tinta v4.1.3 ### Installation - Easiest: `winget install \"Tinta Markdown Viewer\" -s msstore` (Store-signed, no security prompts, auto-updates), or the [Microsoft Store page](https://apps.microsoft.com/detail/9MZ5MZ3L9RKF) - Portable: download `tinta.exe` below and run it (SmartScreen may ask: \"More info\", then \"Run anyway\") - Optionally run `tinta.exe /register` to register Markdown, Mermaid and PlantUML files Middle-click autoscroll, F3 and Ctrl+PgDn for the next match and the next tab, font names in the interface's language, a faster start, and a fix for Ctrl+Backspace in Source. For citations, papers and themes in CSS, new in 4.1, see the [v4.1.0 notes](https://github.com/oipoistar/tinta/releases/tag/v4.1.0). ### Added - Middle-click autoscroll: click the mouse wheel on the page or on the editor's text and the view scrolls towards the pointer, faster the further away it is, until a click or a key; or hold the wheel and drag. `middleClickScroll=0` in `settings.ini` turns it off. Suggested by @fengctm (#331) - F3 and Shift+F3 go to the next and the previous search match; with the find bar closed, F3 opens it on the word searched last. Requested by @stmuecke (#335) - Ctrl+PgDn…",
+   "assets": [
+    {
+     "name": "tinta.exe",
+     "size": 5396480,
+     "downloads": 1112,
+     "url": "https://github.com/oipoistar/tinta/releases/download/v4.1.3/tinta.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.2",
+   "name": "Tinta v4.1.2",
+   "published_at": "2026-11-19T01:06:26Z",
+   "created_at": "2026-11-19T00:34:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.1.2",
+   "body": "## Tinta v4.1.2 ### Installation - Easiest: `winget install \"Tinta Markdown Viewer\" -s msstore` (Store-signed, no security prompts, auto-updates), or the [Microsoft Store page](https://apps.microsoft.com/detail/9MZ5MZ3L9RKF) - Portable: download `tinta.exe` below and run it (SmartScreen may ask: \"More info\", then \"Run anyway\") - Optionally run `tinta.exe /register` to register Markdown, Mermaid and PlantUML files HTML tables, wrapped code lines, a setting for the last session's tabs, and fixes. For citations, papers and themes in CSS, new in 4.1, see the [v4.1.0 notes](https://github.com/oipoistar/tinta/releases/tag/v4.1.0). ### Added - Tables written in HTML are drawn as tables, with `rowspan` and `colspan`, and exported to HTML and Word; their text ran together. Reported by @suhail-enosis (#325) - Long lines in code blocks wrap at the block's edge, on screen, on paper and in PDF and HTML; a copy still gets one line. Settings > Appearance > Wrap long lines in code blocks turns it off (`wrapCode=`). Reported by @TiegenFang (#324) - Settings > General > Reopen tabs from last time. Off, a file opens alone and a launch with no file shows the start page; pinned tabs still come back. K…",
+   "assets": [
+    {
+     "name": "tinta.exe",
+     "size": 5320192,
+     "downloads": 450,
+     "url": "https://github.com/oipoistar/tinta/releases/download/v4.1.2/tinta.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.1",
+   "name": "Tinta v4.1.1",
+   "published_at": "2026-11-14T13:36:24Z",
+   "created_at": "2026-11-14T12:48:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.1.1",
+   "body": "## Tinta v4.1.1 ### Installation - Easiest: `winget install \"Tinta Markdown Viewer\" -s msstore` (Store-signed, no security prompts, auto-updates), or the [Microsoft Store page](https://apps.microsoft.com/detail/9MZ5MZ3L9RKF) - Portable: download `tinta.exe` below and run it (SmartScreen may ask: \"More info\", then \"Run anyway\") - Optionally run `tinta.exe /register` to register Markdown, Mermaid and PlantUML files A fix release for 4.1.0, with one new setting. For citations, papers and themes in CSS, new in 4.1, see the [v4.1.0 notes](https://github.com/oipoistar/tinta/releases/tag/v4.1.0). ### Added - Settings > Editor > Open Markdown files in: Reading, Live or Source. With Live or Source a Markdown file comes up in the editor however it is opened, at the place it was left at; `Esc` still returns to the reading view. Kept as `openMode=` in `settings.ini`. Requested by @Scawer132 (#322) ### Fixed - Ctrl+Insert, Shift+Insert and Shift+Delete copy, paste and cut wherever Ctrl+C, Ctrl+V and Ctrl+X do. Shift+Insert pasted nothing outside Live, and Shift+Delete deleted without keeping the text. Reported by @tferi99 (#320) - A word typed into the find bar stands on the bar's line whateve…",
+   "assets": [
+    {
+     "name": "tinta.exe",
+     "size": 5260288,
+     "downloads": 735,
+     "url": "https://github.com/oipoistar/tinta/releases/download/v4.1.1/tinta.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.0",
+   "name": "Tinta v4.1.0",
+   "published_at": "2026-11-12T00:23:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v4.0.3",
+   "name": "Tinta v4.0.3",
+   "published_at": "2026-11-10T13:42:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v4.0.2",
+   "name": "Tinta v4.0.2",
+   "published_at": "2026-11-03T16:48:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v4.0.1",
+   "name": "Tinta v4.0.1",
+   "published_at": "2026-11-02T00:21:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v4.0.0",
+   "name": "Tinta v4.0.0",
+   "published_at": "2026-11-01T12:45:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v4.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.6",
+   "name": "Tinta v3.9.6",
+   "published_at": "2026-10-31T00:17:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.5",
+   "name": "Tinta v3.9.5",
+   "published_at": "2026-10-29T13:16:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.4",
+   "name": "Tinta v3.9.4",
+   "published_at": "2026-10-28T18:27:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.3",
+   "name": "Tinta v3.9.3",
+   "published_at": "2026-10-26T23:04:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.2",
+   "name": "Tinta v3.9.2",
+   "published_at": "2026-10-26T16:30:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.9.0",
+   "name": "Tinta v3.9.0",
+   "published_at": "2026-10-21T14:59:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.9.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.8.1",
+   "name": "Tinta v3.8.1",
+   "published_at": "2026-10-16T20:07:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.8.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.8.0",
+   "name": "Tinta v3.8.0",
+   "published_at": "2026-10-09T22:32:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.8.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.5",
+   "name": "Tinta v3.7.5",
+   "published_at": "2026-10-08T12:06:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.4",
+   "name": "Tinta v3.7.4",
+   "published_at": "2026-09-22T19:27:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.3",
+   "name": "Tinta v3.7.3",
+   "published_at": "2026-09-20T11:43:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.2",
+   "name": "Tinta v3.7.2",
+   "published_at": "2026-09-15T16:04:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.1",
+   "name": "Tinta v3.7.1",
+   "published_at": "2026-09-12T13:23:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "Tinta v3.7.0",
+   "published_at": "2026-09-10T22:33:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.7.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.6.7",
+   "name": "Tinta v3.6.7",
+   "published_at": "2026-09-09T08:05:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.6.7",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.5.6",
+   "name": "Tinta v3.5.6",
+   "published_at": "2026-09-08T07:36:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.5.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.5.5",
+   "name": "Tinta v3.5.5",
+   "published_at": "2026-09-04T15:29:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.5.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "Tinta v3.5.0",
+   "published_at": "2026-08-28T20:39:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.5.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "Tinta v3.4.0",
+   "published_at": "2026-08-28T13:34:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.4.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "Tinta v3.3.0",
+   "published_at": "2026-08-25T18:31:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.3.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "Tinta v3.2.0",
+   "published_at": "2026-08-23T22:10:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "Tinta v3.1.0",
+   "published_at": "2026-08-22T15:07:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/oipoistar/tinta/releases/tag/v3.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tinta.exe"
+   ]
+  }
+ ]
+}

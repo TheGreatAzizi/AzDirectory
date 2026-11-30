@@ -1,0 +1,494 @@
+{
+ "slug": "wolfssl-wolfboot",
+ "id": "wolfSSL/wolfBoot",
+ "name": "WolfBoot",
+ "repo_name": "wolfBoot",
+ "owner": "wolfSSL",
+ "description": "wolfBoot is a portable, OS-agnostic, secure bootloader for microcontrollers, supporting firmware authentication and firmware update mechanisms.",
+ "homepage": "https://www.wolfssl.com",
+ "repo_url": "https://github.com/wolfSSL/wolfBoot",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/5891092?v=4",
+ "icon_url": "https://github.com/wolfSSL.png?size=200",
+ "stars": 542,
+ "forks": 169,
+ "watchers": 27,
+ "open_issues": 25,
+ "language": "C",
+ "license": "GPL-3.0",
+ "topics": [
+  "32-bit",
+  "bootloader",
+  "compact",
+  "cryptography",
+  "device-management",
+  "embedded",
+  "firmware",
+  "firmware-authentication",
+  "firmware-verification",
+  "key-generation",
+  "multi-slot-partitioning",
+  "os-independent",
+  "portable",
+  "secure-bootloader",
+  "upgrade",
+  "wolfboot",
+  "wolfcrypt",
+  "wolfssl"
+ ],
+ "tags": [
+  "32-bit",
+  "bootloader",
+  "compact",
+  "cryptography",
+  "device-management",
+  "embedded",
+  "firmware",
+  "firmware-authentication",
+  "firmware-verification",
+  "key-generation",
+  "multi-slot-partitioning",
+  "os-independent",
+  "portable",
+  "secure-bootloader",
+  "upgrade",
+  "wolfboot",
+  "wolfcrypt",
+  "wolfssl"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2018-10-10T16:30:31Z",
+ "updated_at": "2026-11-29T11:48:33Z",
+ "pushed_at": "2026-11-27T18:01:48Z",
+ "releases_count": 29,
+ "assets_count": 4,
+ "total_downloads": 159,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.10.0",
+  "name": "wolfBoot v2.10.0",
+  "published_at": "2026-10-01T17:12:14Z",
+  "prerelease": false,
+  "url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.10.0",
+  "assets": [
+   {
+    "name": "windows-keytools.zip",
+    "size": 709637,
+    "downloads": 33,
+    "url": "https://github.com/wolfSSL/wolfBoot/releases/download/v2.10.0/windows-keytools.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2018-12-04T10:32:34Z",
+ "last_release_at": "2026-10-01T17:12:14Z",
+ "releases": [
+  {
+   "tag": "v2.10.0",
+   "name": "wolfBoot v2.10.0",
+   "published_at": "2026-10-01T17:12:14Z",
+   "created_at": "2026-10-01T16:52:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.10.0",
+   "body": "### wolfBoot v. 2.10.0 - (2026-10-01) * New hardware targets * NXP i.MX RT700 (MIMXRT798S): XSPI0 NOR boot, TrustZone secure application, ML-DSA-87 signed-boot config, m33mu emulator tests in CI * Raspberry Pi Compute Module 4 (BCM2711 Cortex-A72): authenticated boot, hardware-validated eMMC A/B disk boot, wolfCrypt FIPS 140-3 * NXP i.MX 8QuadMax MEK port including BL33 support * NXP i.MX95 Cortex-M7 target * NVIDIA Tegra234 bare-metal BL33 with verified EL2->EL1 handoff and device-tree boot * AURIX TC4xx support (host and CSRM cores) * TI C28x (TMS320F28P550SJ) secure-boot XIP port * wolfBoot as an AArch64 UEFI application * Nuvoton NuMaker M2354 Cortex-M23 with TrustZone and emulator tests * MAX32666 (Maxim): SHA256 acceleration, FTHR2 board, legacy LPSDK support * RealTek RTL8735B (AmebaPro2) HAL port * Improvements to supported targets * x86 FSP: Linux bzImage + initrd payload with the 64-bit boot protocol, OS image PCR measurement, FSP UPD decoder tool, debug UART selection, and Tiger Lake NotifyPhase reset handling * ZynqMP: FSBL with signed FIT Linux boot and EL3 security (eFuse/PUF/AES-CSU), non-cacheable DMA window, optional PHY init over GEM MDIO * Disk boot: read-only F…",
+   "assets": [
+    {
+     "name": "windows-keytools.zip",
+     "size": 709637,
+     "downloads": 33,
+     "url": "https://github.com/wolfSSL/wolfBoot/releases/download/v2.10.0/windows-keytools.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "wolfBoot v2.9.0",
+   "published_at": "2026-07-02T22:19:09Z",
+   "created_at": "2026-07-02T22:16:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.9.0",
+   "body": "### V 2.9.0 - (2026-07-02) * New hardware targets * New STM32 ports: STM32N6 (NUCLEO-N657X0-Q), STM32U3 (NUCLEO-U385RG-Q), STM32C5 (NUCLEO-C5A3ZG), STM32G4, and STM32WBA * NXP LPC54S018M-EVK and Kinetis KL26 * Xilinx Zynq-7000 (ZC702) boot support * NXP T2080 / CW VPX3-152: VxWorks 7 64-bit boot support * Improvements to supported targets * Integrated the wolfHAL hardware abstraction layer into wolfBoot, with an STM32WB example * STM32H5: added fwTPM support in TrustZone (with test app) and a WOLFCRYPT_TZ_WOLFHSM TrustZone engine * STM32 TrustZone improvements (validated with wolfIP), plus external-flash access in non-secure-callable (NSC) flash veneers * LPC55S69: hardware crypto acceleration and multiple fixes * PolarFire SoC M-Mode: L2 scratchpad init, QSPI programmer, and watchdog support * ZynqMP ZCU102 SD-card Linux boot: EL2 handoff, SDHCI init, and QSPI hardening * NXP MCXN: hardware-based DICE attestation and TZ/PSA build fixes * Vorago VA416x0: IRAM shadow-update fixes and a simplified flash write path * New features and improvements * Added RSA-PSS image signature support * Added generic cryptocb support for hardware-accelerated crypto callbacks * Added FIT image suppor…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "wolfBoot v2.8.0",
+   "published_at": "2026-04-16T19:18:37Z",
+   "created_at": "2026-04-16T17:46:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.8.0",
+   "body": "## Changelog * New hardware targets * AMD/Xilinx Versal Gen 1 VMK180 support, including SD/QSPI boot flows and PetaLinux boot support * Microchip PolarFire SoC MPFS250 support extended to M-mode/QSPI/LIM boot flows, plus eMMC/SD support * New target support for NXP MCXN and MCXW71, NXP S32K14x, NXP LPC55S69, and Nordic nRF54L15 * Added NXP T1040 RDB support and refreshed NXP T2080 vendor-board configurations * Improvements to supported targets * STM32H5 TrustZone/PKCS11 integration reworked with NSC veneers, plus additional OTP and flash handling fixes * PSoC6 now supports external flash dual-bank updates and read-modify-erase-write flash programming * AURIX TC3xx self-update and wolfHSM configurations expanded, including RSA4096 and cert-chain examples * Renesas RA6M4 and RX projects refreshed, with improved RAM-function handling for CCRX builds * Improved clang/LLVM support for embedded builds and test-app image generation, with dedicated CI coverage * New features and improvements * Added wolfPSA integration for secure storage and TrustZone-backed PSA services * Added TrustZone PSA-crypto support and PSA attestation compliance, including DICE-based attestation flows * Added Zep…",
+   "assets": [
+    {
+     "name": "wolfboot-2.8.0-windows-keytools.zip",
+     "size": 698830,
+     "downloads": 41,
+     "url": "https://github.com/wolfSSL/wolfBoot/releases/download/v2.8.0/wolfboot-2.8.0-windows-keytools.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "wolfBoot v2.7.0",
+   "published_at": "2025-11-27T12:43:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.7.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wolfboot-2.7.0-windows-keytools.zip"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "wolfBoot v2.6.0",
+   "published_at": "2025-08-01T13:25:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "wolfBoot v2.5.0",
+   "published_at": "2025-05-05T11:47:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "wolfBoot v2.4.0",
+   "published_at": "2025-01-07T20:26:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "wolfBoot v2.3.0",
+   "published_at": "2024-10-31T15:24:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "wolfBoot v2.2.0",
+   "published_at": "2024-07-22T15:33:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "wolfBoot v2.1.0",
+   "published_at": "2024-04-16T19:57:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.0.2",
+   "name": "wolfBoot v2.0.2",
+   "published_at": "2023-12-29T10:52:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.0.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "wolfBoot v2.0.0",
+   "published_at": "2023-11-07T17:13:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v2.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.16",
+   "name": "wolfBoot v1.16",
+   "published_at": "2023-07-06T20:15:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.16",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.15",
+   "name": "wolfBoot v1.15",
+   "published_at": "2023-04-14T05:38:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.15",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.14",
+   "name": "wolfBoot v1.14",
+   "published_at": "2022-12-30T16:31:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.14",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.13",
+   "name": "wolfBoot v1.13",
+   "published_at": "2022-11-08T14:06:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "wolfboot-1.13.zip"
+   ]
+  },
+  {
+   "tag": "v1.12",
+   "name": "wolfBoot v1.12",
+   "published_at": "2022-07-26T18:27:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.11",
+   "name": "wolfBoot v1.11",
+   "published_at": "2022-05-05T19:03:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.11",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.10",
+   "name": "wolfBoot v1.10",
+   "published_at": "2022-01-11T13:07:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.10",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.9",
+   "name": "wolfBoot v1.9",
+   "published_at": "2021-11-10T12:39:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.8",
+   "name": "wolfBoot v1.8",
+   "published_at": "2021-07-19T15:18:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "wolfBoot v1.7.1",
+   "published_at": "2021-02-03T11:46:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.7.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.6",
+   "name": "wolfBoot v1.6",
+   "published_at": "2020-08-25T15:10:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.5",
+   "name": "wolfBoot v1.5",
+   "published_at": "2020-04-28T16:28:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.4",
+   "name": "wolfBoot v1.4",
+   "published_at": "2020-01-06T18:11:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.3",
+   "name": "wolfBoot v1.3",
+   "published_at": "2019-11-13T08:20:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.2",
+   "name": "wolfBoot v1.2",
+   "published_at": "2019-07-31T06:24:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.1",
+   "name": "wolfBoot v1.1",
+   "published_at": "2019-03-27T06:26:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.0",
+   "name": "wolfBoot v1.0",
+   "published_at": "2018-12-04T10:32:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wolfSSL/wolfBoot/releases/tag/v1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

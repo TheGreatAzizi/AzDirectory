@@ -1,0 +1,963 @@
+{
+ "slug": "apptainer-singularity",
+ "id": "apptainer/singularity",
+ "name": "Singularity",
+ "repo_name": "singularity",
+ "owner": "apptainer",
+ "description": "Singularity has been renamed to Apptainer as part of us moving the project to the Linux Foundation. This repo has been persisted as a snapshot right before the changes.",
+ "homepage": "https://github.com/apptainer/apptainer",
+ "repo_url": "https://github.com/apptainer/singularity",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/91697023?v=4",
+ "icon_url": "https://github.com/apptainer.png?size=200",
+ "stars": 2631,
+ "forks": 424,
+ "watchers": 85,
+ "open_issues": 0,
+ "language": "Go",
+ "license": "",
+ "topics": [
+  "cloud-native",
+  "container",
+  "containers",
+  "hpc",
+  "linux",
+  "parallel",
+  "portability",
+  "portable",
+  "reproducible",
+  "reproducible-science",
+  "rootless-containers",
+  "science",
+  "singularity",
+  "singularity-container"
+ ],
+ "tags": [
+  "cloud-native",
+  "container",
+  "containers",
+  "hpc",
+  "linux",
+  "parallel",
+  "portability",
+  "portable",
+  "reproducible",
+  "reproducible-science",
+  "rootless-containers",
+  "science",
+  "singularity",
+  "singularity-container"
+ ],
+ "category": "science",
+ "archived": false,
+ "created_at": "2015-10-09T22:15:12Z",
+ "updated_at": "2026-11-28T05:24:28Z",
+ "pushed_at": "2022-10-10T17:53:01Z",
+ "releases_count": 30,
+ "assets_count": 34,
+ "total_downloads": 368008,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "rpm",
+  "tar.gz"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "deb",
+   "rpm"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v3.8.7",
+  "name": "Singularity 3.8.7",
+  "published_at": "2022-03-17T05:04:09Z",
+  "prerelease": false,
+  "url": "https://github.com/apptainer/singularity/releases/tag/v3.8.7",
+  "assets": [
+   {
+    "name": "sha256sums",
+    "size": 604,
+    "downloads": 196,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/sha256sums",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "singularity-3.8.7-1.src.rpm",
+    "size": 8112557,
+    "downloads": 226,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7-1.src.rpm",
+    "kind": "source",
+    "format": "rpm",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "singularity-3.8.7-1.x86_64.rpm",
+    "size": 37296880,
+    "downloads": 33994,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "singularity-3.8.7.tar.gz",
+    "size": 8185470,
+    "downloads": 17974,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "singularity-container-dbgsym_3.8.7_amd64.deb",
+    "size": 30248960,
+    "downloads": 256,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-container-dbgsym_3.8.7_amd64.deb",
+    "kind": "metadata",
+    "format": "deb",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "debug symbols"
+    ]
+   },
+   {
+    "name": "singularity-container_3.8.7_amd64.deb",
+    "size": 25561920,
+    "downloads": 45600,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-container_3.8.7_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "singularity-debuginfo-3.8.7-1.x86_64.rpm",
+    "size": 34002984,
+    "downloads": 176,
+    "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-debuginfo-3.8.7-1.x86_64.rpm",
+    "kind": "metadata",
+    "format": "rpm",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "debug symbols"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2019-05-14T15:34:24Z",
+ "last_release_at": "2022-03-17T05:04:09Z",
+ "releases": [
+  {
+   "tag": "v3.8.7",
+   "name": "Singularity 3.8.7",
+   "published_at": "2022-03-17T05:04:09Z",
+   "created_at": "2022-03-16T08:53:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.7",
+   "body": "### Bug fixes - Correct library bindings for `unsquashfs` containment. Fixes errors where resolved library filename does not match library filename in binary (e.g. EL8, POWER9 with glibc-hwcaps). - Remove python as a dependency of the debian package. - Increased the TLS Handshake Timeout for the busybox bootstrap agent in build definition files to 60 seconds. - Preload NSS libraries prior to mountspace name creation to avoid circumstances that can cause loading those libraries from the container image instead of the host, for example in the startup environment.",
+   "assets": [
+    {
+     "name": "sha256sums",
+     "size": 604,
+     "downloads": 196,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/sha256sums",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "singularity-3.8.7-1.src.rpm",
+     "size": 8112557,
+     "downloads": 226,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7-1.src.rpm",
+     "kind": "source",
+     "format": "rpm",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "singularity-3.8.7-1.x86_64.rpm",
+     "size": 37296880,
+     "downloads": 33994,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "singularity-3.8.7.tar.gz",
+     "size": 8185470,
+     "downloads": 17974,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-3.8.7.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "singularity-container-dbgsym_3.8.7_amd64.deb",
+     "size": 30248960,
+     "downloads": 256,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-container-dbgsym_3.8.7_amd64.deb",
+     "kind": "metadata",
+     "format": "deb",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    },
+    {
+     "name": "singularity-container_3.8.7_amd64.deb",
+     "size": 25561920,
+     "downloads": 45600,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-container_3.8.7_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "singularity-debuginfo-3.8.7-1.x86_64.rpm",
+     "size": 34002984,
+     "downloads": 176,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.7/singularity-debuginfo-3.8.7-1.x86_64.rpm",
+     "kind": "metadata",
+     "format": "rpm",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v3.8.6",
+   "name": "Singularity 3.8.6",
+   "published_at": "2022-02-09T02:01:05Z",
+   "created_at": "2022-02-08T23:09:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.6",
+   "body": "### Changed behaviours and bug fixes - Update builds to require at least golang version 1.16.12, and update package builds to build the go toolchain from source if the provided version is too old. - Auto-generate release assets including the distribution tarball and rpm (built on CentOS 7) and deb (built on Debian 11) x86_64 packages. - Update dependency to correctly unset variables in container startup environment processing. Fixes regression introduced in singularity-3.8.5. - Remove subshell overhead when processing large environments on container startup. - `make install` now installs man pages. A separate `make man` is not required. As a consequence, man pages are now included in deb packages.",
+   "assets": [
+    {
+     "name": "sha256sums",
+     "size": 604,
+     "downloads": 39,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/sha256sums",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "singularity-3.8.6-1.src.rpm",
+     "size": 8111376,
+     "downloads": 21,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-3.8.6-1.src.rpm",
+     "kind": "source",
+     "format": "rpm",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "singularity-3.8.6-1.x86_64.rpm",
+     "size": 37294896,
+     "downloads": 83,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-3.8.6-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "singularity-3.8.6.tar.gz",
+     "size": 8183514,
+     "downloads": 803,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-3.8.6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "singularity-container-dbgsym_3.8.6_amd64.deb",
+     "size": 29853976,
+     "downloads": 21,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-container-dbgsym_3.8.6_amd64.deb",
+     "kind": "metadata",
+     "format": "deb",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    },
+    {
+     "name": "singularity-container_3.8.6_amd64.deb",
+     "size": 25565060,
+     "downloads": 133,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-container_3.8.6_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "singularity-debuginfo-3.8.6-1.x86_64.rpm",
+     "size": 34001792,
+     "downloads": 23,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.6/singularity-debuginfo-3.8.6-1.x86_64.rpm",
+     "kind": "metadata",
+     "format": "rpm",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v3.8.5",
+   "name": "Singularity 3.8.5",
+   "published_at": "2021-11-29T19:36:05Z",
+   "created_at": "2021-11-20T23:51:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.5",
+   "body": "### Security Related Fixes - [CVE-2021-41190](https://github.com/opencontainers/image-spec/security/advisories/GHSA-77vh-xpmg-72qh) / [GHSA-77vh-xpmg-72qh](https://github.com/opencontainers/image-spec/security/advisories/GHSA-77vh-xpmg-72qh): OCI specifications allow ambiguous documents that contain both \"manifests\" and \"layers\" fields. Interpretation depends on the presence / value of a Content-Type header. Dependencies handling the retrieval of OCI images have been updated to versions that reject ambiguous documents. ### Changed defaults / behaviours - Building Singularity from source requires go >=1.16. We now aim to support the two most recent stable versions of Go. This corresponds to the Go [Release Maintenance Policy](https://github.com/golang/go/wiki/Go-Release-Cycle#release-maintenance) and [Security Policy](https://golang.org/security), ensuring critical bug fixes and security patches are available for all supported language versions. However, rpm packaging applies a patch to support older native go installations. ### Bug fixes - Sourcing a script based on PATH is now permitted, fixing a regression introduced in 3.6.0. - Environment variables in container definition file…",
+   "assets": [
+    {
+     "name": "sha256sums",
+     "size": 91,
+     "downloads": 54,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.5/sha256sums",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "singularity-3.8.5.tar.gz",
+     "size": 7898598,
+     "downloads": 4336,
+     "url": "https://github.com/apptainer/singularity/releases/download/v3.8.5/singularity-3.8.5.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.8.4",
+   "name": "Singularity 3.8.4",
+   "published_at": "2021-11-09T20:44:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.3",
+   "name": "Singularity 3.8.3",
+   "published_at": "2021-09-08T05:06:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.2",
+   "name": "Singularity 3.8.2",
+   "published_at": "2021-09-01T06:18:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.1",
+   "name": "Singularity 3.8.1",
+   "published_at": "2021-08-16T17:03:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.0",
+   "name": "Singularity 3.8.0",
+   "published_at": "2021-06-15T20:47:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.0-rc.2",
+   "name": "Singularity 3.8.0 Release Candidate 2",
+   "published_at": "2021-05-26T18:06:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.0-rc.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.0-rc.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.7.4",
+   "name": "Singularity 3.7.4",
+   "published_at": "2021-05-26T17:25:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.7.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.7.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.8.0-rc.1",
+   "name": "Singularity 3.8.0 Release Candidate 1",
+   "published_at": "2021-05-23T01:21:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.8.0-rc.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.8.0-rc.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.7.3",
+   "name": "Singularity 3.7.3",
+   "published_at": "2021-04-06T21:48:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.7.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.7.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.7.2",
+   "name": "Singularity 3.7.2",
+   "published_at": "2021-03-10T20:16:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.7.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.7.1",
+   "name": "Singularity 3.7.1",
+   "published_at": "2021-01-12T18:32:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.7.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "Singularity 3.7.0",
+   "published_at": "2020-11-24T17:03:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.7.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.6.4",
+   "name": "Singularity 3.6.4",
+   "published_at": "2020-10-13T14:57:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.6.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.6.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.6.3",
+   "name": "Singularity 3.6.3",
+   "published_at": "2020-09-15T14:32:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.6.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.6.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.6.2",
+   "name": "Singularity 3.6.2",
+   "published_at": "2020-08-26T02:47:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.6.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.6.1",
+   "name": "Singularity 3.6.1",
+   "published_at": "2020-07-21T19:22:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.6.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.6.0",
+   "name": "Singularity 3.6.0",
+   "published_at": "2020-07-14T15:00:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.6.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.5.3",
+   "name": "Singularity 3.5.3",
+   "published_at": "2020-02-18T19:32:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.5.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.5.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.5.2",
+   "name": "Singularity 3.5.2 Release",
+   "published_at": "2019-12-17T15:04:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.5.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.5.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.5.1",
+   "name": "Singularity 3.5.1 Release",
+   "published_at": "2019-12-05T15:41:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.5.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "Singularity 3.5.0 release",
+   "published_at": "2019-11-13T14:45:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.5.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.4.2",
+   "name": "Singularity 3.4.2 release",
+   "published_at": "2019-10-15T18:56:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.4.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.4.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.4.1",
+   "name": "Singularity 3.4.1 release",
+   "published_at": "2019-09-23T16:39:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.4.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "Singularity 3.4.0 release",
+   "published_at": "2019-08-31T04:22:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.4.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "Singularity 3.3.0",
+   "published_at": "2019-07-30T16:26:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.3.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.2.1",
+   "name": "Singularity 3.2.1",
+   "published_at": "2019-05-28T23:58:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.2.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "Singularity 3.2.0",
+   "published_at": "2019-05-14T15:34:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apptainer/singularity/releases/tag/v3.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "singularity-3.2.0.tar.gz"
+   ]
+  }
+ ]
+}

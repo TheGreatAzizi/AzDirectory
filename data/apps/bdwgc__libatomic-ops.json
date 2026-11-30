@@ -1,0 +1,624 @@
+{
+ "slug": "bdwgc-libatomic-ops",
+ "id": "bdwgc/libatomic_ops",
+ "name": "Libatomic Ops",
+ "repo_name": "libatomic_ops",
+ "owner": "bdwgc",
+ "description": "The atomic_ops project (Atomic memory update operations portable implementation)",
+ "homepage": "https://github.com/bdwgc/libatomic_ops/wiki/Download",
+ "repo_url": "https://github.com/bdwgc/libatomic_ops",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/208717479?v=4",
+ "icon_url": "https://github.com/bdwgc.png?size=200",
+ "stars": 455,
+ "forks": 112,
+ "watchers": 31,
+ "open_issues": 4,
+ "language": "C",
+ "license": "",
+ "topics": [
+  "c",
+  "cross-platform",
+  "library",
+  "portable"
+ ],
+ "tags": [
+  "c",
+  "cross-platform",
+  "library",
+  "portable"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2011-07-25T20:17:00Z",
+ "updated_at": "2026-11-18T04:21:56Z",
+ "pushed_at": "2026-09-25T11:17:28Z",
+ "releases_count": 30,
+ "assets_count": 26,
+ "total_downloads": 4011204,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v7.10.0",
+  "name": "7.10.0",
+  "published_at": "2025-11-28T07:32:41Z",
+  "prerelease": false,
+  "url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.10.0",
+  "assets": [
+   {
+    "name": "libatomic_ops-7.10.0.tar.gz",
+    "size": 543312,
+    "downloads": 97630,
+    "url": "https://github.com/bdwgc/libatomic_ops/releases/download/v7.10.0/libatomic_ops-7.10.0.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-05-10T20:26:00Z",
+ "last_release_at": "2025-11-28T07:32:41Z",
+ "releases": [
+  {
+   "tag": "v7.10.0",
+   "name": "7.10.0",
+   "published_at": "2025-11-28T07:32:41Z",
+   "created_at": "2025-11-28T07:02:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.10.0",
+   "body": "# Changes * Add comment that overflow of a counter in AO_stack_pop is impossible * Add missed copyright header to ibmc/powerpc.h * Adjust/reformat copyright header in armcc/arm_v6.h * Build tests by default in CMake script * Change AO_REAL_NEXT_PTR() to accept argument as reference only * Change static initializer of initial_heap_ptr and spin_dummy to zero * Consistently use '__sparc' predefined macro w/o trailing underscores * Define AO_N_BITS to a bigger value if pointer type is larger than size_t * Define AO_uintptr_t and use it in AO malloc and stack (refactoring) * Define functions and variables of tests as static (refactoring) * Discontinue support of configure '--enable-gcov' option * Do not define AO_GCC_FORCE_HAVE_CAS for modern clang and gcc for RISC-V * Eliminate 'can be declared as pointer to const' cppcheck FP in test_atomic * Eliminate 'condition is always true' cppcheck style warnings in test_atomic * Fix 'libtool library used but LIBTOOL is undefined' autoreconf error * Give verbose error message if multiple include test_and_set_t_is_*_t.h * Guard against direct include of internal headers from outside (refactoring) * Hide AO_initial_heap internal symbol * Implemen…",
+   "assets": [
+    {
+     "name": "libatomic_ops-7.10.0.tar.gz",
+     "size": 543312,
+     "downloads": 97630,
+     "url": "https://github.com/bdwgc/libatomic_ops/releases/download/v7.10.0/libatomic_ops-7.10.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v7.8.4",
+   "name": "7.8.4",
+   "published_at": "2025-09-05T20:59:54Z",
+   "created_at": "2025-09-05T20:12:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.8.4",
+   "body": "# Changes * Document Win32-specific AO_NO_ASM_XADD macro in README * Eliminate 'atomic_thread_fence is unsupported with tsan' gcc-11 warning * Eliminate 'munmap argument 1 from incompatible pointer type' gcc warning * Eliminate 'uninitialized memory use' gcc-13 warning in test_atomic * Fix all broken URLs in comments * Fix atomic_ops_sysdeps.S compilation for SunPro compiler in CMake script * Update URLs after repository transfer to bdwgc organization * Update CMake minimum required version to 3.10 # Build status [Travis CI build](https://app.travis-ci.com/github/bdwgc/libatomic_ops/builds/276235907) [AppVeyor CI build](https://ci.appveyor.com/project/bdwgc/libatomic-ops/builds/52693817) # Distribution tarball libatomic_ops-7.8.4.tar.gz (see the Assets, md5: e32047636a32bb9b1d3429965b949dbb)",
+   "assets": [
+    {
+     "name": "libatomic_ops-7.8.4.tar.gz",
+     "size": 526632,
+     "downloads": 77492,
+     "url": "https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.4/libatomic_ops-7.8.4.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v7.8.2",
+   "name": "7.8.2",
+   "published_at": "2023-12-15T21:43:41Z",
+   "created_at": "2023-12-15T21:31:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.8.2",
+   "body": "# Changes * Eliminate 'atomic_thread_fence is unsupported with tsan' gcc-11 warning * Eliminate 'comparing signed/unsigned values' lcc warning in add_chunk_as * Fix 'undefined reference to AO_pt_lock' if configure is using clang-16 * Fix 'undefined reference to __atomic_load/store/cas_16' Mingw64-gcc error * Fix 'undefined reference' linker errors if shared build on OpenBSD (CMake) * Fix get_chunk for case of mmap area is located before AO_initial_heap * Fix typo in AO_HAVE_compare_and_swap_double name in atomic_ops_stack.h * Fix typo in comment of run_one_test of test_stack * Fix typos in comments of atomic_ops_malloc.c and atomic_ops_stack.c/h * Update cmake minimum required version to 3.5 # Build status [Travis CI build](https://app.travis-ci.com/github/ivmai/libatomic_ops/builds/267895870) [AppVeyor CI build](https://ci.appveyor.com/project/ivmai/libatomic-ops/builds/48770644) [Coveralls status](https://coveralls.io/github/ivmai/libatomic_ops?branch=v7.8.2) (code coverage) # Distribution Tarball libatomic_ops-7.8.2.tar.gz (see the Assets, md5: d07b3d8369d7f9efdca59f7501dd1117)",
+   "assets": [
+    {
+     "name": "libatomic_ops-7.8.2.tar.gz",
+     "size": 524637,
+     "downloads": 509414,
+     "url": "https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.2/libatomic_ops-7.8.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v7.6.16",
+   "name": "7.6.16",
+   "published_at": "2023-12-15T20:09:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.16.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.20",
+   "name": "7.4.20",
+   "published_at": "2023-12-15T19:15:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.20",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.20.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.2l",
+   "name": "7.2l",
+   "published_at": "2023-12-15T18:35:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.2l",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.2l.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.8.0",
+   "name": "7.8.0",
+   "published_at": "2023-03-28T04:32:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.8.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.14",
+   "name": "7.6.14",
+   "published_at": "2022-08-25T19:18:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.14.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.18",
+   "name": "7.4.18",
+   "published_at": "2022-08-24T21:18:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.18",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.18.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.2k",
+   "name": "7.2k",
+   "published_at": "2022-08-24T18:30:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.2k",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.2k.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.12",
+   "name": "7.6.12",
+   "published_at": "2021-09-13T09:12:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.12.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.16",
+   "name": "7.4.16",
+   "published_at": "2021-09-13T08:40:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.16.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.2j",
+   "name": "7.2j",
+   "published_at": "2021-09-13T08:06:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.2j",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.2j.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.10",
+   "name": "7.6.10",
+   "published_at": "2019-03-01T17:01:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.10.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.14",
+   "name": "7.4.14",
+   "published_at": "2019-03-01T15:26:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.14.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.8",
+   "name": "7.6.8",
+   "published_at": "2018-12-11T08:53:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.12",
+   "name": "7.4.12",
+   "published_at": "2018-12-10T22:51:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.12.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.6",
+   "name": "7.6.6",
+   "published_at": "2018-08-07T07:35:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.4",
+   "name": "7.6.4",
+   "published_at": "2018-03-27T09:08:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.2",
+   "name": "7.6.2",
+   "published_at": "2017-12-24T08:32:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.10",
+   "name": "7.4.10",
+   "published_at": "2017-12-22T16:57:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.10.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.2i",
+   "name": "7.2i",
+   "published_at": "2017-12-21T18:18:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.2i",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.2i.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.8",
+   "name": "7.4.8",
+   "published_at": "2017-10-18T11:11:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.6.0",
+   "name": "7.6.0",
+   "published_at": "2017-05-19T07:53:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.6.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.4.6",
+   "name": "7.4.6",
+   "published_at": "2017-05-18T08:54:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.4.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.4.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "v7.2h",
+   "name": "7.2h",
+   "published_at": "2017-05-17T08:56:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/v7.2h",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "libatomic_ops-7.2h.tar.gz"
+   ]
+  },
+  {
+   "tag": "gc7_0",
+   "name": "7.0",
+   "published_at": "2017-05-10T20:29:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/gc7_0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "gc7_1",
+   "name": "7.1",
+   "published_at": "2017-05-10T20:27:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/gc7_1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "gc7_2alpha2",
+   "name": "7.2-alpha2",
+   "published_at": "2017-05-10T20:27:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/gc7_2alpha2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "libatomic_ops-7_2alpha4",
+   "name": "7.2-alpha4",
+   "published_at": "2017-05-10T20:26:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bdwgc/libatomic_ops/releases/tag/libatomic_ops-7_2alpha4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

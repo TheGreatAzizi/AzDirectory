@@ -1,0 +1,997 @@
+{
+ "slug": "flow-launcher-flow-launcher",
+ "id": "Flow-Launcher/Flow.Launcher",
+ "name": "Flow Launcher",
+ "repo_name": "Flow.Launcher",
+ "owner": "Flow-Launcher",
+ "description": ":mag: Quick file search & app launcher for Windows with community-made plugins",
+ "homepage": "https://flowlauncher.com",
+ "repo_url": "https://github.com/Flow-Launcher/Flow.Launcher",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/62821278?v=4",
+ "icon_url": "https://github.com/Flow-Launcher.png?size=200",
+ "stars": 16138,
+ "forks": 695,
+ "watchers": 56,
+ "open_issues": 342,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "alfred",
+  "application-launcher",
+  "desktop",
+  "finder",
+  "flow-launcher",
+  "hacktoberfest",
+  "keyboard-launcher",
+  "launcher",
+  "launchy",
+  "listary",
+  "plugins",
+  "portable",
+  "productivity",
+  "productivity-tools",
+  "raycast",
+  "search",
+  "spotlight",
+  "windows",
+  "wox"
+ ],
+ "tags": [
+  "alfred",
+  "application-launcher",
+  "desktop",
+  "finder",
+  "flow-launcher",
+  "hacktoberfest",
+  "keyboard-launcher",
+  "launcher",
+  "launchy",
+  "listary",
+  "plugins",
+  "portable",
+  "productivity",
+  "productivity-tools",
+  "raycast",
+  "search",
+  "spotlight",
+  "windows",
+  "wox"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2020-04-21T08:12:15Z",
+ "updated_at": "2026-11-30T09:28:21Z",
+ "pushed_at": "2026-11-29T10:45:23Z",
+ "releases_count": 30,
+ "assets_count": 90,
+ "total_downloads": 1793957,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "nupkg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "nupkg",
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.1.4",
+  "name": "v2.1.4",
+  "published_at": "2026-09-20T11:11:21Z",
+  "prerelease": false,
+  "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4",
+  "assets": [
+   {
+    "name": "Flow-Launcher-Portable.zip",
+    "size": 206006357,
+    "downloads": 14966,
+    "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/Flow-Launcher-Portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Flow-Launcher-Setup.exe",
+    "size": 101789184,
+    "downloads": 74447,
+    "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/Flow-Launcher-Setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FlowLauncher-2.1.4-full.nupkg",
+    "size": 101790641,
+    "downloads": 26362,
+    "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/FlowLauncher-2.1.4-full.nupkg",
+    "kind": "package",
+    "format": "nupkg",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "RELEASES",
+    "size": 83,
+    "downloads": 1810412,
+    "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/RELEASES",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-01-25T12:33:21Z",
+ "last_release_at": "2026-09-20T11:11:21Z",
+ "releases": [
+  {
+   "tag": "v2.1.4",
+   "name": "v2.1.4",
+   "published_at": "2026-09-20T11:11:21Z",
+   "created_at": "2026-09-20T05:45:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4",
+   "body": "# Release notes ## Bug fixes - Fixed Firefox bookmark loading when profiles.ini uses different line endings. - Reduced error log noise by treating missing shortcut descriptions as debug messages instead of errors. - History results now appear on startup when the “Show History Results in Home Page” option is enabled, even if the home page is turned off. - Context menus on the home page now open with the right arrow and show up-to-date options. - Flow will now take keyboard focus on Windows startup (when not hidden), so you can type in the search box right away. - Fixed an issue that could leave outdated data in settings or other stored files when saving a new version with shorter JSON content. - Improved shell command handling for quoted paths and multi-word arguments. Command history now properly preserves your original input. - Quoted commands now run correctly in the Windows CMD shell, and command launching via Windows Terminal is more reliable. - Improved URL support for browser, file, about:, and data: links. Removed insecure ftp:// support. - Improved URL matching for local and private IP addresses, including IPv6 support. - Updated translations - More reliable full screen de…",
+   "assets": [
+    {
+     "name": "Flow-Launcher-Portable.zip",
+     "size": 206006357,
+     "downloads": 14966,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/Flow-Launcher-Portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Flow-Launcher-Setup.exe",
+     "size": 101789184,
+     "downloads": 74447,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/Flow-Launcher-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FlowLauncher-2.1.4-full.nupkg",
+     "size": 101790641,
+     "downloads": 26362,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/FlowLauncher-2.1.4-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RELEASES",
+     "size": 83,
+     "downloads": 1810412,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.4/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "nupkg",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "v2.1.3",
+   "published_at": "2026-06-08T05:33:59Z",
+   "created_at": "2026-06-08T05:02:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.3",
+   "body": "Release notes ============= ## Bug fixes - Fixed blur theme backdrop, corner, and margin handling. - Fixed canceled Program queries from caching empty results. - Fixed a System.OverflowException in CustomScrollViewerEx mouse wheel handling. - Fixed Program plugin .lnk shortcuts to show full descriptions and command-line options when longer than 260 characters. - Fixed default browser detection for newer Windows versions while remaining compatible with older ones. - Updated translations. - Improved thumbnail and icon loading with smarter fallbacks. - Improved image hashing to produce consistent results across image formats and DPI settings. - Improved progress bar animation logic. ## Contributions We would like to directly mention and thank the following people (in alphabetical order) for their contribution and support in this release. @4yinn, @benello, @DavidGBrett, @LumiaGG, @monerofglory and everyone who has joined discussions, added translations, created plugins, reviewed pull requests, put through their ideas or reported bugs.",
+   "assets": [
+    {
+     "name": "Flow-Launcher-Portable.zip",
+     "size": 206030350,
+     "downloads": 18437,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.3/Flow-Launcher-Portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Flow-Launcher-Setup.exe",
+     "size": 101801984,
+     "downloads": 118942,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.3/Flow-Launcher-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FlowLauncher-2.1.3-full.nupkg",
+     "size": 101801677,
+     "downloads": 27072,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.3/FlowLauncher-2.1.3-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RELEASES",
+     "size": 83,
+     "downloads": 2460103,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.3/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "nupkg",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2026-05-10T10:25:53Z",
+   "created_at": "2026-05-10T07:26:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.2",
+   "body": "Release notes ============= ## Bug fixes - Improved sound effect handling and fixed the application name in the volume mixer. - Fixed the incorrect Pinyin search default option. - Fixed a rare Alt+Tab case where the settings window stayed minimized when switched to. - Improved Chinese character rendering. - Improved the ranking of user folders in the Explorer plugin for higher placement. - Fixed a rare Plugins Manager crash. - Fixed Quick Access Link files not displaying their custom names in search results. - Fixed a rare case where the settings window remained minimized when re-opened. - Fixed a crash from editing a disabled Explorer plugin action keyword. - Fixed a ReportWindow crash that occurred when the log directory was empty or missing. - Improved the code quality for theme handling. - Fixed relative path support for Python and Node.js executables. - Fixed incorrect highlight matching when Everything is used. - Updated translations. ## Contributions We would like to directly mention and thank the following people (in alphabetical order) for their contribution and support in this release. @DavidGBrett, @Jack251970, @JohnTheGr8, @VictoriousRaptor and everyone who has joined…",
+   "assets": [
+    {
+     "name": "Flow-Launcher-Portable.zip",
+     "size": 205396106,
+     "downloads": 6485,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.2/Flow-Launcher-Portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Flow-Launcher-Setup.exe",
+     "size": 101487616,
+     "downloads": 40007,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.2/Flow-Launcher-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FlowLauncher-2.1.2-full.nupkg",
+     "size": 101486602,
+     "downloads": 20979,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.2/FlowLauncher-2.1.2-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RELEASES",
+     "size": 83,
+     "downloads": 692385,
+     "url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/download/v2.1.2/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "nupkg",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2026-03-09T03:40:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.1.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2026-02-24T12:14:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.1.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v2.0.3",
+   "name": "v2.0.3",
+   "published_at": "2025-11-20T12:00:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.0.3",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.0.3-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v2.0.2",
+   "name": "v2.0.2",
+   "published_at": "2025-10-14T11:12:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.0.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.0.2-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "v2.0.1",
+   "published_at": "2025-09-21T12:57:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.0.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.0.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2025-09-06T04:51:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.0.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-2.0.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.20.2",
+   "name": "v1.20.2",
+   "published_at": "2025-07-13T14:38:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.20.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.20.2-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.20.1",
+   "name": "v1.20.1",
+   "published_at": "2025-06-14T11:27:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.20.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.20.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.20.0",
+   "name": "v1.20.0",
+   "published_at": "2025-06-03T16:22:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.20.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.20.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.5",
+   "name": "v1.19.5",
+   "published_at": "2025-01-27T06:53:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.5",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.5-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.4",
+   "name": "v1.19.4",
+   "published_at": "2024-11-06T10:01:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.4",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.4-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.3",
+   "name": "v1.19.3",
+   "published_at": "2024-10-16T09:07:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.3",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.3-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.2",
+   "name": "v1.19.2",
+   "published_at": "2024-09-24T11:50:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.2-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.1",
+   "name": "v1.19.1",
+   "published_at": "2024-09-05T22:47:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.19.0",
+   "name": "v1.19.0",
+   "published_at": "2024-08-16T04:03:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.19.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.19.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.18.0",
+   "name": "v1.18.0",
+   "published_at": "2024-04-22T11:09:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.18.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.18.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.17.2",
+   "name": "v1.17.2",
+   "published_at": "2024-02-12T22:11:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.17.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.17.2-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.17.1",
+   "name": "v1.17.1",
+   "published_at": "2024-02-05T10:25:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.17.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.17.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.17.0",
+   "name": "v1.17.0",
+   "published_at": "2024-02-04T05:13:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.17.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.17.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.16.2",
+   "name": "v1.16.2",
+   "published_at": "2023-09-26T12:25:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.16.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.16.2-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.16.1",
+   "name": "v1.16.1",
+   "published_at": "2023-08-09T11:05:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.16.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.16.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.16.0",
+   "name": "v1.16.0",
+   "published_at": "2023-08-09T10:06:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.16.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.16.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.15.0",
+   "name": "v1.15.0",
+   "published_at": "2023-05-05T12:24:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.15.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.15.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.14.1",
+   "name": "v1.14.1",
+   "published_at": "2023-04-21T00:20:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.14.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.14.1-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.14.0",
+   "name": "v1.14.0",
+   "published_at": "2023-03-02T20:29:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.14.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.14.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.13.0",
+   "name": "v1.13.0",
+   "published_at": "2023-02-07T21:07:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.13.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.13.0-full.nupkg"
+   ]
+  },
+  {
+   "tag": "v1.12.1",
+   "name": "v1.12.1",
+   "published_at": "2023-01-25T12:33:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v1.12.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Flow-Launcher-Portable.zip",
+    "Flow-Launcher-Setup.exe",
+    "FlowLauncher-1.12.1-full.nupkg"
+   ]
+  }
+ ]
+}

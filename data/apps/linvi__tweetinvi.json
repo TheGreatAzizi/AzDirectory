@@ -1,0 +1,373 @@
+{
+ "slug": "linvi-tweetinvi",
+ "id": "linvi/tweetinvi",
+ "name": "Tweetinvi",
+ "repo_name": "tweetinvi",
+ "owner": "linvi",
+ "description": "Tweetinvi, an intuitive Twitter C# library for the REST and Stream API. It supports .NET, .NETCore, UAP (Xamarin)...",
+ "homepage": "",
+ "repo_url": "https://github.com/linvi/tweetinvi",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/6107439?v=4",
+ "icon_url": "https://github.com/linvi.png?size=200",
+ "stars": 995,
+ "forks": 213,
+ "watchers": 55,
+ "open_issues": 246,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "csharp",
+  "dotnet",
+  "dotnet-core",
+  "dotnet-framework",
+  "dotnet-standard",
+  "netcore",
+  "portable",
+  "tweetinvi",
+  "twitter",
+  "twitter-api",
+  "twitter-bot",
+  "twitter-oauth",
+  "twitter-streaming-api",
+  "xamarin"
+ ],
+ "tags": [
+  "csharp",
+  "dotnet",
+  "dotnet-core",
+  "dotnet-framework",
+  "dotnet-standard",
+  "netcore",
+  "portable",
+  "tweetinvi",
+  "twitter",
+  "twitter-api",
+  "twitter-bot",
+  "twitter-oauth",
+  "twitter-streaming-api",
+  "xamarin"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2015-03-31T10:38:33Z",
+ "updated_at": "2026-11-29T12:49:35Z",
+ "pushed_at": "2024-08-11T03:48:44Z",
+ "releases_count": 16,
+ "assets_count": 20,
+ "total_downloads": 969,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "1.3",
+  "name": "Tweetinvi 1.3",
+  "published_at": "2017-06-12T12:53:29Z",
+  "prerelease": false,
+  "url": "https://github.com/linvi/tweetinvi/releases/tag/1.3",
+  "assets": [
+   {
+    "name": "Tweetinvi.1.3.0.0.-.Binaries.zip",
+    "size": 1815983,
+    "downloads": 67,
+    "url": "https://github.com/linvi/tweetinvi/releases/download/1.3/Tweetinvi.1.3.0.0.-.Binaries.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Tweetinvi.1.3.0.0.-.Merged.Binaries.zip",
+    "size": 77801,
+    "downloads": 45,
+    "url": "https://github.com/linvi/tweetinvi/releases/download/1.3/Tweetinvi.1.3.0.0.-.Merged.Binaries.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2015-06-15T09:52:15Z",
+ "last_release_at": "2017-06-12T12:53:29Z",
+ "releases": [
+  {
+   "tag": "5.0",
+   "name": "Tweetinvi 5.0",
+   "published_at": "2020-10-05T00:55:32Z",
+   "created_at": "2020-10-05T08:42:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/5.0",
+   "body": "# Releases ## 5.0 Tweetinvi 5.0 is a major refactor of Tweetinvi. The new version introduces the `TwitterClient` which lets you perform all operations based on a fixed set of credentials. The change let us resolved various core problematics that arised with the evolution of the .NET Framework including async/await and ASP.NETCore execution contexts. Here are some of the major changes. * Async/Await > Tweetinvi is now using the Async/Await pattern in its entire code base. This will help modern development and ease up ASPNET thread pool. * [TwitterClient](https://linvi.github.io/tweetinvi/dist/intro/basic-concepts.html#twitterclient) > The TwitterClient gives you better control over who is executing a request. Also it gives developers the ability to pass the client through the code. * Twitter API V2 > Support of all the endpoints of Twitter API V2! * [Parameters](https://linvi.github.io/tweetinvi/dist/intro/basic-concepts.html#parameters) > Developers no longer have to search for endpoints available parameters. Tweetinvi contains all the parameters from the official documentation and all the parameters missing from the official documentation :D * [Iterators](https://linvi.github.io/…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "4.0",
+   "name": "Tweetinvi 4.0",
+   "published_at": "2018-08-10T23:49:58Z",
+   "created_at": "2018-08-10T00:23:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/4.0",
+   "body": "# Breaking Changes * New version of the Direct Message API implies lots of changes, please read them in the `New Direct Message API` section below * `UserEventArgs.User` has changed to `UserEventArgs.Target`. This was needed as we introduced a way to differentiate `SourceId` and `Target`. * `Stream.TweetDeleted` event argument has changed to a new format to be compatible with new Account Activity Stream. ``` c# public class TweetDeletedEventArgs : EventArgs { public long TweetId { get; set; } public long UserId { get; set; } public long? Timestamp { get; set; } } ``` * `AuthenticatedUser.GetLatestMessagesReceived` -> `AuthenticatedUser.GetLatestMessages` # New Direct Message API Tweetinvi now supports the new [Direct Message API](https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/guides/direct-message-migration). Behind the scenes a lot has changed as, the queries to be performed are different as well as the object formats and the logic necessary to handle it. > A special note to say thank you to @JoshKeegan who has been the main developer to help bringing this feature to life. ## What has changed ### The `IMessage` interface has changed significantly: **D…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "3.0",
+   "name": "Tweetinvi 3.0",
+   "published_at": "2018-03-30T16:11:02Z",
+   "created_at": "2018-03-28T22:50:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/3.0",
+   "body": "## Breaking Changes * Upload (major) * Tweet Length calculation * .NETStandard 3 changed to .NETStandard 4 (4.6 -> 4.6.1) * Extended mode is now used by default ## Upload Upload is the major change in the version. For more consistency and have an easier way to handle the different scenarios the library has been widely modified. ### Upload Static `Upload` now only has 2 endpoints : `UploadBinary` and `UploadVideo`. Both endpoints can take a simple `byte[] binary` parameter. ``` c# var media = Upload.UploadBinary(binary); var video = Upload.UploadVideo(binary); ``` You can also specify all the optional parameters as part of your request : ### Optional Parameters `UploadStateChanged` ``` c# Upload.UploadBinary(binary, new UploadOptionalParameters { UploadStateChanged = (stateChangedArgs) => { Console.WriteLine($\"{stateChangedArgs.State} : {stateChangedArgs.Percentage}%\"); } }); ``` `WaitForTwitterProcessing` Ensure that when the media is returned by Tweetinvi it can directly be used in any new request. The reason for such a parameter is that videos and gifs have to be processed by Twitter beforehand the media can be used in a Tweet. `MediaType` ``` c# MediaType = MediaType.VideoMp4 `…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.1",
+   "name": "Tweetinvi 2.1",
+   "published_at": "2017-10-30T00:35:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.0",
+   "name": "Tweetinvi 2.0",
+   "published_at": "2017-06-18T17:24:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.3",
+   "name": "Tweetinvi 1.3",
+   "published_at": "2017-06-12T12:53:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.1.3.0.0.-.Binaries.zip",
+    "Tweetinvi.1.3.0.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "1.2",
+   "name": "Tweetinvi 1.2",
+   "published_at": "2016-12-14T16:31:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.1.2.-.Merged.Binaries.zip",
+    "Tweetinvi.1.2.-.NETCore.zip"
+   ]
+  },
+  {
+   "tag": "1.1",
+   "name": "Tweetinvi 1.1",
+   "published_at": "2016-09-22T02:19:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Tweetinvi.1.1.-.Binaries.zip",
+    "Tweetinvi.1.1.-.Merged.Binaries.zip",
+    "Tweetinvi.1.1.-.NETCore.zip"
+   ]
+  },
+  {
+   "tag": "1.0",
+   "name": "Tweetinvi 1.0",
+   "published_at": "2016-07-05T19:40:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.1.0.-.Binaries.zip",
+    "Tweetinvi.1.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.14.0",
+   "name": "Tweetinvi 0.9.14.0",
+   "published_at": "2016-06-23T10:42:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.14.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.0.9.14.0.-.Binaries.zip",
+    "Tweetinvi.0.9.14.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.13.0",
+   "name": "Tweetinvi 0.9.13.0",
+   "published_at": "2016-06-13T06:56:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.13.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.0.9.13.0.-.Binaries.zip",
+    "Tweetinvi.0.9.13.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.12.0",
+   "name": "Tweetinvi 0.9.12.0",
+   "published_at": "2016-04-17T02:20:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.12.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.0.9.12.0.-.Binaries.zip",
+    "Tweetinvi.0.9.12.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.11.0",
+   "name": "Tweetinvi 0.9.11.0",
+   "published_at": "2016-03-05T17:17:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.11.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.0.9.11.0.-.Binaries.zip",
+    "Tweetinvi.0.9.11.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.10.1",
+   "name": "Tweetinvi 0.9.10.1",
+   "published_at": "2016-01-17T21:30:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Tweetinvi.0.9.10.1.-.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.10.0",
+   "name": "Tweetinvi 0.9.10.0",
+   "published_at": "2015-10-15T00:12:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Tweetinvi.0.9.10.0.-.Binaries.zip",
+    "Tweetinvi.0.9.10.0.-.Merged.Binaries.zip"
+   ]
+  },
+  {
+   "tag": "0.9.8.0",
+   "name": "0.9.8.0",
+   "published_at": "2015-06-15T09:52:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/linvi/tweetinvi/releases/tag/0.9.8.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

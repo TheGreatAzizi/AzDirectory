@@ -1,0 +1,4513 @@
+{
+ "slug": "bytecodealliance-wasmtime",
+ "id": "bytecodealliance/wasmtime",
+ "name": "Wasmtime",
+ "repo_name": "wasmtime",
+ "owner": "bytecodealliance",
+ "description": "A lightweight WebAssembly runtime that is fast, secure, and standards-compliant",
+ "homepage": "https://wasmtime.dev/",
+ "repo_url": "https://github.com/bytecodealliance/wasmtime",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/54038801?v=4",
+ "icon_url": "https://github.com/bytecodealliance.png?size=200",
+ "stars": 18915,
+ "forks": 1958,
+ "watchers": 164,
+ "open_issues": 878,
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "topics": [
+  "aot",
+  "cranelift",
+  "jit",
+  "lightweight",
+  "portable",
+  "runtime",
+  "rust",
+  "sandbox",
+  "standalone",
+  "wasi",
+  "wasm",
+  "wasmtime",
+  "webassembly"
+ ],
+ "tags": [
+  "aot",
+  "cranelift",
+  "jit",
+  "lightweight",
+  "portable",
+  "runtime",
+  "rust",
+  "sandbox",
+  "standalone",
+  "wasi",
+  "wasm",
+  "wasmtime",
+  "webassembly"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2017-08-29T14:01:55Z",
+ "updated_at": "2026-11-30T08:43:36Z",
+ "pushed_at": "2026-11-29T20:11:55Z",
+ "releases_count": 30,
+ "assets_count": 1095,
+ "total_downloads": 825757,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "web",
+  "any"
+ ],
+ "formats": [
+  "msi",
+  "tar.gz",
+  "tar.xz",
+  "wasm",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "tar.xz"
+  ],
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "tar.xz"
+  ],
+  "macos": [
+   "tar.xz"
+  ],
+  "web": [
+   "wasm"
+  ],
+  "windows": [
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "x86",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v51.0.0",
+  "name": "v51.0.0",
+  "published_at": "2026-11-20T16:26:17Z",
+  "prerelease": false,
+  "url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v51.0.0",
+  "assets": [
+   {
+    "name": "isle-veri-cache.tar.gz",
+    "size": 4482747,
+    "downloads": 15,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/isle-veri-cache.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasi_snapshot_preview1.command.wasm",
+    "size": 51854,
+    "downloads": 1321,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.command.wasm",
+    "kind": "executable",
+    "format": "wasm",
+    "platforms": [
+     "web"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "wasi_snapshot_preview1.proxy.wasm",
+    "size": 17144,
+    "downloads": 14,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.proxy.wasm",
+    "kind": "executable",
+    "format": "wasm",
+    "platforms": [
+     "web"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "wasi_snapshot_preview1.reactor.wasm",
+    "size": 51660,
+    "downloads": 79,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.reactor.wasm",
+    "kind": "executable",
+    "format": "wasm",
+    "platforms": [
+     "web"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "wasmtime-platform.h",
+    "size": 12099,
+    "downloads": 12,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-platform.h",
+    "kind": "metadata",
+    "format": "h",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-android-c-api.tar.xz",
+    "size": 12747360,
+    "downloads": 112,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-android-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-android.tar.xz",
+    "size": 9928132,
+    "downloads": 8,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-android.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-linux-c-api.tar.xz",
+    "size": 13449168,
+    "downloads": 758,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-linux.tar.xz",
+    "size": 11084320,
+    "downloads": 4790,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-macos-c-api.tar.xz",
+    "size": 12214728,
+    "downloads": 625,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-macos-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-macos.tar.xz",
+    "size": 8958064,
+    "downloads": 1993,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-macos.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-musl-c-api.tar.xz",
+    "size": 13118440,
+    "downloads": 44,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-musl-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-musl.tar.xz",
+    "size": 10393076,
+    "downloads": 19,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-musl.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-windows-c-api.zip",
+    "size": 25085516,
+    "downloads": 56,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-windows-c-api.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-aarch64-windows.zip",
+    "size": 11565659,
+    "downloads": 608,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-armv7-linux-c-api.tar.xz",
+    "size": 13163560,
+    "downloads": 8,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-armv7-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-armv7-linux.tar.xz",
+    "size": 10372304,
+    "downloads": 12,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-armv7-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-i686-linux-c-api.tar.xz",
+    "size": 15041572,
+    "downloads": 9,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-i686-linux.tar.xz",
+    "size": 11466300,
+    "downloads": 14,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-i686-windows-c-api.zip",
+    "size": 24056739,
+    "downloads": 16,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-windows-c-api.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-i686-windows.zip",
+    "size": 11827974,
+    "downloads": 18,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-riscv64gc-linux-c-api.tar.xz",
+    "size": 16066992,
+    "downloads": 9,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-riscv64gc-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-riscv64gc-linux.tar.xz",
+    "size": 11694684,
+    "downloads": 69,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-riscv64gc-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-s390x-linux-c-api.tar.xz",
+    "size": 13565200,
+    "downloads": 7,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-s390x-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-s390x-linux.tar.xz",
+    "size": 10628804,
+    "downloads": 63,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-s390x-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-src.tar.gz",
+    "size": 203411797,
+    "downloads": 223,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-src.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-android-c-api.tar.xz",
+    "size": 14665532,
+    "downloads": 50,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-android-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-android.tar.xz",
+    "size": 10841884,
+    "downloads": 8,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-android.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-linux-c-api.tar.xz",
+    "size": 15973308,
+    "downloads": 2227,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-linux-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-linux.tar.xz",
+    "size": 11912508,
+    "downloads": 37807,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-linux.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-macos-c-api.tar.xz",
+    "size": 14020696,
+    "downloads": 330,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-macos-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-macos.tar.xz",
+    "size": 10150932,
+    "downloads": 579,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-macos.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-mingw-c-api.zip",
+    "size": 29420558,
+    "downloads": 297,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-mingw-c-api.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-mingw.zip",
+    "size": 20833279,
+    "downloads": 15,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-mingw.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-musl-c-api.tar.xz",
+    "size": 15214448,
+    "downloads": 46,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-musl-c-api.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-musl.tar.xz",
+    "size": 11538828,
+    "downloads": 66,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-musl.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-windows-c-api.zip",
+    "size": 27134802,
+    "downloads": 664,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows-c-api.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-windows.msi",
+    "size": 13119488,
+    "downloads": 382,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "wasmtime-v51.0.0-x86_64-windows.zip",
+    "size": 12560257,
+    "downloads": 1906,
+    "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-09-10T19:20:08Z",
+ "last_release_at": "2026-11-20T16:26:17Z",
+ "releases": [
+  {
+   "tag": "v51.0.0",
+   "name": "v51.0.0",
+   "published_at": "2026-11-20T16:26:17Z",
+   "created_at": "2026-11-20T15:57:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v51.0.0",
+   "body": "## 51.0.0 Released 2026-11-20. ### Added * Cranelift has initial support for 128-bit atomics on AArch64. [#14475](https://github.com/bytecodealliance/wasmtime/pull/14475) * Cranelift has initial support for 128-bit atomics on s390x. [#14771](https://github.com/bytecodealliance/wasmtime/pull/14771) [#14809](https://github.com/bytecodealliance/wasmtime/pull/14809) * Cranelift now has an `interrupt_poll` instruction suitable for generating a native signal with an architectural load which the embedder has necessary metadata to redirect execution if necessary. [#14579](https://github.com/bytecodealliance/wasmtime/pull/14579) * Wasmtime now has the ability to precompute symbol tables with the `GuestProfiler` to greatly improve the cost of capturing profiles across many stores of the same module's intances. [#14753](https://github.com/bytecodealliance/wasmtime/pull/14753) * Wasmtime now supports filling in unknown imports with functions that return default values. [#14746](https://github.com/bytecodealliance/wasmtime/pull/14746) * The `WorkerState` trait in `wasmtime-wais-http` now has a `poll` method which can be overridden to hook into polling of guest-based futures. [#14847](https://g…",
+   "assets": [
+    {
+     "name": "isle-veri-cache.tar.gz",
+     "size": 4482747,
+     "downloads": 15,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/isle-veri-cache.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasi_snapshot_preview1.command.wasm",
+     "size": 51854,
+     "downloads": 1321,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.command.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.proxy.wasm",
+     "size": 17144,
+     "downloads": 14,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.proxy.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.reactor.wasm",
+     "size": 51660,
+     "downloads": 79,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasi_snapshot_preview1.reactor.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-platform.h",
+     "size": 12099,
+     "downloads": 12,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-platform.h",
+     "kind": "metadata",
+     "format": "h",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-android-c-api.tar.xz",
+     "size": 12747360,
+     "downloads": 112,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-android.tar.xz",
+     "size": 9928132,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-linux-c-api.tar.xz",
+     "size": 13449168,
+     "downloads": 758,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-linux.tar.xz",
+     "size": 11084320,
+     "downloads": 4790,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-macos-c-api.tar.xz",
+     "size": 12214728,
+     "downloads": 625,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-macos.tar.xz",
+     "size": 8958064,
+     "downloads": 1993,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-musl-c-api.tar.xz",
+     "size": 13118440,
+     "downloads": 44,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-musl.tar.xz",
+     "size": 10393076,
+     "downloads": 19,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-windows-c-api.zip",
+     "size": 25085516,
+     "downloads": 56,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-aarch64-windows.zip",
+     "size": 11565659,
+     "downloads": 608,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-armv7-linux-c-api.tar.xz",
+     "size": 13163560,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-armv7-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-armv7-linux.tar.xz",
+     "size": 10372304,
+     "downloads": 12,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-armv7-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-i686-linux-c-api.tar.xz",
+     "size": 15041572,
+     "downloads": 9,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-i686-linux.tar.xz",
+     "size": 11466300,
+     "downloads": 14,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-i686-windows-c-api.zip",
+     "size": 24056739,
+     "downloads": 16,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-i686-windows.zip",
+     "size": 11827974,
+     "downloads": 18,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-i686-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-riscv64gc-linux-c-api.tar.xz",
+     "size": 16066992,
+     "downloads": 9,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-riscv64gc-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-riscv64gc-linux.tar.xz",
+     "size": 11694684,
+     "downloads": 69,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-riscv64gc-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-s390x-linux-c-api.tar.xz",
+     "size": 13565200,
+     "downloads": 7,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-s390x-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-s390x-linux.tar.xz",
+     "size": 10628804,
+     "downloads": 63,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-s390x-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-src.tar.gz",
+     "size": 203411797,
+     "downloads": 223,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-src.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-android-c-api.tar.xz",
+     "size": 14665532,
+     "downloads": 50,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-android.tar.xz",
+     "size": 10841884,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-linux-c-api.tar.xz",
+     "size": 15973308,
+     "downloads": 2227,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-linux.tar.xz",
+     "size": 11912508,
+     "downloads": 37807,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-macos-c-api.tar.xz",
+     "size": 14020696,
+     "downloads": 330,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-macos.tar.xz",
+     "size": 10150932,
+     "downloads": 579,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-mingw-c-api.zip",
+     "size": 29420558,
+     "downloads": 297,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-mingw-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-mingw.zip",
+     "size": 20833279,
+     "downloads": 15,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-mingw.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-musl-c-api.tar.xz",
+     "size": 15214448,
+     "downloads": 46,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-musl.tar.xz",
+     "size": 11538828,
+     "downloads": 66,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-windows-c-api.zip",
+     "size": 27134802,
+     "downloads": 664,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-windows.msi",
+     "size": 13119488,
+     "downloads": 382,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v51.0.0-x86_64-windows.zip",
+     "size": 12560257,
+     "downloads": 1906,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.0/wasmtime-v51.0.0-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "tar.gz",
+    "tar.xz",
+    "wasm",
+    "zip"
+   ],
+   "asset_count": 37
+  },
+  {
+   "tag": "v36.0.23",
+   "name": "v36.0.23",
+   "published_at": "2026-11-19T19:43:20Z",
+   "created_at": "2026-11-19T19:15:59Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.23",
+   "body": "## 36.0.23 Released 2026-11-19 ### Fixed * Fixed a CI issue preventing release artifacts from being published.",
+   "assets": [
+    {
+     "name": "wasi_snapshot_preview1.command.wasm",
+     "size": 52839,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasi_snapshot_preview1.command.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.proxy.wasm",
+     "size": 16921,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasi_snapshot_preview1.proxy.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.reactor.wasm",
+     "size": 52599,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasi_snapshot_preview1.reactor.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-platform.h",
+     "size": 10333,
+     "downloads": 3,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-platform.h",
+     "kind": "metadata",
+     "format": "h",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-android-c-api.tar.xz",
+     "size": 10568336,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-android.tar.xz",
+     "size": 9320336,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-linux-c-api.tar.xz",
+     "size": 10566020,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-linux.tar.xz",
+     "size": 9144388,
+     "downloads": 9,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-macos-c-api.tar.xz",
+     "size": 9810872,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-macos.tar.xz",
+     "size": 8507324,
+     "downloads": 13,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-musl-c-api.tar.xz",
+     "size": 10586460,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-musl.tar.xz",
+     "size": 9216144,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-windows-c-api.zip",
+     "size": 21846952,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-aarch64-windows.zip",
+     "size": 10266807,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-armv7-linux-c-api.tar.xz",
+     "size": 11017244,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-armv7-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-armv7-linux.tar.xz",
+     "size": 9535568,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-armv7-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-i686-linux-c-api.tar.xz",
+     "size": 12411972,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-i686-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-i686-linux.tar.xz",
+     "size": 10334244,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-i686-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-i686-windows-c-api.zip",
+     "size": 21518038,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-i686-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-i686-windows.zip",
+     "size": 10798120,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-i686-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-riscv64gc-linux-c-api.tar.xz",
+     "size": 14010856,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-riscv64gc-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-riscv64gc-linux.tar.xz",
+     "size": 10581756,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-riscv64gc-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-s390x-linux-c-api.tar.xz",
+     "size": 11070308,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-s390x-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-s390x-linux.tar.xz",
+     "size": 9557780,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-s390x-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-src.tar.gz",
+     "size": 175574296,
+     "downloads": 99,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-src.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-android-c-api.tar.xz",
+     "size": 12539548,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-android.tar.xz",
+     "size": 10196412,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-linux-c-api.tar.xz",
+     "size": 12639884,
+     "downloads": 67,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-linux.tar.xz",
+     "size": 10283716,
+     "downloads": 70,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-macos-c-api.tar.xz",
+     "size": 11639480,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-macos.tar.xz",
+     "size": 9678548,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-mingw-c-api.zip",
+     "size": 24871635,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-mingw-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-mingw.zip",
+     "size": 19523321,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-mingw.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-musl-c-api.tar.xz",
+     "size": 12673204,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-musl.tar.xz",
+     "size": 10303276,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-windows-c-api.zip",
+     "size": 23707691,
+     "downloads": 6,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-windows.msi",
+     "size": 11014144,
+     "downloads": 4,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-windows.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v36.0.23-x86_64-windows.zip",
+     "size": 11361017,
+     "downloads": 18,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v36.0.23/wasmtime-v36.0.23-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "tar.xz",
+    "wasm",
+    "zip"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "v50.0.3",
+   "name": "v50.0.3",
+   "published_at": "2026-11-19T17:21:14Z",
+   "created_at": "2026-11-19T16:43:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v50.0.3",
+   "body": "## 50.0.3 Fixed 2026-11-19. ### Fixed * WASI filesystem sandbox escape on Windows through a drive-prefixed path component [GHSA-f2pq-268w-886c](https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-f2pq-268w-886c)",
+   "assets": [
+    {
+     "name": "isle-veri-cache.tar.gz",
+     "size": 4086019,
+     "downloads": 7,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/isle-veri-cache.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasi_snapshot_preview1.command.wasm",
+     "size": 51854,
+     "downloads": 17,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasi_snapshot_preview1.command.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.proxy.wasm",
+     "size": 17144,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasi_snapshot_preview1.proxy.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasi_snapshot_preview1.reactor.wasm",
+     "size": 51660,
+     "downloads": 11,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasi_snapshot_preview1.reactor.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-platform.h",
+     "size": 12099,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-platform.h",
+     "kind": "metadata",
+     "format": "h",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-android-c-api.tar.xz",
+     "size": 13377656,
+     "downloads": 15,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-android.tar.xz",
+     "size": 10488856,
+     "downloads": 7,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-linux-c-api.tar.xz",
+     "size": 13562332,
+     "downloads": 23,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-linux.tar.xz",
+     "size": 10802284,
+     "downloads": 273,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-macos-c-api.tar.xz",
+     "size": 12833220,
+     "downloads": 107,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-macos.tar.xz",
+     "size": 9448828,
+     "downloads": 820,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-musl-c-api.tar.xz",
+     "size": 13740020,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-musl.tar.xz",
+     "size": 10884280,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-windows-c-api.zip",
+     "size": 25986836,
+     "downloads": 11,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-aarch64-windows.zip",
+     "size": 12029323,
+     "downloads": 57,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-armv7-linux-c-api.tar.xz",
+     "size": 13981604,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-armv7-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-armv7-linux.tar.xz",
+     "size": 10982656,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-armv7-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-i686-linux-c-api.tar.xz",
+     "size": 15831764,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-i686-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-i686-linux.tar.xz",
+     "size": 12132660,
+     "downloads": 6,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-i686-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-i686-windows-c-api.zip",
+     "size": 25014331,
+     "downloads": 7,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-i686-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-i686-windows.zip",
+     "size": 12319444,
+     "downloads": 8,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-i686-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-riscv64gc-linux-c-api.tar.xz",
+     "size": 17022264,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-riscv64gc-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-riscv64gc-linux.tar.xz",
+     "size": 12318632,
+     "downloads": 13,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-riscv64gc-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-s390x-linux-c-api.tar.xz",
+     "size": 14283328,
+     "downloads": 5,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-s390x-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-s390x-linux.tar.xz",
+     "size": 11127816,
+     "downloads": 12,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-s390x-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-src.tar.gz",
+     "size": 201731758,
+     "downloads": 75,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-src.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-android-c-api.tar.xz",
+     "size": 15590920,
+     "downloads": 9,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-android-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-android.tar.xz",
+     "size": 11508760,
+     "downloads": 6,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-android.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-linux-c-api.tar.xz",
+     "size": 16016884,
+     "downloads": 1593,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-linux-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-linux.tar.xz",
+     "size": 11642432,
+     "downloads": 8910,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-linux.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-macos-c-api.tar.xz",
+     "size": 14632204,
+     "downloads": 17,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-macos-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-macos.tar.xz",
+     "size": 10731136,
+     "downloads": 45,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-macos.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-mingw-c-api.zip",
+     "size": 30406066,
+     "downloads": 13,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-mingw-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-mingw.zip",
+     "size": 21426217,
+     "downloads": 11,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-mingw.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-musl-c-api.tar.xz",
+     "size": 16026592,
+     "downloads": 7,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-musl-c-api.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-musl.tar.xz",
+     "size": 12102660,
+     "downloads": 24,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-musl.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-windows-c-api.zip",
+     "size": 28296822,
+     "downloads": 50,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-windows-c-api.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-windows.msi",
+     "size": 12783616,
+     "downloads": 200,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-windows.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "wasmtime-v50.0.3-x86_64-windows.zip",
+     "size": 13128963,
+     "downloads": 443,
+     "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.3/wasmtime-v50.0.3-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "web",
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "tar.gz",
+    "tar.xz",
+    "wasm",
+    "zip"
+   ],
+   "asset_count": 37
+  },
+  {
+   "tag": "v49.0.7",
+   "name": "v49.0.7",
+   "published_at": "2026-11-19T17:16:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.7",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.7-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.7-aarch64-android.tar.xz",
+    "wasmtime-v49.0.7-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.7-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.7-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.7-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.7-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.7-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.7-aarch64-windows.zip",
+    "wasmtime-v49.0.7-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-armv7-linux.tar.xz",
+    "wasmtime-v49.0.7-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-i686-linux.tar.xz",
+    "wasmtime-v49.0.7-i686-windows-c-api.zip",
+    "wasmtime-v49.0.7-i686-windows.zip",
+    "wasmtime-v49.0.7-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.7-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-s390x-linux.tar.xz",
+    "wasmtime-v49.0.7-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.7-x86_64-android.tar.xz",
+    "wasmtime-v49.0.7-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.7-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.7-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.7-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.7-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.7-x86_64-mingw.zip",
+    "wasmtime-v49.0.7-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.7-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.7-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.7-x86_64-windows.msi",
+    "wasmtime-v49.0.7-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.10",
+   "name": "v48.0.10",
+   "published_at": "2026-11-19T17:14:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.10",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.10-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.10-aarch64-android.tar.xz",
+    "wasmtime-v48.0.10-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.10-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.10-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.10-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.10-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.10-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.10-aarch64-windows.zip",
+    "wasmtime-v48.0.10-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-armv7-linux.tar.xz",
+    "wasmtime-v48.0.10-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-i686-linux.tar.xz",
+    "wasmtime-v48.0.10-i686-windows-c-api.zip",
+    "wasmtime-v48.0.10-i686-windows.zip",
+    "wasmtime-v48.0.10-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.10-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-s390x-linux.tar.xz",
+    "wasmtime-v48.0.10-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.10-x86_64-android.tar.xz",
+    "wasmtime-v48.0.10-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.10-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.10-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.10-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.10-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.10-x86_64-mingw.zip",
+    "wasmtime-v48.0.10-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.10-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.10-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.10-x86_64-windows.msi",
+    "wasmtime-v48.0.10-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.9",
+   "name": "v48.0.9",
+   "published_at": "2026-11-16T21:00:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.9",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.9-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.9-aarch64-android.tar.xz",
+    "wasmtime-v48.0.9-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.9-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.9-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.9-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.9-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.9-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.9-aarch64-windows.zip",
+    "wasmtime-v48.0.9-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-armv7-linux.tar.xz",
+    "wasmtime-v48.0.9-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-i686-linux.tar.xz",
+    "wasmtime-v48.0.9-i686-windows-c-api.zip",
+    "wasmtime-v48.0.9-i686-windows.zip",
+    "wasmtime-v48.0.9-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.9-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-s390x-linux.tar.xz",
+    "wasmtime-v48.0.9-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.9-x86_64-android.tar.xz",
+    "wasmtime-v48.0.9-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.9-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.9-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.9-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.9-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.9-x86_64-mingw.zip",
+    "wasmtime-v48.0.9-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.9-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.9-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.9-x86_64-windows.msi",
+    "wasmtime-v48.0.9-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v50.0.2",
+   "name": "v50.0.2",
+   "published_at": "2026-11-16T20:58:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v50.0.2",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v50.0.2-aarch64-android-c-api.tar.xz",
+    "wasmtime-v50.0.2-aarch64-android.tar.xz",
+    "wasmtime-v50.0.2-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-aarch64-linux.tar.xz",
+    "wasmtime-v50.0.2-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.2-aarch64-macos.tar.xz",
+    "wasmtime-v50.0.2-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.2-aarch64-musl.tar.xz",
+    "wasmtime-v50.0.2-aarch64-windows-c-api.zip",
+    "wasmtime-v50.0.2-aarch64-windows.zip",
+    "wasmtime-v50.0.2-armv7-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-armv7-linux.tar.xz",
+    "wasmtime-v50.0.2-i686-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-i686-linux.tar.xz",
+    "wasmtime-v50.0.2-i686-windows-c-api.zip",
+    "wasmtime-v50.0.2-i686-windows.zip",
+    "wasmtime-v50.0.2-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-riscv64gc-linux.tar.xz",
+    "wasmtime-v50.0.2-s390x-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-s390x-linux.tar.xz",
+    "wasmtime-v50.0.2-x86_64-android-c-api.tar.xz",
+    "wasmtime-v50.0.2-x86_64-android.tar.xz",
+    "wasmtime-v50.0.2-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.2-x86_64-linux.tar.xz",
+    "wasmtime-v50.0.2-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.2-x86_64-macos.tar.xz",
+    "wasmtime-v50.0.2-x86_64-mingw-c-api.zip",
+    "wasmtime-v50.0.2-x86_64-mingw.zip",
+    "wasmtime-v50.0.2-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.2-x86_64-musl.tar.xz",
+    "wasmtime-v50.0.2-x86_64-windows-c-api.zip",
+    "wasmtime-v50.0.2-x86_64-windows.msi",
+    "wasmtime-v50.0.2-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.6",
+   "name": "v49.0.6",
+   "published_at": "2026-11-16T20:57:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.6",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.6-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.6-aarch64-android.tar.xz",
+    "wasmtime-v49.0.6-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.6-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.6-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.6-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.6-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.6-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.6-aarch64-windows.zip",
+    "wasmtime-v49.0.6-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-armv7-linux.tar.xz",
+    "wasmtime-v49.0.6-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-i686-linux.tar.xz",
+    "wasmtime-v49.0.6-i686-windows-c-api.zip",
+    "wasmtime-v49.0.6-i686-windows.zip",
+    "wasmtime-v49.0.6-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.6-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-s390x-linux.tar.xz",
+    "wasmtime-v49.0.6-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.6-x86_64-android.tar.xz",
+    "wasmtime-v49.0.6-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.6-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.6-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.6-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.6-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.6-x86_64-mingw.zip",
+    "wasmtime-v49.0.6-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.6-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.6-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.6-x86_64-windows.msi",
+    "wasmtime-v49.0.6-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.21",
+   "name": "v36.0.21",
+   "published_at": "2026-11-16T20:56:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.21",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.21-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.21-aarch64-android.tar.xz",
+    "wasmtime-v36.0.21-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.21-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.21-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.21-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.21-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.21-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.21-aarch64-windows.zip",
+    "wasmtime-v36.0.21-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-armv7-linux.tar.xz",
+    "wasmtime-v36.0.21-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-i686-linux.tar.xz",
+    "wasmtime-v36.0.21-i686-windows-c-api.zip",
+    "wasmtime-v36.0.21-i686-windows.zip",
+    "wasmtime-v36.0.21-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.21-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-s390x-linux.tar.xz",
+    "wasmtime-v36.0.21-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.21-x86_64-android.tar.xz",
+    "wasmtime-v36.0.21-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.21-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.21-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.21-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.21-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.21-x86_64-mingw.zip",
+    "wasmtime-v36.0.21-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.21-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.21-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.21-x86_64-windows.msi",
+    "wasmtime-v36.0.21-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v51.0.0-rc.1",
+   "name": "v51.0.0-rc.1",
+   "published_at": "2026-11-05T01:26:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v51.0.0-rc.1",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v51.0.0-rc.1-aarch64-android-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-android.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-macos.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-musl.tar.xz",
+    "wasmtime-v51.0.0-rc.1-aarch64-windows-c-api.zip",
+    "wasmtime-v51.0.0-rc.1-aarch64-windows.zip",
+    "wasmtime-v51.0.0-rc.1-armv7-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-armv7-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-i686-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-i686-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-i686-windows-c-api.zip",
+    "wasmtime-v51.0.0-rc.1-i686-windows.zip",
+    "wasmtime-v51.0.0-rc.1-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-riscv64gc-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-s390x-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-s390x-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-android-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-android.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-linux.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-macos.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-mingw-c-api.zip",
+    "wasmtime-v51.0.0-rc.1-x86_64-mingw.zip",
+    "wasmtime-v51.0.0-rc.1-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-musl.tar.xz",
+    "wasmtime-v51.0.0-rc.1-x86_64-windows-c-api.zip",
+    "wasmtime-v51.0.0-rc.1-x86_64-windows.msi",
+    "wasmtime-v51.0.0-rc.1-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.8",
+   "name": "v48.0.8",
+   "published_at": "2026-10-29T18:40:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.8",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.8-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.8-aarch64-android.tar.xz",
+    "wasmtime-v48.0.8-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.8-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.8-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.8-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.8-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.8-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.8-aarch64-windows.zip",
+    "wasmtime-v48.0.8-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-armv7-linux.tar.xz",
+    "wasmtime-v48.0.8-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-i686-linux.tar.xz",
+    "wasmtime-v48.0.8-i686-windows-c-api.zip",
+    "wasmtime-v48.0.8-i686-windows.zip",
+    "wasmtime-v48.0.8-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.8-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-s390x-linux.tar.xz",
+    "wasmtime-v48.0.8-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.8-x86_64-android.tar.xz",
+    "wasmtime-v48.0.8-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.8-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.8-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.8-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.8-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.8-x86_64-mingw.zip",
+    "wasmtime-v48.0.8-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.8-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.8-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.8-x86_64-windows.msi",
+    "wasmtime-v48.0.8-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.5",
+   "name": "v49.0.5",
+   "published_at": "2026-10-29T18:17:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.5",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.5-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.5-aarch64-android.tar.xz",
+    "wasmtime-v49.0.5-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.5-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.5-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.5-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.5-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.5-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.5-aarch64-windows.zip",
+    "wasmtime-v49.0.5-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-armv7-linux.tar.xz",
+    "wasmtime-v49.0.5-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-i686-linux.tar.xz",
+    "wasmtime-v49.0.5-i686-windows-c-api.zip",
+    "wasmtime-v49.0.5-i686-windows.zip",
+    "wasmtime-v49.0.5-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.5-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-s390x-linux.tar.xz",
+    "wasmtime-v49.0.5-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.5-x86_64-android.tar.xz",
+    "wasmtime-v49.0.5-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.5-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.5-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.5-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.5-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.5-x86_64-mingw.zip",
+    "wasmtime-v49.0.5-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.5-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.5-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.5-x86_64-windows.msi",
+    "wasmtime-v49.0.5-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v50.0.1",
+   "name": "v50.0.1",
+   "published_at": "2026-10-29T17:54:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v50.0.1",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v50.0.1-aarch64-android-c-api.tar.xz",
+    "wasmtime-v50.0.1-aarch64-android.tar.xz",
+    "wasmtime-v50.0.1-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-aarch64-linux.tar.xz",
+    "wasmtime-v50.0.1-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.1-aarch64-macos.tar.xz",
+    "wasmtime-v50.0.1-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.1-aarch64-musl.tar.xz",
+    "wasmtime-v50.0.1-aarch64-windows-c-api.zip",
+    "wasmtime-v50.0.1-aarch64-windows.zip",
+    "wasmtime-v50.0.1-armv7-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-armv7-linux.tar.xz",
+    "wasmtime-v50.0.1-i686-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-i686-linux.tar.xz",
+    "wasmtime-v50.0.1-i686-windows-c-api.zip",
+    "wasmtime-v50.0.1-i686-windows.zip",
+    "wasmtime-v50.0.1-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-riscv64gc-linux.tar.xz",
+    "wasmtime-v50.0.1-s390x-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-s390x-linux.tar.xz",
+    "wasmtime-v50.0.1-x86_64-android-c-api.tar.xz",
+    "wasmtime-v50.0.1-x86_64-android.tar.xz",
+    "wasmtime-v50.0.1-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.1-x86_64-linux.tar.xz",
+    "wasmtime-v50.0.1-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.1-x86_64-macos.tar.xz",
+    "wasmtime-v50.0.1-x86_64-mingw-c-api.zip",
+    "wasmtime-v50.0.1-x86_64-mingw.zip",
+    "wasmtime-v50.0.1-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.1-x86_64-musl.tar.xz",
+    "wasmtime-v50.0.1-x86_64-windows-c-api.zip",
+    "wasmtime-v50.0.1-x86_64-windows.msi",
+    "wasmtime-v50.0.1-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.20",
+   "name": "v36.0.20",
+   "published_at": "2026-10-29T17:48:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.20",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.20-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.20-aarch64-android.tar.xz",
+    "wasmtime-v36.0.20-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.20-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.20-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.20-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.20-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.20-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.20-aarch64-windows.zip",
+    "wasmtime-v36.0.20-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-armv7-linux.tar.xz",
+    "wasmtime-v36.0.20-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-i686-linux.tar.xz",
+    "wasmtime-v36.0.20-i686-windows-c-api.zip",
+    "wasmtime-v36.0.20-i686-windows.zip",
+    "wasmtime-v36.0.20-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.20-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-s390x-linux.tar.xz",
+    "wasmtime-v36.0.20-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.20-x86_64-android.tar.xz",
+    "wasmtime-v36.0.20-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.20-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.20-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.20-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.20-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.20-x86_64-mingw.zip",
+    "wasmtime-v36.0.20-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.20-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.20-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.20-x86_64-windows.msi",
+    "wasmtime-v36.0.20-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v50.0.0",
+   "name": "v50.0.0",
+   "published_at": "2026-10-20T16:22:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v50.0.0",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v50.0.0-aarch64-android-c-api.tar.xz",
+    "wasmtime-v50.0.0-aarch64-android.tar.xz",
+    "wasmtime-v50.0.0-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-aarch64-linux.tar.xz",
+    "wasmtime-v50.0.0-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.0-aarch64-macos.tar.xz",
+    "wasmtime-v50.0.0-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.0-aarch64-musl.tar.xz",
+    "wasmtime-v50.0.0-aarch64-windows-c-api.zip",
+    "wasmtime-v50.0.0-aarch64-windows.zip",
+    "wasmtime-v50.0.0-armv7-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-armv7-linux.tar.xz",
+    "wasmtime-v50.0.0-i686-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-i686-linux.tar.xz",
+    "wasmtime-v50.0.0-i686-windows-c-api.zip",
+    "wasmtime-v50.0.0-i686-windows.zip",
+    "wasmtime-v50.0.0-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-riscv64gc-linux.tar.xz",
+    "wasmtime-v50.0.0-s390x-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-s390x-linux.tar.xz",
+    "wasmtime-v50.0.0-x86_64-android-c-api.tar.xz",
+    "wasmtime-v50.0.0-x86_64-android.tar.xz",
+    "wasmtime-v50.0.0-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-x86_64-linux.tar.xz",
+    "wasmtime-v50.0.0-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.0-x86_64-macos.tar.xz",
+    "wasmtime-v50.0.0-x86_64-mingw-c-api.zip",
+    "wasmtime-v50.0.0-x86_64-mingw.zip",
+    "wasmtime-v50.0.0-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.0-x86_64-musl.tar.xz",
+    "wasmtime-v50.0.0-x86_64-windows-c-api.zip",
+    "wasmtime-v50.0.0-x86_64-windows.msi",
+    "wasmtime-v50.0.0-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.4",
+   "name": "v49.0.4",
+   "published_at": "2026-10-19T19:20:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.4",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.4-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.4-aarch64-android.tar.xz",
+    "wasmtime-v49.0.4-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.4-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.4-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.4-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.4-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.4-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.4-aarch64-windows.zip",
+    "wasmtime-v49.0.4-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-armv7-linux.tar.xz",
+    "wasmtime-v49.0.4-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-i686-linux.tar.xz",
+    "wasmtime-v49.0.4-i686-windows-c-api.zip",
+    "wasmtime-v49.0.4-i686-windows.zip",
+    "wasmtime-v49.0.4-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.4-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-s390x-linux.tar.xz",
+    "wasmtime-v49.0.4-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.4-x86_64-android.tar.xz",
+    "wasmtime-v49.0.4-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.4-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.4-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.4-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.4-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.4-x86_64-mingw.zip",
+    "wasmtime-v49.0.4-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.4-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.4-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.4-x86_64-windows.msi",
+    "wasmtime-v49.0.4-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.7",
+   "name": "v48.0.7",
+   "published_at": "2026-10-19T19:20:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.7",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.7-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.7-aarch64-android.tar.xz",
+    "wasmtime-v48.0.7-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.7-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.7-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.7-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.7-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.7-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.7-aarch64-windows.zip",
+    "wasmtime-v48.0.7-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-armv7-linux.tar.xz",
+    "wasmtime-v48.0.7-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-i686-linux.tar.xz",
+    "wasmtime-v48.0.7-i686-windows-c-api.zip",
+    "wasmtime-v48.0.7-i686-windows.zip",
+    "wasmtime-v48.0.7-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.7-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-s390x-linux.tar.xz",
+    "wasmtime-v48.0.7-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.7-x86_64-android.tar.xz",
+    "wasmtime-v48.0.7-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.7-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.7-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.7-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.7-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.7-x86_64-mingw.zip",
+    "wasmtime-v48.0.7-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.7-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.7-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.7-x86_64-windows.msi",
+    "wasmtime-v48.0.7-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.19",
+   "name": "v36.0.19",
+   "published_at": "2026-10-19T19:09:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.19",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.19-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.19-aarch64-android.tar.xz",
+    "wasmtime-v36.0.19-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.19-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.19-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.19-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.19-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.19-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.19-aarch64-windows.zip",
+    "wasmtime-v36.0.19-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-armv7-linux.tar.xz",
+    "wasmtime-v36.0.19-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-i686-linux.tar.xz",
+    "wasmtime-v36.0.19-i686-windows-c-api.zip",
+    "wasmtime-v36.0.19-i686-windows.zip",
+    "wasmtime-v36.0.19-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.19-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-s390x-linux.tar.xz",
+    "wasmtime-v36.0.19-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.19-x86_64-android.tar.xz",
+    "wasmtime-v36.0.19-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.19-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.19-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.19-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.19-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.19-x86_64-mingw.zip",
+    "wasmtime-v36.0.19-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.19-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.19-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.19-x86_64-windows.msi",
+    "wasmtime-v36.0.19-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.3",
+   "name": "v49.0.3",
+   "published_at": "2026-10-14T17:17:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.3",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.3-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.3-aarch64-android.tar.xz",
+    "wasmtime-v49.0.3-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.3-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.3-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.3-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.3-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.3-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.3-aarch64-windows.zip",
+    "wasmtime-v49.0.3-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-armv7-linux.tar.xz",
+    "wasmtime-v49.0.3-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-i686-linux.tar.xz",
+    "wasmtime-v49.0.3-i686-windows-c-api.zip",
+    "wasmtime-v49.0.3-i686-windows.zip",
+    "wasmtime-v49.0.3-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.3-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-s390x-linux.tar.xz",
+    "wasmtime-v49.0.3-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.3-x86_64-android.tar.xz",
+    "wasmtime-v49.0.3-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.3-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.3-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.3-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.3-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.3-x86_64-mingw.zip",
+    "wasmtime-v49.0.3-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.3-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.3-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.3-x86_64-windows.msi",
+    "wasmtime-v49.0.3-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.6",
+   "name": "v48.0.6",
+   "published_at": "2026-10-14T17:05:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.6",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.6-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.6-aarch64-android.tar.xz",
+    "wasmtime-v48.0.6-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.6-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.6-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.6-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.6-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.6-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.6-aarch64-windows.zip",
+    "wasmtime-v48.0.6-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-armv7-linux.tar.xz",
+    "wasmtime-v48.0.6-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-i686-linux.tar.xz",
+    "wasmtime-v48.0.6-i686-windows-c-api.zip",
+    "wasmtime-v48.0.6-i686-windows.zip",
+    "wasmtime-v48.0.6-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.6-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-s390x-linux.tar.xz",
+    "wasmtime-v48.0.6-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.6-x86_64-android.tar.xz",
+    "wasmtime-v48.0.6-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.6-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.6-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.6-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.6-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.6-x86_64-mingw.zip",
+    "wasmtime-v48.0.6-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.6-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.6-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.6-x86_64-windows.msi",
+    "wasmtime-v48.0.6-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.18",
+   "name": "v36.0.18",
+   "published_at": "2026-10-14T15:40:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.18",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.18-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.18-aarch64-android.tar.xz",
+    "wasmtime-v36.0.18-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.18-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.18-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.18-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.18-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.18-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.18-aarch64-windows.zip",
+    "wasmtime-v36.0.18-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-armv7-linux.tar.xz",
+    "wasmtime-v36.0.18-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-i686-linux.tar.xz",
+    "wasmtime-v36.0.18-i686-windows-c-api.zip",
+    "wasmtime-v36.0.18-i686-windows.zip",
+    "wasmtime-v36.0.18-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.18-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-s390x-linux.tar.xz",
+    "wasmtime-v36.0.18-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.18-x86_64-android.tar.xz",
+    "wasmtime-v36.0.18-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.18-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.18-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.18-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.18-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.18-x86_64-mingw.zip",
+    "wasmtime-v36.0.18-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.18-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.18-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.18-x86_64-windows.msi",
+    "wasmtime-v36.0.18-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v50.0.0-rc.1",
+   "name": "v50.0.0-rc.1",
+   "published_at": "2026-10-05T14:58:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v50.0.0-rc.1",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v50.0.0-rc.1-aarch64-android-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-android.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-macos.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-musl.tar.xz",
+    "wasmtime-v50.0.0-rc.1-aarch64-windows-c-api.zip",
+    "wasmtime-v50.0.0-rc.1-aarch64-windows.zip",
+    "wasmtime-v50.0.0-rc.1-armv7-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-armv7-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-i686-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-i686-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-i686-windows-c-api.zip",
+    "wasmtime-v50.0.0-rc.1-i686-windows.zip",
+    "wasmtime-v50.0.0-rc.1-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-riscv64gc-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-s390x-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-s390x-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-android-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-android.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-linux.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-macos.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-mingw-c-api.zip",
+    "wasmtime-v50.0.0-rc.1-x86_64-mingw.zip",
+    "wasmtime-v50.0.0-rc.1-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-musl.tar.xz",
+    "wasmtime-v50.0.0-rc.1-x86_64-windows-c-api.zip",
+    "wasmtime-v50.0.0-rc.1-x86_64-windows.msi",
+    "wasmtime-v50.0.0-rc.1-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.5",
+   "name": "v48.0.5",
+   "published_at": "2026-10-02T19:34:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.5",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.5-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.5-aarch64-android.tar.xz",
+    "wasmtime-v48.0.5-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.5-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.5-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.5-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.5-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.5-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.5-aarch64-windows.zip",
+    "wasmtime-v48.0.5-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-armv7-linux.tar.xz",
+    "wasmtime-v48.0.5-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-i686-linux.tar.xz",
+    "wasmtime-v48.0.5-i686-windows-c-api.zip",
+    "wasmtime-v48.0.5-i686-windows.zip",
+    "wasmtime-v48.0.5-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.5-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-s390x-linux.tar.xz",
+    "wasmtime-v48.0.5-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.5-x86_64-android.tar.xz",
+    "wasmtime-v48.0.5-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.5-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.5-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.5-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.5-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.5-x86_64-mingw.zip",
+    "wasmtime-v48.0.5-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.5-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.5-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.5-x86_64-windows.msi",
+    "wasmtime-v48.0.5-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.17",
+   "name": "v36.0.17",
+   "published_at": "2026-10-02T16:53:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.17",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.17-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.17-aarch64-android.tar.xz",
+    "wasmtime-v36.0.17-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.17-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.17-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.17-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.17-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.17-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.17-aarch64-windows.zip",
+    "wasmtime-v36.0.17-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-armv7-linux.tar.xz",
+    "wasmtime-v36.0.17-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-i686-linux.tar.xz",
+    "wasmtime-v36.0.17-i686-windows-c-api.zip",
+    "wasmtime-v36.0.17-i686-windows.zip",
+    "wasmtime-v36.0.17-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.17-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-s390x-linux.tar.xz",
+    "wasmtime-v36.0.17-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.17-x86_64-android.tar.xz",
+    "wasmtime-v36.0.17-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.17-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.17-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.17-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.17-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.17-x86_64-mingw.zip",
+    "wasmtime-v36.0.17-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.17-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.17-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.17-x86_64-windows.msi",
+    "wasmtime-v36.0.17-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.2",
+   "name": "v49.0.2",
+   "published_at": "2026-10-02T16:52:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.2",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.2-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.2-aarch64-android.tar.xz",
+    "wasmtime-v49.0.2-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.2-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.2-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.2-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.2-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.2-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.2-aarch64-windows.zip",
+    "wasmtime-v49.0.2-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-armv7-linux.tar.xz",
+    "wasmtime-v49.0.2-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-i686-linux.tar.xz",
+    "wasmtime-v49.0.2-i686-windows-c-api.zip",
+    "wasmtime-v49.0.2-i686-windows.zip",
+    "wasmtime-v49.0.2-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.2-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-s390x-linux.tar.xz",
+    "wasmtime-v49.0.2-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.2-x86_64-android.tar.xz",
+    "wasmtime-v49.0.2-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.2-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.2-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.2-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.2-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.2-x86_64-mingw.zip",
+    "wasmtime-v49.0.2-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.2-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.2-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.2-x86_64-windows.msi",
+    "wasmtime-v49.0.2-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.1",
+   "name": "v49.0.1",
+   "published_at": "2026-09-24T19:22:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.1",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.1-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.1-aarch64-android.tar.xz",
+    "wasmtime-v49.0.1-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.1-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.1-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.1-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.1-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.1-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.1-aarch64-windows.zip",
+    "wasmtime-v49.0.1-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-armv7-linux.tar.xz",
+    "wasmtime-v49.0.1-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-i686-linux.tar.xz",
+    "wasmtime-v49.0.1-i686-windows-c-api.zip",
+    "wasmtime-v49.0.1-i686-windows.zip",
+    "wasmtime-v49.0.1-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.1-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-s390x-linux.tar.xz",
+    "wasmtime-v49.0.1-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.1-x86_64-android.tar.xz",
+    "wasmtime-v49.0.1-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.1-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.1-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.1-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.1-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.1-x86_64-mingw.zip",
+    "wasmtime-v49.0.1-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.1-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.1-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.1-x86_64-windows.msi",
+    "wasmtime-v49.0.1-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v36.0.16",
+   "name": "v36.0.16",
+   "published_at": "2026-09-24T19:14:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v36.0.16",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v36.0.16-aarch64-android-c-api.tar.xz",
+    "wasmtime-v36.0.16-aarch64-android.tar.xz",
+    "wasmtime-v36.0.16-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-aarch64-linux.tar.xz",
+    "wasmtime-v36.0.16-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.16-aarch64-macos.tar.xz",
+    "wasmtime-v36.0.16-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.16-aarch64-musl.tar.xz",
+    "wasmtime-v36.0.16-aarch64-windows-c-api.zip",
+    "wasmtime-v36.0.16-aarch64-windows.zip",
+    "wasmtime-v36.0.16-armv7-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-armv7-linux.tar.xz",
+    "wasmtime-v36.0.16-i686-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-i686-linux.tar.xz",
+    "wasmtime-v36.0.16-i686-windows-c-api.zip",
+    "wasmtime-v36.0.16-i686-windows.zip",
+    "wasmtime-v36.0.16-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-riscv64gc-linux.tar.xz",
+    "wasmtime-v36.0.16-s390x-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-s390x-linux.tar.xz",
+    "wasmtime-v36.0.16-x86_64-android-c-api.tar.xz",
+    "wasmtime-v36.0.16-x86_64-android.tar.xz",
+    "wasmtime-v36.0.16-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v36.0.16-x86_64-linux.tar.xz",
+    "wasmtime-v36.0.16-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v36.0.16-x86_64-macos.tar.xz",
+    "wasmtime-v36.0.16-x86_64-mingw-c-api.zip",
+    "wasmtime-v36.0.16-x86_64-mingw.zip",
+    "wasmtime-v36.0.16-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v36.0.16-x86_64-musl.tar.xz",
+    "wasmtime-v36.0.16-x86_64-windows-c-api.zip",
+    "wasmtime-v36.0.16-x86_64-windows.msi",
+    "wasmtime-v36.0.16-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.3",
+   "name": "v48.0.3",
+   "published_at": "2026-09-24T19:02:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.3",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.3-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.3-aarch64-android.tar.xz",
+    "wasmtime-v48.0.3-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.3-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.3-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.3-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.3-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.3-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.3-aarch64-windows.zip",
+    "wasmtime-v48.0.3-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-armv7-linux.tar.xz",
+    "wasmtime-v48.0.3-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-i686-linux.tar.xz",
+    "wasmtime-v48.0.3-i686-windows-c-api.zip",
+    "wasmtime-v48.0.3-i686-windows.zip",
+    "wasmtime-v48.0.3-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.3-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-s390x-linux.tar.xz",
+    "wasmtime-v48.0.3-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.3-x86_64-android.tar.xz",
+    "wasmtime-v48.0.3-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.3-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.3-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.3-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.3-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.3-x86_64-mingw.zip",
+    "wasmtime-v48.0.3-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.3-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.3-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.3-x86_64-windows.msi",
+    "wasmtime-v48.0.3-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v49.0.0",
+   "name": "v49.0.0",
+   "published_at": "2026-09-21T15:33:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v49.0.0",
+   "platforms": [
+    "any",
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 37,
+   "assets": [
+    "isle-veri-cache.tar.gz",
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v49.0.0-aarch64-android-c-api.tar.xz",
+    "wasmtime-v49.0.0-aarch64-android.tar.xz",
+    "wasmtime-v49.0.0-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-aarch64-linux.tar.xz",
+    "wasmtime-v49.0.0-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.0-aarch64-macos.tar.xz",
+    "wasmtime-v49.0.0-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.0-aarch64-musl.tar.xz",
+    "wasmtime-v49.0.0-aarch64-windows-c-api.zip",
+    "wasmtime-v49.0.0-aarch64-windows.zip",
+    "wasmtime-v49.0.0-armv7-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-armv7-linux.tar.xz",
+    "wasmtime-v49.0.0-i686-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-i686-linux.tar.xz",
+    "wasmtime-v49.0.0-i686-windows-c-api.zip",
+    "wasmtime-v49.0.0-i686-windows.zip",
+    "wasmtime-v49.0.0-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-riscv64gc-linux.tar.xz",
+    "wasmtime-v49.0.0-s390x-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-s390x-linux.tar.xz",
+    "wasmtime-v49.0.0-x86_64-android-c-api.tar.xz",
+    "wasmtime-v49.0.0-x86_64-android.tar.xz",
+    "wasmtime-v49.0.0-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v49.0.0-x86_64-linux.tar.xz",
+    "wasmtime-v49.0.0-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v49.0.0-x86_64-macos.tar.xz",
+    "wasmtime-v49.0.0-x86_64-mingw-c-api.zip",
+    "wasmtime-v49.0.0-x86_64-mingw.zip",
+    "wasmtime-v49.0.0-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v49.0.0-x86_64-musl.tar.xz",
+    "wasmtime-v49.0.0-x86_64-windows-c-api.zip",
+    "wasmtime-v49.0.0-x86_64-windows.msi",
+    "wasmtime-v49.0.0-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v48.0.2",
+   "name": "v48.0.2",
+   "published_at": "2026-09-10T19:20:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bytecodealliance/wasmtime/releases/tag/v48.0.2",
+   "platforms": [
+    "web",
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "wasm",
+    "tar.xz",
+    "zip",
+    "msi"
+   ],
+   "asset_count": 36,
+   "assets": [
+    "wasi_snapshot_preview1.command.wasm",
+    "wasi_snapshot_preview1.proxy.wasm",
+    "wasi_snapshot_preview1.reactor.wasm",
+    "wasmtime-v48.0.2-aarch64-android-c-api.tar.xz",
+    "wasmtime-v48.0.2-aarch64-android.tar.xz",
+    "wasmtime-v48.0.2-aarch64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-aarch64-linux.tar.xz",
+    "wasmtime-v48.0.2-aarch64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.2-aarch64-macos.tar.xz",
+    "wasmtime-v48.0.2-aarch64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.2-aarch64-musl.tar.xz",
+    "wasmtime-v48.0.2-aarch64-windows-c-api.zip",
+    "wasmtime-v48.0.2-aarch64-windows.zip",
+    "wasmtime-v48.0.2-armv7-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-armv7-linux.tar.xz",
+    "wasmtime-v48.0.2-i686-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-i686-linux.tar.xz",
+    "wasmtime-v48.0.2-i686-windows-c-api.zip",
+    "wasmtime-v48.0.2-i686-windows.zip",
+    "wasmtime-v48.0.2-riscv64gc-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-riscv64gc-linux.tar.xz",
+    "wasmtime-v48.0.2-s390x-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-s390x-linux.tar.xz",
+    "wasmtime-v48.0.2-x86_64-android-c-api.tar.xz",
+    "wasmtime-v48.0.2-x86_64-android.tar.xz",
+    "wasmtime-v48.0.2-x86_64-linux-c-api.tar.xz",
+    "wasmtime-v48.0.2-x86_64-linux.tar.xz",
+    "wasmtime-v48.0.2-x86_64-macos-c-api.tar.xz",
+    "wasmtime-v48.0.2-x86_64-macos.tar.xz",
+    "wasmtime-v48.0.2-x86_64-mingw-c-api.zip",
+    "wasmtime-v48.0.2-x86_64-mingw.zip",
+    "wasmtime-v48.0.2-x86_64-musl-c-api.tar.xz",
+    "wasmtime-v48.0.2-x86_64-musl.tar.xz",
+    "wasmtime-v48.0.2-x86_64-windows-c-api.zip",
+    "wasmtime-v48.0.2-x86_64-windows.msi",
+    "wasmtime-v48.0.2-x86_64-windows.zip"
+   ]
+  }
+ ]
+}

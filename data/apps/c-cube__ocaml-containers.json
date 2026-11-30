@@ -1,0 +1,516 @@
+{
+ "slug": "c-cube-ocaml-containers",
+ "id": "c-cube/ocaml-containers",
+ "name": "Ocaml Containers",
+ "repo_name": "ocaml-containers",
+ "owner": "c-cube",
+ "description": "A lightweight, modular standard library extension, string library, and interfaces to various libraries (unix, threads, etc.) BSD license.",
+ "homepage": "https://c-cube.github.io/ocaml-containers/",
+ "repo_url": "https://github.com/c-cube/ocaml-containers",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1274291?v=4",
+ "icon_url": "https://github.com/c-cube.png?size=200",
+ "stars": 523,
+ "forks": 93,
+ "watchers": 16,
+ "open_issues": 21,
+ "language": "OCaml",
+ "license": "BSD-2-Clause",
+ "topics": [
+  "data-structure",
+  "lightweight",
+  "modular",
+  "ocaml",
+  "permissive-license",
+  "portable",
+  "stdlib"
+ ],
+ "tags": [
+  "data-structure",
+  "lightweight",
+  "modular",
+  "ocaml",
+  "permissive-license",
+  "portable",
+  "stdlib"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2013-02-27T14:17:32Z",
+ "updated_at": "2026-11-10T02:26:56Z",
+ "pushed_at": "2026-11-10T02:26:52Z",
+ "releases_count": 30,
+ "assets_count": 7,
+ "total_downloads": 133691,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tbz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tbz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.18",
+  "name": "3.18",
+  "published_at": "2026-02-15T01:42:04Z",
+  "prerelease": false,
+  "url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.18",
+  "assets": [
+   {
+    "name": "containers-3.18.tbz",
+    "size": 363939,
+    "downloads": 19217,
+    "url": "https://github.com/c-cube/ocaml-containers/releases/download/v3.18/containers-3.18.tbz",
+    "kind": "archive",
+    "format": "tbz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2018-08-06T17:00:42Z",
+ "last_release_at": "2026-02-15T01:42:04Z",
+ "releases": [
+  {
+   "tag": "v3.18",
+   "name": "3.18",
+   "published_at": "2026-02-15T01:42:04Z",
+   "created_at": "2026-02-15T01:38:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.18",
+   "body": "CHANGES: - fix leb128 slice bug - fix leb128 `Int64.min_int` bug - add tests for leb128 library (#486) - fix size explosion in `t_pvec.ml` found in CI - some breaking changes after the big bump to 4.08 as lower bound, thanks to @fardale for the cleanup * breaking: CCListLabel.compare and CCListLabel.equal takes the function on the elements as named arguments * breaking: CCListLabel.init now takes the length as a named arguments to follow the Stdlib * breaking: change the semantic of CCFloat.{min,max} with respect to NaN to follow the Stdlib * breaking: change the semantic of CCInt.rem with respect to negative number to follow the Stdlib * breaking: change the order of argument of `CCMap.add_seq` to align with the stdlib.",
+   "assets": [
+    {
+     "name": "containers-3.18.tbz",
+     "size": 363939,
+     "downloads": 19217,
+     "url": "https://github.com/c-cube/ocaml-containers/releases/download/v3.18/containers-3.18.tbz",
+     "kind": "archive",
+     "format": "tbz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.17",
+   "name": "3.17",
+   "published_at": "2026-01-13T01:18:53Z",
+   "created_at": "2026-01-13T01:16:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.17",
+   "body": "CHANGES: - feat: add `CCAtomic.update_cas` - feat: add `Pvec.flat_map` - faster `List.take_drop` thanks to a trick by nojb - move to ocamlformat 0.27, format code - test: enrich pvec test - Patch CBor roundtrip property to hold for nan's too (thanks @jmid)",
+   "assets": [
+    {
+     "name": "containers-3.17.tbz",
+     "size": 367020,
+     "downloads": 5989,
+     "url": "https://github.com/c-cube/ocaml-containers/releases/download/v3.17/containers-3.17.tbz",
+     "kind": "archive",
+     "format": "tbz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.16",
+   "name": "3.16",
+   "published_at": "2025-05-27T13:22:49Z",
+   "created_at": "2025-05-27T13:22:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.16",
+   "body": "CHANGES: - breaking: Renamed predicate parameter of `take_while`, `rtake_while` from `p` to `f`, aligining it with pre-existing `drop_while`. - feat: add `containers.leb128` library - feat: add `CCFun.with_return` - Added functions to the `Char` module to check common character properties. - feat: add `CCVector.findi` - fix: compat with OCaml 5.4 - fix: oob(!!) in CCHash.bytes",
+   "assets": [
+    {
+     "name": "containers-3.16.tbz",
+     "size": 364822,
+     "downloads": 20914,
+     "url": "https://github.com/c-cube/ocaml-containers/releases/download/v3.16/containers-3.16.tbz",
+     "kind": "archive",
+     "format": "tbz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.15",
+   "name": "3.15",
+   "published_at": "2024-11-18T18:53:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "containers-3.15.tbz"
+   ]
+  },
+  {
+   "tag": "v3.14",
+   "name": "3.14",
+   "published_at": "2024-09-10T12:49:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "containers-3.14.tbz"
+   ]
+  },
+  {
+   "tag": "v3.13.1",
+   "name": "3.13.1",
+   "published_at": "2023-12-20T19:41:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.13.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "containers-3.13.1.tbz"
+   ]
+  },
+  {
+   "tag": "v3.13",
+   "name": "3.13",
+   "published_at": "2023-12-05T21:10:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tbz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "containers-3.13.tbz"
+   ]
+  },
+  {
+   "tag": "v3.12",
+   "name": "3.12",
+   "published_at": "2023-06-06T17:42:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.11",
+   "name": "3.11",
+   "published_at": "2023-02-07T18:13:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.11",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.10",
+   "name": "3.10",
+   "published_at": "2022-11-16T18:24:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.10",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.9",
+   "name": "3.9",
+   "published_at": "2022-07-07T14:11:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.8",
+   "name": "3.8",
+   "published_at": "2022-06-13T02:12:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.7",
+   "name": "3.7",
+   "published_at": "2022-03-24T19:45:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.6",
+   "name": "3.6",
+   "published_at": "2021-10-19T03:22:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.5",
+   "name": "3.5",
+   "published_at": "2021-08-05T14:12:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.4",
+   "name": "3.4",
+   "published_at": "2021-05-04T12:56:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.3",
+   "name": "3.3",
+   "published_at": "2021-04-03T22:13:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2",
+   "name": "3.2",
+   "published_at": "2021-02-01T15:58:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1",
+   "name": "3.1",
+   "published_at": "2020-12-05T16:15:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.0",
+   "name": "3.0",
+   "published_at": "2020-08-04T13:25:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.8.1",
+   "name": "2.8.1",
+   "published_at": "2020-01-13T14:34:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v2.8.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.8",
+   "name": "2.8",
+   "published_at": "2020-01-13T14:34:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v2.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.7",
+   "name": "2.7",
+   "published_at": "2019-11-12T23:40:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/v2.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.6",
+   "name": "2.6",
+   "published_at": "2019-08-09T21:00:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.1",
+   "name": "2.4.1",
+   "published_at": "2019-02-02T20:10:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.5",
+   "name": "2.5",
+   "published_at": "2019-02-02T20:08:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4",
+   "name": "2.4",
+   "published_at": "2018-11-30T20:32:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3",
+   "name": "2.3",
+   "published_at": "2018-11-30T16:39:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.1",
+   "name": "2.1",
+   "published_at": "2018-08-06T17:01:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.2",
+   "name": "2.2",
+   "published_at": "2018-08-06T17:00:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/c-cube/ocaml-containers/releases/tag/2.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

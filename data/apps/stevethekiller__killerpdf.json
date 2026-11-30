@@ -1,0 +1,918 @@
+{
+ "slug": "stevethekiller-killerpdf",
+ "id": "SteveTheKiller/KillerPDF",
+ "name": "KillerPDF",
+ "repo_name": "KillerPDF",
+ "owner": "SteveTheKiller",
+ "description": "Free and open-source PDF editor for Windows with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
+ "homepage": "https://KillerPDF.net",
+ "repo_url": "https://github.com/SteveTheKiller/KillerPDF",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/268099285?v=4",
+ "icon_url": "https://github.com/SteveTheKiller.png?size=200",
+ "stars": 4512,
+ "forks": 357,
+ "watchers": 14,
+ "open_issues": 22,
+ "language": "C#",
+ "license": "GPL-3.0",
+ "topics": [
+  "csharp",
+  "digital-signature",
+  "dotnet",
+  "dotnet-core",
+  "gplv3",
+  "ocr",
+  "opensource",
+  "pdf",
+  "pdf-2-0",
+  "pdf-annotator",
+  "pdf-converter-toolkit",
+  "pdf-editor",
+  "pdf-engine",
+  "pdf-reader",
+  "pdf-viewer",
+  "pdfa",
+  "portable",
+  "redaction",
+  "windows",
+  "wpf"
+ ],
+ "tags": [
+  "csharp",
+  "digital-signature",
+  "dotnet",
+  "dotnet-core",
+  "gplv3",
+  "ocr",
+  "opensource",
+  "pdf",
+  "pdf-2-0",
+  "pdf-annotator",
+  "pdf-converter-toolkit",
+  "pdf-editor",
+  "pdf-engine",
+  "pdf-reader",
+  "pdf-viewer",
+  "pdfa",
+  "portable",
+  "redaction",
+  "windows",
+  "wpf"
+ ],
+ "category": "office",
+ "archived": false,
+ "created_at": "2026-04-16T01:44:04Z",
+ "updated_at": "2026-11-30T09:05:01Z",
+ "pushed_at": "2026-11-28T20:55:20Z",
+ "releases_count": 30,
+ "assets_count": 62,
+ "total_downloads": 161176,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.9.8",
+  "name": "KillerPDF v1.9.8",
+  "published_at": "2026-11-28T20:56:26Z",
+  "prerelease": false,
+  "url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.8",
+  "assets": [
+   {
+    "name": "KillerPDF-1.9.8-src.zip",
+    "size": 49336566,
+    "downloads": 60,
+    "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-1.9.8-src.zip",
+    "kind": "source",
+    "format": "zip",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "KillerPDF-Portable.exe",
+    "size": 106878976,
+    "downloads": 1120,
+    "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-Portable.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "KillerPDF-Store.exe",
+    "size": 106879488,
+    "downloads": 384,
+    "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-Store.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "KillerPDF.exe",
+    "size": 44520448,
+    "downloads": 2562,
+    "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 360,
+    "downloads": 985,
+    "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-07-23T05:03:17Z",
+ "last_release_at": "2026-11-28T20:56:26Z",
+ "releases": [
+  {
+   "tag": "v1.9.8",
+   "name": "KillerPDF v1.9.8",
+   "published_at": "2026-11-28T20:56:26Z",
+   "created_at": "2026-11-28T20:55:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.8",
+   "body": "1.9.8 brings more UI improvements and bug fixes, and moves the app's settings into their own App Settings window. ### Fixed - Updating while the \"Restore last session\" bar is up brings the bar back after the restart. The update used to skip it and then overwrite the stored session with an empty one. - The \"Restore last session\" bar says \"1 file\" for a single stored file instead of \"1 files\". - Closing a tab or a window deletes its working copies from KillerPDF's temp folder right away, and a saved tab keeps only its current copy and the one before it. They used to pile up until exit and could fill the disk (#495). - OCR reads a screenshot, such as a pasted spreadsheet, at about one and a half times its own resolution. Blown up to the usual OCR size, whole columns of numbers came out wrong or went missing. - OCR reads a gray scanned sheet or photo placed on a white page. Before, the whole sheet could come back with no text at all. - Right-click works on a page after Rotate Left turns it upright, and on the first tile in Grid and Two-Page. - Rotating a page in Grid keeps the grid's zoom instead of blowing the whole grid up to one page's size. - Enter and Esc work in the unsaved-chan…",
+   "assets": [
+    {
+     "name": "KillerPDF-1.9.8-src.zip",
+     "size": 49336566,
+     "downloads": 60,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-1.9.8-src.zip",
+     "kind": "source",
+     "format": "zip",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "KillerPDF-Portable.exe",
+     "size": 106878976,
+     "downloads": 1120,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-Portable.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF-Store.exe",
+     "size": 106879488,
+     "downloads": 384,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF-Store.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF.exe",
+     "size": 44520448,
+     "downloads": 2562,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/KillerPDF.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 360,
+     "downloads": 985,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.8/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.9.7",
+   "name": "KillerPDF v1.9.7",
+   "published_at": "2026-11-27T18:30:51Z",
+   "created_at": "2026-11-27T18:29:38Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.7",
+   "body": "1.9.7 redesigns the document tabs and tightens the whole window. Right-clicking a mark, comment or form field now opens a card made for it. ### Security - Deleting pages, removing a link or comment, and editing text in place save the file as one clean revision, so the removed content can no longer be recovered from an earlier revision inside the file. A signed PDF, or one with Adobe Reader usage rights, keeps the old way of saving, which leaves its signatures and rights valid. - Before it downloads a PDF a website sent with a `killerpdf://` link, KillerPDF names the site and asks. \"Always open PDFs from this site\" skips the question for that site from then on. A redirect to another site asks again, and a redirect off HTTPS stops the download. - A signature made with a certificate whose stated uses leave out document signing, such as a web server certificate, is no longer shown as trusted. Certificates that state no uses, or allow email protection, code signing or document signing, are checked as before. - A silent install (`/silent`) checks the signature on the copy it writes into the install folder, not just on the file it was started from, so the file cannot be swapped between t…",
+   "assets": [
+    {
+     "name": "KillerPDF-1.9.7-src.zip",
+     "size": 49826668,
+     "downloads": 49,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/KillerPDF-1.9.7-src.zip",
+     "kind": "source",
+     "format": "zip",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "KillerPDF-Portable.exe",
+     "size": 106835456,
+     "downloads": 745,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/KillerPDF-Portable.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF-Store.exe",
+     "size": 106835968,
+     "downloads": 118,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/KillerPDF-Store.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF.exe",
+     "size": 44477440,
+     "downloads": 1914,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/KillerPDF.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 360,
+     "downloads": 638,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.7/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.9.6",
+   "name": "KillerPDF v1.9.6",
+   "published_at": "2026-11-24T15:55:54Z",
+   "created_at": "2026-11-24T15:54:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.6",
+   "body": "1.9.6 adds Swedish and Korean. The rest is interface refinements and bug fixes. ### Fixed - Dragging a signature onto the page no longer crashes KillerPDF when a file it needs is missing (#515). - While editing text, the font list no longer closes on a click or the mouse wheel, a font-only change on a scanned line sticks, and More settings stays open. Closing More settings with a click no longer leaves the window ignoring the mouse (#467). - Merging works when an untagged PDF goes into a tagged one (#495), and with pages that have a zero-size ArtBox, BleedBox or TrimBox, like Excel exports (#455). - Pages and notes dated with an hour-only time zone, like `+01`, merge and take new comments instead of being refused (#524, thanks @andretorresdg). - Run as administrator, opening a file while KillerPDF is open sends it to the open window instead of starting a second one. Images to PDF from Explorer makes one PDF from all the images again. - Editing existing text keeps its real typeface and weight when the PDF hides them behind generic names, as Word exports do. Bold Arial stays bold Arial instead of turning into plain Segoe UI (#431). - Import form data reads FDF files from pdftk, fdfg…",
+   "assets": [
+    {
+     "name": "KillerPDF-1.9.6-src.zip",
+     "size": 50020212,
+     "downloads": 108,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.6/KillerPDF-1.9.6-src.zip",
+     "kind": "source",
+     "format": "zip",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "KillerPDF-Portable.exe",
+     "size": 106481664,
+     "downloads": 2043,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.6/KillerPDF-Portable.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF-Store.exe",
+     "size": 106482176,
+     "downloads": 942,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.6/KillerPDF-Store.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KillerPDF.exe",
+     "size": 44123136,
+     "downloads": 5312,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.6/KillerPDF.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 360,
+     "downloads": 1773,
+     "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.6/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.9.5",
+   "name": "KillerPDF v1.9.5",
+   "published_at": "2026-11-21T05:54:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.9.4",
+   "name": "KillerPDF v1.9.4",
+   "published_at": "2026-11-15T23:15:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.9.3",
+   "name": "KillerPDF v1.9.3",
+   "published_at": "2026-11-15T16:05:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.9.2",
+   "name": "KillerPDF v1.9.2",
+   "published_at": "2026-11-02T22:22:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "KillerPDF v1.9.1",
+   "published_at": "2026-10-31T14:01:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "KillerPDF v1.9.0",
+   "published_at": "2026-10-29T17:23:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.9.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.91",
+   "name": "KillerPDF v1.8.91",
+   "published_at": "2026-10-14T19:02:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.91",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF-Store.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.90",
+   "name": "KillerPDF v1.8.90",
+   "published_at": "2026-10-14T13:27:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.90",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.80",
+   "name": "KillerPDF v1.8.80",
+   "published_at": "2026-10-05T14:37:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.80",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.71",
+   "name": "KillerPDF v1.8.71",
+   "published_at": "2026-09-27T04:54:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.71",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.70",
+   "name": "KillerPDF v1.8.70",
+   "published_at": "2026-09-25T06:16:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.70",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.61",
+   "name": "KillerPDF v1.8.61",
+   "published_at": "2026-09-22T09:12:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.61",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.6",
+   "name": "KillerPDF v1.8.6",
+   "published_at": "2026-09-22T08:42:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.5",
+   "name": "KillerPDF v1.8.5",
+   "published_at": "2026-09-15T05:18:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.4",
+   "name": "KillerPDF v1.8.4",
+   "published_at": "2026-09-06T23:39:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.3",
+   "name": "KillerPDF v1.8.3",
+   "published_at": "2026-09-03T03:25:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.2",
+   "name": "KillerPDF v1.8.2",
+   "published_at": "2026-08-31T08:04:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "KillerPDF v1.8.1",
+   "published_at": "2026-08-29T20:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "KillerPDF v1.8.0",
+   "published_at": "2026-08-28T19:49:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.8.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "KillerPDF-Portable.exe",
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.5",
+   "name": "KillerPDF v1.7.5",
+   "published_at": "2026-08-22T23:58:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.4",
+   "name": "KillerPDF v1.7.4",
+   "published_at": "2026-08-22T04:37:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.3",
+   "name": "KillerPDF v1.7.3",
+   "published_at": "2026-08-16T01:04:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.2",
+   "name": "KillerPDF v1.7.2",
+   "published_at": "2026-08-16T00:16:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "KillerPDF v1.7.1",
+   "published_at": "2026-08-05T04:05:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "KillerPDF v1.7.0",
+   "published_at": "2026-08-02T00:58:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.7.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.6.6",
+   "name": "KillerPDF v1.6.6",
+   "published_at": "2026-07-23T18:28:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.6.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  },
+  {
+   "tag": "v1.6.5",
+   "name": "KillerPDF v1.6.5",
+   "published_at": "2026-07-23T05:03:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteveTheKiller/KillerPDF/releases/tag/v1.6.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KillerPDF.exe"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "slug": "greedeks-gtweak",
+ "id": "Greedeks/GTweak",
+ "name": "GTweak",
+ "repo_name": "GTweak",
+ "owner": "Greedeks",
+ "description": "Portable Tool for an Ideal Windows Setup",
+ "homepage": "",
+ "repo_url": "https://github.com/Greedeks/GTweak",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/82948926?v=4",
+ "icon_url": "https://github.com/Greedeks.png?size=200",
+ "stars": 1875,
+ "forks": 128,
+ "watchers": 18,
+ "open_issues": 6,
+ "language": "C#",
+ "license": "BSD-3-Clause",
+ "topics": [
+  "activator",
+  "bloatware-removal",
+  "csharp",
+  "debloat",
+  "debloater",
+  "disable-services",
+  "monitoring-system",
+  "portable",
+  "privacy-tools",
+  "registry-tweaks",
+  "system-tuning",
+  "system-utility",
+  "telemetry",
+  "tweaker",
+  "windows-10",
+  "windows-11",
+  "windows-debloat",
+  "windows-defender",
+  "windows-optimization",
+  "windows-tweaks"
+ ],
+ "tags": [
+  "activator",
+  "bloatware-removal",
+  "csharp",
+  "debloat",
+  "debloater",
+  "disable-services",
+  "monitoring-system",
+  "portable",
+  "privacy-tools",
+  "registry-tweaks",
+  "system-tuning",
+  "system-utility",
+  "telemetry",
+  "tweaker",
+  "windows-10",
+  "windows-11",
+  "windows-debloat",
+  "windows-defender",
+  "windows-optimization",
+  "windows-tweaks"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2024-05-21T11:16:47Z",
+ "updated_at": "2026-11-29T22:53:52Z",
+ "pushed_at": "2026-11-29T12:57:14Z",
+ "releases_count": 30,
+ "assets_count": 63,
+ "total_downloads": 94291,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "5.5.8",
+  "name": "5.5.8",
+  "published_at": "2026-11-20T11:52:01Z",
+  "prerelease": false,
+  "url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.8",
+  "assets": [
+   {
+    "name": "GTweak.exe",
+    "size": 6907904,
+    "downloads": 1765,
+    "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GTweak.zip",
+    "size": 4787314,
+    "downloads": 291,
+    "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-07-28T06:41:39Z",
+ "last_release_at": "2026-11-20T11:52:01Z",
+ "releases": [
+  {
+   "tag": "5.5.8",
+   "name": "5.5.8",
+   "published_at": "2026-11-20T11:52:01Z",
+   "created_at": "2026-11-20T11:44:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.8",
+   "body": "- Fixed an issue where the Windows Update pause toggle worked in reverse, applying the pause only when turned off instead of on. - Added touch and pen swipe (panning) support for vertical scrolling in lists. - Added process-completion waiting and exit code handling to the TrustedInstaller elevation helper. - Improved Windows activation: - Fixed activation failing with access-denied errors on certain editions (e.g., Pro Education) by running the required commands with elevated TrustedInstaller privileges instead of a regular admin token. - Added automatic ticket generation tailored to your Windows installation as a fallback if a pre-built ticket is missing or fails to apply. - Improved activation speed by removing fixed delays now that commands wait for completion automatically. - Updated the Windows edition key list, correcting several entries and adding support for additional editions, including Windows Server. - Improved `FlowPanel` UI layout performance and responsiveness: - Sped up window opening and resizing by caching layout properties and eliminating redundant layout passes. - Fixed a memory leak where removed UI elements could remain referenced in internal layout pools. -…",
+   "assets": [
+    {
+     "name": "GTweak.exe",
+     "size": 6907904,
+     "downloads": 1765,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GTweak.zip",
+     "size": 4787314,
+     "downloads": 291,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.8/GTweak.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "5.5.7",
+   "name": "5.5.7",
+   "published_at": "2026-11-10T05:33:09Z",
+   "created_at": "2026-11-10T05:30:40Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.7",
+   "body": "- Fixed an issue where notifications with a restart or logoff action could accidentally trigger when clicking near the close button. The click area is now limited to the text and the cursor changes only if an action is available. - Fixed command-line arguments handling during self-removal and restart routines that prevented the utility from deleting its executable or restarting properly. - Fixed an issue on the first launch of the utility where the volume was set to 100% even though the slider showed the saved value and the setting was already stored in the registry. - Improved profile avatar blending with the window background for images of any color and shape. - Improved Realtek audio delay detection by using hardware **Vendor ID** _(VEN_10EC)_ via `MatchingDeviceId` instead of the driver name. - Improved page loading speed by reusing a single **Task Scheduler COM** connection during tweak state analysis instead of creating a new one for each check, which makes pages open faster. - Improved the settings storage so each option is now declared in a single line and its registry key is resolved automatically from the property name, eliminating duplicate definitions. As part of this…",
+   "assets": [
+    {
+     "name": "GTweak.exe",
+     "size": 6901760,
+     "downloads": 2107,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.7/GTweak.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GTweak.zip",
+     "size": 4783572,
+     "downloads": 612,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.7/GTweak.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OUTDATED_GTweak.exe",
+     "size": 6901760,
+     "downloads": 205,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.7/OUTDATED_GTweak.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OUTDATED_GTweak.zip",
+     "size": 4783539,
+     "downloads": 108,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.7/OUTDATED_GTweak.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "5.5.6",
+   "name": "5.5.6",
+   "published_at": "2026-09-30T11:12:11Z",
+   "created_at": "2026-09-30T11:10:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.6",
+   "body": "- Fixed a critical issue where Windows edition key lookup used a localized OS name instead of the `ProductName` registry value, causing incorrect or missing license key selection on non-English systems. - Fixed `.vbs` file association on Windows 10 systems where it was missing, causing activation to fail. - Fixed an issue where the utility could run without administrator privileges by switching to Win32 API for reliable elevation detection. - Fixed path detection for tasks related to the geolocation service. - Fixed incorrect visibility check for the End Task taskbar tweak. - Fixed issues with the OneDrive removal process. - Resolved an issue where the setup executable was not found when installed via Microsoft Office. - Implemented path resolution via registry keys with a fallback to versioned subdirectories. - Ensured the uninstallation command waits for completion. - Updated the list of scheduled tasks to be disabled. - Refactored the Windows telemetry tweak by splitting Microsoft Office telemetry into a separate tweak and adding `CompatTelRunner.exe` blocking. - Refactored user location tracking and geolocation into a single tweak to prevent user confusion and ensure complete…",
+   "assets": [
+    {
+     "name": "GTweak.exe",
+     "size": 6892544,
+     "downloads": 8098,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.6/GTweak.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GTweak.zip",
+     "size": 4782716,
+     "downloads": 1891,
+     "url": "https://github.com/Greedeks/GTweak/releases/download/5.5.6/GTweak.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "5.5.5",
+   "name": "5.5.5",
+   "published_at": "2026-09-13T04:52:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.5.4",
+   "name": "5.5.4",
+   "published_at": "2026-08-30T15:33:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.5.3",
+   "name": "5.5.3",
+   "published_at": "2026-08-07T07:24:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.5.2",
+   "name": "5.5.2",
+   "published_at": "2026-06-18T06:00:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "GTweak-TrustedInstaller-Fix.zip",
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.5.1",
+   "name": "5.5.1",
+   "published_at": "2026-06-06T12:03:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.5.0",
+   "name": "5.5.0",
+   "published_at": "2026-05-15T13:46:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.5.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.9",
+   "name": "5.4.9",
+   "published_at": "2026-04-28T12:11:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.8",
+   "name": "5.4.8",
+   "published_at": "2026-04-24T13:42:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.7",
+   "name": "5.4.7",
+   "published_at": "2026-04-09T07:27:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.6",
+   "name": "5.4.6",
+   "published_at": "2026-03-24T08:41:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.6",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.5",
+   "name": "5.4.5",
+   "published_at": "2026-03-09T05:58:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.4",
+   "name": "5.4.4",
+   "published_at": "2026-02-27T12:02:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.3",
+   "name": "5.4.3",
+   "published_at": "2026-02-16T06:32:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.2",
+   "name": "5.4.2",
+   "published_at": "2026-02-10T09:12:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.1",
+   "name": "5.4.1",
+   "published_at": "2026-01-30T06:40:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.4.0",
+   "name": "5.4.0",
+   "published_at": "2026-01-26T13:04:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.4.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.9",
+   "name": "5.3.9",
+   "published_at": "2026-01-15T10:04:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.8",
+   "name": "5.3.8",
+   "published_at": "2026-01-10T05:56:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.7",
+   "name": "5.3.7",
+   "published_at": "2025-12-03T18:58:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.6",
+   "name": "5.3.6",
+   "published_at": "2025-11-07T08:54:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.6",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.5",
+   "name": "5.3.5",
+   "published_at": "2025-11-01T09:41:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.4",
+   "name": "5.3.4",
+   "published_at": "2025-10-10T09:20:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.3",
+   "name": "5.3.3",
+   "published_at": "2025-09-29T05:44:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.2",
+   "name": "5.3.2",
+   "published_at": "2025-09-01T09:05:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.1",
+   "name": "5.3.1",
+   "published_at": "2025-08-20T06:46:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.3.0",
+   "name": "5.3.0",
+   "published_at": "2025-08-11T05:10:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.3.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  },
+  {
+   "tag": "5.2.9",
+   "name": "5.2.9",
+   "published_at": "2025-07-28T06:41:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Greedeks/GTweak/releases/tag/5.2.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GTweak.exe",
+    "GTweak.zip"
+   ]
+  }
+ ]
+}

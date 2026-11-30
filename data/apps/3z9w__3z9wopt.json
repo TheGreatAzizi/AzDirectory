@@ -1,0 +1,211 @@
+{
+ "slug": "3z9w-3z9wopt",
+ "id": "3z9w/3z9wopt",
+ "name": "3z9wopt",
+ "repo_name": "3z9wopt",
+ "owner": "3z9w",
+ "description": "一款能清垃圾、优化系统、查硬件、管理启动项、查磁盘空间占用、分析蓝屏——等10个模块，外加 32 个系统原生小工具的小巧好用的软件。 Portable Windows 10/11 cleaner & optimizer in Go — 93 cleanup targets, 156 tweaks, 15 MB single EXE.",
+ "homepage": "https://opt.3z9w.com",
+ "repo_url": "https://github.com/3z9w/3z9wopt",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/78062541?v=4",
+ "icon_url": "https://github.com/3z9w.png?size=200",
+ "stars": 712,
+ "forks": 43,
+ "watchers": 3,
+ "open_issues": 1,
+ "language": "Go",
+ "license": "GPL-3.0",
+ "topics": [
+  "bluescreen",
+  "cleaner",
+  "disk-analyzer",
+  "go",
+  "golang",
+  "pc-cleaner",
+  "portable",
+  "startup-manager",
+  "system-optimizer",
+  "system-utilities",
+  "wails",
+  "windows",
+  "windows-10",
+  "windows-11",
+  "windows-optimization"
+ ],
+ "tags": [
+  "bluescreen",
+  "cleaner",
+  "disk-analyzer",
+  "go",
+  "golang",
+  "pc-cleaner",
+  "portable",
+  "startup-manager",
+  "system-optimizer",
+  "system-utilities",
+  "wails",
+  "windows",
+  "windows-10",
+  "windows-11",
+  "windows-optimization"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2026-10-21T05:09:28Z",
+ "updated_at": "2026-11-30T02:26:29Z",
+ "pushed_at": "2026-11-16T13:37:12Z",
+ "releases_count": 3,
+ "assets_count": 3,
+ "total_downloads": 1781,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.2.1",
+  "name": "3z9wOpt v1.2.1",
+  "published_at": "2026-11-14T21:22:13Z",
+  "prerelease": false,
+  "url": "https://github.com/3z9w/3z9wopt/releases/tag/v1.2.1",
+  "assets": [
+   {
+    "name": "3z9wOpt_v1.2.1.zip",
+    "size": 6561951,
+    "downloads": 1671,
+    "url": "https://github.com/3z9w/3z9wopt/releases/download/v1.2.1/3z9wOpt_v1.2.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-10-21T05:11:31Z",
+ "last_release_at": "2026-11-14T21:22:13Z",
+ "releases": [
+  {
+   "tag": "v1.2.1",
+   "name": "3z9wOpt v1.2.1",
+   "published_at": "2026-11-14T21:22:13Z",
+   "created_at": "2026-11-16T12:55:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/3z9w/3z9wopt/releases/tag/v1.2.1",
+   "body": "3z9wOpt v1.2.1 — 无名大叔系统优化清理工具 一款能清垃圾、优化系统、查硬件、管理启动项、查磁盘空间占用、分析蓝屏——等10个模块，外加 32 个系统原生小工具的小巧好用的软件。 单文件绿色版，不用安装，双击就跑。 > ⚠️ **安全提醒**：本软件未购买签名，部分杀毒软件可能会误报隔离，使用前请先添加白名单或暂时关闭杀毒软件！ ## 本次更新（2026-11-15 · build 20261115.1） - 修复 GPU 占用异常：开着本软件玩游戏、看视频，显卡占用不再异常偏高、不再掉帧 - 系统优化「还原」重做：优化前先记下你当时的原值，还原时按快照精确恢复 —— 回到你自己的原设置，不再是写死的系统默认值 - 系统优化页改版：顶部一条状态栏 +「管理 / 还原」面板，优化过哪些项、什么时候改的、逐项撤回，一目了然 - 优化 / 还原完成后改动记录自动刷新，不必再手动点刷新 感谢 GitHub 用户 **luojiyin** 在 PR #3 中提交的高质量代码：快照式还原的完整设计（不可信输入校验、完整性校验、失败自动补偿）正是这个功能需要的。合并时按本软件的低误报原则调整了防护层实现（密钥改为本机运行时派生、不做 ACL 变更），功能逻辑完整保留。 ## 历史更新 ### 2026-11-13 · build 20261113.6（v1.2.0） - 垃圾清理引擎重写：应用与 AI 缓存覆盖翻倍，QQ / 微信 / 浏览器 / AI 应用装在哪个盘、装在什么自定义路径都能自动找到 - 新增 AI 应用缓存清理：豆包、Kimi、ChatGPT、Claude、Cursor 等二十余家，连本地大模型权重（Ollama / LM Studio）一并扫出 - 新增「回收站（其他账户残留）」独立项：默认不勾，扫到多少、清不清自己定 - 系统优化安全类重整：关 UAC / 防火墙这类高危项不再直接改注册表，改为跳转指引教你自己设置 - 宽带测速改版：静态测速节点 + 实时仪表盘，跑完直接给结论横幅 - 更新通道重做：检查更新保留、下载改手动，官网 / GitHub Releases 双入口 - 开机不再静默查更新；工具库精简为 32 个（移除 Hosts 编辑、系统引导修复两个高风险工具） ### 2026-11-11 · build 20261111.1（v1.1.0） - 关于页重做：软件信息一行看清，补上 GitHub 仓库入口，QQ 群 / 联系作者两卡与二维码全部换新 - 反馈面板收敛成 GitHub Issues、邮件、QQ 群三项，写邮件直接拉起邮件客户端 - 设置面板逐项体检修一轮：确认框点「取消」不再出错、校验结果分清「没法核对」和「指纹不符」、版本号与构建号口径统一，弹窗右上角补了关闭按钮 ### 2026-11-02 · bui…",
+   "assets": [
+    {
+     "name": "3z9wOpt_v1.2.1.zip",
+     "size": 6561951,
+     "downloads": 1671,
+     "url": "https://github.com/3z9w/3z9wopt/releases/download/v1.2.1/3z9wOpt_v1.2.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "3z9wOpt v1.2.0",
+   "published_at": "2026-11-13T14:32:03Z",
+   "created_at": "2026-11-13T14:29:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/3z9w/3z9wopt/releases/tag/v1.2.0",
+   "body": "3z9wOpt v1.2.0 — 无名大叔系统优化清理工具 一款能清垃圾、优化系统、查硬件、管理启动项、查磁盘空间占用、分析蓝屏——等10个模块，外加 32 个系统原生小工具的小巧好用的软件。 单文件绿色版，不用安装，双击就跑。 > ⚠️ **安全提醒**：本软件未购买签名，部分杀毒软件可能会误报隔离，使用前请先添加白名单或暂时关闭杀毒软件！ ## 本次更新（2026-11-13 · build 20261113.6） - 垃圾清理引擎重写：应用与 AI 缓存覆盖翻倍，QQ / 微信 / 浏览器 / AI 应用装在哪个盘、装在什么自定义路径都能自动找到 - 新增 AI 应用缓存清理：豆包、Kimi、ChatGPT、Claude、Cursor 等二十余家，连本地大模型权重（Ollama / LM Studio）一并扫出 - 新增「回收站（其他账户残留）」独立项：默认不勾，扫到多少、清不清自己定 - 系统优化安全类重整：关 UAC / 防火墙这类高危项不再直接改注册表，改为跳转指引教你自己设置 - 宽带测速改版：静态测速节点 + 实时仪表盘，跑完直接给结论横幅 - 更新通道重做：检查更新保留、下载改手动，官网 / GitHub Releases 双入口 - 开机不再静默查更新；工具库精简为 32 个（移除 Hosts 编辑、系统引导修复两个高风险工具） ## 历史更新 ### 2026-11-11 · build 20261111.1（v1.1.0） - 关于页重做：软件信息一行看清，补上 GitHub 仓库入口，QQ 群 / 联系作者两卡与二维码全部换新 - 反馈面板收敛成 GitHub Issues、邮件、QQ 群三项，写邮件直接拉起邮件客户端 - 设置面板逐项体检修一轮：确认框点「取消」不再出错、校验结果分清「没法核对」和「指纹不符」、版本号与构建号口径统一，弹窗右上角补了关闭按钮 ### 2026-11-02 · build 20261102.9 - 磁盘空间重新排版：盘符卡、概览卡都压矮，列表区多出一截；概览卡换行的小字不再被裁掉 - 删重复文件先替你把关：修好大文件删除卡住报错，系统、程序、游戏、云同步、密钥、占用中的文件一律不给删、不给解锁；保留在用的那份，删掉即永久、不可恢复 ### 2026-10-27 · build 20261027.2 - 启动项列表只显示该看的：默认只列第三方软件装的项，系统自带的可切换查看 - 关掉不等于删掉，随时能开回来：只写系统状态位，不删注册表，服务项不允许删除 - 开机慢在哪儿，一条横条说清：本次开机时长与关掉能省几秒，直接写在条上 - 一键优化会真的帮你省时间：实测拖慢开机的项默认勾上，弹窗里可逐项取消 - 修掉一批看得见的小毛病：图标丢失、行内菜单出界、筛选状态丢失、清理清单被吃掉 更早的完整更新记录见仓…",
+   "assets": [
+    {
+     "name": "3z9wOpt_v1.2.0.zip",
+     "size": 6514261,
+     "downloads": 31,
+     "url": "https://github.com/3z9w/3z9wopt/releases/download/v1.2.0/3z9wOpt_v1.2.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "3z9wOpt v1.1.0",
+   "published_at": "2026-10-21T05:11:31Z",
+   "created_at": "2026-10-27T06:22:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/3z9w/3z9wopt/releases/tag/v1.1.0",
+   "body": "3z9wOpt v1.1.0 — 无名大叔系统优化清理工具 一款能清垃圾、优化系统、查硬件、管理启动项、查磁盘空间占用、分析蓝屏——等10个模块，外加 34 个系统原生小工具的小巧好用的软件。 单文件绿色版，不用安装，双击就跑。 ## 本次更新（2026-11-11 · build 20261111.1） - 关于页重做：软件信息一行看清，补上 GitHub 仓库入口，QQ 群 / 联系作者两卡与二维码全部换新 - 反馈面板收敛成 GitHub Issues、邮件、QQ 群三项，写邮件直接拉起邮件客户端 - 设置面板逐项体检修一轮：确认框点「取消」不再出错、校验结果分清「没法核对」和「指纹不符」、版本号与构建号口径统一，弹窗右上角补了关闭按钮 ## 历史更新 ### 2026-11-02 · build 20261102.9 - 磁盘空间重新排版：盘符卡、概览卡都压矮，列表区多出一截；概览卡换行的小字不再被裁掉 - 删重复文件先替你把关：修好大文件删除卡住报错，系统、程序、游戏、云同步、密钥、占用中的文件一律不给删、不给解锁；保留在用的那份，删掉即永久、不可恢复 ### 2026-10-27 · build 20261027.2 - 启动项列表只显示该看的：默认只列第三方软件装的项，系统自带的可切换查看 - 关掉不等于删掉，随时能开回来：只写系统状态位，不删注册表，服务项不允许删除 - 开机慢在哪儿，一条横条说清：本次开机时长与关掉能省几秒，直接写在条上 - 一键优化会真的帮你省时间：实测拖慢开机的项默认勾上，弹窗里可逐项取消 - 修掉一批看得见的小毛病：图标丢失、行内菜单出界、筛选状态丢失、清理清单被吃掉 更早的完整更新记录见仓库根目录的「更新记录.md」。 ## 下载 - 官网：https://opt.3z9w.com/ - 安装包：https://opt.3z9w.com/download/3z9wOpt_v1.1.0.zip （6.2 MB） - SHA256（exe 主程序）：`b7e972f0d122afd424a52af60230c3a62987cb53cd5b30e121000204b21af0e6` ## 使用前必看 本软件因没有签名，部分杀毒软件可能误报拦截。遇到拦截请把文件加入杀毒软件的信任区/白名单后使用；也可在 README 的「杀毒软件误报说明」一节核对多引擎扫描结果与 SHA256。 使用时请右键 exe 选【以管理员身份运行】，弹出「用户账户控制」点【是】方可正常使用！ 解压后双击 3z9wOpt.exe 即可，无需安装、不联网；不想用了直接删掉整个文件夹，不留残留。",
+   "assets": [
+    {
+     "name": "3z9wOpt_v1.1.0.zip",
+     "size": 6522648,
+     "downloads": 79,
+     "url": "https://github.com/3z9w/3z9wopt/releases/download/v1.1.0/3z9wOpt_v1.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ]
+}

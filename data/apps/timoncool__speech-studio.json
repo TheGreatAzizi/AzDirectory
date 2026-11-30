@@ -1,0 +1,892 @@
+{
+ "slug": "timoncool-speech-studio",
+ "id": "timoncool/speech-studio",
+ "name": "Speech Studio",
+ "repo_name": "speech-studio",
+ "owner": "timoncool",
+ "description": "Free offline AI voice studio for Windows — text-to-speech with cloned and built-in voices, and speech recognition with speakers. Russian done right. 100% local, one native .exe, zero Python.",
+ "homepage": "",
+ "repo_url": "https://github.com/timoncool/speech-studio",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/26026304?v=4",
+ "icon_url": "https://github.com/timoncool.png?size=200",
+ "stars": 373,
+ "forks": 43,
+ "watchers": 4,
+ "open_issues": 10,
+ "language": "Rust",
+ "license": "",
+ "topics": [
+  "asr",
+  "local-ai",
+  "offline",
+  "portable",
+  "qwen3-tts",
+  "russian",
+  "rust",
+  "speech-recognition",
+  "tauri",
+  "text-to-speech",
+  "tts",
+  "voice-cloning",
+  "whisper",
+  "windows"
+ ],
+ "tags": [
+  "asr",
+  "local-ai",
+  "offline",
+  "portable",
+  "qwen3-tts",
+  "russian",
+  "rust",
+  "speech-recognition",
+  "tauri",
+  "text-to-speech",
+  "tts",
+  "voice-cloning",
+  "whisper",
+  "windows"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-10-15T03:29:07Z",
+ "updated_at": "2026-11-30T07:59:50Z",
+ "pushed_at": "2026-11-29T12:05:56Z",
+ "releases_count": 12,
+ "assets_count": 57,
+ "total_downloads": 14401,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "msi",
+  "tgz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb",
+   "tgz"
+  ],
+  "macos": [
+   "dmg",
+   "tgz"
+  ],
+  "windows": [
+   "exe",
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.5.1",
+  "name": "Speech Studio 0.5.1",
+  "published_at": "2026-11-19T16:19:05Z",
+  "prerelease": false,
+  "url": "https://github.com/timoncool/speech-studio/releases/tag/v0.5.1",
+  "assets": [
+   {
+    "name": "latest.json",
+    "size": 1784,
+    "downloads": 6376,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/latest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 549,
+    "downloads": 107,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Speech-Studio-0.5.1-linux-amd64-experimental.deb",
+    "size": 37279104,
+    "downloads": 75,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-linux-amd64-experimental.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Speech-Studio-0.5.1-linux-x86_64-experimental.AppImage",
+    "size": 179505656,
+    "downloads": 50,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-linux-x86_64-experimental.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Speech-Studio-0.5.1-macos-arm64.dmg",
+    "size": 32693056,
+    "downloads": 135,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-macos-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Speech-Studio-0.5.1-portable-windows-x64.zip",
+    "size": 32183924,
+    "downloads": 968,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-portable-windows-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Speech.Studio_0.5.1_x64-setup.exe",
+    "size": 22526936,
+    "downloads": 1155,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech.Studio_0.5.1_x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Speech.Studio_0.5.1_x64-setup.exe.sig",
+    "size": 444,
+    "downloads": 34,
+    "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech.Studio_0.5.1_x64-setup.exe.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-10-15T03:34:37Z",
+ "last_release_at": "2026-11-19T16:19:05Z",
+ "releases": [
+  {
+   "tag": "v0.5.1",
+   "name": "Speech Studio 0.5.1",
+   "published_at": "2026-11-19T16:19:05Z",
+   "created_at": "2026-11-19T15:12:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.5.1",
+   "body": "**Maintenance release — no new features.** In November 2026, Microsoft’s public `microsoft/onnxruntime` repository became unavailable on GitHub. Its release links returned HTTP 404, so first-run setup could no longer download the required ONNX Runtime files. We do not know why the repository became unavailable. This patch switches those downloads to a mirror maintained by the studio. If the ONNX Runtime download failed with a 404, update the studio and retry it; there is no need to remove your existing models. ### Fixed - **ONNX Runtime downloads** now use the Speech Studio mirror because the upstream 1.28.2 URLs returned 404. Setup downloads the runtime automatically; no manual download is needed. The Windows CUDA archive was repacked from a verified installation and contains the same DLLs. Existing installations with the original archive or the official workaround do not need to download it again.",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 1784,
+     "downloads": 6376,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 549,
+     "downloads": 107,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.1-linux-amd64-experimental.deb",
+     "size": 37279104,
+     "downloads": 75,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-linux-amd64-experimental.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.1-linux-x86_64-experimental.AppImage",
+     "size": 179505656,
+     "downloads": 50,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-linux-x86_64-experimental.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.1-macos-arm64.dmg",
+     "size": 32693056,
+     "downloads": 135,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.1-portable-windows-x64.zip",
+     "size": 32183924,
+     "downloads": 968,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech-Studio-0.5.1-portable-windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Speech.Studio_0.5.1_x64-setup.exe",
+     "size": 22526936,
+     "downloads": 1155,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech.Studio_0.5.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech.Studio_0.5.1_x64-setup.exe.sig",
+     "size": 444,
+     "downloads": 34,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.1/Speech.Studio_0.5.1_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "onnxruntime-mirror",
+   "name": "ONNX Runtime mirror (Microsoft's GitHub releases are unavailable)",
+   "published_at": "2026-11-18T09:53:17Z",
+   "created_at": "2026-11-18T09:42:38Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/onnxruntime-mirror",
+   "body": "Copies of the ONNX Runtime archives our programs download, kept here while github.com/microsoft/onnxruntime is unavailable (404 since November 17–18, 2026). Not a Speech Studio release. | File | SHA-256 | Source | |---|---|---| | onnxruntime-win-x64-1.28.2.zip | c4eedd29489d5feca21866d054638416f3655bf6b18851b3b6b85c8313e95c35 | byte-identical to Microsoft's release asset (checked against the SHA-256 Speech Studio 0.5.0 pins) | | onnxruntime-win-x64-gpu_cuda13-1.28.2.zip | 4c033a5088254f167e49c4f2eb90e2d0d77667b2b9400e3607e8e15a5c9fa970 | repacked from the 41 files of a Speech Studio 0.5.0 install that downloaded and checked Microsoft's original (SHA-256 4b7a2d01…2e19); every DLL carries a valid Microsoft Corporation signature | | onnxruntime-win-x64-1.31.1.zip | 5869e26bb25314375f2d5ef1877e3ea06b1543d6c710e6e4a1ec2f7177ab4b2c | byte-identical to Microsoft's release asset | | onnxruntime-win-x64-gpu_cuda13-1.31.1.zip | 6c64508de9c04f9d938297287e9d81fa47a2fbbb30cc04e6fac0db88f6cb68c1 | byte-identical to Microsoft's release asset | ONNX Runtime is MIT-licensed © Microsoft Corporation; the license is inside each archive. How to use them: [scripts/fix-onnxruntime.ps1](https://github.co…",
+   "assets": [
+    {
+     "name": "onnxruntime-linux-x64-1.28.2.tgz",
+     "size": 9128991,
+     "downloads": 51,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-linux-x64-1.28.2.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-linux-x64-gpu_cuda13-1.28.2.tgz",
+     "size": 240868705,
+     "downloads": 26,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-linux-x64-gpu_cuda13-1.28.2.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-osx-arm64-1.28.2.tgz",
+     "size": 32093967,
+     "downloads": 59,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-osx-arm64-1.28.2.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-win-x64-1.28.2.zip",
+     "size": 78620837,
+     "downloads": 1817,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-win-x64-1.28.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-win-x64-1.31.1.zip",
+     "size": 82929944,
+     "downloads": 42,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-win-x64-1.31.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-win-x64-gpu_cuda13-1.28.2.zip",
+     "size": 367051666,
+     "downloads": 1686,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-win-x64-gpu_cuda13-1.28.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "onnxruntime-win-x64-gpu_cuda13-1.31.1.zip",
+     "size": 309101542,
+     "downloads": 27,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/onnxruntime-mirror/onnxruntime-win-x64-gpu_cuda13-1.31.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "Speech Studio 0.5.0",
+   "published_at": "2026-11-10T00:14:54Z",
+   "created_at": "2026-11-10T00:21:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.5.0",
+   "body": "### Added - **Audio8 TTS Realistic-Air — a compact multilingual voice with zero-shot cloning** (Settings → Models → Voicing): a new voicing engine beside Higgs and Supertonic — the Audio8 Realistic-Air 0.6B model (Q8_0, 1.5 GB) on the audio.cpp server. It speaks 23 languages, Russian among them, with its own stress, clones a voice from a reference clip and its exact transcript, and answers a phrase at a time at 44.1 kHz. Download it in Models; Higgs stays the default. - **Roles in Live: a trainer for any conversation** — pick who the agent plays (Live → Role): an interviewer, an investor, a client after a discount, a sceptic, a boss who refuses a raise, a difficult colleague, an audience with a question, a language partner, a debate opponent. A role is a ready idea, not a frame: the agent may change it, and you two can make up your own just by talking — a hard conversation, a diction or language drill, an improvisation, a scene of a play — and keep it for next time (`live_role_list`, `live_role_set`). Every role is a file in the studio's `roles` folder that you can edit or add to. After the conversation the agent's review (`live_role_review`) gives your pace, pauses, filler words…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 1670,
+     "downloads": 5867,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 549,
+     "downloads": 95,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.0-linux-amd64-experimental.deb",
+     "size": 37372932,
+     "downloads": 50,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech-Studio-0.5.0-linux-amd64-experimental.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.0-linux-x86_64-experimental.AppImage",
+     "size": 179632632,
+     "downloads": 52,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech-Studio-0.5.0-linux-x86_64-experimental.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.0-macos-arm64.dmg",
+     "size": 32798420,
+     "downloads": 112,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech-Studio-0.5.0-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech-Studio-0.5.0-portable-windows-x64.zip",
+     "size": 32176627,
+     "downloads": 978,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech-Studio-0.5.0-portable-windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Speech.Studio_0.5.0_x64-setup.exe",
+     "size": 22526984,
+     "downloads": 1052,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech.Studio_0.5.0_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Speech.Studio_0.5.0_x64-setup.exe.sig",
+     "size": 444,
+     "downloads": 31,
+     "url": "https://github.com/timoncool/speech-studio/releases/download/v0.5.0/Speech.Studio_0.5.0_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "Speech Studio 0.4.0",
+   "published_at": "2026-11-03T06:29:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.4.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "dmg",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.4.0-linux-amd64-experimental.deb",
+    "Speech-Studio-0.4.0-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.4.0-macos-arm64.dmg",
+    "Speech-Studio-0.4.0-portable-windows-x64.zip",
+    "Speech.Studio_0.4.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.5",
+   "name": "Speech Studio 0.3.5",
+   "published_at": "2026-10-28T02:44:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.3.5",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Speech-Studio-0.3.5-linux-amd64-experimental.deb",
+    "Speech-Studio-0.3.5-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.3.5-portable-windows-x64.zip",
+    "Speech.Studio_0.3.5_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "Speech Studio 0.3.0",
+   "published_at": "2026-10-27T00:40:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.3.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "dmg",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.3.0-linux-amd64-experimental.deb",
+    "Speech-Studio-0.3.0-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.3.0-macos-arm64.dmg",
+    "Speech-Studio-0.3.0-portable-windows-x64.zip",
+    "Speech.Studio_0.3.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.4",
+   "name": "Speech Studio 0.2.4",
+   "published_at": "2026-10-20T23:10:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.2.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Speech-Studio-0.2.4-portable-windows-x64.zip",
+    "Speech.Studio_0.2.4_x64-setup.exe",
+    "Speech.Studio_0.2.4_x64_en-US.msi"
+   ]
+  },
+  {
+   "tag": "v0.2.3",
+   "name": "Speech Studio 0.2.3",
+   "published_at": "2026-10-20T22:31:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.2.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Speech-Studio-0.2.3-portable-windows-x64.zip",
+    "Speech.Studio_0.2.3_x64-setup.exe",
+    "Speech.Studio_0.2.3_x64_en-US.msi"
+   ]
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "Speech Studio 0.2.2",
+   "published_at": "2026-10-20T21:11:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.2.2",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.2.2-linux-amd64-experimental.deb",
+    "Speech-Studio-0.2.2-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.2.2-portable-windows-x64.zip",
+    "Speech.Studio_0.2.2_x64-setup.exe",
+    "Speech.Studio_0.2.2_x64_en-US.msi"
+   ]
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "Speech Studio 0.2.1",
+   "published_at": "2026-10-20T04:20:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.2.1",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.2.1-linux-amd64-experimental.deb",
+    "Speech-Studio-0.2.1-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.2.1-portable-windows-x64.zip",
+    "Speech.Studio_0.2.1_x64-setup.exe",
+    "Speech.Studio_0.2.1_x64_en-US.msi"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "Speech Studio 0.2.0",
+   "published_at": "2026-10-20T02:52:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.2.0",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.2.0-linux-amd64-experimental.deb",
+    "Speech-Studio-0.2.0-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.2.0-portable-windows-x64.zip",
+    "Speech.Studio_0.2.0_x64-setup.exe",
+    "Speech.Studio_0.2.0_x64_en-US.msi"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "Speech Studio 0.1.0",
+   "published_at": "2026-10-15T03:34:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/timoncool/speech-studio/releases/tag/v0.1.0",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Speech-Studio-0.1.0-linux-amd64-experimental.deb",
+    "Speech-Studio-0.1.0-linux-x86_64-experimental.AppImage",
+    "Speech-Studio-0.1.0-portable-windows-x64.zip",
+    "Speech.Studio_0.1.0_x64-setup.exe",
+    "Speech.Studio_0.1.0_x64_en-US.msi"
+   ]
+  }
+ ]
+}

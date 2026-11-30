@@ -1,0 +1,1470 @@
+{
+ "slug": "pkgforge-soar",
+ "id": "pkgforge/soar",
+ "name": "Soar",
+ "repo_name": "soar",
+ "owner": "pkgforge",
+ "description": "A fast, modern, distro-independent package manager that just works [maintainer=@QaidVoid]",
+ "homepage": "https://soar.qaidvoid.dev",
+ "repo_url": "https://github.com/pkgforge/soar",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/187275343?v=4",
+ "icon_url": "https://github.com/pkgforge.png?size=200",
+ "stars": 898,
+ "forks": 20,
+ "watchers": 7,
+ "open_issues": 18,
+ "language": "Rust",
+ "license": "MIT",
+ "topics": [
+  "appimage",
+  "appimage-repository",
+  "appimagehub",
+  "appimages",
+  "apps",
+  "download-manager",
+  "linux",
+  "linux-app",
+  "linux-apps-managment",
+  "package",
+  "package-manager",
+  "packages",
+  "portable",
+  "portable-apps",
+  "portableapps",
+  "rust",
+  "static-binary"
+ ],
+ "tags": [
+  "appimage",
+  "appimage-repository",
+  "appimagehub",
+  "appimages",
+  "apps",
+  "download-manager",
+  "linux",
+  "linux-app",
+  "linux-apps-managment",
+  "package",
+  "package-manager",
+  "packages",
+  "portable",
+  "portable-apps",
+  "portableapps",
+  "rust",
+  "static-binary"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2024-10-03T02:24:54Z",
+ "updated_at": "2026-11-30T06:14:37Z",
+ "pushed_at": "2026-11-21T10:55:35Z",
+ "releases_count": 30,
+ "assets_count": 98,
+ "total_downloads": 2428,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "riscv64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "nightly",
+  "name": "nightly-16e2946",
+  "published_at": "2026-11-21T10:55:44Z",
+  "prerelease": true,
+  "url": "https://github.com/pkgforge/soar/releases/tag/nightly",
+  "assets": [
+   {
+    "name": "soar-aarch64-linux",
+    "size": 7450368,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-aarch64-linux.b3sum",
+    "size": 85,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-aarch64-linux.tar.gz",
+    "size": 3988571,
+    "downloads": 4,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "soar-aarch64-linux.tar.gz.b3sum",
+    "size": 92,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.tar.gz.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-riscv64-linux",
+    "size": 6893472,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-riscv64-linux.b3sum",
+    "size": 85,
+    "downloads": 3,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-riscv64-linux.tar.gz",
+    "size": 3836619,
+    "downloads": 4,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "soar-riscv64-linux.tar.gz.b3sum",
+    "size": 92,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.tar.gz.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-x86_64-linux",
+    "size": 9200168,
+    "downloads": 274,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-x86_64-linux.b3sum",
+    "size": 84,
+    "downloads": 2,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "soar-x86_64-linux.tar.gz",
+    "size": 4205488,
+    "downloads": 9,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "soar-x86_64-linux.tar.gz.b3sum",
+    "size": 91,
+    "downloads": 4,
+    "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.tar.gz.b3sum",
+    "kind": "metadata",
+    "format": "b3sum",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-06-26T14:36:44Z",
+ "last_release_at": "2026-11-21T10:55:44Z",
+ "releases": [
+  {
+   "tag": "nightly",
+   "name": "nightly-16e2946",
+   "published_at": "2026-11-21T10:55:44Z",
+   "created_at": "2026-11-20T16:37:53Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/nightly",
+   "body": "Rolling nightly build from `main`, rebuilt every day. **Commit:** [`16e2946`](https://github.com/pkgforge/soar/commit/16e2946c5e8206f6e38affd6469d977c8bb59276) — fix(package): link svg icons under hicolor/scalable **Built:** 2026-11-21 10:55:34 UTC These binaries track `main` and may be unstable. For stable builds see https://github.com/pkgforge/soar/releases/latest.",
+   "assets": [
+    {
+     "name": "soar-aarch64-linux",
+     "size": 7450368,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.b3sum",
+     "size": 85,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz",
+     "size": 3988571,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-aarch64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux",
+     "size": 6893472,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.b3sum",
+     "size": 85,
+     "downloads": 3,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz",
+     "size": 3836619,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-riscv64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux",
+     "size": 9200168,
+     "downloads": 274,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.b3sum",
+     "size": 84,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz",
+     "size": 4205488,
+     "downloads": 9,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz.b3sum",
+     "size": 91,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/nightly/soar-x86_64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.14.2",
+   "name": "Soar v0.14.2",
+   "published_at": "2026-11-15T07:49:06Z",
+   "created_at": "2026-11-15T07:49:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.14.2",
+   "body": "### ⛰️ Features - *(package)* Provide onelf dependency sets - ([e7c0700](https://github.com/pkgforge/soar/commit/e7c07004c5baf4a155bd1752aad0e104ca6246ba)) ### 🐛 Bug Fixes - *(package)* Read onelf resources from stipplefs payloads - ([67f0b4e](https://github.com/pkgforge/soar/commit/67f0b4e5d9fd672cae9a5d9d2a4c8096a4dde6c5))",
+   "assets": [
+    {
+     "name": "soar-aarch64-linux",
+     "size": 7177032,
+     "downloads": 82,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-aarch64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.b3sum",
+     "size": 85,
+     "downloads": 9,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-aarch64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz",
+     "size": 3863498,
+     "downloads": 31,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-aarch64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-aarch64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux",
+     "size": 6644704,
+     "downloads": 7,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-riscv64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.b3sum",
+     "size": 85,
+     "downloads": 6,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-riscv64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz",
+     "size": 3717703,
+     "downloads": 25,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-riscv64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 6,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-riscv64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux",
+     "size": 8906312,
+     "downloads": 6739,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-x86_64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.b3sum",
+     "size": 84,
+     "downloads": 76,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-x86_64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz",
+     "size": 4089139,
+     "downloads": 79,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-x86_64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz.b3sum",
+     "size": 91,
+     "downloads": 7,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.2/soar-x86_64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.14.1",
+   "name": "Soar v0.14.1",
+   "published_at": "2026-11-14T17:27:27Z",
+   "created_at": "2026-11-14T17:27:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.14.1",
+   "body": "### ⛰️ Features - *(dl)* Segmented multi-connection downloads ([#234](https://github.com/pkgforge/soar/pull/234)) - ([a2df667](https://github.com/pkgforge/soar/commit/a2df6673dc895c105899cdd82ef59016696fe40c)) ### 🐛 Bug Fixes - *(apply)* Leave floating forge versions in packages.toml ([#239](https://github.com/pkgforge/soar/pull/239)) - ([2f143a3](https://github.com/pkgforge/soar/commit/2f143a3b7da4b44e8af02da986fb33618b22339b)) - *(dl)* Use system trust for TLS verification ([#236](https://github.com/pkgforge/soar/pull/236)) - ([a752c79](https://github.com/pkgforge/soar/commit/a752c795e6093db9b45735c51a297fd029da83ed)) - *(package)* Preserve entrypoint commands in desktop files - ([7f9b68a](https://github.com/pkgforge/soar/commit/7f9b68a5316f5496e553544f9eeb2e03664970b3)) - *(package)* Verify onelf manifest checksum per version - ([82e048d](https://github.com/pkgforge/soar/commit/82e048d271823aab67a12e92a34d18298aeab4e9)) ### ⚙️ Miscellaneous Tasks - *(package)* Log skipped install entries at debug - ([6ea0ca7](https://github.com/pkgforge/soar/commit/6ea0ca7ed907ce281b96933334f0a19c62dd0a5d)) ### Contributors * @QaidVoid * @J-PC",
+   "assets": [
+    {
+     "name": "soar-aarch64-linux",
+     "size": 7111328,
+     "downloads": 10,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-aarch64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.b3sum",
+     "size": 85,
+     "downloads": 5,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-aarch64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz",
+     "size": 3825196,
+     "downloads": 6,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-aarch64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-aarch64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-aarch64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux",
+     "size": 6574904,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-riscv64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.b3sum",
+     "size": 85,
+     "downloads": 3,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-riscv64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz",
+     "size": 3679712,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-riscv64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-riscv64-linux.tar.gz.b3sum",
+     "size": 92,
+     "downloads": 2,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-riscv64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux",
+     "size": 8820136,
+     "downloads": 260,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-x86_64-linux",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.b3sum",
+     "size": 84,
+     "downloads": 18,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-x86_64-linux.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz",
+     "size": 4049489,
+     "downloads": 8,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-x86_64-linux.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "soar-x86_64-linux.tar.gz.b3sum",
+     "size": 91,
+     "downloads": 4,
+     "url": "https://github.com/pkgforge/soar/releases/download/v0.14.1/soar-x86_64-linux.tar.gz.b3sum",
+     "kind": "metadata",
+     "format": "b3sum",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.14.0",
+   "name": "Soar v0.14.0",
+   "published_at": "2026-10-27T04:54:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.14.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.13.4",
+   "name": "Soar v0.13.4",
+   "published_at": "2026-09-05T17:34:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.13.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.13.3",
+   "name": "Soar v0.13.3",
+   "published_at": "2026-08-31T13:27:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.13.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.13.2",
+   "name": "Soar v0.13.2",
+   "published_at": "2026-08-15T07:45:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.13.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.13.1",
+   "name": "Soar v0.13.1",
+   "published_at": "2026-08-05T18:09:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.13.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.13.0",
+   "name": "Soar v0.13.0",
+   "published_at": "2026-08-02T11:54:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.13.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.7",
+   "name": "Soar v0.12.7",
+   "published_at": "2026-07-16T17:44:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.7",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.6",
+   "name": "Soar v0.12.6",
+   "published_at": "2026-06-27T15:31:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.5",
+   "name": "Soar v0.12.5",
+   "published_at": "2026-06-25T12:22:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.4",
+   "name": "Soar v0.12.4",
+   "published_at": "2026-06-16T01:57:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.3",
+   "name": "Soar v0.12.3",
+   "published_at": "2026-06-13T04:24:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.2",
+   "name": "Soar v0.12.2",
+   "published_at": "2026-06-04T16:48:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.1",
+   "name": "Soar v0.12.1",
+   "published_at": "2026-04-10T16:17:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.12.0",
+   "name": "Soar v0.12.0",
+   "published_at": "2026-02-24T09:59:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.12.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.11.0",
+   "name": "Soar v0.11.0",
+   "published_at": "2026-02-04T18:40:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.11.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.10.3",
+   "name": "Soar v0.10.3",
+   "published_at": "2026-01-24T17:44:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.10.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.10.2",
+   "name": "Soar v0.10.2",
+   "published_at": "2026-01-17T17:48:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.10.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.10.1",
+   "name": "Soar v0.10.1",
+   "published_at": "2026-01-17T14:26:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.10.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "Soar v0.10.0",
+   "published_at": "2026-01-17T06:12:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.10.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "Soar v0.9.1",
+   "published_at": "2025-12-28T19:17:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.9.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "Soar v0.9.0",
+   "published_at": "2025-12-26T18:07:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.9.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "Soar v0.8.1",
+   "published_at": "2025-09-19T02:27:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.8.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "Soar v0.8.0",
+   "published_at": "2025-09-17T16:18:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.8.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "Soar v0.7.0",
+   "published_at": "2025-08-23T08:26:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.7.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.6.6",
+   "name": "Soar v0.6.6",
+   "published_at": "2025-08-17T11:29:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.6.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.6.5",
+   "name": "Soar v0.6.5",
+   "published_at": "2025-07-12T15:34:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.6.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "Soar v0.6.4",
+   "published_at": "2025-06-26T14:36:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pkgforge/soar/releases/tag/v0.6.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "soar-aarch64-linux.tar.gz",
+    "soar-loongarch64-linux.tar.gz",
+    "soar-riscv64-linux.tar.gz",
+    "soar-x86_64-linux.tar.gz"
+   ]
+  }
+ ]
+}
