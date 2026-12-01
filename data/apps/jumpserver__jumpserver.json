@@ -1,0 +1,938 @@
+{
+ "slug": "jumpserver-jumpserver",
+ "id": "jumpserver/jumpserver",
+ "name": "jumpserver",
+ "repo_name": "jumpserver",
+ "owner": "jumpserver",
+ "description": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
+ "homepage": "https://jumpserver.com",
+ "repo_url": "https://github.com/jumpserver/jumpserver",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/6006570?v=4",
+ "icon_url": "https://github.com/jumpserver.png?size=200",
+ "stars": 32069,
+ "forks": 5837,
+ "watchers": 653,
+ "open_issues": 53,
+ "language": "Python",
+ "license": "GPL-3.0",
+ "topics": [
+  "ai",
+  "bastion-host",
+  "codex",
+  "cyberark",
+  "django",
+  "jumpserver",
+  "pam",
+  "python",
+  "ssh-server",
+  "teleport",
+  "terminal"
+ ],
+ "tags": [
+  "ai",
+  "bastion-host",
+  "codex",
+  "cyberark",
+  "django",
+  "jumpserver",
+  "pam",
+  "python",
+  "ssh-server",
+  "teleport",
+  "terminal"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2014-07-04T03:54:59Z",
+ "updated_at": "2026-12-01T12:40:09Z",
+ "pushed_at": "2026-12-01T15:02:56Z",
+ "releases_count": 30,
+ "assets_count": 89,
+ "total_downloads": 80676,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "sh",
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "sh"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v4.10.22",
+  "name": "v4.10.22-lts",
+  "published_at": "2026-11-26T03:18:00Z",
+  "prerelease": false,
+  "url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.22",
+  "assets": [
+   {
+    "name": "jumpserver-v4.10.22.tar.gz",
+    "size": 4465512,
+    "downloads": 32,
+    "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/jumpserver-v4.10.22.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jumpserver-v4.10.22.tar.gz.md5",
+    "size": 32,
+    "downloads": 10,
+    "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/jumpserver-v4.10.22.tar.gz.md5",
+    "kind": "checksum",
+    "format": "md5",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "quick_start.sh",
+    "size": 1929,
+    "downloads": 39,
+    "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/quick_start.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "cn-quick_start.sh",
+    "size": 2050,
+    "downloads": 25,
+    "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/cn-quick_start.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-07-17T10:09:52Z",
+ "last_release_at": "2026-11-26T03:18:00Z",
+ "releases": [
+  {
+   "tag": "v4.10.22",
+   "name": "v4.10.22-lts",
+   "published_at": "2026-11-26T03:18:00Z",
+   "created_at": "2026-11-26T02:36:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.22",
+   "body": "## Improvements - Add support for requiring reauthentication after exiting the client and configuring a maximum client login lifetime, with login expiration details and reminders - Update Nginx and the Java runtime - Reduce memory usage during graphical session recording playback, improve stability for large files and long recordings, and refine playback controls and resource cleanup - Add support for Navicat Premium Lite 18 on Windows and improve database connection parameter encoding - Simplify the asset list and improve column widths and display in smaller windows - Improve field and format validation for attribute filtering rules for users, assets, and accounts - Add optional local performance and memory diagnostics, disabled by default and restricted to local access (JumpServer EE) - Include account usernames and asset information in password change failure logs and reports to help identify affected accounts (JumpServer EE) - Improve system DNS configuration compatibility, verify that configuration changes take effect, restore previous settings on failure, and support IPv6 DNS addresses with interface identifiers (JumpServer EE) - Improve local communication in shared storage…",
+   "assets": [
+    {
+     "name": "jumpserver-v4.10.22.tar.gz",
+     "size": 4465512,
+     "downloads": 32,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/jumpserver-v4.10.22.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jumpserver-v4.10.22.tar.gz.md5",
+     "size": 32,
+     "downloads": 10,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/jumpserver-v4.10.22.tar.gz.md5",
+     "kind": "checksum",
+     "format": "md5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "quick_start.sh",
+     "size": 1929,
+     "downloads": 39,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "cn-quick_start.sh",
+     "size": 2050,
+     "downloads": 25,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v4.10.22/cn-quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v5.2.1",
+   "name": "v5.2.1",
+   "published_at": "2026-11-20T11:44:26Z",
+   "created_at": "2026-11-20T08:54:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v5.2.1",
+   "body": "## Bug Fixes - Fixed LDAP/LDAP HA login failures caused by username case differences during existing-user checks, and aligned user matching and authentication source checks - Fixed asset tree pagination failures caused by inconsistent links behind HTTPS reverse proxies - Fixed connection token exchange errors that prevented SFTP file management from opening - Fixed inconsistent timezone settings between Celery and Core to prevent scheduled task timing discrepancies - Fixed operations continuing after Compose command generation failed, and improved error reporting and failure handling - Fixed Compose configuration path resolution failures and interrupted PostgreSQL upgrade recovery, ensuring the database and Redis are ready before restoring application services",
+   "assets": [
+    {
+     "name": "jumpserver-v5.2.1.tar.gz",
+     "size": 21951994,
+     "downloads": 299,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jumpserver-v5.2.1.tar.gz.md5",
+     "size": 32,
+     "downloads": 48,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/jumpserver-v5.2.1.tar.gz.md5",
+     "kind": "checksum",
+     "format": "md5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "quick_start.sh",
+     "size": 2473,
+     "downloads": 1913,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "cn-quick_start.sh",
+     "size": 2602,
+     "downloads": 153,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.1/cn-quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v5.2.0",
+   "name": "v5.2.0",
+   "published_at": "2026-11-19T12:48:04Z",
+   "created_at": "2026-11-19T10:55:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v5.2.0",
+   "body": "## New Features - Added DB2 support, with access through the web terminal and native client proxy - Added dual-protocol connectivity for ClickHouse, supporting HTTP and Native connections to the same asset - Added a single-endpoint proxy for Redis Cluster, with support for node routing and redirection - Added SQL Server domain account authentication using NTLMv2 and Kerberos through managed domain accounts - Expanded job execution support for Oracle, Dameng, OceanBase, DB2, ClickHouse, and other databases - Expanded account automation capabilities for Dameng, OceanBase MySQL tenants, and ClickHouse - Added a local Codex assistant to the desktop client - Enhanced web session management with configurable login lifetimes, automatic renewal on requests, sign-out after all pages are closed, and automatic idle locking with password-based unlocking - Enhanced desktop client session management with configurable maximum login lifetimes that are not extended by user activity, reauthentication on expiry, optional reauthentication after fully exiting and reopening the client, and automatic idle locking with password-based unlocking - Added Tencent Cloud database asset synchronization for MySQ…",
+   "assets": [
+    {
+     "name": "jumpserver-v5.2.0.tar.gz",
+     "size": 21950211,
+     "downloads": 77,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.0/jumpserver-v5.2.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jumpserver-v5.2.0.tar.gz.md5",
+     "size": 32,
+     "downloads": 20,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.0/jumpserver-v5.2.0.tar.gz.md5",
+     "kind": "checksum",
+     "format": "md5",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "quick_start.sh",
+     "size": 2473,
+     "downloads": 241,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.0/quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "cn-quick_start.sh",
+     "size": 2602,
+     "downloads": 42,
+     "url": "https://github.com/jumpserver/jumpserver/releases/download/v5.2.0/cn-quick_start.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v4.10.21",
+   "name": "v4.10.21-lts",
+   "published_at": "2026-11-17T10:09:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.21",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.21.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.24",
+   "name": "v3.10.24-lts (Legacy)",
+   "published_at": "2026-10-27T09:56:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.24",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.24.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.20",
+   "name": "v4.10.20-lts",
+   "published_at": "2026-10-23T13:06:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.20",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.20.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v5.1.1",
+   "name": "v5.1.1",
+   "published_at": "2026-10-20T10:23:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v5.1.1",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v5.1.1.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v5.1.0",
+   "name": "v5.1.0",
+   "published_at": "2026-10-15T12:37:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v5.1.0",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v5.1.0.tar.gz",
+    "cn-quick_start.sh",
+    "quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v5.0.0",
+   "name": "v5.0.0",
+   "published_at": "2026-09-17T09:10:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v5.0.0",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v5.0.0.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.23",
+   "name": "v3.10.23-lts",
+   "published_at": "2026-08-24T07:06:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.23",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.23.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.19",
+   "name": "v4.10.19-lts",
+   "published_at": "2026-08-20T13:47:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.19",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.19.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.18",
+   "name": "v4.10.18-lts",
+   "published_at": "2026-07-28T06:48:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.18",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.18.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.22",
+   "name": "v3.10.22-lts",
+   "published_at": "2026-07-24T06:43:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.22",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.22.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.17",
+   "name": "v4.10.17-lts",
+   "published_at": "2026-07-16T15:09:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.17",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.17.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.16",
+   "name": "v4.10.16-lts",
+   "published_at": "2026-03-05T05:54:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.16",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.16.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.15",
+   "name": "v4.10.15-lts",
+   "published_at": "2026-01-22T10:42:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.15",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.15.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.14",
+   "name": "v4.10.14-lts",
+   "published_at": "2025-12-18T11:12:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.14",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.14.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.13",
+   "name": "v4.10.13-lts",
+   "published_at": "2025-11-20T14:43:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.13",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.13.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.21",
+   "name": "v3.10.21-lts",
+   "published_at": "2025-10-27T09:58:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.21",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.21.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.12",
+   "name": "v4.10.12-lts",
+   "published_at": "2025-10-27T06:08:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.12",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.12.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.20",
+   "name": "v3.10.20-lts",
+   "published_at": "2025-10-21T09:13:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.20",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.20.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.11",
+   "name": "v4.10.11-lts",
+   "published_at": "2025-10-21T06:56:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.11",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.11.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.10",
+   "name": "v4.10.10-lts",
+   "published_at": "2025-10-16T11:05:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.10",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.10.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.9",
+   "name": "v4.10.9-lts",
+   "published_at": "2025-09-24T06:23:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.9",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.9.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.8",
+   "name": "v4.10.8-lts",
+   "published_at": "2025-09-18T10:40:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.8",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.8.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.7",
+   "name": "v4.10.7-lts",
+   "published_at": "2025-09-04T08:21:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.7",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.7.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.6",
+   "name": "v4.10.6-lts",
+   "published_at": "2025-08-29T04:13:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.6",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.6.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v3.10.19",
+   "name": "v3.10.19-lts",
+   "published_at": "2025-08-28T06:09:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v3.10.19",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v3.10.19.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.5",
+   "name": "v4.10.5-lts",
+   "published_at": "2025-08-21T14:50:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "sh"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  },
+  {
+   "tag": "v4.10.4",
+   "name": "v4.10.4-lts",
+   "published_at": "2025-07-17T10:09:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jumpserver/jumpserver/releases/tag/v4.10.4",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "sh"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "jumpserver-v4.10.4.tar.gz",
+    "quick_start.sh",
+    "cn-quick_start.sh"
+   ]
+  }
+ ]
+}
