@@ -1,0 +1,629 @@
+{
+ "slug": "passbolt-passbolt-browser-extension",
+ "id": "passbolt/passbolt_browser_extension",
+ "name": "passbolt browser extension",
+ "repo_name": "passbolt_browser_extension",
+ "owner": "passbolt",
+ "description": "Browser extensions (Firefox, Edge & Chrome) for Passbolt the open source password manager for teams",
+ "homepage": "https://passbolt.com",
+ "repo_url": "https://github.com/passbolt/passbolt_browser_extension",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/4386228?v=4",
+ "icon_url": "https://github.com/passbolt.png?size=200",
+ "stars": 283,
+ "forks": 113,
+ "watchers": 16,
+ "open_issues": 32,
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "browser-extension",
+  "manager",
+  "passbolt",
+  "password",
+  "password-manager",
+  "productivity",
+  "security"
+ ],
+ "tags": [
+  "browser-extension",
+  "manager",
+  "passbolt",
+  "password",
+  "password-manager",
+  "productivity",
+  "security"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2016-02-12T13:57:59Z",
+ "updated_at": "2026-11-28T17:22:08Z",
+ "pushed_at": "2026-11-18T15:24:02Z",
+ "releases_count": 30,
+ "assets_count": 42,
+ "total_downloads": 1470,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v5.18.1",
+  "name": "v5.18.1",
+  "published_at": "2026-11-20T11:43:04Z",
+  "prerelease": false,
+  "url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.18.1",
+  "assets": [
+   {
+    "name": "passbolt-chromium-5.18.1.zip",
+    "size": 6272424,
+    "downloads": 40,
+    "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.18.1/passbolt-chromium-5.18.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "passbolt-firefox-5.18.1.zip",
+    "size": 6017142,
+    "downloads": 13,
+    "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.18.1/passbolt-firefox-5.18.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-06-05T12:49:34Z",
+ "last_release_at": "2026-11-20T11:43:04Z",
+ "releases": [
+  {
+   "tag": "v5.18.1",
+   "name": "v5.18.1",
+   "published_at": "2026-11-20T11:43:04Z",
+   "created_at": "2026-11-18T15:23:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.18.1",
+   "body": "Song: https://youtu.be/57VMB1IzLKY?si=fFAw5_VuGhMI6qSc Passbolt 5.18.1 is a bug fix release that resolves a folder icon alignment issue introduced in version 5.18.0, restoring clear visual hierarchy when navigating nested folders. Thanks to everyone who reported this issue! ## Changelog ### Fixed - PB-56388 Users can identify again nested folders hierarchy in the main application left sidebar",
+   "assets": [
+    {
+     "name": "passbolt-chromium-5.18.1.zip",
+     "size": 6272424,
+     "downloads": 40,
+     "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.18.1/passbolt-chromium-5.18.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "passbolt-firefox-5.18.1.zip",
+     "size": 6017142,
+     "downloads": 13,
+     "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.18.1/passbolt-firefox-5.18.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.18.0",
+   "name": "v5.18.0",
+   "published_at": "2026-11-12T11:12:08Z",
+   "created_at": "2026-11-11T12:43:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.18.0",
+   "body": "Passbolt 5.18.0 \"Superstylin\" introduces custom themes to personalize your workspace, expands Quick Access support to Secure Notes and Custom Fields, and enhances autofill reliability. This release also drives performance improvements on sharing operations, updates dependencies, and brings in essential security fixes. ## Themes The 5.18 release adds two new custom theme options, Sakura and Layette, providing enhanced personalization for the user's workspace appearance. These themes allow users to adapt the interface to their personal preferences while maintaining consistent user experience throughout the application. If you have an idea for a new theme let us know on the [Community Forum](https://community.passbolt.com/t/meet-sakura-and-layette/14919). ## More resource types in Quick Access Passbolt 5.18 expands Quick Access support to Secure Notes and Custom Fields, allowing users to access all their resources directly from Quick Access. Users can quickly search, preview, and copy these resources without opening the full Passbolt application. Both resource types seamlessly integrate with Offline Mode, ensuring they remain accessible even when disconnected from the server. Additio…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v5.17.1",
+   "name": "v5.17.1",
+   "published_at": "2026-10-26T15:04:16Z",
+   "created_at": "2026-10-23T14:16:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.17.1",
+   "body": "Passbolt 5.17.1 “Yet Again” is a maintenance release for the browser extension only. It clarifies the errors shown when configuring passkeys as a second factor at the organisation level, and fixes an autofill performance problem on highly dynamic pages such as infinite-scroll sites. Thank you to everyone who reported these issues. ## Changelog ### Maintenance PB-55514 Improve autofill performances and skip disabled inputs PB-55543 Clarify WebAuthn error on the MFA organisation settings page",
+   "assets": [
+    {
+     "name": "passbolt-chromium-5.17.1.zip",
+     "size": 6117079,
+     "downloads": 60,
+     "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.17.1/passbolt-chromium-5.17.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "passbolt-firefox-5.17.1.zip",
+     "size": 5868972,
+     "downloads": 25,
+     "url": "https://github.com/passbolt/passbolt_browser_extension/releases/download/v5.17.1/passbolt-firefox-5.17.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.17.0",
+   "name": "v5.17.0",
+   "published_at": "2026-10-20T10:27:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.17.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.16.2",
+   "name": "v5.16.2",
+   "published_at": "2026-10-12T09:23:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.16.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "passbolt-chromium-mv3-5.16.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.16.0",
+   "name": "Enjoy the Silence",
+   "published_at": "2026-09-17T10:00:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.16.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.15.0",
+   "name": "v5.15.0",
+   "published_at": "2026-08-20T07:19:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.15.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.15.0.zip",
+    "passbolt-chromium-mv3-5.15.0.zip",
+    "passbolt-firefox-5.15.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.14.3",
+   "name": "v5.14.3",
+   "published_at": "2026-08-06T13:37:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.14.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.14.3.zip",
+    "passbolt-chromium-mv3-5.14.3.zip",
+    "passbolt-firefox-5.14.3.zip"
+   ]
+  },
+  {
+   "tag": "v5.14.2",
+   "name": "v5.14.2",
+   "published_at": "2026-07-28T12:50:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.14.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.14.2.zip",
+    "passbolt-chromium-mv3-5.14.2.zip",
+    "passbolt-firefox-5.14.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.13.4",
+   "name": "v5.13.4",
+   "published_at": "2026-06-25T07:03:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.13.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.13.4.zip",
+    "passbolt-chromium-mv3-5.13.4.zip",
+    "passbolt-firefox-5.13.4.zip"
+   ]
+  },
+  {
+   "tag": "v5.13.0",
+   "name": "v5.13.0",
+   "published_at": "2026-06-12T09:19:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.13.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.12.0",
+   "name": "v5.12.0",
+   "published_at": "2026-05-12T11:43:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.12.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.12.0.zip",
+    "passbolt-chromium-mv3-5.12.0.zip",
+    "passbolt-firefox-5.12.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.2",
+   "name": "v5.11.2",
+   "published_at": "2026-04-24T06:53:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.11.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chromium-mv2-5.11.2.zip",
+    "passbolt-chromium-mv3-5.11.2.zip",
+    "passbolt-firefox-5.11.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.1",
+   "name": "v5.11.1",
+   "published_at": "2026-04-10T08:19:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.11.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-5.11.1-chromium-mv2.zip",
+    "passbolt-5.11.1-chromium-mv3.zip",
+    "passbolt-5.11.1-firefox.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.0",
+   "name": "v5.11.0",
+   "published_at": "2026-04-10T08:00:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.11.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.10.3",
+   "name": "v5.10.3",
+   "published_at": "2026-03-11T14:54:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.10.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-5.10.3-chromium-mv2.zip",
+    "passbolt-5.10.3-chromium-mv3.zip",
+    "passbolt-5.10.3-firefox.zip"
+   ]
+  },
+  {
+   "tag": "v5.8.0",
+   "name": "v5.8.0",
+   "published_at": "2026-01-29T07:18:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.8.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.9.0",
+   "name": "v5.9.0",
+   "published_at": "2026-01-29T07:17:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.9.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.9.0-rc.0",
+   "name": "v5.9.0-rc.0",
+   "published_at": "2026-01-21T10:35:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.9.0-rc.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.7.0",
+   "name": "v5.7.0",
+   "published_at": "2025-11-13T08:43:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chrome-5.7.0.zip",
+    "passbolt-edge-5.7.0.zip",
+    "passbolt-firefox-5.7.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.6.0",
+   "name": "v5.6.0",
+   "published_at": "2025-10-08T18:04:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chrome-5.6.0.zip",
+    "passbolt-edge-5.6.0.zip",
+    "passbolt-firefox-5.6.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.5.1",
+   "name": "v5.5.1",
+   "published_at": "2025-09-15T18:13:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.5.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.5.0",
+   "name": "v5.5.0",
+   "published_at": "2025-09-10T14:32:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.5.0-rc.0",
+   "name": "v5.5.0-rc.0",
+   "published_at": "2025-09-09T12:24:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.5.0-rc.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.4.1",
+   "name": "v5.4.1",
+   "published_at": "2025-08-14T07:21:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.4.0",
+   "name": "v5.4.0",
+   "published_at": "2025-08-12T11:37:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-5.4.0-chrome.zip",
+    "passbolt-edge-5.4.0.zip",
+    "passbolt-firefox-5.4.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.3.2",
+   "name": "v5.3.2",
+   "published_at": "2025-07-21T15:28:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.3.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v5.3.0",
+   "name": "v5.3.0",
+   "published_at": "2025-07-09T09:32:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "passbolt-edge-5.3.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.2.0",
+   "name": "Something’s Got a Hold on Me",
+   "published_at": "2025-06-11T12:26:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "passbolt-chrome-5.2.0.zip",
+    "passbolt-edge-5.2.0.zip",
+    "passbolt-firefox-5.2.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.2.0-rc.1",
+   "name": "v5.2.0-rc.1",
+   "published_at": "2025-06-05T12:49:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/passbolt/passbolt_browser_extension/releases/tag/v5.2.0-rc.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

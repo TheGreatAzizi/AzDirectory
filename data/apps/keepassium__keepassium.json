@@ -1,0 +1,688 @@
+{
+ "slug": "keepassium-keepassium",
+ "id": "keepassium/KeePassium",
+ "name": "KeePassium",
+ "repo_name": "KeePassium",
+ "owner": "keepassium",
+ "description": "KeePass-compatible password manager for iOS and macOS",
+ "homepage": "https://keepassium.com",
+ "repo_url": "https://github.com/keepassium/KeePassium",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/38399598?v=4",
+ "icon_url": "https://github.com/keepassium.png?size=200",
+ "stars": 1775,
+ "forks": 152,
+ "watchers": 23,
+ "open_issues": 110,
+ "language": "Swift",
+ "license": "",
+ "topics": [
+  "ios",
+  "ios-swift",
+  "keepass",
+  "keepassxc",
+  "macos",
+  "password-manager"
+ ],
+ "tags": [
+  "ios",
+  "ios-swift",
+  "keepass",
+  "keepassxc",
+  "macos",
+  "password-manager"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2018-04-15T13:03:23Z",
+ "updated_at": "2026-12-01T07:59:33Z",
+ "pushed_at": "2026-05-23T20:38:25Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 4011,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "1.54.157",
+  "name": "Release 1.54.157",
+  "published_at": "2024-12-09T22:51:54Z",
+  "prerelease": true,
+  "url": "https://github.com/keepassium/KeePassium/releases/tag/1.54.157",
+  "assets": [
+   {
+    "name": "KeePassium-1.54.157.dmg",
+    "size": 11797246,
+    "downloads": 738,
+    "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.157/KeePassium-1.54.157.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "KeePassium-1.54.157.dmg.DIGEST",
+    "size": 90,
+    "downloads": 42,
+    "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.157/KeePassium-1.54.157.dmg.DIGEST",
+    "kind": "metadata",
+    "format": "digest",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-02-24T23:25:33Z",
+ "last_release_at": "2024-12-09T22:51:54Z",
+ "releases": [
+  {
+   "tag": "1.54.157",
+   "name": "Release 1.54.157",
+   "published_at": "2024-12-09T22:51:54Z",
+   "created_at": "2024-12-09T22:45:13Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.54.157",
+   "body": "### Added - macOS: Database export to CSV format (#262) - Search for passkeys (`is:passkey`) and large attachments (`is:large`) ### Improved - AutoFill: faster Quick mode for remote databases (prefers local cache) - AutoFill: Warn if not enough memory to save changes - Updated all translations [thanks, everyone] - Minor UI fixes here and there [thanks, everyone] ### Fixed - AutoFill: passkey creation on iOS 17 / macOS 14 - AutoFill: passkey creation when there is already a perfect match - AutoFill: Empty Caller ID when creating a passkey [thanks, jasperweiss] - AutoFill: Keyboard could cover Passkey creation dialog [thanks, jasperweiss] - Crash when changing group/entry icon on iOS 18 [thanks, everyone] - AutoFill setup messages updated for iOS 18 / macOS 15 - Possible crash when closing on iOS 18",
+   "assets": [
+    {
+     "name": "KeePassium-1.54.157.dmg",
+     "size": 11797246,
+     "downloads": 738,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.157/KeePassium-1.54.157.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KeePassium-1.54.157.dmg.DIGEST",
+     "size": 90,
+     "downloads": 42,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.157/KeePassium-1.54.157.dmg.DIGEST",
+     "kind": "metadata",
+     "format": "digest",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.54.156",
+   "name": "Release 1.54.156",
+   "published_at": "2024-11-28T23:22:12Z",
+   "created_at": "2024-11-28T23:13:32Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.54.156",
+   "body": "### Added - AutoFill: Create new passkeys (#297) ### Improved - macOS: Main menu, toolbar and keyboard shortcuts ### Fixed - macOS: can be built for Intel again (excluded yubikit-ios from macOS build) - Added iPhone 16, iPad Air 6/7 and iPad Pro 7 to YubiKit device recognition ## …also includes 1.54.155, which refused to compile for macOS ### Added - AutoFill: Sign in using existing passkeys (#297) - AutoFill: Insert any field to any input via context menu (iOS 18+) (#396) - AutoFill: Fill out OTP codes (iOS 18+) ### Changed - This version requires at least iOS 17 / macOS 14 ### Improved - Protecting key file field like a password [thanks, Jason] - Added possibility to download favicons for selected entries (#320) - Added possibility to delete unused custom icons - Replaced Entry Viewer tab titles with icons - Folder lists are sorted for all direct connections now - Entry Viewer indicates presence of attachments in Files tab [thanks, u/gripe_and_complain] - Removed post-AutoFill popups with OTP codes as redundant - Updated all translations [thanks, everyone] ### Fixed - macOS: AutoFill dialog could get stuck in a blank state (#392) - macOS: Tag selection/deselection did not work p…",
+   "assets": [
+    {
+     "name": "KeePassium-1.54.156.dmg",
+     "size": 11755225,
+     "downloads": 120,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.156/KeePassium-1.54.156.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KeePassium-1.54.156.dmg.DIGEST",
+     "size": 90,
+     "downloads": 12,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.54.156/KeePassium-1.54.156.dmg.DIGEST",
+     "kind": "metadata",
+     "format": "digest",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.53.154",
+   "name": "Release 1.53.154",
+   "published_at": "2024-09-12T19:46:38Z",
+   "created_at": "2024-09-12T19:39:43Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.53.154",
+   "body": "### Added - Support for linked databases aka AutoOpen (#202) [thanks, everyone] - Support for extended search syntax (closes #190 and #383) [thanks, everyone] - Detecting external DB changes on app activation (related #373) - Ability to hide local files from iOS Files / macOS Finder [thanks, everyone] - Added OTP overview mode in smart group (closes #8) [thanks, everyone] ### Improved - Allow entry field references in free version, no longer a premium feature - Refined DB viewer and DB picker toolbars and menus - New parameters for managed AppConfig: `allowFaviconDownload` and `allowPasswordAudit` [thanks, I.R.] - Possibility to disable copy-to-clipboard via managed AppConfig - Added presets to Smart Group Editor - macOS: Propose app reset if launching with Ctrl pressed - Enable cache fallback for local DBs (#381) [thanks, Andreas] - AutoFill: notify user if main app's dir unavailable (closes #381) [thanks, Andreas] - Improved AutoFill setup workflow - Updated all translations [thanks, everyone] - Minor UI improvements here and there ### Fixed - macOS: Copying of URLs (fixes #384) [thanks, Johannes] - macOS: Printing in \"Designed for iPad\" builds [thanks, Bernhard] - Processing We…",
+   "assets": [
+    {
+     "name": "KeePassium-1.53.154.dmg",
+     "size": 12006417,
+     "downloads": 377,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.53.154/KeePassium-1.53.154.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "KeePassium-1.53.154.dmg.DIGEST",
+     "size": 90,
+     "downloads": 18,
+     "url": "https://github.com/keepassium/KeePassium/releases/download/1.53.154/KeePassium-1.53.154.dmg.DIGEST",
+     "kind": "metadata",
+     "format": "digest",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.53.153",
+   "name": "Release 1.53.153",
+   "published_at": "2024-07-20T12:28:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.53.153",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.53.153.dmg"
+   ]
+  },
+  {
+   "tag": "1.53.152",
+   "name": "Release 1.53.152",
+   "published_at": "2024-07-20T12:28:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.53.152",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.53.152.dmg"
+   ]
+  },
+  {
+   "tag": "1.52.151",
+   "name": "Release 1.52.151",
+   "published_at": "2024-06-22T11:36:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.52.151",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.52.151.dmg"
+   ]
+  },
+  {
+   "tag": "1.52.150",
+   "name": "Release 1.52.150",
+   "published_at": "2024-05-31T14:31:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.52.150",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.52.150.dmg"
+   ]
+  },
+  {
+   "tag": "1.52.149",
+   "name": "Release 1.52.149",
+   "published_at": "2024-04-04T11:57:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.52.149",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.52.149.dmg"
+   ]
+  },
+  {
+   "tag": "1.51.147",
+   "name": "Release 1.51.147",
+   "published_at": "2024-03-30T15:27:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.51.147",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.51.147.dmg"
+   ]
+  },
+  {
+   "tag": "1.50.146",
+   "name": "Release 1.50.146",
+   "published_at": "2024-03-10T11:00:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.50.146",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.50.146.dmg"
+   ]
+  },
+  {
+   "tag": "1.49.145",
+   "name": "Release 1.49.145",
+   "published_at": "2024-03-06T22:12:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.49.145",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.49.145.dmg"
+   ]
+  },
+  {
+   "tag": "1.49.144",
+   "name": "Release 1.49.144",
+   "published_at": "2024-03-06T19:56:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.49.144",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.49.144.dmg"
+   ]
+  },
+  {
+   "tag": "1.49.143",
+   "name": "Release 1.49.143",
+   "published_at": "2024-03-06T19:55:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.49.143",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.49.143.dmg"
+   ]
+  },
+  {
+   "tag": "1.48.142",
+   "name": "Release 1.48.142",
+   "published_at": "2023-12-21T22:07:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.48.142",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.48.142.dmg"
+   ]
+  },
+  {
+   "tag": "1.47.141",
+   "name": "Release 1.47.141",
+   "published_at": "2023-12-21T22:06:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.47.141",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.47.141.dmg"
+   ]
+  },
+  {
+   "tag": "1.46.140",
+   "name": "Release 1.46.140",
+   "published_at": "2023-10-25T08:36:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.46.140",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.46.140.dmg"
+   ]
+  },
+  {
+   "tag": "1.46.139",
+   "name": "Release 1.46.139",
+   "published_at": "2023-10-05T10:30:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.46.139",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.46.139.dmg"
+   ]
+  },
+  {
+   "tag": "1.45.138",
+   "name": "Release 1.45.138",
+   "published_at": "2023-07-13T09:44:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.45.138",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.45.138.dmg"
+   ]
+  },
+  {
+   "tag": "1.45.137",
+   "name": "Release 1.45.137",
+   "published_at": "2023-07-12T14:13:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.45.137",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.45.137.dmg"
+   ]
+  },
+  {
+   "tag": "1.45.136",
+   "name": "Release 1.45.136",
+   "published_at": "2023-07-12T14:13:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.45.136",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.45.136.dmg"
+   ]
+  },
+  {
+   "tag": "1.45.135",
+   "name": "Release 1.45.135",
+   "published_at": "2023-06-09T10:47:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.45.135",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.45.135.dmg"
+   ]
+  },
+  {
+   "tag": "1.44.134",
+   "name": "Release 1.44.134",
+   "published_at": "2023-06-09T10:46:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.44.134",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.44.134.dmg"
+   ]
+  },
+  {
+   "tag": "1.44.133",
+   "name": "Release 1.44.133",
+   "published_at": "2023-06-09T10:45:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.44.133",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.44.133.dmg"
+   ]
+  },
+  {
+   "tag": "1.43.132",
+   "name": "Release 1.43.132",
+   "published_at": "2023-05-07T22:03:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.43.132",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.43.132.dmg"
+   ]
+  },
+  {
+   "tag": "1.43.131",
+   "name": "Release 1.43.131",
+   "published_at": "2023-05-04T14:29:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.43.131",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.43.131.dmg"
+   ]
+  },
+  {
+   "tag": "1.43.130",
+   "name": "Release 1.43.130",
+   "published_at": "2023-05-04T14:28:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.43.130",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.43.130.dmg"
+   ]
+  },
+  {
+   "tag": "1.42.129",
+   "name": "Release 1.42.129",
+   "published_at": "2023-05-04T14:27:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.42.129",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.42.129.dmg"
+   ]
+  },
+  {
+   "tag": "1.42.128",
+   "name": "Release 1.42.128",
+   "published_at": "2023-05-04T14:26:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.42.128",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.42.128.dmg"
+   ]
+  },
+  {
+   "tag": "1.42.127",
+   "name": "Release 1.42.127",
+   "published_at": "2023-05-04T14:25:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.42.127",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.42.127.dmg"
+   ]
+  },
+  {
+   "tag": "1.41.126",
+   "name": "Release 1.41.126",
+   "published_at": "2023-02-24T23:25:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/keepassium/KeePassium/releases/tag/1.41.126",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeePassium-1.41.126.dmg"
+   ]
+  }
+ ]
+}

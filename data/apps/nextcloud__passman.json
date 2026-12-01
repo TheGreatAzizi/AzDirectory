@@ -1,0 +1,504 @@
+{
+ "slug": "nextcloud-passman",
+ "id": "nextcloud/passman",
+ "name": "passman",
+ "repo_name": "passman",
+ "owner": "nextcloud",
+ "description": "🔐 Open source password manager with Nextcloud integration",
+ "homepage": "https://passman.cc",
+ "repo_url": "https://github.com/nextcloud/passman",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/19211038?v=4",
+ "icon_url": "https://github.com/nextcloud.png?size=200",
+ "stars": 829,
+ "forks": 120,
+ "watchers": 35,
+ "open_issues": 103,
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "hacktoberfest",
+  "nextcloud",
+  "passman",
+  "password-manager"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "nextcloud",
+  "passman",
+  "password-manager"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2016-09-07T11:30:00Z",
+ "updated_at": "2026-12-01T02:19:40Z",
+ "pushed_at": "2026-11-30T01:47:36Z",
+ "releases_count": 30,
+ "assets_count": 6,
+ "total_downloads": 113,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.6.5",
+  "name": "v2.6.5",
+  "published_at": "2026-10-17T22:52:19Z",
+  "prerelease": false,
+  "url": "https://github.com/nextcloud/passman/releases/tag/2.6.5",
+  "assets": [
+   {
+    "name": "passman_2.6.5.tar.gz",
+    "size": 2349629,
+    "downloads": 39,
+    "url": "https://github.com/nextcloud/passman/releases/download/2.6.5/passman_2.6.5.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-07-30T11:57:25Z",
+ "last_release_at": "2026-10-17T22:52:19Z",
+ "releases": [
+  {
+   "tag": "2.6.5",
+   "name": "v2.6.5",
+   "published_at": "2026-10-17T22:52:19Z",
+   "created_at": "2026-10-17T22:51:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.5",
+   "body": "Passman 2.6.5 MD5: `35b01e7de864eecb31ae75deff9cb0a9` SHA256: `94c2ba43ff217f404073d650e206775319386aa041dca83bf7f5e2822c034d82` SHA512: `e8976495369a10aca980d7552626b02b97ba5adf6640d4897ed60a129c88a39c538f057e5f4d8850fb949dc5112a8ad4cbf439b4f34983059855b7d928afb046` ## What's Changed * Security and authorization hardening by @binsky08 in https://github.com/nextcloud/passman/pull/890 - file and revision deletion scoped to the owner - icon fetching hardened against SSRF - expiry notification actions restricted to the owner - vault deletion requests can only be cancelled by the requester or an admin - XSS in the admin deletion request list fixed - HTML injection via shared credential descriptions fixed - outdated person-generator endpoint removed - fixed the revision delete route param binding * Refactor share request grouping and clean up obsolete MySQL settings by @binsky08 in https://github.com/nextcloud/passman/pull/891 * Fix empty share request popup in vaults created after a share was made by @binsky08 in https://github.com/nextcloud/passman/pull/892 * Fix crash when credentials contain non-Latin1 characters like € by @binsky08 in https://github.com/nextcloud/passman/pull/889…",
+   "assets": [
+    {
+     "name": "passman_2.6.5.tar.gz",
+     "size": 2349629,
+     "downloads": 39,
+     "url": "https://github.com/nextcloud/passman/releases/download/2.6.5/passman_2.6.5.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.4",
+   "name": "v2.6.4",
+   "published_at": "2026-10-10T23:04:43Z",
+   "created_at": "2026-10-10T23:00:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.4",
+   "body": "Passman 2.6.4 MD5: `545dafe459bf597bd21273be253b1b7a` SHA256: `f868cff6aada74780530f47df831c63e86e09f451cceabd21e716651176c86c5` SHA512: `b8fb3cb016f5864c63d7036e78a748a26b6042d91a8e0f42ae6e328a5e550658e654fd67f71ee4822605d2c1da49d7143f3133945edc2dd0942483727f90f49e` ## What's Changed * Fix sharing: enforce authorization and validate credential references in sharing and revision APIs by @binsky08 in https://github.com/nextcloud/passman/pull/888 **Full Changelog**: https://github.com/nextcloud/passman/compare/2.6.3...2.6.4",
+   "assets": [
+    {
+     "name": "passman_2.6.4.tar.gz",
+     "size": 2308800,
+     "downloads": 11,
+     "url": "https://github.com/nextcloud/passman/releases/download/2.6.4/passman_2.6.4.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.3",
+   "name": "v2.6.3",
+   "published_at": "2026-09-22T20:11:10Z",
+   "created_at": "2026-09-22T20:08:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.3",
+   "body": "Passman 2.6.3 MD5: `a7f5144085a2e40702b32ac1a753bdda` SHA256: `2d61bf50496594062767a83354951ccd88c1bfce7b6136da32c4318263d86bbd` SHA512: `0ecc098e278fc3905dba0029f8abc7123bd4b267f7057c77e5208031b57a983c08b6322ef7cec3e3cdd1ae1c4ff50ea763c86c273560afefbdd8ab84d3925ad5` ## What's Changed * Refactor PHPUnit workflows for SQLite, MySQL, and PostgreSQL support by @binsky08 in https://github.com/nextcloud/passman/pull/883 * Add support for Nextcloud 35 by @binsky08 in https://github.com/nextcloud/passman/pull/884 * Fix public shared file download by @binsky08 in https://github.com/nextcloud/passman/pull/885 **Full Changelog**: https://github.com/nextcloud/passman/compare/2.6.2...2.6.3",
+   "assets": [
+    {
+     "name": "passman_2.6.3.tar.gz",
+     "size": 2305060,
+     "downloads": 14,
+     "url": "https://github.com/nextcloud/passman/releases/download/2.6.3/passman_2.6.3.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.2",
+   "name": "v2.6.2",
+   "published_at": "2026-08-26T10:13:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "passman_2.6.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.1",
+   "name": "v2.6.1",
+   "published_at": "2026-07-04T23:12:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "passman_2.6.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.6.0",
+   "name": "v2.6.0",
+   "published_at": "2026-07-04T13:51:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "passman_2.6.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "2.5.1",
+   "name": "v2.5.1",
+   "published_at": "2026-05-07T06:07:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.5.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.5.0",
+   "name": "v2.5.0",
+   "published_at": "2026-05-07T05:29:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.12",
+   "name": "v2.4.12",
+   "published_at": "2025-04-05T13:37:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.11",
+   "name": "v2.4.11",
+   "published_at": "2024-10-26T18:31:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.11",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.9",
+   "name": "v2.4.9",
+   "published_at": "2024-04-28T15:52:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.8",
+   "name": "v2.4.8",
+   "published_at": "2024-01-05T19:01:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.7",
+   "name": "v2.4.7",
+   "published_at": "2023-07-17T21:18:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.6",
+   "name": "v2.4.6",
+   "published_at": "2023-06-25T16:40:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.5",
+   "name": "v2.4.5",
+   "published_at": "2023-05-02T20:20:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.4",
+   "name": "v2.4.4",
+   "published_at": "2023-04-03T21:25:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.3",
+   "name": "2.4.3",
+   "published_at": "2023-01-18T16:49:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.2",
+   "name": "v2.4.2",
+   "published_at": "2022-10-25T19:20:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.1",
+   "name": "v2.4.1",
+   "published_at": "2022-05-09T22:15:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.4.0",
+   "name": "v2.4.0",
+   "published_at": "2021-12-17T12:47:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.1335",
+   "name": "V2.3.1335",
+   "published_at": "2021-10-02T17:37:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.1335",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.1334",
+   "name": "V2.3.1334",
+   "published_at": "2021-09-26T22:03:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.1334",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.1333",
+   "name": "v2.3.1333",
+   "published_at": "2021-09-26T17:54:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.1333",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.12",
+   "name": "V2.3.12",
+   "published_at": "2021-09-26T17:53:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.10",
+   "name": "V2.3.10",
+   "published_at": "2021-08-22T17:36:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.10",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.7",
+   "name": "Passman 2.3.7",
+   "published_at": "2021-03-22T14:35:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.0",
+   "name": "Passman 2.3.0",
+   "published_at": "2019-05-13T21:51:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.2.24",
+   "name": "Passman 2.2.24",
+   "published_at": "2019-05-13T13:52:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.2.24",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.2.1",
+   "name": "Passman 2.2.1",
+   "published_at": "2018-12-19T08:40:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.1.4",
+   "name": "Passman 2.1.4",
+   "published_at": "2017-07-30T11:57:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nextcloud/passman/releases/tag/2.1.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

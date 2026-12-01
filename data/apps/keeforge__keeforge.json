@@ -1,0 +1,290 @@
+{
+ "slug": "keeforge-keeforge",
+ "id": "KeeForge/KeeForge",
+ "name": "KeeForge",
+ "repo_name": "KeeForge",
+ "owner": "KeeForge",
+ "description": "KeePass-compatible password manager for iPhone, iPad, and Mac",
+ "homepage": "https://keeforge.com",
+ "repo_url": "https://github.com/KeeForge/KeeForge",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/305706305?v=4",
+ "icon_url": "https://github.com/KeeForge.png?size=200",
+ "stars": 184,
+ "forks": 12,
+ "watchers": 0,
+ "open_issues": 49,
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "topics": [
+  "autofill",
+  "ios",
+  "kdbx",
+  "keepass",
+  "macos",
+  "open-source",
+  "passkeys",
+  "password-manager",
+  "privacy",
+  "security",
+  "swift",
+  "swiftui"
+ ],
+ "tags": [
+  "autofill",
+  "ios",
+  "kdbx",
+  "keepass",
+  "macos",
+  "open-source",
+  "passkeys",
+  "password-manager",
+  "privacy",
+  "security",
+  "swift",
+  "swiftui"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2026-02-14T05:59:16Z",
+ "updated_at": "2026-12-01T04:41:47Z",
+ "pushed_at": "2026-12-01T08:09:28Z",
+ "releases_count": 8,
+ "assets_count": 8,
+ "total_downloads": 478,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.23.0",
+  "name": "KeeForge 1.23.0",
+  "published_at": "2026-11-22T18:58:57Z",
+  "prerelease": false,
+  "url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.23.0",
+  "assets": [
+   {
+    "name": "KeeForge-1.23.0-b87.zip",
+    "size": 13519296,
+    "downloads": 109,
+    "url": "https://github.com/KeeForge/KeeForge/releases/download/v1.23.0/KeeForge-1.23.0-b87.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-09-22T00:16:57Z",
+ "last_release_at": "2026-11-22T18:58:57Z",
+ "releases": [
+  {
+   "tag": "v1.23.0",
+   "name": "KeeForge 1.23.0",
+   "published_at": "2026-11-22T18:58:57Z",
+   "created_at": "2026-11-22T18:34:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.23.0",
+   "body": "This is **KeeForge 1.23.0, build 87**, for iPhone, iPad, and Mac. It is available on the App Store for all three, and as a notarized direct download for Mac. ### New features - On Mac, open several databases at once, each in its own window. A new Databases window lists your databases and opens, adds, creates, or connects to them; Window ▸ Databases brings it back. Closing a database's window locks that database only. Windows that were open when you quit come back on relaunch, locked, where you left them. Database ▸ Lock All Databases locks every open database. - The Mac app is rebuilt as a native Mac app, with the sidebar, the entry list, and the selected entry side by side in each database window: - The sidebar lists All Entries, Verification Codes, Passkeys, your groups, tags, and the Recycle Bin in sections you can fold. A status card at its foot shows where the database is stored and whether it is synced, syncing, offline, waiting to upload, in conflict, or needs you to reconnect, with the action that fixes it. - The entry list has a header with the entry count and a Sort button. Select several entries with Command-click or Shift-click to move or delete them together, and drag…",
+   "assets": [
+    {
+     "name": "KeeForge-1.23.0-b87.zip",
+     "size": 13519296,
+     "downloads": 109,
+     "url": "https://github.com/KeeForge/KeeForge/releases/download/v1.23.0/KeeForge-1.23.0-b87.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.22.0",
+   "name": "KeeForge 1.22.0",
+   "published_at": "2026-11-17T02:34:49Z",
+   "created_at": "2026-11-17T02:34:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.22.0",
+   "body": "This is **KeeForge 1.22.0, build 84**, for iPhone, iPad, and Mac. It is available on the App Store for all three, and as a notarized direct download for Mac. ### New features - On iPhone and iPad, insert a verification code through the system AutoFill text menu when an app does not recognize its code field. - KeeForge for Mac can be installed with Homebrew: `brew install --cask keeforge/tap/keeforge` installs the direct-download build, which then updates itself (#254). See [KeeForge/homebrew-tap](https://github.com/KeeForge/homebrew-tap) for the one-time `brew trust` step. - iPhone Duo support: opening the phone switches to the iPad layout, with the list beside the entry, and closing it switches back. The open group, the entry you were viewing, search, selected entries, and an unsaved new or edited entry or group all stay as they were. The same now holds when you resize KeeForge's window on iPad. - The password generator creates passwords up to 128 characters long; before, the length slider stopped at 64 (#272). - A protected custom field, once revealed in the entry editor, edits in a box that wraps and grows over several lines, like other custom fields. Before, it edited on a sin…",
+   "assets": [
+    {
+     "name": "KeeForge-1.22.0-b84.zip",
+     "size": 12716258,
+     "downloads": 56,
+     "url": "https://github.com/KeeForge/KeeForge/releases/download/v1.22.0/KeeForge-1.22.0-b84.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.21.0",
+   "name": "KeeForge 1.21.0",
+   "published_at": "2026-11-10T04:00:56Z",
+   "created_at": "2026-11-10T04:00:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.21.0",
+   "body": "This is **KeeForge 1.21.0, build 82**, for iPhone, iPad, and Mac. It is available on the App Store for all three, and as a notarized direct download for Mac. ### New features - Mac: use the SSH keys in your unlocked database with `ssh`, `git`, and other SSH clients. Turn on Settings → SSH Agent. Keys stop working as soon as the database locks, and none are written to disk (#163). - Generate passphrases made of random words, with your choice of word count and separator. iOS AutoFill uses the same settings (#187). - iPhone and iPad: Export Copy is now Share. Save a copy to Files, send it with AirDrop, or open it in another KeePass app (#117). - Choose how often Face ID, Touch ID, and Apple Watch can keep unlocking a database before KeeForge asks for its master password again, in Settings → Security → Require Master Password: every 14 days, every 30 days, or always. The default, Never, keeps unlocking as before. - Turn off the What's New sheet after updates in Settings → Display (#247). ### Changes - Face ID, Touch ID, and Apple Watch unlock a database much faster when it hasn't changed since you last opened it, in the app and in AutoFill. Cloud databases unlock faster too. - In Auto…",
+   "assets": [
+    {
+     "name": "KeeForge-1.21.0-b82.zip",
+     "size": 12070817,
+     "downloads": 53,
+     "url": "https://github.com/KeeForge/KeeForge/releases/download/v1.21.0/KeeForge-1.21.0-b82.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.20.0",
+   "name": "KeeForge 1.20.0",
+   "published_at": "2026-11-04T05:16:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.20.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeeForge-1.20.0-b78.zip"
+   ]
+  },
+  {
+   "tag": "v1.19.0",
+   "name": "KeeForge 1.19.0",
+   "published_at": "2026-10-20T03:43:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.19.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeeForge-1.19.0-b71.zip"
+   ]
+  },
+  {
+   "tag": "v1.18.0",
+   "name": "KeeForge 1.18.0",
+   "published_at": "2026-10-13T16:40:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.18.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeeForge-1.18.0-b70.zip"
+   ]
+  },
+  {
+   "tag": "v1.17.0-mac",
+   "name": "KeeForge 1.17.0 for Mac",
+   "published_at": "2026-10-03T23:12:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.17.0-mac",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeeForge-1.17.0-b60.zip"
+   ]
+  },
+  {
+   "tag": "v1.16.0",
+   "name": "KeeForge 1.16.0",
+   "published_at": "2026-09-22T00:16:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/KeeForge/KeeForge/releases/tag/v1.16.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "KeeForge-1.16.0-b51.zip"
+   ]
+  }
+ ]
+}

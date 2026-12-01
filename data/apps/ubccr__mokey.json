@@ -1,0 +1,693 @@
+{
+ "slug": "ubccr-mokey",
+ "id": "ubccr/mokey",
+ "name": "mokey",
+ "repo_name": "mokey",
+ "owner": "ubccr",
+ "description": "FreeIPA self-service account management portal",
+ "homepage": "",
+ "repo_url": "https://github.com/ubccr/mokey",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/2301947?v=4",
+ "icon_url": "https://github.com/ubccr.png?size=200",
+ "stars": 217,
+ "forks": 41,
+ "watchers": 12,
+ "open_issues": 24,
+ "language": "HTML",
+ "license": "BSD-3-Clause",
+ "topics": [
+  "freeipa",
+  "password-manager",
+  "self-service"
+ ],
+ "tags": [
+  "freeipa",
+  "password-manager",
+  "self-service"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2015-05-14T17:12:45Z",
+ "updated_at": "2026-10-30T06:58:57Z",
+ "pushed_at": "2026-10-16T00:11:45Z",
+ "releases_count": 19,
+ "assets_count": 44,
+ "total_downloads": 3119,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "deb",
+  "rpm",
+  "tar.gz"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb",
+   "rpm",
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.6.6",
+  "name": "v0.6.6",
+  "published_at": "2025-11-25T03:47:14Z",
+  "prerelease": false,
+  "url": "https://github.com/ubccr/mokey/releases/tag/v0.6.6",
+  "assets": [
+   {
+    "name": "checksums.txt",
+    "size": 275,
+    "downloads": 156,
+    "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "mokey-0.6.6-linux-x86_64.tar.gz",
+    "size": 12257608,
+    "downloads": 76,
+    "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey-0.6.6-linux-x86_64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "mokey-0.6.6-x86_64.rpm",
+    "size": 12789347,
+    "downloads": 226,
+    "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey-0.6.6-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "mokey_0.6.6_amd64.deb",
+    "size": 12290528,
+    "downloads": 23,
+    "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey_0.6.6_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2015-08-28T18:44:53Z",
+ "last_release_at": "2025-11-25T03:47:14Z",
+ "releases": [
+  {
+   "tag": "v0.6.6",
+   "name": "v0.6.6",
+   "published_at": "2025-11-25T03:47:14Z",
+   "created_at": "2025-11-25T03:43:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.6",
+   "body": "- Modify OIDC payload params (effects Hydra support)",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 275,
+     "downloads": 156,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "mokey-0.6.6-linux-x86_64.tar.gz",
+     "size": 12257608,
+     "downloads": 76,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey-0.6.6-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "mokey-0.6.6-x86_64.rpm",
+     "size": 12789347,
+     "downloads": 226,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey-0.6.6-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "mokey_0.6.6_amd64.deb",
+     "size": 12290528,
+     "downloads": 23,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.6/mokey_0.6.6_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.6.5",
+   "name": "v0.6.5",
+   "published_at": "2024-10-28T18:55:39Z",
+   "created_at": "2024-10-28T18:49:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.5",
+   "body": "- Update fiber, htmx (v2.0.3), hyperscript (v0.9.13) - Add config option to hide invalid username error on login [#92](https://github.com/ubccr/mokey/issues/92)",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 274,
+     "downloads": 41462,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.5/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "mokey-0.6.5-amd64.rpm",
+     "size": 11694082,
+     "downloads": 188,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.5/mokey-0.6.5-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "mokey-0.6.5-linux-x86_64.tar.gz",
+     "size": 11234432,
+     "downloads": 76,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.5/mokey-0.6.5-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "mokey_0.6.5_amd64.deb",
+     "size": 11700324,
+     "downloads": 40,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.5/mokey_0.6.5_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "v0.6.4",
+   "published_at": "2024-05-28T13:13:46Z",
+   "created_at": "2024-05-28T12:55:50Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.4",
+   "body": "- Update fiber - Add option to require admin verification [#121](https://github.com/ubccr/mokey/issues/121) - Fix OTP enabled bug [#125](https://github.com/ubccr/mokey/issues/125)",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 274,
+     "downloads": 7,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.4/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "mokey-0.6.4-amd64.rpm",
+     "size": 11408469,
+     "downloads": 77,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.4/mokey-0.6.4-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "mokey-0.6.4-linux-x86_64.tar.gz",
+     "size": 10935832,
+     "downloads": 21,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.4/mokey-0.6.4-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "mokey_0.6.4_amd64.deb",
+     "size": 11411282,
+     "downloads": 18,
+     "url": "https://github.com/ubccr/mokey/releases/download/v0.6.4/mokey_0.6.4_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "v0.6.3",
+   "published_at": "2023-02-10T01:05:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "mokey-0.6.3-amd64.rpm",
+    "mokey-0.6.3-linux-x86_64.tar.gz",
+    "mokey_0.6.3_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "v0.6.2",
+   "published_at": "2023-01-27T02:19:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "mokey-0.6.2-amd64.rpm",
+    "mokey-0.6.2-linux-x86_64.tar.gz",
+    "mokey_0.6.2_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "v0.6.1",
+   "published_at": "2023-01-26T14:26:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "mokey-0.6.1-amd64.rpm",
+    "mokey-0.6.1-linux-x86_64.tar.gz",
+    "mokey_0.6.1_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "v0.6.0",
+   "published_at": "2023-01-25T20:35:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.6.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "mokey-0.6.0-amd64.rpm",
+    "mokey-0.6.0-linux-x86_64.tar.gz",
+    "mokey_0.6.0_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.5.6",
+   "name": "v0.5.6",
+   "published_at": "2021-05-18T15:10:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.6-1.el7.x86_64.rpm",
+    "mokey-0.5.6-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.5.5",
+   "name": "v0.5.5",
+   "published_at": "2021-03-25T19:08:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.5-1.el7.x86_64.rpm",
+    "mokey-0.5.5-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.5.4",
+   "name": "v0.5.4",
+   "published_at": "2020-07-15T02:05:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.4-1.el7.x86_64.rpm",
+    "mokey-0.5.4-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.5.3",
+   "name": "v0.5.3",
+   "published_at": "2019-10-29T16:19:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.3-1.el7.x86_64.rpm",
+    "mokey-0.5.3-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.5.2",
+   "name": "v0.5.2",
+   "published_at": "2018-09-12T17:45:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.2-1.el7.x86_64.rpm",
+    "mokey-0.5.2-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.5.1",
+   "name": "v0.5.1",
+   "published_at": "2018-09-12T14:44:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.5.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.5.1-1.el7.x86_64.rpm",
+    "mokey-0.5.1-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.6",
+   "name": "v0.0.6",
+   "published_at": "2018-01-09T14:37:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.0.6-14.el7.centos.x86_64.rpm",
+    "mokey-0.0.6-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.5",
+   "name": "v0.0.5",
+   "published_at": "2017-08-01T19:09:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.0.5-7.el7.centos.x86_64.rpm",
+    "mokey-0.0.5-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.4",
+   "name": "v0.0.4",
+   "published_at": "2015-09-03T14:04:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.0.4-1.el7.centos.x86_64.rpm",
+    "mokey-0.0.4-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.3",
+   "name": "v0.0.3",
+   "published_at": "2015-09-02T19:45:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.0.3-1.el7.centos.x86_64.rpm",
+    "mokey-0.0.3-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.2",
+   "name": "v0.0.2",
+   "published_at": "2015-08-29T05:55:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "mokey-0.0.2-1.el7.centos.x86_64.rpm",
+    "mokey-0.0.2-linux-amd64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.0.1",
+   "name": "v0.0.1",
+   "published_at": "2015-08-28T18:44:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ubccr/mokey/releases/tag/v0.0.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mokey-0.0.1-linux-amd64.tar.gz"
+   ]
+  }
+ ]
+}

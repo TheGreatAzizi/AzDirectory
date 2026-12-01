@@ -1,0 +1,2661 @@
+{
+ "slug": "fwdai-rowel",
+ "id": "fwdai/rowel",
+ "name": "rowel",
+ "repo_name": "rowel",
+ "owner": "fwdai",
+ "description": "The free, offline vault for your sensitive data: a local-first secrets and password manager that AI agents can use without seeing your keys.",
+ "homepage": "https://rowel.app",
+ "repo_url": "https://github.com/fwdai/rowel",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/217334510?v=4",
+ "icon_url": "https://github.com/fwdai.png?size=200",
+ "stars": 977,
+ "forks": 82,
+ "watchers": 55,
+ "open_issues": 6,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "ai-agents",
+  "claude-code",
+  "credentials",
+  "cryptography",
+  "dotenv",
+  "encryption",
+  "linux",
+  "local-first",
+  "macos",
+  "mcp",
+  "mcp-server",
+  "passkeys",
+  "password-manager",
+  "privacy",
+  "privacy-tools",
+  "secrets-manager",
+  "security",
+  "ssh-keys",
+  "tauri",
+  "windows"
+ ],
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "credentials",
+  "cryptography",
+  "dotenv",
+  "encryption",
+  "linux",
+  "local-first",
+  "macos",
+  "mcp",
+  "mcp-server",
+  "passkeys",
+  "password-manager",
+  "privacy",
+  "privacy-tools",
+  "secrets-manager",
+  "security",
+  "ssh-keys",
+  "tauri",
+  "windows"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2019-06-30T14:09:08Z",
+ "updated_at": "2026-12-01T10:32:43Z",
+ "pushed_at": "2026-12-01T14:41:34Z",
+ "releases_count": 30,
+ "assets_count": 266,
+ "total_downloads": 45516,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "pkg",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "universal",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "dmg",
+   "pkg",
+   "zip"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "universal"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "universal"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.2.2",
+  "name": "v1.2.2",
+  "published_at": "2026-11-27T04:46:47Z",
+  "prerelease": false,
+  "url": "https://github.com/fwdai/rowel/releases/tag/v1.2.2",
+  "assets": [
+   {
+    "name": "latest.json",
+    "size": 6936,
+    "downloads": 163,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/latest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Rowel-1.2.2-1.x86_64.rpm",
+    "size": 25080395,
+    "downloads": 4,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel-1.2.2-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel-1.2.2-1.x86_64.rpm.sig",
+    "size": 432,
+    "downloads": 2,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel-1.2.2-1.x86_64.rpm.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rowel-1.2.2-aarch64-unknown-linux-gnu.tar.gz",
+    "size": 7060107,
+    "downloads": 3,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-aarch64-unknown-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rowel-1.2.2-universal-apple-darwin.zip",
+    "size": 12586437,
+    "downloads": 32,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-universal-apple-darwin.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rowel-1.2.2-x86_64-pc-windows-msvc.zip",
+    "size": 5721402,
+    "downloads": 17,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-x86_64-pc-windows-msvc.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rowel-1.2.2-x86_64-unknown-linux-gnu.tar.gz",
+    "size": 6673371,
+    "downloads": 10,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-x86_64-unknown-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rowel-js.cdx.json",
+    "size": 79499,
+    "downloads": 4,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-js.cdx.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rowel-rust.cdx.json",
+    "size": 716795,
+    "downloads": 4,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-rust.cdx.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rowel_0.2.1_chromium.zip",
+    "size": 973835,
+    "downloads": 10,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel_0.2.1_chromium.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rowel_0.2.1_firefox.zip",
+    "size": 973842,
+    "downloads": 11,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel_0.2.1_firefox.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Rowel_1.2.2_amd64.AppImage",
+    "size": 106334712,
+    "downloads": 11,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_amd64.AppImage.sig",
+    "size": 436,
+    "downloads": 2,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.AppImage.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_amd64.deb",
+    "size": 25078150,
+    "downloads": 31,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_amd64.deb.sig",
+    "size": 428,
+    "downloads": 2,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.deb.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_universal.app.tar.gz",
+    "size": 46062163,
+    "downloads": 10,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.app.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Rowel_1.2.2_universal.app.tar.gz.sig",
+    "size": 420,
+    "downloads": 2,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.app.tar.gz.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_universal.dmg",
+    "size": 45717729,
+    "downloads": 132,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_x64-setup.exe",
+    "size": 14999704,
+    "downloads": 146,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_1.2.2_x64-setup.exe.sig",
+    "size": 432,
+    "downloads": 2,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_x64-setup.exe.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Rowel_amd64.AppImage",
+    "size": 106334712,
+    "downloads": 10,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_amd64.deb",
+    "size": 25078150,
+    "downloads": 18,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_universal.dmg",
+    "size": 45717729,
+    "downloads": 66,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_universal.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_x64-setup.exe",
+    "size": 14999704,
+    "downloads": 34,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Rowel_x86_64.rpm",
+    "size": 25080395,
+    "downloads": 10,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 612,
+    "downloads": 6,
+    "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-01-20T21:39:48Z",
+ "last_release_at": "2026-11-27T04:46:47Z",
+ "releases": [
+  {
+   "tag": "v1.2.2",
+   "name": "v1.2.2",
+   "published_at": "2026-11-27T04:46:47Z",
+   "created_at": "2026-11-27T03:15:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.2.2",
+   "body": "## What's Changed * docs(readme): link the iOS app on the App Store by @alchaplinsky in https://github.com/fwdai/rowel/pull/740 * fix(extension): Portuguese store description, rowel.app homepage, 0.2.1 by @alchaplinsky in https://github.com/fwdai/rowel/pull/739 * feat(identity): native cards for licences, ID cards and residence permits by @alchaplinsky in https://github.com/fwdai/rowel/pull/738 * feat(scan): read any identity document, with the holder's photo by @alchaplinsky in https://github.com/fwdai/rowel/pull/737 * chore(release): bump version to 1.2.2 by @alchaplinsky in https://github.com/fwdai/rowel/pull/741 **Full Changelog**: https://github.com/fwdai/rowel/compare/v1.2.1...v1.2.2",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 6936,
+     "downloads": 163,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.2-1.x86_64.rpm",
+     "size": 25080395,
+     "downloads": 4,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel-1.2.2-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.2-1.x86_64.rpm.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel-1.2.2-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-1.2.2-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 7060107,
+     "downloads": 3,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-aarch64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.2-universal-apple-darwin.zip",
+     "size": 12586437,
+     "downloads": 32,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-universal-apple-darwin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.2-x86_64-pc-windows-msvc.zip",
+     "size": 5721402,
+     "downloads": 17,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-x86_64-pc-windows-msvc.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.2-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 6673371,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-1.2.2-x86_64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-js.cdx.json",
+     "size": 79499,
+     "downloads": 4,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-js.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-rust.cdx.json",
+     "size": 716795,
+     "downloads": 4,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel-rust.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel_0.2.1_chromium.zip",
+     "size": 973835,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel_0.2.1_chromium.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel_0.2.1_firefox.zip",
+     "size": 973842,
+     "downloads": 11,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/rowel_0.2.1_firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.2_amd64.AppImage",
+     "size": 106334712,
+     "downloads": 11,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_amd64.AppImage.sig",
+     "size": 436,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_amd64.deb",
+     "size": 25078150,
+     "downloads": 31,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_amd64.deb.sig",
+     "size": 428,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_universal.app.tar.gz",
+     "size": 46062163,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.2_universal.app.tar.gz.sig",
+     "size": 420,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_universal.dmg",
+     "size": 45717729,
+     "downloads": 132,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_x64-setup.exe",
+     "size": 14999704,
+     "downloads": 146,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.2_x64-setup.exe.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.AppImage",
+     "size": 106334712,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.deb",
+     "size": 25078150,
+     "downloads": 18,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_universal.dmg",
+     "size": 45717729,
+     "downloads": 66,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x64-setup.exe",
+     "size": 14999704,
+     "downloads": 34,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x86_64.rpm",
+     "size": 25080395,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 612,
+     "downloads": 6,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 17
+  },
+  {
+   "tag": "v1.2.1",
+   "name": "v1.2.1",
+   "published_at": "2026-11-25T03:17:30Z",
+   "created_at": "2026-11-24T15:55:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.2.1",
+   "body": "## What's Changed * feat(android): generate the Android project and build the app for it by @alchaplinsky in https://github.com/fwdai/rowel/pull/721 * feat(android): sensitive clipboard, screen-capture block and no backup by @alchaplinsky in https://github.com/fwdai/rowel/pull/722 * feat(android): Google Drive and Dropbox sign-in by @alchaplinsky in https://github.com/fwdai/rowel/pull/723 * feat(android): biometric unlock through the Android Keystore by @alchaplinsky in https://github.com/fwdai/rowel/pull/725 * feat(android): fit the phone shell to system bars, the keyboard and Back by @alchaplinsky in https://github.com/fwdai/rowel/pull/724 * fix(grants): drop file grants when their vault stops being the open one by @alchaplinsky in https://github.com/fwdai/rowel/pull/728 * feat(android): export, picked files and camera captures by @alchaplinsky in https://github.com/fwdai/rowel/pull/726 * Curate the shortcut cheat sheet and hide it on mobile by @alchaplinsky in https://github.com/fwdai/rowel/pull/729 * Let users move keyboard shortcuts to other keys by @alchaplinsky in https://github.com/fwdai/rowel/pull/730 * fix(lock): show the master password in a native input so it never spi…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 6936,
+     "downloads": 69,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.1-1.x86_64.rpm",
+     "size": 25108961,
+     "downloads": 3,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel-1.2.1-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.1-1.x86_64.rpm.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel-1.2.1-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-1.2.1-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 7054917,
+     "downloads": 3,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-1.2.1-aarch64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.1-universal-apple-darwin.zip",
+     "size": 12585220,
+     "downloads": 15,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-1.2.1-universal-apple-darwin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.1-x86_64-pc-windows-msvc.zip",
+     "size": 5718586,
+     "downloads": 8,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-1.2.1-x86_64-pc-windows-msvc.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.1-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 6673199,
+     "downloads": 6,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-1.2.1-x86_64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-js.cdx.json",
+     "size": 79500,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-js.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-rust.cdx.json",
+     "size": 716638,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel-rust.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel_0.2.0_chromium.zip",
+     "size": 973819,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel_0.2.0_chromium.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel_0.2.0_firefox.zip",
+     "size": 973831,
+     "downloads": 9,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/rowel_0.2.0_firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.1_amd64.AppImage",
+     "size": 106355192,
+     "downloads": 11,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_amd64.AppImage.sig",
+     "size": 436,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_amd64.deb",
+     "size": 25104042,
+     "downloads": 14,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_amd64.deb.sig",
+     "size": 428,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_universal.app.tar.gz",
+     "size": 45838729,
+     "downloads": 7,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_universal.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.1_universal.app.tar.gz.sig",
+     "size": 420,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_universal.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_universal.dmg",
+     "size": 45485964,
+     "downloads": 56,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_x64-setup.exe",
+     "size": 14901615,
+     "downloads": 101,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.1_x64-setup.exe.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_1.2.1_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.AppImage",
+     "size": 106355192,
+     "downloads": 9,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.deb",
+     "size": 25104042,
+     "downloads": 17,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_universal.dmg",
+     "size": 45485964,
+     "downloads": 40,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x64-setup.exe",
+     "size": 14901615,
+     "downloads": 28,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x86_64.rpm",
+     "size": 25108961,
+     "downloads": 14,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/Rowel_x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 612,
+     "downloads": 6,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.1/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 17
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "v1.2.0",
+   "published_at": "2026-11-24T00:34:38Z",
+   "created_at": "2026-11-23T16:42:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.2.0",
+   "body": "## What's Changed * feat(entry): suggest known usernames in a login's username and email by @alchaplinsky in https://github.com/fwdai/rowel/pull/697 * chore: ignore .vscode by @alchaplinsky in https://github.com/fwdai/rowel/pull/698 * feat(copy): copy a login's password and one-time code as one string by @alchaplinsky in https://github.com/fwdai/rowel/pull/701 * chore(deps): bump the tauri-rust group in /src-tauri with 3 updates by @dependabot[bot] in https://github.com/fwdai/rowel/pull/700 * fix(extension): serve a document only the logins fetched for its own origin by @alchaplinsky in https://github.com/fwdai/rowel/pull/702 * fix(proxy): send a value straight to its host, in the clear only to this machine by @alchaplinsky in https://github.com/fwdai/rowel/pull/703 * fix(sync): refuse a pack under a replaced password once the account has moved on by @alchaplinsky in https://github.com/fwdai/rowel/pull/704 * fix(agents): a grant request names one place in one mode, as the dialog shows it by @alchaplinsky in https://github.com/fwdai/rowel/pull/705 * chore(deps): bump url to 2.5.9 for RUSTSEC-2026-0592 by @alchaplinsky in https://github.com/fwdai/rowel/pull/709 * ci: keep the signin…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 6936,
+     "downloads": 68,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.0-1.x86_64.rpm",
+     "size": 25099604,
+     "downloads": 6,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel-1.2.0-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel-1.2.0-1.x86_64.rpm.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel-1.2.0-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-1.2.0-aarch64-unknown-linux-gnu.tar.gz",
+     "size": 7058247,
+     "downloads": 4,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-1.2.0-aarch64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.0-universal-apple-darwin.zip",
+     "size": 12585957,
+     "downloads": 5,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-1.2.0-universal-apple-darwin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.0-x86_64-pc-windows-msvc.zip",
+     "size": 5718626,
+     "downloads": 12,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-1.2.0-x86_64-pc-windows-msvc.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-1.2.0-x86_64-unknown-linux-gnu.tar.gz",
+     "size": 6672552,
+     "downloads": 10,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-1.2.0-x86_64-unknown-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel-js.cdx.json",
+     "size": 79499,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-js.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel-rust.cdx.json",
+     "size": 715321,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel-rust.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rowel_0.2.0_chromium.zip",
+     "size": 973819,
+     "downloads": 9,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel_0.2.0_chromium.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rowel_0.2.0_firefox.zip",
+     "size": 973831,
+     "downloads": 8,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/rowel_0.2.0_firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.0_amd64.AppImage",
+     "size": 106359288,
+     "downloads": 17,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_amd64.AppImage.sig",
+     "size": 436,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_amd64.deb",
+     "size": 25095664,
+     "downloads": 19,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_amd64.deb.sig",
+     "size": 428,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_universal.app.tar.gz",
+     "size": 45863442,
+     "downloads": 8,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_universal.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rowel_1.2.0_universal.app.tar.gz.sig",
+     "size": 420,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_universal.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_universal.dmg",
+     "size": 45497565,
+     "downloads": 59,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_x64-setup.exe",
+     "size": 14843925,
+     "downloads": 94,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_1.2.0_x64-setup.exe.sig",
+     "size": 432,
+     "downloads": 2,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_1.2.0_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.AppImage",
+     "size": 106359288,
+     "downloads": 25,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_amd64.deb",
+     "size": 25095664,
+     "downloads": 14,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_universal.dmg",
+     "size": 45497565,
+     "downloads": 46,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x64-setup.exe",
+     "size": 14843925,
+     "downloads": 18,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rowel_x86_64.rpm",
+     "size": 25099604,
+     "downloads": 8,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/Rowel_x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 612,
+     "downloads": 4,
+     "url": "https://github.com/fwdai/rowel/releases/download/v1.2.0/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 17
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "v1.1.2",
+   "published_at": "2026-11-20T09:00:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.1.2",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "zip",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 17,
+   "assets": [
+    "Rowel-1.1.2-1.x86_64.rpm",
+    "rowel-1.1.2-aarch64-unknown-linux-gnu.tar.gz",
+    "rowel-1.1.2-universal-apple-darwin.zip",
+    "rowel-1.1.2-x86_64-pc-windows-msvc.zip",
+    "rowel-1.1.2-x86_64-unknown-linux-gnu.tar.gz",
+    "rowel_0.2.0_chromium.zip",
+    "rowel_0.2.0_firefox.zip",
+    "Rowel_1.1.2_amd64.AppImage",
+    "Rowel_1.1.2_amd64.deb",
+    "Rowel_1.1.2_universal.app.tar.gz",
+    "Rowel_1.1.2_universal.dmg",
+    "Rowel_1.1.2_x64-setup.exe",
+    "Rowel_amd64.AppImage",
+    "Rowel_amd64.deb",
+    "Rowel_universal.dmg",
+    "Rowel_x64-setup.exe",
+    "Rowel_x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v1.1.1",
+   "name": "v1.1.1",
+   "published_at": "2026-11-05T06:43:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.1.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "zip",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 17,
+   "assets": [
+    "Rowel-1.1.1-1.x86_64.rpm",
+    "rowel-1.1.1-aarch64-unknown-linux-gnu.tar.gz",
+    "rowel-1.1.1-universal-apple-darwin.zip",
+    "rowel-1.1.1-x86_64-pc-windows-msvc.zip",
+    "rowel-1.1.1-x86_64-unknown-linux-gnu.tar.gz",
+    "rowel_0.2.0_chromium.zip",
+    "rowel_0.2.0_firefox.zip",
+    "Rowel_1.1.1_amd64.AppImage",
+    "Rowel_1.1.1_amd64.deb",
+    "Rowel_1.1.1_universal.app.tar.gz",
+    "Rowel_1.1.1_universal.dmg",
+    "Rowel_1.1.1_x64-setup.exe",
+    "Rowel_amd64.AppImage",
+    "Rowel_amd64.deb",
+    "Rowel_universal.dmg",
+    "Rowel_x64-setup.exe",
+    "Rowel_x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2026-10-27T14:14:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "zip",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 17,
+   "assets": [
+    "Rowel-1.1.0-1.x86_64.rpm",
+    "rowel-1.1.0-aarch64-unknown-linux-gnu.tar.gz",
+    "rowel-1.1.0-universal-apple-darwin.zip",
+    "rowel-1.1.0-x86_64-pc-windows-msvc.zip",
+    "rowel-1.1.0-x86_64-unknown-linux-gnu.tar.gz",
+    "rowel_0.2.0_chromium.zip",
+    "rowel_0.2.0_firefox.zip",
+    "Rowel_1.1.0_amd64.AppImage",
+    "Rowel_1.1.0_amd64.deb",
+    "Rowel_1.1.0_universal.app.tar.gz",
+    "Rowel_1.1.0_universal.dmg",
+    "Rowel_1.1.0_x64-setup.exe",
+    "Rowel_amd64.AppImage",
+    "Rowel_amd64.deb",
+    "Rowel_universal.dmg",
+    "Rowel_x64-setup.exe",
+    "Rowel_x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v1.0.4",
+   "name": "v1.0.4",
+   "published_at": "2026-10-23T06:16:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.4",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 11,
+   "assets": [
+    "Rowel-1.0.4-1.x86_64.rpm",
+    "Rowel_1.0.4_amd64.AppImage",
+    "Rowel_1.0.4_amd64.deb",
+    "Rowel_1.0.4_universal.app.tar.gz",
+    "Rowel_1.0.4_universal.dmg",
+    "Rowel_1.0.4_x64-setup.exe",
+    "Rowel_amd64.AppImage",
+    "Rowel_amd64.deb",
+    "Rowel_universal.dmg",
+    "Rowel_x64-setup.exe",
+    "Rowel_x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v1.0.3",
+   "name": "v1.0.3",
+   "published_at": "2026-10-15T11:26:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.3",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 11,
+   "assets": [
+    "Rowel-1.0.3-1.x86_64.rpm",
+    "Rowel_1.0.3_amd64.AppImage",
+    "Rowel_1.0.3_amd64.deb",
+    "Rowel_1.0.3_universal.app.tar.gz",
+    "Rowel_1.0.3_universal.dmg",
+    "Rowel_1.0.3_x64-setup.exe",
+    "Rowel_amd64.AppImage",
+    "Rowel_amd64.deb",
+    "Rowel_universal.dmg",
+    "Rowel_x64-setup.exe",
+    "Rowel_x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v1.0.2",
+   "name": "v1.0.2",
+   "published_at": "2026-10-13T16:10:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.2",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.2-1.x86_64.rpm",
+    "Rowel_1.0.2_amd64.AppImage",
+    "Rowel_1.0.2_amd64.deb",
+    "Rowel_1.0.2_universal.app.tar.gz",
+    "Rowel_1.0.2_universal.dmg",
+    "Rowel_1.0.2_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.1",
+   "name": "v1.0.1",
+   "published_at": "2026-10-13T01:59:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.1-1.x86_64.rpm",
+    "Rowel_1.0.1_amd64.AppImage",
+    "Rowel_1.0.1_amd64.deb",
+    "Rowel_1.0.1_universal.app.tar.gz",
+    "Rowel_1.0.1_universal.dmg",
+    "Rowel_1.0.1_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "published_at": "2026-10-02T08:06:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-1.x86_64.rpm",
+    "Rowel_1.0.0_amd64.AppImage",
+    "Rowel_1.0.0_amd64.deb",
+    "Rowel_1.0.0_universal.app.tar.gz",
+    "Rowel_1.0.0_universal.dmg",
+    "Rowel_1.0.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.8",
+   "name": "v1.0.0-alpha.8",
+   "published_at": "2026-09-30T10:54:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.8",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.8-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.8_amd64.AppImage",
+    "Rowel_1.0.0-alpha.8_amd64.deb",
+    "Rowel_1.0.0-alpha.8_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.8_universal.dmg",
+    "Rowel_1.0.0-alpha.8_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.7",
+   "name": "v1.0.0-alpha.7",
+   "published_at": "2026-09-25T17:53:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.7",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.7-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.7_amd64.AppImage",
+    "Rowel_1.0.0-alpha.7_amd64.deb",
+    "Rowel_1.0.0-alpha.7_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.7_universal.dmg",
+    "Rowel_1.0.0-alpha.7_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.6",
+   "name": "v1.0.0-alpha.6",
+   "published_at": "2026-09-24T07:18:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.6",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.6-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.6_amd64.AppImage",
+    "Rowel_1.0.0-alpha.6_amd64.deb",
+    "Rowel_1.0.0-alpha.6_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.6_universal.dmg",
+    "Rowel_1.0.0-alpha.6_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.5",
+   "name": "v1.0.0-alpha.5",
+   "published_at": "2026-09-23T08:56:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.5",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.5-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.5_amd64.AppImage",
+    "Rowel_1.0.0-alpha.5_amd64.deb",
+    "Rowel_1.0.0-alpha.5_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.5_universal.dmg",
+    "Rowel_1.0.0-alpha.5_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.4",
+   "name": "v1.0.0-alpha.4",
+   "published_at": "2026-09-22T08:28:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.4",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.4-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.4_amd64.AppImage",
+    "Rowel_1.0.0-alpha.4_amd64.deb",
+    "Rowel_1.0.0-alpha.4_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.4_universal.dmg",
+    "Rowel_1.0.0-alpha.4_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.3",
+   "name": "v1.0.0-alpha.3",
+   "published_at": "2026-09-22T03:28:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.3",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.3-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.3_amd64.AppImage",
+    "Rowel_1.0.0-alpha.3_amd64.deb",
+    "Rowel_1.0.0-alpha.3_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.3_universal.dmg",
+    "Rowel_1.0.0-alpha.3_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.2",
+   "name": "v1.0.0-alpha.2",
+   "published_at": "2026-09-20T17:02:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.2",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.2-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.2_amd64.AppImage",
+    "Rowel_1.0.0-alpha.2_amd64.deb",
+    "Rowel_1.0.0-alpha.2_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.2_universal.dmg",
+    "Rowel_1.0.0-alpha.2_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.0.0-alpha.1",
+   "name": "v1.0.0-alpha.1",
+   "published_at": "2026-09-20T07:31:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v1.0.0-alpha.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Rowel-1.0.0-alpha.1-1.x86_64.rpm",
+    "Rowel_1.0.0-alpha.1_amd64.AppImage",
+    "Rowel_1.0.0-alpha.1_amd64.deb",
+    "Rowel_1.0.0-alpha.1_universal.app.tar.gz",
+    "Rowel_1.0.0-alpha.1_universal.dmg",
+    "Rowel_1.0.0-alpha.1_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v0.6.13",
+   "name": "0.6.13",
+   "published_at": "2023-02-09T14:14:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.13",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.13-mac.zip",
+    "Swifty-0.6.13.AppImage",
+    "Swifty-0.6.13.dmg",
+    "Swifty-0.6.13.pkg",
+    "Swifty-0.6.13.x86_64.rpm",
+    "Swifty-Setup-0.6.13.exe",
+    "Swifty_0.6.13_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.12",
+   "name": "0.6.12",
+   "published_at": "2023-01-30T14:23:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.12",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Swifty-0.6.12-mac.zip",
+    "Swifty-0.6.12.AppImage",
+    "Swifty-0.6.12.dmg",
+    "Swifty-0.6.12.x86_64.rpm",
+    "Swifty-Setup-0.6.12.exe",
+    "Swifty_0.6.12_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.11",
+   "name": "0.6.11",
+   "published_at": "2022-12-18T15:59:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.11",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.11-mac.zip",
+    "Swifty-0.6.11.AppImage",
+    "Swifty-0.6.11.dmg",
+    "Swifty-0.6.11.pkg",
+    "Swifty-0.6.11.x86_64.rpm",
+    "Swifty-Setup-0.6.11.exe",
+    "Swifty_0.6.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.10",
+   "name": "Handle offline error in auto updater",
+   "published_at": "2022-11-08T09:07:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.10",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.10-mac.zip",
+    "Swifty-0.6.10.AppImage",
+    "Swifty-0.6.10.dmg",
+    "Swifty-0.6.10.pkg",
+    "Swifty-0.6.10.x86_64.rpm",
+    "Swifty-Setup-0.6.10.exe",
+    "Swifty_0.6.10_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.9",
+   "name": "Bugfix",
+   "published_at": "2022-11-06T23:21:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.9",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.9-mac.zip",
+    "Swifty-0.6.9.AppImage",
+    "Swifty-0.6.9.dmg",
+    "Swifty-0.6.9.pkg",
+    "Swifty-0.6.9.x86_64.rpm",
+    "Swifty-Setup-0.6.9.exe",
+    "Swifty_0.6.9_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.8",
+   "name": "Fix localised interface",
+   "published_at": "2022-11-06T18:14:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.8",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.8-mac.zip",
+    "Swifty-0.6.8.AppImage",
+    "Swifty-0.6.8.dmg",
+    "Swifty-0.6.8.pkg",
+    "Swifty-0.6.8.x86_64.rpm",
+    "Swifty-Setup-0.6.8.exe",
+    "Swifty_0.6.8_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.7",
+   "name": "Add languages (DE and UK) and bugfixes",
+   "published_at": "2022-10-30T17:17:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.7",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.7-mac.zip",
+    "Swifty-0.6.7.AppImage",
+    "Swifty-0.6.7.dmg",
+    "Swifty-0.6.7.pkg",
+    "Swifty-0.6.7.x86_64.rpm",
+    "Swifty-Setup-0.6.7.exe",
+    "Swifty_0.6.7_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.6",
+   "name": "Add language setting",
+   "published_at": "2021-08-16T19:49:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.6-mac.zip",
+    "Swifty-0.6.6.AppImage",
+    "Swifty-0.6.6.dmg",
+    "Swifty-0.6.6.pkg",
+    "Swifty-0.6.6.x86_64.rpm",
+    "Swifty-Setup-0.6.6.exe",
+    "Swifty_0.6.6_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.5",
+   "name": "Add i18n with en, ru and tr translations",
+   "published_at": "2021-05-16T08:27:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.5-mac.zip",
+    "Swifty-0.6.5.AppImage",
+    "Swifty-0.6.5.dmg",
+    "Swifty-0.6.5.pkg",
+    "Swifty-0.6.5.x86_64.rpm",
+    "Swifty-Setup-0.6.5.exe",
+    "Swifty_0.6.5_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "Fix saving vault file to hard drive",
+   "published_at": "2021-01-27T21:32:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.4-mac.zip",
+    "Swifty-0.6.4.AppImage",
+    "Swifty-0.6.4.dmg",
+    "Swifty-0.6.4.pkg",
+    "Swifty-0.6.4.x86_64.rpm",
+    "Swifty-Setup-0.6.4.exe",
+    "Swifty_0.6.4_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "Update dependencies",
+   "published_at": "2021-01-20T21:39:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fwdai/rowel/releases/tag/v0.6.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg",
+    "pkg",
+    "rpm",
+    "exe",
+    "deb"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Swifty-0.6.3-mac.zip",
+    "Swifty-0.6.3.AppImage",
+    "Swifty-0.6.3.dmg",
+    "Swifty-0.6.3.pkg",
+    "Swifty-0.6.3.x86_64.rpm",
+    "Swifty-Setup-0.6.3.exe",
+    "Swifty_0.6.3_amd64.deb"
+   ]
+  }
+ ]
+}
