@@ -2,17 +2,30 @@
 (function () {
   "use strict";
 
+  var PLATFORM_MARKS = {
+    windows: "W", linux: "L", macos: "M", android: "A", ios: "i",
+    bsd: "B", solaris: "S", java: "J", web: "@", any: "*"
+  };
+
+  function platformMark(id) {
+    var letter = PLATFORM_MARKS[id] || "?";
+    return '<svg class="tile-glyph" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">' +
+      '<rect x="1.25" y="1.25" width="21.5" height="21.5" rx="5" fill="none" stroke="currentColor" stroke-width="1.4"/>' +
+      '<text x="12" y="16.6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" ' +
+      'font-size="11.5" font-weight="700" fill="currentColor">' + window.Az.escapeHtml(letter) + "</text></svg>";
+  }
+
   var PLATFORM_META = [
-    { id: "windows", icon: "\u25A3", href: "browse.html?os=windows" },
-    { id: "linux", icon: "\u2699", href: "browse.html?os=linux" },
-    { id: "macos", icon: "\u25CF", href: "browse.html?os=macos" },
-    { id: "android", icon: "\u25B2", href: "browse.html?os=android" },
-    { id: "ios", icon: "\u25E6", href: "browse.html?os=ios" },
-    { id: "bsd", icon: "\u2696", href: "browse.html?os=bsd" },
-    { id: "solaris", icon: "\u2600", href: "browse.html?os=solaris" },
-    { id: "java", icon: "\u2615", href: "browse.html?os=java" },
-    { id: "web", icon: "\u25CE", href: "browse.html?os=web" },
-    { id: "any", icon: "\u25C8", href: "browse.html?os=any" }
+    { id: "windows", href: "browse.html?os=windows" },
+    { id: "linux", href: "browse.html?os=linux" },
+    { id: "macos", href: "browse.html?os=macos" },
+    { id: "android", href: "browse.html?os=android" },
+    { id: "ios", href: "browse.html?os=ios" },
+    { id: "bsd", href: "browse.html?os=bsd" },
+    { id: "solaris", href: "browse.html?os=solaris" },
+    { id: "java", href: "browse.html?os=java" },
+    { id: "web", href: "browse.html?os=web" },
+    { id: "any", href: "browse.html?os=any" }
   ];
 
   function t(key, fallback) {
@@ -47,7 +60,7 @@
     target.innerHTML = PLATFORM_META.map(function (meta) {
       var count = counts[meta.id] || 0;
       return '<a class="tile os-tile" data-os="' + meta.id + '" href="' + window.Az.base + meta.href + '">' +
-        '<span class="tile-icon">' + meta.icon + "</span>" +
+        '<span class="tile-icon">' + platformMark(meta.id) + "</span>" +
         "<h3>" + window.Az.escapeHtml(window.Az.platformLabel(meta.id)) + "</h3>" +
         '<span class="tile-count">' + window.Az.formatNumber(count) + " " + window.Az.escapeHtml(t("applications", "applications")) + "</span>" +
         "</a>";

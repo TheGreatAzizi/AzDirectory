@@ -168,7 +168,7 @@ HEADER = """<header class="site-header">
       <img src="{base}assets/logo.svg" alt="" width="34" height="34">
       <span class="brand-text"><strong>{site_name}</strong><small>{site_tagline}</small></span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:menu">☰</button>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:menu"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
     <nav id="site-nav" class="site-nav">
       <a href="{base}browse.html" data-i18n="browse">Browse</a>
       <a href="{base}stats.html" data-i18n="stats">Stats</a>
@@ -440,7 +440,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
       <p class="app-description">{esc(record.get('description', '') or 'No description provided.')}</p>
       <div class="badges">{platform_html}{format_html}</div>
       <div class="app-stats">
-        <span>★ {stars:,} stars</span><span>⑂ {forks:,} forks</span><span>{esc(language)}</span><span>{esc(license_name)}</span>
+        <span><span class="meta-with-icon"><svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>{stars:,} stars</span></span><span>{forks:,} forks</span><span>{esc(language)}</span><span>{esc(license_name)}</span>
       </div>
     </div>
     <div class="app-hero-actions">
