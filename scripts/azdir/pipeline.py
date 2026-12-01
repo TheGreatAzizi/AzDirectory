@@ -204,18 +204,35 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
     known_repos: dict[str, dict[str, Any]] = state["repos"]
     now = utcnow().timestamp()
 
+    # Load already-catalogued apps so we can skip them entirely - the weekly
+    # update run should only hunt for *new* repositories, not re-examine the
+    # ones that are already on the site.
+    apps_dir = options.data_dir / "apps"
+    apps_dir.mkdir(parents=True, exist_ok=True)
+    existing: dict[str, dict[str, Any]] = {}
+    for path in sorted(apps_dir.glob("*.json")):
+        record = read_json(path)
+        if isinstance(record, dict) and record.get("id"):
+            existing[record["id"].lower()] = record
+
     def is_due(entry: dict[str, Any]) -> bool:
         last = float(entry.get("scanned_at") or 0)
         return (now - last) > options.rescan_hours * 3600
 
     worklist: list[tuple[str, str]] = []  # (repo, source)
     for repo in sorted(seeds):
+        if repo.lower() in existing:
+            continue                      # already on the site - ignore
         worklist.append((repo, "seed"))
     for repo in sorted(discovered_now):
+        if repo.lower() in existing:
+            continue                      # already on the site - ignore
         worklist.append((repo, "discovery"))
     for repo, entry in sorted(known_repos.items()):
         if repo in seeds or repo in discovered_now:
             continue
+        if repo.lower() in existing:
+            continue                      # already on the site - ignore
         if is_due(entry):
             worklist.append((repo, entry.get("source", "discovery")))
 
@@ -233,12 +250,6 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
     # ------------------------------------------------------------------ #
     apps_dir = options.data_dir / "apps"
     apps_dir.mkdir(parents=True, exist_ok=True)
-
-    existing: dict[str, dict[str, Any]] = {}
-    for path in sorted(apps_dir.glob("*.json")):
-        record = read_json(path)
-        if isinstance(record, dict) and record.get("id"):
-            existing[record["id"].lower()] = record
 
     seen_repos: set[str] = set()
     for repo, source in worklist:
