@@ -1,0 +1,908 @@
+{
+ "slug": "routinemiku-apkstart",
+ "id": "RoutineMiku/apkstart",
+ "name": "apkstart",
+ "repo_name": "apkstart",
+ "owner": "RoutineMiku",
+ "description": "Windows 上的安卓应用运行器：双击 APK 即装，应用以独立窗口与桌面图标运行，自持 QEMU 运行时",
+ "homepage": "",
+ "repo_url": "https://github.com/RoutineMiku/apkstart",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/52089759?v=4",
+ "icon_url": "https://github.com/RoutineMiku.png?size=200",
+ "stars": 10831,
+ "forks": 1042,
+ "watchers": 30,
+ "open_issues": 143,
+ "language": "JavaScript",
+ "license": "MIT",
+ "topics": [
+  "android",
+  "android-x86",
+  "apk",
+  "electron",
+  "emulator",
+  "freeform",
+  "qemu",
+  "windows",
+  "wsa"
+ ],
+ "tags": [
+  "android",
+  "android-x86",
+  "apk",
+  "electron",
+  "emulator",
+  "freeform",
+  "qemu",
+  "windows",
+  "wsa"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2026-10-29T13:44:03Z",
+ "updated_at": "2026-12-01T14:37:11Z",
+ "pushed_at": "2026-12-01T12:34:36Z",
+ "releases_count": 30,
+ "assets_count": 79,
+ "total_downloads": 555761,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.6.6",
+  "name": "ApkStart v0.6.6",
+  "published_at": "2026-12-01T12:34:43Z",
+  "prerelease": false,
+  "url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.6",
+  "assets": [
+   {
+    "name": "ApkStart-0.6.6-Setup.exe",
+    "size": 1453739610,
+    "downloads": 518,
+    "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-0.6.6-Setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ApkStart-runtime-v0.6.6.zip",
+    "size": 1433319358,
+    "downloads": 551,
+    "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-runtime-v0.6.6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ApkStart-v0.6.6-app.zip",
+    "size": 3149959,
+    "downloads": 139,
+    "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-app.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ApkStart-v0.6.6-manifest.json",
+    "size": 20716,
+    "downloads": 106,
+    "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-manifest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ApkStart-v0.6.6-win64-portable.zip",
+    "size": 103474200,
+    "downloads": 522,
+    "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-win64-portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-11-14T03:24:40Z",
+ "last_release_at": "2026-12-01T12:34:43Z",
+ "releases": [
+  {
+   "tag": "v0.6.6",
+   "name": "ApkStart v0.6.6",
+   "published_at": "2026-12-01T12:34:43Z",
+   "created_at": "2026-12-01T12:34:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.6",
+   "body": "# ApkStart v0.6.6 > 一句话：**又一轮「换台 PC 才会炸」的专项排查**——数据目录所在磁盘没接上时不再假装什么都没发生，接管来的模拟器重新恢复快照与方向自愈，1TB 数据分区扩容不会再被超时中途掐断，设置文件在 OneDrive / 杀软占用时不再悄悄保存失败。 这一版没有新功能，只修 bug。全部针对「开发机上永远复现不了、用户机器上才暴露」的问题。 --- ## 一、数据目录所在磁盘没接上 → 应用和设置「看起来全丢了」 用过「数据目录一键迁移」的用户，把数据放到了 D 盘移动硬盘或公司网络共享。第二天没插盘 / 没连网就开机时： - 旧行为：`data-dir.txt` 指向的目录找不到，**静默**回落到 `%APPDATA%\\apkstart`。用户看到空的应用列表和默认设置，很容易以为软件把数据删了；更糟的是接下来写入的 `apps.json` / `settings.json` 会在默认目录另起一份，原盘插回来就变成两套数据互相覆盖。 - 现在：仍然回落（否则一块盘没插就打不开软件），但会**明确告诉你发生了什么**——启动时弹出置顶提示，写清原目录路径、当前临时目录，以及「原数据没有丢，接回磁盘再启动就能看到；在那之前不要在这里重新安装应用，否则会分成两份数据」。 - 区分两种失效：磁盘不在（移动硬盘 / 网络盘）与文件夹被删或改名，给出的建议不同。 ## 二、接管上次留下的模拟器后，快照与方向自愈整体失效 为了「关掉软件再打开秒进」，模拟器会留在后台，下次启动直接接管。但接管来的实例没有本进程的句柄，`running()` 一直是 `false`，而**快照保存、平板方向自愈、显示状态收敛**都以它为闸门： - 表现为「第二次打开 ApkStart 之后」——平板模式用着用着又躺成 90°，本次会话再也不存 quickboot 快照（只有关机时才补一次），崩溃退出就等于白启动一次。 - 现在新增 `isAlive()`：有本地句柄算活着，接管来的则探测控制台端口是否仍有响应；机器真的关了会自动清掉接管标记，不会一直假装在跑。三处闸门全部改用它。 ## 三、数据分区扩到 256GB / 1TB 时，`resize2fs` 被超时掐断 - 旧行为：`resize2fs` 固定 180 秒超时。机械盘上把 `/data` 从 8GB 扩到 1TB 要跑十几分钟，进程被 `spawnSync` 中途 kill，留下「镜像文件撑到 1TB、文件系统还是 8GB」的半成品。用户看到的现象正是「设了 1TB，装游戏还是说空间不足」。 - 现在：超时按镜像大小动态给（约 1 秒 / 60MB，下限 3 分钟、上限 30 分钟）；超时或失败时报出真实原因，而不是把 `null` 当成错误码丢给用户。 ## 四、设置文件在 OneDr…",
+   "assets": [
+    {
+     "name": "ApkStart-0.6.6-Setup.exe",
+     "size": 1453739610,
+     "downloads": 518,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-0.6.6-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ApkStart-runtime-v0.6.6.zip",
+     "size": 1433319358,
+     "downloads": 551,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-runtime-v0.6.6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ApkStart-v0.6.6-app.zip",
+     "size": 3149959,
+     "downloads": 139,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ApkStart-v0.6.6-manifest.json",
+     "size": 20716,
+     "downloads": 106,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-manifest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ApkStart-v0.6.6-win64-portable.zip",
+     "size": 103474200,
+     "downloads": 522,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.6/ApkStart-v0.6.6-win64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.6.5",
+   "name": "ApkStart v0.6.5",
+   "published_at": "2026-11-29T02:39:17Z",
+   "created_at": "2026-11-29T02:35:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.5",
+   "body": "# ApkStart v0.6.5 > 一句话：**八语种界面补齐内置手册与上千条消息**，新增 **Magisk（面具）root**、**数据目录一键迁移**，安卓数据分区上限提到 **1TB**，并继续压低内存与存储占用。 这一版把社区贡献的多语言成果正式并入主线，同时解决长期被吐槽的「C 盘被占满」「装不下大游戏」「想 root 不知道怎么办」三类问题。 > **维护更新（2026-12-01，未提升版本号、未新建 tag）**：根据 issue #162 修复系统语言误判与快照保存假成功，代码与文档已回填到 `main` 和本 Release 说明。 --- ## 维护更新：issue #162（v0.6.5 内修复） - **系统语言不再误判**：`ensureLocaleExtras()` 不再写首选语言列表；生效判断改为读取 `persist.sys.locale` 与 ActivityManager 当前 configuration，`zh-CN` 不会再因为列表里有 `zh` 就直接放过。 - **Play Store 镜像给出明确指引**：该镜像是 user build、没有 `su`，模拟器的 `-change-locale` 必然失败。设置页「系统语言」下方现在会提示手动把简体中文拖到第一位，并提供「打开安卓语言设置」按钮；内置手册 6.11 同步说明。 - **自动重试有节制**：重试记录写入 `locale-<目标>.json`，含次数与上次时间；最多 3 次，冷却 24 小时后重试，不再一次性 marker 永久放弃，也不会无限作废快照。 - **快照保存不再假成功**：保存前后对比 `snapshot.pb` 的 mtime / 大小，并解析 emulator 的 `save request is ignored` 回包；旧快照存在但这次没写盘时会如实返回失败，空闲保存也不会再无条件标记成功。 - 新增回归测试覆盖语言生效判断、重试冷却、mtime 校验与「ignored」回包；全量测试通过。 --- ## 维护更新：跨机器兼容性（v0.6.5 内修复） 这些问题的共同点是：在开发机（ASCII 路径、大屏、本地 NTFS、单显示器、中文系统）上永远不会出现，装到别人的 PC 上才暴露，而且表现都像「软件坏了」。 - **小屏 / 高缩放窗口超出屏幕**：主窗口原来写死 1140×740、最小 900×560。1366×768 @150%（逻辑 911×512）或 1920×1080 @200%（960×540）上，窗口比屏幕还高，最小高度又大于可用区，用户缩不回来，底部按钮永远点不到。现在按显示器 `workArea` 计算尺寸、最小尺寸并居中；拔掉副屏或改缩放后会自动把窗口拉回可见区。 - **中文 / 特殊字符路径**…",
+   "assets": [
+    {
+     "name": "ApkStart-0.6.5-Setup.exe",
+     "size": 1453721417,
+     "downloads": 18052,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.5/ApkStart-0.6.5-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ApkStart-runtime-v0.6.5.zip",
+     "size": 1433319358,
+     "downloads": 16266,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.5/ApkStart-runtime-v0.6.5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ApkStart-v0.6.5-app.zip",
+     "size": 3129887,
+     "downloads": 1331,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.5/ApkStart-v0.6.5-app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ApkStart-v0.6.5-manifest.json",
+     "size": 20714,
+     "downloads": 1666,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.5/ApkStart-v0.6.5-manifest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ApkStart-v0.6.5-win64-portable.zip",
+     "size": 103454131,
+     "downloads": 6640,
+     "url": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.5/ApkStart-v0.6.5-win64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "ApkStart v0.6.3",
+   "published_at": "2026-11-22T12:05:18Z",
+   "created_at": "2026-11-20T03:59:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.3",
+   "body": "# ApkStart v0.6.3 > 一句话：启动动画焕新（极简苹果风）、打开应用更快、设置新增「实验室」多开开关， > 便携版支持**增量更新**（几 MB 代码，不再每次重下整套）。 > 说明：本版本曾因覆盖重写丢失过 Release 页面，现已按同版本提交补齐发版说明。 --- ## 一、启动动画焕新 - 极简苹果风：柔和光晕、图标缓慢呼吸、细腻淡入淡出； - 图标改用完整源，不再缺角；至少完整播放约 **2 秒**，不再一闪而过； - 打开应用时动画保持到应用画出第一屏才淡出，不提前露白底； - 尊重系统「减少动态效果」偏好。 ## 二、打开应用更快 - 合并窗口接管时的重复等待； - 加快进程存活探测（350ms 轮询）； - 点开到出画面更利落。 ## 三、设置新增「实验室」分组 含「Windows 原生多窗口多开（实验性）」开关： - 开启后多个应用可驻留后台、随时切回并保留登录态（默认关闭）； - 后台保留数可调，按墓碑策略回收； - **受限于单一模拟器窗口，同一时刻仍只显示一个应用画面**，并非真正并排多窗口。 ## 四、启动失败诊断更准确 `0xC0000135` 不再一律说「重装 VC++ / 杀毒删文件」，而是区分： - 真缺运行库； - 商店版从只读目录启动子进程的路径限制； - 杀软隔离。 并直接带你到内置手册 **6.8 节**的对应排查步骤。 ## 五、便携版增量更新 - 从 GitHub / Gitee 升级只下**几 MB 代码包**，不重下系统镜像、运行时、已装应用和快照； - 文件级 SHA-256 校验，失败自动回退完整包； - 本机 Electron 版本一致才走代码层增量，否则自动下完整包； - **商店版仍经 Microsoft Store 差分更新**，商店版用户不受此影响、也不会重新下载镜像。 ## 六、内置手册同步更新 新增 6.8 节（0xC0000135 / DLL 加载失败）、5.4 节（内置手册与自动教程）。 --- ## 从 0.6.2 升级说明 - 可直接覆盖升级；已装应用、存档、快照都保留。 ## 微软商店 - 包体：`dist/store/ApkStart_0.6.3.0_x64.msix`（x64，内置完整运行时） - 身份：`RoutineMiku.ApkStart` / `CN=58CA1DED-8AB3-4D0D-AF50-62C9B781AA4D` - 提交材料：`docs/store-listing.md`（含本版 What's new 中英文段）",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "ApkStart v0.6.0",
+   "published_at": "2026-11-22T11:47:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.6",
+   "name": "ApkStart v0.5.6",
+   "published_at": "2026-11-22T11:47:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.1",
+   "name": "ApkStart v0.5.1",
+   "published_at": "2026-11-22T11:47:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "ApkStart v0.6.4",
+   "published_at": "2026-11-22T08:54:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "ApkStart-0.6.4-Setup.exe",
+    "ApkStart-runtime-v0.6.4.zip",
+    "ApkStart-v0.6.4-app.zip",
+    "ApkStart-v0.6.4-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "ApkStart v0.6.2",
+   "published_at": "2026-11-19T03:30:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.6.2-Setup.exe",
+    "ApkStart-runtime-v0.6.2.zip",
+    "ApkStart-v0.6.2-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "ApkStart v0.6.1",
+   "published_at": "2026-11-18T05:36:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.6.1-Setup.exe",
+    "ApkStart-runtime-v0.6.1.zip",
+    "ApkStart-v0.6.1-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.8",
+   "name": "ApkStart v0.5.8",
+   "published_at": "2026-11-17T12:13:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.8-Setup.exe",
+    "ApkStart-runtime-v0.5.8.zip",
+    "ApkStart-v0.5.8-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.7",
+   "name": "ApkStart v0.5.7",
+   "published_at": "2026-11-17T11:23:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.7-Setup.exe",
+    "ApkStart-runtime-v0.5.7.zip",
+    "ApkStart-v0.5.7-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.5",
+   "name": "ApkStart v0.5.5",
+   "published_at": "2026-11-17T10:55:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.5-Setup.exe",
+    "ApkStart-runtime-v0.5.5.zip",
+    "ApkStart-v0.5.5-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.3",
+   "name": "ApkStart v0.5.3",
+   "published_at": "2026-11-17T02:51:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.3-Setup.exe",
+    "ApkStart-runtime-v0.5.3.zip",
+    "ApkStart-v0.5.3-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.2",
+   "name": "ApkStart v0.5.2",
+   "published_at": "2026-11-17T01:26:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "ApkStart-0.5.2-Setup.exe",
+    "ApkStart-runtime-v0.5.2.zip",
+    "ApkStart-v0.5.2-win64-full.zip",
+    "ApkStart-v0.5.2-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "ApkStart v0.5.0",
+   "published_at": "2026-11-16T11:47:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.0-Setup.exe",
+    "ApkStart-runtime-v0.5.0.zip",
+    "ApkStart-v0.5.0-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.0-fix",
+   "name": "ApkStart v0.5.0-fix",
+   "published_at": "2026-11-15T07:46:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.5.0-fix",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.5.0-Setup.exe",
+    "ApkStart-v0.5.0-fix-win64-portable.zip",
+    "ApkStart-v0.5.0-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.3",
+   "name": "ApkStart v0.4.3",
+   "published_at": "2026-11-15T03:13:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.4.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.4.3-Setup.exe",
+    "ApkStart-runtime-v0.4.3.zip",
+    "ApkStart-v0.4.3-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.1",
+   "name": "ApkStart v0.4.1",
+   "published_at": "2026-11-14T20:07:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.4.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.4.1-Setup.exe",
+    "ApkStart-runtime-v0.4.1.zip",
+    "ApkStart-v0.4.1-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "ApkStart v0.4.0",
+   "published_at": "2026-11-14T18:37:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.4.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.4.0-Setup.exe",
+    "ApkStart-runtime-v0.4.0.zip",
+    "ApkStart-v0.4.0-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.9",
+   "name": "ApkStart v0.3.9",
+   "published_at": "2026-11-14T18:12:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.9-Setup.exe",
+    "ApkStart-runtime-v0.3.9.zip",
+    "ApkStart-v0.3.9-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.8",
+   "name": "ApkStart v0.3.8",
+   "published_at": "2026-11-14T17:39:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.8-Setup.exe",
+    "ApkStart-runtime-v0.3.8.zip",
+    "ApkStart-v0.3.8-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.7",
+   "name": "ApkStart v0.3.7",
+   "published_at": "2026-11-14T17:12:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.7-Setup.exe",
+    "ApkStart-runtime-v0.3.7.zip",
+    "ApkStart-v0.3.7-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.6",
+   "name": "ApkStart v0.3.6",
+   "published_at": "2026-11-14T16:57:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.6",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.6-Setup.exe",
+    "ApkStart-runtime-v0.3.6.zip",
+    "ApkStart-v0.3.6-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.5",
+   "name": "ApkStart v0.3.5",
+   "published_at": "2026-11-14T13:28:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.5-Setup.exe",
+    "ApkStart-runtime-v0.3.5.zip",
+    "ApkStart-v0.3.5-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.4",
+   "name": "ApkStart v0.3.4",
+   "published_at": "2026-11-14T11:47:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.4-Setup.exe",
+    "ApkStart-runtime-v0.3.4.zip",
+    "ApkStart-v0.3.4-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.3",
+   "name": "ApkStart v0.3.3",
+   "published_at": "2026-11-14T10:10:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.3-Setup.exe",
+    "ApkStart-runtime-v0.3.3.zip",
+    "ApkStart-v0.3.3-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "ApkStart v0.3.2",
+   "published_at": "2026-11-14T06:32:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "ApkStart-0.3.2-Setup.exe",
+    "ApkStart-runtime-v0.3.2.zip",
+    "ApkStart-v0.3.2-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "ApkStart v0.3.1",
+   "published_at": "2026-11-14T05:54:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ApkStart-0.3.1-Setup.exe",
+    "ApkStart-v0.3.1-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "ApkStart v0.3.0",
+   "published_at": "2026-11-14T04:07:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.3.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ApkStart-0.3.0-Setup.exe",
+    "ApkStart-v0.3.0-win64-portable.zip"
+   ]
+  },
+  {
+   "tag": "v0.2.9",
+   "name": "ApkStart v0.2.9",
+   "published_at": "2026-11-14T03:24:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.2.9",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ApkStart-0.2.9-Setup.exe",
+    "ApkStart-v0.2.9-win64-portable.zip"
+   ]
+  }
+ ]
+}
