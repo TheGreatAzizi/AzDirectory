@@ -9,10 +9,9 @@ name: Scan GitHub Releases
 
 on:
   schedule:
-    # Every 12 hours, at :17 past the hour so the job does not start exactly
-    # on the hour (GitHub is busiest then).  No job timeout - the scanner
-    # runs until it finishes its repo budget or its time budget.
-    - cron: "17 */12 * * *"
+    # Weekly update check: Thursday and Friday at 02:17 UTC
+    # (پنجشنبه و جمعه هر هفته برای بررسی نسخه‌های جدید)
+    - cron: "17 2 * * 4,5"
   workflow_dispatch:
     inputs:
       max_repos:
