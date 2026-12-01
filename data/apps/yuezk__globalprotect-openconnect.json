@@ -1,0 +1,4400 @@
+{
+ "slug": "yuezk-globalprotect-openconnect",
+ "id": "yuezk/GlobalProtect-openconnect",
+ "name": "GlobalProtect-openconnect",
+ "repo_name": "GlobalProtect-openconnect",
+ "owner": "yuezk",
+ "description": "GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD, and OpenBSD. Built in Rust with SAML SSO, MFA, YubiKey, client certificates, and local SOCKS5 proxy mode.",
+ "homepage": "",
+ "repo_url": "https://github.com/yuezk/GlobalProtect-openconnect",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/3297602?v=4",
+ "icon_url": "https://github.com/yuezk.png?size=200",
+ "stars": 2359,
+ "forks": 272,
+ "watchers": 21,
+ "open_issues": 4,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "authentication",
+  "client-certificate-authentication",
+  "globalprotect",
+  "gui",
+  "linux",
+  "macos",
+  "mfa",
+  "nsh",
+  "nsh-apps",
+  "okta",
+  "openconnect",
+  "paloaltonetworks",
+  "rust",
+  "saml",
+  "tauri",
+  "tauri-apps",
+  "vpn",
+  "windows",
+  "yubikey",
+  "yubikey-authenticators"
+ ],
+ "tags": [
+  "authentication",
+  "client-certificate-authentication",
+  "globalprotect",
+  "gui",
+  "linux",
+  "macos",
+  "mfa",
+  "nsh",
+  "nsh-apps",
+  "okta",
+  "openconnect",
+  "paloaltonetworks",
+  "rust",
+  "saml",
+  "tauri",
+  "tauri-apps",
+  "vpn",
+  "windows",
+  "yubikey",
+  "yubikey-authenticators"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2020-02-15T08:23:48Z",
+ "updated_at": "2026-12-01T10:30:04Z",
+ "pushed_at": "2026-11-30T15:37:02Z",
+ "releases_count": 30,
+ "assets_count": 588,
+ "total_downloads": 89668,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "bsd",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "deb",
+  "dmg",
+  "exe",
+  "pkg",
+  "rpm",
+  "tar.gz",
+  "tar.xz",
+  "tar.zst",
+  "tgz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.gz",
+   "tar.xz",
+   "tar.zst",
+   "zip"
+  ],
+  "bsd": [
+   "pkg",
+   "tar.xz",
+   "tgz"
+  ],
+  "linux": [
+   "deb",
+   "rpm",
+   "tar.xz"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64",
+   "x86_64"
+  ],
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "bsd": [
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v3.7.1",
+  "name": "v3.7.1",
+  "published_at": "2026-11-21T15:08:55Z",
+  "prerelease": false,
+  "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.7.1",
+  "assets": [
+   {
+    "name": "appcast.xml",
+    "size": 1974,
+    "downloads": 6,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/appcast.xml",
+    "kind": "metadata",
+    "format": "xml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-1-aarch64.pkg.tar.zst",
+    "size": 31486892,
+    "downloads": 9,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1-aarch64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-1-x86_64.pkg.tar.zst",
+    "size": 30599809,
+    "downloads": 20,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-1.aarch64.rpm",
+    "size": 23374127,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-1.src.rpm",
+    "size": 12090638,
+    "downloads": 5,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.src.rpm",
+    "kind": "source",
+    "format": "rpm",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-1.x86_64.rpm",
+    "size": 23487015,
+    "downloads": 77,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-freebsd-amd64.pkg",
+    "size": 11791302,
+    "downloads": 16,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-freebsd-amd64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-openbsd-amd64.tgz",
+    "size": 18882218,
+    "downloads": 9,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-openbsd-amd64.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-r1-aarch64.apk",
+    "size": 29806956,
+    "downloads": 27,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-r1-aarch64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1-r1-x86_64.apk",
+    "size": 31220075,
+    "downloads": 20,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-r1-x86_64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1.offline.tar.gz",
+    "size": 73589781,
+    "downloads": 29,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1.offline.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect-3.7.1.tar.gz",
+    "size": 12244447,
+    "downloads": 26,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect.spec",
+    "size": 3445,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect.spec",
+    "kind": "metadata",
+    "format": "spec",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "not a software release"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1-1_amd64.deb",
+    "size": 21937652,
+    "downloads": 351,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1-1_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1-1_arm64.deb",
+    "size": 20152856,
+    "downloads": 45,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1-1_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz",
+    "size": 20411764,
+    "downloads": 33,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz",
+    "size": 20756336,
+    "downloads": 104,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 9,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_arm64.dmg",
+    "size": 23443341,
+    "downloads": 173,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_arm64.dmg.sha256",
+    "size": 92,
+    "downloads": 10,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.dmg.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_arm64.zip",
+    "size": 22298082,
+    "downloads": 20,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "GPConnect_3.7.1_arm64.zip.sha256",
+    "size": 92,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.zip.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-arm64-setup.exe",
+    "size": 22725648,
+    "downloads": 39,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-arm64-setup.exe.sha256",
+    "size": 107,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-arm64-setup.exe.sig",
+    "size": 90,
+    "downloads": 6,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-x64-setup.exe",
+    "size": 24788696,
+    "downloads": 97,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-x64-setup.exe.sha256",
+    "size": 105,
+    "downloads": 10,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "GPConnect_3.7.1_windows-x64-setup.exe.sig",
+    "size": 90,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui-nsh_aarch64-musl.bin.tar.xz",
+    "size": 6582468,
+    "downloads": 10,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64-musl.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui-nsh_aarch64.bin.tar.xz",
+    "size": 6585556,
+    "downloads": 43,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui-nsh_aarch64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 23,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui-nsh_x86_64-musl.bin.tar.xz",
+    "size": 6941296,
+    "downloads": 10,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64-musl.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui-nsh_x86_64.bin.tar.xz",
+    "size": 6906932,
+    "downloads": 679,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui-nsh_x86_64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 612,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_aarch64-musl.bin.tar.xz",
+    "size": 5106932,
+    "downloads": 9,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64-musl.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_aarch64-musl.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64-musl.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_aarch64.bin.tar.xz",
+    "size": 5108420,
+    "downloads": 30,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_aarch64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 10,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_freebsd_amd64.bin.tar.xz",
+    "size": 4764552,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_freebsd_amd64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_freebsd_amd64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 6,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_freebsd_amd64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_openbsd_amd64.bin.tar.xz",
+    "size": 4818532,
+    "downloads": 8,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_openbsd_amd64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_openbsd_amd64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 6,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_openbsd_amd64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_x86_64-musl.bin.tar.xz",
+    "size": 5334112,
+    "downloads": 9,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64-musl.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_x86_64-musl.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 7,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64-musl.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "gpgui_x86_64.bin.tar.xz",
+    "size": 5310232,
+    "downloads": 165,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64.bin.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "gpgui_x86_64.bin.tar.xz.sha256",
+    "size": 65,
+    "downloads": 95,
+    "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64.bin.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-07-16T13:06:00Z",
+ "last_release_at": "2026-11-21T15:08:55Z",
+ "releases": [
+  {
+   "tag": "v3.7.1",
+   "name": "v3.7.1",
+   "published_at": "2026-11-21T15:08:55Z",
+   "created_at": "2026-11-21T14:33:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.7.1",
+   "body": "### Added - Show a desktop notification on Windows, Linux, FreeBSD, and OpenBSD when the VPN disconnects unexpectedly and automatic reconnect fails. ### Fixed - Make the Native Shell Close button visible in light mode and give it a consistent appearance across Linux themes. - Allow turning off Compatibility Graphics in the Tauri interface.",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 1974,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-1-aarch64.pkg.tar.zst",
+     "size": 31486892,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-1-x86_64.pkg.tar.zst",
+     "size": 30599809,
+     "downloads": 20,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-1.aarch64.rpm",
+     "size": 23374127,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-1.src.rpm",
+     "size": 12090638,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.src.rpm",
+     "kind": "source",
+     "format": "rpm",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-1.x86_64.rpm",
+     "size": 23487015,
+     "downloads": 77,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-freebsd-amd64.pkg",
+     "size": 11791302,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-freebsd-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-openbsd-amd64.tgz",
+     "size": 18882218,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-openbsd-amd64.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-r1-aarch64.apk",
+     "size": 29806956,
+     "downloads": 27,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-r1-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1-r1-x86_64.apk",
+     "size": 31220075,
+     "downloads": 20,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1-r1-x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1.offline.tar.gz",
+     "size": 73589781,
+     "downloads": 29,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1.offline.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.1.tar.gz",
+     "size": 12244447,
+     "downloads": 26,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect-3.7.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect.spec",
+     "size": 3445,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect.spec",
+     "kind": "metadata",
+     "format": "spec",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1-1_amd64.deb",
+     "size": 21937652,
+     "downloads": 351,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1-1_arm64.deb",
+     "size": 20152856,
+     "downloads": 45,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1-1_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz",
+     "size": 20411764,
+     "downloads": 33,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz",
+     "size": 20756336,
+     "downloads": 104,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/globalprotect-openconnect_3.7.1_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_arm64.dmg",
+     "size": 23443341,
+     "downloads": 173,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_arm64.dmg.sha256",
+     "size": 92,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_arm64.zip",
+     "size": 22298082,
+     "downloads": 20,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "GPConnect_3.7.1_arm64.zip.sha256",
+     "size": 92,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_arm64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-arm64-setup.exe",
+     "size": 22725648,
+     "downloads": 39,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-arm64-setup.exe.sha256",
+     "size": 107,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-arm64-setup.exe.sig",
+     "size": 90,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-arm64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-x64-setup.exe",
+     "size": 24788696,
+     "downloads": 97,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-x64-setup.exe.sha256",
+     "size": 105,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.1_windows-x64-setup.exe.sig",
+     "size": 90,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_aarch64-musl.bin.tar.xz",
+     "size": 6582468,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz",
+     "size": 6585556,
+     "downloads": 43,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 23,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_x86_64-musl.bin.tar.xz",
+     "size": 6941296,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz",
+     "size": 6906932,
+     "downloads": 679,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 612,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz",
+     "size": 5106932,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz",
+     "size": 5108420,
+     "downloads": 30,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz",
+     "size": 4764552,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_freebsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz",
+     "size": 4818532,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_openbsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz",
+     "size": 5334112,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz",
+     "size": 5310232,
+     "downloads": 165,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 95,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/gpgui_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "tar.xz",
+    "tar.zst",
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 28
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "v3.7.0",
+   "published_at": "2026-11-20T19:12:31Z",
+   "created_at": "2026-11-20T18:42:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.7.0",
+   "body": "- Linux now opens Native Shell by default on supported systems, including Alpine. Upgrades keep your saved interface choice. - To choose an interface after quitting GP Connect, run `gpclient launch-gui --interface tauri` or `gpclient launch-gui --interface nsh`. - Linux packages include both Native Shell and Tauri so you can switch interfaces without a separate download. - The README now documents source and prebuilt installation from the Gentoo overlay. - Source builds with `BUILD_WEBVIEW_AUTH=0` disable embedded browser sign-in in both `gpclient` and `gpauth`.",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 1974,
+     "downloads": 3,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-1-aarch64.pkg.tar.zst",
+     "size": 31474428,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-1-x86_64.pkg.tar.zst",
+     "size": 30585288,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-1.aarch64.rpm",
+     "size": 23359797,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-1.src.rpm",
+     "size": 12090914,
+     "downloads": 3,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-1.src.rpm",
+     "kind": "source",
+     "format": "rpm",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-1.x86_64.rpm",
+     "size": 23475228,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-freebsd-amd64.pkg",
+     "size": 11779345,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-freebsd-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-openbsd-amd64.tgz",
+     "size": 18877018,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-openbsd-amd64.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-r1-aarch64.apk",
+     "size": 29798873,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-r1-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0-r1-x86_64.apk",
+     "size": 31214602,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0-r1-x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0.offline.tar.gz",
+     "size": 73555685,
+     "downloads": 24,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0.offline.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.7.0.tar.gz",
+     "size": 12245231,
+     "downloads": 22,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect-3.7.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect.spec",
+     "size": 3445,
+     "downloads": 4,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect.spec",
+     "kind": "metadata",
+     "format": "spec",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0-1_amd64.deb",
+     "size": 21925692,
+     "downloads": 32,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0-1_arm64.deb",
+     "size": 20120540,
+     "downloads": 4,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0-1_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0_aarch64.bin.tar.xz",
+     "size": 20407908,
+     "downloads": 23,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0_x86_64.bin.tar.xz",
+     "size": 20753568,
+     "downloads": 28,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.7.0_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/globalprotect-openconnect_3.7.0_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_arm64.dmg",
+     "size": 23441078,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_arm64.dmg.sha256",
+     "size": 92,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_arm64.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_arm64.zip",
+     "size": 22291263,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "GPConnect_3.7.0_arm64.zip.sha256",
+     "size": 92,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_arm64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-arm64-setup.exe",
+     "size": 22721904,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-arm64-setup.exe.sha256",
+     "size": 107,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-arm64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-arm64-setup.exe.sig",
+     "size": 90,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-arm64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-x64-setup.exe",
+     "size": 24786960,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-x64-setup.exe.sha256",
+     "size": 105,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-x64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.7.0_windows-x64-setup.exe.sig",
+     "size": 90,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/GPConnect_3.7.0_windows-x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_aarch64-musl.bin.tar.xz",
+     "size": 6584936,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_aarch64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_aarch64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz",
+     "size": 6581556,
+     "downloads": 22,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 12,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_x86_64-musl.bin.tar.xz",
+     "size": 6940428,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_x86_64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_x86_64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz",
+     "size": 6903332,
+     "downloads": 60,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 45,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz",
+     "size": 5100004,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_aarch64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz",
+     "size": 5108736,
+     "downloads": 21,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 12,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz",
+     "size": 4762700,
+     "downloads": 4,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_freebsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz",
+     "size": 4814952,
+     "downloads": 4,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_openbsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 5,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz",
+     "size": 5330924,
+     "downloads": 7,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_x86_64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 6,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz",
+     "size": 5307324,
+     "downloads": 30,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.0/gpgui_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "tar.xz",
+    "tar.zst",
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 28
+  },
+  {
+   "tag": "v3.6.0",
+   "name": "v3.6.0",
+   "published_at": "2026-11-19T16:30:40Z",
+   "created_at": "2026-11-19T15:45:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.6.0",
+   "body": "- Added command-line VPN connections on Windows x64 and ARM64. - Added support for Windows 10 1809 and Windows Server 2019 with Desktop Experience. - Improved light and dark theme contrast and fixed the tray icon on older Windows versions. - Simplified log access and feedback in Diagnostics.",
+   "assets": [
+    {
+     "name": "appcast.xml",
+     "size": 1974,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/appcast.xml",
+     "kind": "metadata",
+     "format": "xml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-1-aarch64.pkg.tar.zst",
+     "size": 21820696,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-1-x86_64.pkg.tar.zst",
+     "size": 21265496,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-1.aarch64.rpm",
+     "size": 14879387,
+     "downloads": 8,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-1.src.rpm",
+     "size": 12085663,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-1.src.rpm",
+     "kind": "source",
+     "format": "rpm",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-1.x86_64.rpm",
+     "size": 15016766,
+     "downloads": 31,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-freebsd-amd64.pkg",
+     "size": 11775040,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-freebsd-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-openbsd-amd64.tgz",
+     "size": 18877377,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-openbsd-amd64.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-r1-aarch64.apk",
+     "size": 20751923,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-r1-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0-r1-x86_64.apk",
+     "size": 21778465,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0-r1-x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0.offline.tar.gz",
+     "size": 73552282,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0.offline.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect-3.6.0.tar.gz",
+     "size": 12235887,
+     "downloads": 29,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect-3.6.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect.spec",
+     "size": 3214,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect.spec",
+     "kind": "metadata",
+     "format": "spec",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0-1_amd64.deb",
+     "size": 14222924,
+     "downloads": 82,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0-1_arm64.deb",
+     "size": 12803760,
+     "downloads": 15,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0-1_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0_aarch64.bin.tar.xz",
+     "size": 12550568,
+     "downloads": 23,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 14,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0_x86_64.bin.tar.xz",
+     "size": 13356016,
+     "downloads": 58,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "globalprotect-openconnect_3.6.0_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 15,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/globalprotect-openconnect_3.6.0_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_arm64.dmg",
+     "size": 23435770,
+     "downloads": 57,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_arm64.dmg.sha256",
+     "size": 92,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_arm64.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_arm64.zip",
+     "size": 22289497,
+     "downloads": 15,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "GPConnect_3.6.0_arm64.zip.sha256",
+     "size": 92,
+     "downloads": 17,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_arm64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-arm64-setup.exe",
+     "size": 22671256,
+     "downloads": 13,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-arm64-setup.exe.sha256",
+     "size": 107,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-arm64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-arm64-setup.exe.sig",
+     "size": 90,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-arm64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-x64-setup.exe",
+     "size": 24769040,
+     "downloads": 22,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-x64-setup.exe.sha256",
+     "size": 105,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-x64-setup.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "GPConnect_3.6.0_windows-x64-setup.exe.sig",
+     "size": 90,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/GPConnect_3.6.0_windows-x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz",
+     "size": 6575728,
+     "downloads": 12,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui-nsh_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 13,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui-nsh_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz",
+     "size": 6901360,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui-nsh_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 16,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui-nsh_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz",
+     "size": 5105976,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_aarch64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_aarch64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz",
+     "size": 5106212,
+     "downloads": 27,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_aarch64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_aarch64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 11,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_aarch64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz",
+     "size": 4761460,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_freebsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_freebsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz",
+     "size": 4817600,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_openbsd_amd64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_openbsd_amd64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz",
+     "size": 5332416,
+     "downloads": 10,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_x86_64-musl.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 9,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_x86_64-musl.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz",
+     "size": 5306928,
+     "downloads": 223,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_x86_64.bin.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "gpgui_x86_64.bin.tar.xz.sha256",
+     "size": 65,
+     "downloads": 176,
+     "url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.6.0/gpgui_x86_64.bin.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "tar.xz",
+    "tar.zst",
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 26
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "v3.5.0",
+   "published_at": "2026-11-18T18:29:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.5.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 26,
+   "assets": [
+    "globalprotect-openconnect-3.5.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.5.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.5.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.5.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.5.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.5.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.5.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.5.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.5.0.offline.tar.gz",
+    "globalprotect-openconnect-3.5.0.tar.gz",
+    "globalprotect-openconnect_3.5.0-1_amd64.deb",
+    "globalprotect-openconnect_3.5.0-1_arm64.deb",
+    "globalprotect-openconnect_3.5.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.5.0_x86_64.bin.tar.xz",
+    "GPConnect_3.5.0_arm64.dmg",
+    "GPConnect_3.5.0_arm64.zip",
+    "GPConnect_3.5.0_windows-arm64-setup.exe",
+    "GPConnect_3.5.0_windows-x64-setup.exe",
+    "gpgui-nsh_aarch64.bin.tar.xz",
+    "gpgui-nsh_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "v3.4.0",
+   "published_at": "2026-11-12T15:37:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.4.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 24,
+   "assets": [
+    "globalprotect-openconnect-3.4.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.4.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.4.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.4.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.4.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.4.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.4.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.4.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.4.0.offline.tar.gz",
+    "globalprotect-openconnect-3.4.0.tar.gz",
+    "globalprotect-openconnect_3.4.0-1_amd64.deb",
+    "globalprotect-openconnect_3.4.0-1_arm64.deb",
+    "globalprotect-openconnect_3.4.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.4.0_x86_64.bin.tar.xz",
+    "GPConnect_3.4.0_arm64.dmg",
+    "GPConnect_3.4.0_arm64.zip",
+    "gpgui-nsh_aarch64.bin.tar.xz",
+    "gpgui-nsh_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.1",
+   "name": "v3.3.1",
+   "published_at": "2026-11-08T14:22:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.3.1",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 24,
+   "assets": [
+    "globalprotect-openconnect-3.3.1-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.3.1-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.3.1-1.aarch64.rpm",
+    "globalprotect-openconnect-3.3.1-1.x86_64.rpm",
+    "globalprotect-openconnect-3.3.1-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.3.1-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.3.1-r1-aarch64.apk",
+    "globalprotect-openconnect-3.3.1-r1-x86_64.apk",
+    "globalprotect-openconnect-3.3.1.offline.tar.gz",
+    "globalprotect-openconnect-3.3.1.tar.gz",
+    "globalprotect-openconnect_3.3.1-1_amd64.deb",
+    "globalprotect-openconnect_3.3.1-1_arm64.deb",
+    "globalprotect-openconnect_3.3.1_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.3.1_x86_64.bin.tar.xz",
+    "GPConnect_3.3.1_arm64.dmg",
+    "GPConnect_3.3.1_arm64.zip",
+    "gpgui-nsh_aarch64.bin.tar.xz",
+    "gpgui-nsh_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "v3.3.0",
+   "published_at": "2026-11-05T15:49:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.3.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 24,
+   "assets": [
+    "globalprotect-openconnect-3.3.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.3.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.3.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.3.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.3.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.3.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.3.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.3.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.3.0.offline.tar.gz",
+    "globalprotect-openconnect-3.3.0.tar.gz",
+    "globalprotect-openconnect_3.3.0-1_amd64.deb",
+    "globalprotect-openconnect_3.3.0-1_arm64.deb",
+    "globalprotect-openconnect_3.3.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.3.0_x86_64.bin.tar.xz",
+    "GPConnect_3.3.0_arm64.dmg",
+    "GPConnect_3.3.0_arm64.zip",
+    "gpgui-nsh_aarch64.bin.tar.xz",
+    "gpgui-nsh_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "v3.2.0",
+   "published_at": "2026-10-22T16:22:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.2.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.2.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.2.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.2.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.2.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.2.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.2.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.2.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.2.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.2.0.offline.tar.gz",
+    "globalprotect-openconnect-3.2.0.tar.gz",
+    "globalprotect-openconnect_3.2.0-1_amd64.deb",
+    "globalprotect-openconnect_3.2.0-1_arm64.deb",
+    "globalprotect-openconnect_3.2.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.2.0_x86_64.bin.tar.xz",
+    "GPConnect_3.2.0_arm64.dmg",
+    "GPConnect_3.2.0_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "v3.1.0",
+   "published_at": "2026-10-19T16:25:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.1.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.1.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.1.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.1.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.1.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.1.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.1.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.1.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.1.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.1.0.offline.tar.gz",
+    "globalprotect-openconnect-3.1.0.tar.gz",
+    "globalprotect-openconnect_3.1.0-1_amd64.deb",
+    "globalprotect-openconnect_3.1.0-1_arm64.deb",
+    "globalprotect-openconnect_3.1.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.1.0_x86_64.bin.tar.xz",
+    "GPConnect_3.1.0_arm64.dmg",
+    "GPConnect_3.1.0_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.5",
+   "name": "v3.0.5",
+   "published_at": "2026-10-13T08:50:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.5",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.5-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.5-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.5-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.5-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.5-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.5-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.5-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.5-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.5.offline.tar.gz",
+    "globalprotect-openconnect-3.0.5.tar.gz",
+    "globalprotect-openconnect_3.0.5-1_amd64.deb",
+    "globalprotect-openconnect_3.0.5-1_arm64.deb",
+    "globalprotect-openconnect_3.0.5_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.5_x86_64.bin.tar.xz",
+    "GPConnect_3.0.5_arm64.dmg",
+    "GPConnect_3.0.5_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.4",
+   "name": "v3.0.4",
+   "published_at": "2026-10-12T16:20:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.4",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.4-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.4-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.4-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.4-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.4-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.4-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.4-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.4-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.4.offline.tar.gz",
+    "globalprotect-openconnect-3.0.4.tar.gz",
+    "globalprotect-openconnect_3.0.4-1_amd64.deb",
+    "globalprotect-openconnect_3.0.4-1_arm64.deb",
+    "globalprotect-openconnect_3.0.4_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.4_x86_64.bin.tar.xz",
+    "GPConnect_3.0.4_arm64.dmg",
+    "GPConnect_3.0.4_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.3",
+   "name": "v3.0.3",
+   "published_at": "2026-10-12T06:19:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.3",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.3-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.3-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.3-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.3-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.3-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.3-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.3-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.3-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.3.offline.tar.gz",
+    "globalprotect-openconnect-3.0.3.tar.gz",
+    "globalprotect-openconnect_3.0.3-1_amd64.deb",
+    "globalprotect-openconnect_3.0.3-1_arm64.deb",
+    "globalprotect-openconnect_3.0.3_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.3_x86_64.bin.tar.xz",
+    "GPConnect_3.0.3_arm64.dmg",
+    "GPConnect_3.0.3_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "v3.0.2",
+   "published_at": "2026-10-11T16:45:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.2",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.2-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.2-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.2-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.2-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.2-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.2-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.2-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.2-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.2.offline.tar.gz",
+    "globalprotect-openconnect-3.0.2.tar.gz",
+    "globalprotect-openconnect_3.0.2-1_amd64.deb",
+    "globalprotect-openconnect_3.0.2-1_arm64.deb",
+    "globalprotect-openconnect_3.0.2_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.2_x86_64.bin.tar.xz",
+    "GPConnect_3.0.2_arm64.dmg",
+    "GPConnect_3.0.2_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1",
+   "published_at": "2026-10-10T16:13:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.1",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.1-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.1-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.1-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.1-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.1-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.1-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.1-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.1-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.1.offline.tar.gz",
+    "globalprotect-openconnect-3.0.1.tar.gz",
+    "globalprotect-openconnect_3.0.1-1_amd64.deb",
+    "globalprotect-openconnect_3.0.1-1_arm64.deb",
+    "globalprotect-openconnect_3.0.1_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.1_x86_64.bin.tar.xz",
+    "GPConnect_3.0.1_arm64.dmg",
+    "GPConnect_3.0.1_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "v3.0.0",
+   "published_at": "2026-10-09T11:04:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v3.0.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "globalprotect-openconnect-3.0.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-3.0.0-1.aarch64.rpm",
+    "globalprotect-openconnect-3.0.0-1.x86_64.rpm",
+    "globalprotect-openconnect-3.0.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-3.0.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-3.0.0-r1-aarch64.apk",
+    "globalprotect-openconnect-3.0.0-r1-x86_64.apk",
+    "globalprotect-openconnect-3.0.0.offline.tar.gz",
+    "globalprotect-openconnect-3.0.0.tar.gz",
+    "globalprotect-openconnect_3.0.0-1_amd64.deb",
+    "globalprotect-openconnect_3.0.0-1_arm64.deb",
+    "globalprotect-openconnect_3.0.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_3.0.0_x86_64.bin.tar.xz",
+    "GPConnect_3.0.0_arm64.dmg",
+    "GPConnect_3.0.0_arm64.zip",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.5",
+   "name": "v2.6.5",
+   "published_at": "2026-08-05T03:48:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.5",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.5-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.5-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.5-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.5-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.5-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.5-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.5-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.5-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.5.offline.tar.gz",
+    "globalprotect-openconnect-2.6.5.tar.gz",
+    "globalprotect-openconnect_2.6.5-1_amd64.deb",
+    "globalprotect-openconnect_2.6.5-1_arm64.deb",
+    "globalprotect-openconnect_2.6.5_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.5_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.4",
+   "name": "v2.6.4",
+   "published_at": "2026-06-25T07:14:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.4",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.4-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.4-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.4-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.4-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.4-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.4-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.4-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.4-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.4.offline.tar.gz",
+    "globalprotect-openconnect-2.6.4.tar.gz",
+    "globalprotect-openconnect_2.6.4-1_amd64.deb",
+    "globalprotect-openconnect_2.6.4-1_arm64.deb",
+    "globalprotect-openconnect_2.6.4_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.4_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.3",
+   "name": "v2.6.3",
+   "published_at": "2026-06-23T14:48:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.3",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.3-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.3-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.3-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.3-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.3-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.3-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.3-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.3-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.3.offline.tar.gz",
+    "globalprotect-openconnect-2.6.3.tar.gz",
+    "globalprotect-openconnect_2.6.3-1_amd64.deb",
+    "globalprotect-openconnect_2.6.3-1_arm64.deb",
+    "globalprotect-openconnect_2.6.3_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.3_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.2",
+   "name": "v2.6.2",
+   "published_at": "2026-06-22T14:43:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.2",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.2-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.2-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.2-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.2-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.2-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.2-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.2-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.2-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.2.offline.tar.gz",
+    "globalprotect-openconnect-2.6.2.tar.gz",
+    "globalprotect-openconnect_2.6.2-1_amd64.deb",
+    "globalprotect-openconnect_2.6.2-1_arm64.deb",
+    "globalprotect-openconnect_2.6.2_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.2_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "v2.6.1",
+   "published_at": "2026-06-22T05:32:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.1",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.1-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.1-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.1-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.1-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.1-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.1-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.1-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.1-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.1.offline.tar.gz",
+    "globalprotect-openconnect-2.6.1.tar.gz",
+    "globalprotect-openconnect_2.6.1-1_amd64.deb",
+    "globalprotect-openconnect_2.6.1-1_arm64.deb",
+    "globalprotect-openconnect_2.6.1_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.1_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "v2.6.0",
+   "published_at": "2026-06-20T10:59:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.6.0",
+   "platforms": [
+    "any",
+    "linux",
+    "bsd",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "pkg",
+    "tgz",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 20,
+   "assets": [
+    "globalprotect-openconnect-2.6.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.6.0-1.aarch64.rpm",
+    "globalprotect-openconnect-2.6.0-1.x86_64.rpm",
+    "globalprotect-openconnect-2.6.0-freebsd-amd64.pkg",
+    "globalprotect-openconnect-2.6.0-openbsd-amd64.tgz",
+    "globalprotect-openconnect-2.6.0-r1-aarch64.apk",
+    "globalprotect-openconnect-2.6.0-r1-x86_64.apk",
+    "globalprotect-openconnect-2.6.0.offline.tar.gz",
+    "globalprotect-openconnect-2.6.0.tar.gz",
+    "globalprotect-openconnect_2.6.0-1_amd64.deb",
+    "globalprotect-openconnect_2.6.0-1_arm64.deb",
+    "globalprotect-openconnect_2.6.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.6.0_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_freebsd_amd64.bin.tar.xz",
+    "gpgui_openbsd_amd64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.4",
+   "name": "v2.5.4",
+   "published_at": "2026-05-08T16:59:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.5.4",
+   "platforms": [
+    "any",
+    "linux",
+    "android"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "apk",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 16,
+   "assets": [
+    "globalprotect-openconnect-2.5.4-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.4-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.4-1.aarch64.rpm",
+    "globalprotect-openconnect-2.5.4-1.x86_64.rpm",
+    "globalprotect-openconnect-2.5.4-r1-aarch64.apk",
+    "globalprotect-openconnect-2.5.4-r1-x86_64.apk",
+    "globalprotect-openconnect-2.5.4.offline.tar.gz",
+    "globalprotect-openconnect-2.5.4.tar.gz",
+    "globalprotect-openconnect_2.5.4-1_amd64.deb",
+    "globalprotect-openconnect_2.5.4-1_arm64.deb",
+    "globalprotect-openconnect_2.5.4_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.5.4_x86_64.bin.tar.xz",
+    "gpgui_aarch64-musl.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64-musl.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.3",
+   "name": "v2.5.3",
+   "published_at": "2026-05-08T00:30:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.5.3",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.5.3-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.3-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.3-1.aarch64.rpm",
+    "globalprotect-openconnect-2.5.3-1.x86_64.rpm",
+    "globalprotect-openconnect-2.5.3.offline.tar.gz",
+    "globalprotect-openconnect-2.5.3.tar.gz",
+    "globalprotect-openconnect_2.5.3-1_amd64.deb",
+    "globalprotect-openconnect_2.5.3-1_arm64.deb",
+    "globalprotect-openconnect_2.5.3_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.5.3_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.2",
+   "name": "v2.5.2",
+   "published_at": "2026-05-06T15:48:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.5.2",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.5.2-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.2-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.2-1.aarch64.rpm",
+    "globalprotect-openconnect-2.5.2-1.x86_64.rpm",
+    "globalprotect-openconnect-2.5.2.offline.tar.gz",
+    "globalprotect-openconnect-2.5.2.tar.gz",
+    "globalprotect-openconnect_2.5.2-1_amd64.deb",
+    "globalprotect-openconnect_2.5.2-1_arm64.deb",
+    "globalprotect-openconnect_2.5.2_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.5.2_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.3.13",
+   "name": "v2.3.13",
+   "published_at": "2026-04-19T03:27:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.3.13",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.3.13-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.3.13-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.3.13-1.aarch64.rpm",
+    "globalprotect-openconnect-2.3.13-1.x86_64.rpm",
+    "globalprotect-openconnect-2.3.13.offline.tar.gz",
+    "globalprotect-openconnect-2.3.13.tar.gz",
+    "globalprotect-openconnect_2.3.13-1_amd64.deb",
+    "globalprotect-openconnect_2.3.13-1_arm64.deb",
+    "globalprotect-openconnect_2.3.13_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.3.13_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "v2.5.1",
+   "published_at": "2025-12-22T15:40:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.5.1",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.5.1-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.1-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.1-1.aarch64.rpm",
+    "globalprotect-openconnect-2.5.1-1.x86_64.rpm",
+    "globalprotect-openconnect-2.5.1.offline.tar.gz",
+    "globalprotect-openconnect-2.5.1.tar.gz",
+    "globalprotect-openconnect_2.5.1-1_amd64.deb",
+    "globalprotect-openconnect_2.5.1-1_arm64.deb",
+    "globalprotect-openconnect_2.5.1_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.5.1_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "v2.5.0",
+   "published_at": "2025-12-09T14:27:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.5.0",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.5.0-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.0-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.5.0-1.aarch64.rpm",
+    "globalprotect-openconnect-2.5.0-1.x86_64.rpm",
+    "globalprotect-openconnect-2.5.0.offline.tar.gz",
+    "globalprotect-openconnect-2.5.0.tar.gz",
+    "globalprotect-openconnect_2.5.0-1_amd64.deb",
+    "globalprotect-openconnect_2.5.0-1_arm64.deb",
+    "globalprotect-openconnect_2.5.0_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.5.0_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.7",
+   "name": "v2.4.7",
+   "published_at": "2025-11-13T00:37:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.4.7",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.4.7-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.7-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.7-1.aarch64.rpm",
+    "globalprotect-openconnect-2.4.7-1.x86_64.rpm",
+    "globalprotect-openconnect-2.4.7.offline.tar.gz",
+    "globalprotect-openconnect-2.4.7.tar.gz",
+    "globalprotect-openconnect_2.4.7-1_amd64.deb",
+    "globalprotect-openconnect_2.4.7-1_arm64.deb",
+    "globalprotect-openconnect_2.4.7_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.4.7_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.6",
+   "name": "v2.4.6",
+   "published_at": "2025-10-15T15:25:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.4.6",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.4.6-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.6-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.6-1.aarch64.rpm",
+    "globalprotect-openconnect-2.4.6-1.x86_64.rpm",
+    "globalprotect-openconnect-2.4.6.offline.tar.gz",
+    "globalprotect-openconnect-2.4.6.tar.gz",
+    "globalprotect-openconnect_2.4.6-1_amd64.deb",
+    "globalprotect-openconnect_2.4.6-1_arm64.deb",
+    "globalprotect-openconnect_2.4.6_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.4.6_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  },
+  {
+   "tag": "v2.4.5",
+   "name": "v2.4.5",
+   "published_at": "2025-07-16T13:06:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yuezk/GlobalProtect-openconnect/releases/tag/v2.4.5",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.zst",
+    "rpm",
+    "tar.gz",
+    "deb",
+    "tar.xz"
+   ],
+   "asset_count": 12,
+   "assets": [
+    "globalprotect-openconnect-2.4.5-1-aarch64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.5-1-x86_64.pkg.tar.zst",
+    "globalprotect-openconnect-2.4.5-1.aarch64.rpm",
+    "globalprotect-openconnect-2.4.5-1.x86_64.rpm",
+    "globalprotect-openconnect-2.4.5.offline.tar.gz",
+    "globalprotect-openconnect-2.4.5.tar.gz",
+    "globalprotect-openconnect_2.4.5-1_amd64.deb",
+    "globalprotect-openconnect_2.4.5-1_arm64.deb",
+    "globalprotect-openconnect_2.4.5_aarch64.bin.tar.xz",
+    "globalprotect-openconnect_2.4.5_x86_64.bin.tar.xz",
+    "gpgui_aarch64.bin.tar.xz",
+    "gpgui_x86_64.bin.tar.xz"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "slug": "ebony-vinyl-eac-desktop",
+ "id": "Ebony-Vinyl/EAC-Desktop",
+ "name": "EAC-Desktop",
+ "repo_name": "EAC-Desktop",
+ "owner": "Ebony-Vinyl",
+ "description": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存",
+ "homepage": "",
+ "repo_url": "https://github.com/Ebony-Vinyl/EAC-Desktop",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
+ "icon_url": "https://github.com/Ebony-Vinyl.png?size=200",
+ "stars": 3947,
+ "forks": 103,
+ "watchers": 9,
+ "open_issues": 15,
+ "language": "JavaScript",
+ "license": "MIT",
+ "topics": [
+  "ai-agent",
+  "deepseek",
+  "deepseek-harness",
+  "desktop",
+  "desktop-app",
+  "dsh",
+  "dsh-plugin",
+  "dsh-plugins",
+  "dshdesktop",
+  "electron",
+  "tauri",
+  "windows"
+ ],
+ "tags": [
+  "ai-agent",
+  "deepseek",
+  "deepseek-harness",
+  "desktop",
+  "desktop-app",
+  "dsh",
+  "dsh-plugin",
+  "dsh-plugins",
+  "dshdesktop",
+  "electron",
+  "tauri",
+  "windows"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-08-14T16:29:54Z",
+ "updated_at": "2026-12-01T14:58:46Z",
+ "pushed_at": "2026-11-28T12:47:51Z",
+ "releases_count": 30,
+ "assets_count": 72,
+ "total_downloads": 112356,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "rpm",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg",
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "launcher-v0.1.0",
+  "name": "EAC 启动器 v0.1.0",
+  "published_at": "2026-10-25T04:38:32Z",
+  "prerelease": false,
+  "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/launcher-v0.1.0",
+  "assets": [
+   {
+    "name": "EAC-Launcher-0.1.0-x64-portable.exe",
+    "size": 32128000,
+    "downloads": 1545,
+    "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/EAC-Launcher-0.1.0-x64-portable.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "EAC-Launcher-0.1.0-x64-setup.exe",
+    "size": 45588116,
+    "downloads": 2032,
+    "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/EAC-Launcher-0.1.0-x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 201,
+    "downloads": 427,
+    "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-16T04:16:46Z",
+ "last_release_at": "2026-10-25T04:38:32Z",
+ "releases": [
+  {
+   "tag": "launcher-v0.1.0",
+   "name": "EAC 启动器 v0.1.0",
+   "published_at": "2026-10-25T04:38:32Z",
+   "created_at": "2026-10-25T04:37:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/launcher-v0.1.0",
+   "body": "## EAC 启动器 0.1.0 面向 DeepSeek Harness 的独立启动器首个正式版本，Tauri 2 + React + Rust。 与 EAC 桌面端分别构建和分发，可并存安装。 ### 本次重点 - **备份磁盘占用已收敛**：备份区分「手动」与「自动安全点」两类，分别保留 10 份与 3 份并自动轮换。此前每次插件安装/启停、切换内核、恢复实例都会复制一份完整 home 且永不清理（实测单实例 319MB，20 次插件操作约 6GB）。 - **删除实例会一并清理其备份**，不再残留无法从界面管理的孤儿目录。 - **恢复不再重复占用空间**：被替换的 home 移入回收区作回滚点，一次恢复只占一份副本。 - **回收区有上限**（最近 20 条 / 30 天）。 - **磁盘写满时给出可读的中文提示**，而不是裸系统错误码。 ### 主要能力 - 独立实例目录、端口与 `DSH_HOME`，固定绑定内核，不自动升级旧实例；多内核并存。 - 从 npm 安装精确内核版本，或验证并登记已有 DSH 目录。 - 通过官方 `dsh plugin --profile web add/remove` 管理实例插件。 - EAC 社区市场、DSH Market、EAC-Pack 与固定提交目录，保留撤回与禁止安装状态。 - GitHub EAC Full / Lite 发行文件，便携 ZIP 下载、SHA-256 核验与解压检查。 - 真实进程、日志、认证 HTTP 就绪检查、启动与停止。 - 备份、恢复、克隆、描述文件导入导出、任务结果与深浅主题。 - 个人中心：DSH 会话用量热力图、Token / 缓存 / 推理统计、模型平均速度、按可编辑单价估算费用、连续使用天数。 - 成就系统：29 项真实事件成就，含隐藏成就、稀有度与解锁时间。 - 插件市场：日 / 周 / 月真实安装次数榜。 ### 安装 Windows x64。安装器与便携版均自带 Node 24.22.1 运行时（官方 SHA-256 核验），无需另装 Node。 - `EAC-Launcher-0.1.0-x64-setup.exe` — NSIS 安装器（当前用户安装，简体中文 / English） - `EAC-Launcher-0.1.0-x64-portable.exe` — 免安装便携版 - `SHA256SUMS.txt` — 上述文件的 SHA-256 校验和 ### 已知边界 - 未做代码签名；正式对外分发前需完成签名与目标系统验收。 - GitHub 登录（设备流 / 令牌、点赞、Star）已完成开发并在真机验证，但**当前版本按发布计划关闭**，界面显示「开发中」。 - 下载尚不支持断点续传。 - 无法直连 `github.com` 的网络下需设置 `EA…",
+   "assets": [
+    {
+     "name": "EAC-Launcher-0.1.0-x64-portable.exe",
+     "size": 32128000,
+     "downloads": 1545,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/EAC-Launcher-0.1.0-x64-portable.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "EAC-Launcher-0.1.0-x64-setup.exe",
+     "size": 45588116,
+     "downloads": 2032,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/EAC-Launcher-0.1.0-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 201,
+     "downloads": 427,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/launcher-v0.1.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "V6.0.1",
+   "name": "v6.0.1",
+   "published_at": "2026-10-09T05:27:39Z",
+   "created_at": "2026-10-06T02:37:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/V6.0.1",
+   "body": "Deepseek Harness EAC v6.0.1 > **Windows x64**。本版相对 **v6.0.0** 是三块内容：把插件整合包迁移到上游新架构、 > 集成 **Our Free Model（免费模型）**、并修掉五处已确认的用户可见缺陷。 > 内含插件整合包 **EAC-Pack 0.2.4**。 --- ## 1. 新集成：Our Free Model（免费模型） **免登录、免注册、免 API Key 直接使用前沿模型。** 本版把它作为新增预装插件纳入 full 预置层与 Pack 套件。 - **开箱可用**：随 full 版新增预装并**默认启用**（lite 版不含，属该变体的设计边界）。 - **能力范围**：覆盖 DeepSeek V4.1 Flash、Kimi K3 等前沿模型；2.0 起集成 Jet Hub 的 十三个账号渠道（CodeArts、CodeBuddy、WorkBuddy、LobsterAI、Qoder、TRAE、Cline、 Loomy、Raccoon、MiniMax、ZCode、Gemini），提供账号池、积分领取、本地 OpenAI 网关 与局域网转发、数据看板与运行日志，同时保留匿名免费通道。 - 版本 `dsh-our-free-model@2.0.0`，来源为作者独立仓库，MIT 许可。 > 关于早期方案：曾计划以「预装 + 默认禁用 + `distribution: managed`」形态接入。 > 该形态与随包配置的透传机制冲突（overlay 行只在默认禁用时生成，启用后 config 无处承载）， > 且会让插件无法自行升级。最终改为**默认启用、不接管其更新**—— > OFM 保留应用内自升级与公告源，行为更符合它的定位。 --- ## 2. 插件整合包迁移到上游新架构（EAC-Pack 0.2.4） 上游已改变分发形态，本版完成迁移，**包名与资源布局都变了**： | 项 | 旧（v6.0.0 时代） | 本版 | | --- | --- | --- | | 整合包包名 | `dsh-plugin-suite` | **`eac-plugin-suite`** | | 重资源分发 | 随 Git 仓库 | **纯数据包** `eac-plugin-suite-assets`（40 MiB 分块） | | 资源清单入口 | 直接路径 | `assets/bootstrap.json` + 摘要校验 | | 完整离线安装 | 单文件 | 单文件（`bundleDependencies` 内嵌数据包） | 对使用者的实际影响： - **可通过官方「添加插件」正常识别与安装**，安装事务结束时即具备完整基线，**不在启用后补下载**。 - 资源完整性在安装与启用两处校验；缺依赖、版本不…",
+   "assets": [
+    {
+     "name": "Deepseek-Harness-EAC-full-v6.0.1-Setup-x64.exe",
+     "size": 1169562961,
+     "downloads": 16017,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/V6.0.1/Deepseek-Harness-EAC-full-v6.0.1-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Deepseek-Harness-EAC-full-v6.0.1-x64-portable.zip",
+     "size": 1311317339,
+     "downloads": 5037,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/V6.0.1/Deepseek-Harness-EAC-full-v6.0.1-x64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Deepseek-Harness-EAC-lite-v6.0.1-Setup-x64.exe",
+     "size": 506212314,
+     "downloads": 3462,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/V6.0.1/Deepseek-Harness-EAC-lite-v6.0.1-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Deepseek-Harness-EAC-lite-v6.0.1-x64-portable.zip",
+     "size": 562789810,
+     "downloads": 1367,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/V6.0.1/Deepseek-Harness-EAC-lite-v6.0.1-x64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v6.0.0",
+   "name": "v6.0.0",
+   "published_at": "2026-10-04T07:40:20Z",
+   "created_at": "2026-10-04T07:39:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v6.0.0",
+   "body": "## Deepseek Harness EAC · 揽尽万象 **把 DeepSeek Harness 与社区插件生态带到桌面，开箱即用，按需扩展。** EAC = Embracing All Creation（揽尽万象）。我们希望让使用 AI 助手这件事更直接：打开桌面客户端，就能开始对话、使用工具、处理项目，再通过社区插件拓展自己的工作方式。 ### v6.0.0 项目亮点 - **运行环境随包提供**：内置 DeepSeek Harness `0.2.0-rc.2`、Node.js 和 npm，无需先搭建命令行环境。提供 Windows 安装版与便携版，配置模型/API Key 后即可开始使用。 - **原生桌面体验**：Tauri 2 + Rust 桌面壳提供独立窗口、系统托盘、窗口位置记忆和任务完成通知，让对话与工具使用融入日常桌面工作。 - **更干净的独立环境**：v6 为桌面端独立管理配置、插件及缓存，减少旧版本插件残留和宿主环境变量引起的启动冲突。遇到环境问题时，可通过启动失败页查看诊断并尝试修复。 - **围绕项目工作的实用能力**：内置文件变更查看与还原、自动上下文压缩、快速配置等配套插件，兼顾对话、项目修改与长会话使用。 - **社区生态，按需扩展**：内置统一插件市场和插件保护能力，为发现、管理社区插件提供入口；v6 将核心、皮肤和插件的职责进一步拆开，让扩展与维护更清晰。 - **独立的默认皮肤体系**：默认界面由独立皮肤包和皮肤管理器提供，本体负责桌面能力，皮肤负责界面表现，为后续界面定制和社区皮肤扩展打好基础。 ### 本次下载与升级说明 本次发布 **Windows x64**，包含全量版安装包（全套pack插件） `Deepseek-Harness-EAC-full-v6.0.0-Setup-x64.exe`、便携包 `Deepseek-Harness-EAC-full-v6.0.0-x64-portable.zip` 、精简版版安装包（无插件） `Deepseek-Harness-EAC-lite-v6.0.0-Setup-x64.exe`、便携包 `Deepseek-Harness-EAC-lite-v6.0.0-x64-portable.zip`及 `SHA256SUMS.txt`。便携版请完整解压后运行 `dsh-eac-shell.exe`；Linux 版本暂缓。 v6 默认使用独立环境，**不会自动迁移旧版宿主 `.dsh` 中的会话、配置和插件**，也不会自动删除或覆盖它们。升级前请备份已有数据。 本次 Windows 包已包含便携版 dpx 模块补齐和 Windows `Path` 继承修复，源码说明见 [PR #458](https://github.com/DSH-EAC/EAC-Desktop/pu…",
+   "assets": [
+    {
+     "name": "Deepseek-Harness-EAC-lite-v6.0.0-Setup-x64.exe",
+     "size": 195599864,
+     "downloads": 2875,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/v6.0.0/Deepseek-Harness-EAC-lite-v6.0.0-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Deepseek-Harness-EAC-lite-v6.0.0-x64-portable.zip",
+     "size": 250885228,
+     "downloads": 744,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/v6.0.0/Deepseek-Harness-EAC-lite-v6.0.0-x64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 213,
+     "downloads": 957,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/v6.0.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Deepseek-Harness-EAC-full-v6.0.0-x64-portable.zip",
+     "size": 1303649189,
+     "downloads": 991,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/v6.0.0/Deepseek-Harness-EAC-full-v6.0.0-x64-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Deepseek-Harness-EAC-full-v6.0.0-Setup-x64.exe",
+     "size": 1167006892,
+     "downloads": 6852,
+     "url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/download/v6.0.0/Deepseek-Harness-EAC-full-v6.0.0-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v6.0.0-beta.1",
+   "name": "v6.0.0 Beta.1",
+   "published_at": "2026-09-28T15:22:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v6.0.0-beta.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek.Harness.EAC_6.0.0-beta.1_x64-setup.exe",
+    "Deepseek-Harness-EAC-6.0.0-beta.1-portable.zip"
+   ]
+  },
+  {
+   "tag": "v6.0.0-beta",
+   "name": "v6.0.0 Beta",
+   "published_at": "2026-09-27T19:29:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v6.0.0-beta",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-6.0.0-portable.zip",
+    "Deepseek.Harness.EAC_6.0.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "aio-v6.9.3-alpha.1",
+   "name": "DSHEAC-AIO-v6.9.3-alpha.1",
+   "published_at": "2026-09-13T01:55:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/aio-v6.9.3-alpha.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "DSHEAC-AIO-v6.9.3-Setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "aio-v1.2.0",
+   "name": "DSHEAC AIO v1.2.0",
+   "published_at": "2026-09-10T06:46:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/aio-v1.2.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "DSHEAC-AIO-v1.2.0-Setup-x64.exe",
+    "DSHEAC-AIO-v1.2.0-Portable-x64.zip"
+   ]
+  },
+  {
+   "tag": "v5.3.6",
+   "name": "Deepseek Harness EAC v5.3.6 + DSHEAC AIO v1.1.0",
+   "published_at": "2026-09-03T10:54:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v5.3.6",
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "zip",
+    "exe"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "Deepseek.Harness.EAC_5.3.6_amd64.deb",
+    "Deepseek.Harness.EAC_5.3.6_amd64.AppImage",
+    "Deepseek-Harness-EAC-5.3.6-portable.zip",
+    "Deepseek-Harness-EAC-5.3.6-Setup-x64.exe",
+    "DSHEAC-AIO-v1-Windows-x64.exe",
+    "DSHEAC-AIO-v1-Portable-x64.zip"
+   ]
+  },
+  {
+   "tag": "aio-v1.0.0",
+   "name": "DSHEAC AIO v1（Windows x64 · All-in-One）",
+   "published_at": "2026-09-02T03:27:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/aio-v1.0.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "DSHEAC-AIO-v1-Portable-x64.zip",
+    "DSHEAC-AIO-v1-Setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "v5.3.1",
+   "name": "v5.3.1-linux",
+   "published_at": "2026-08-30T09:22:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v5.3.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek.Harness.EAC_5.3.1_amd64.AppImage",
+    "Deepseek.Harness.EAC_5.3.1_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v5.1.0",
+   "name": "v5.1.0",
+   "published_at": "2026-08-25T09:11:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v5.1.0",
+   "platforms": [
+    "any",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "exe",
+    "dmg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Deepseek-Harness-EAC-5.1.0-portable.zip",
+    "Deepseek.Harness.EAC_5.1.0_x64-setup.exe",
+    "Deepseek.Harness.EAC_5.1.0_macos-arm64.dmg",
+    "Deepseek.Harness.EAC_5.1.0_macos-arm64.app.zip",
+    "DSH.EAC.Launcher_1.0.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v4.6-lite",
+   "name": "DeepSeek Harness EAC v4.6.0 Lite（Windows x64 · Tauri）",
+   "published_at": "2026-08-24T14:16:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.6-lite",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Deepseek.Harness.EAC.v4Lite_4.6.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v4.5-lite",
+   "name": "DeepSeek Harness EAC v4.5.0 Lite（Windows x64 · Tauri）",
+   "published_at": "2026-08-24T01:51:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.5-lite",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Deepseek.Harness.EAC.v4Lite_4.5.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v4.4.1",
+   "name": "DeepSeek Harness EAC v4.4.1 (Windows x64)",
+   "published_at": "2026-08-20T04:54:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.4.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-v4.4.1-x64.exe",
+    "Deepseek-Harness-EAC-Portable-v4.4.1-x64.exe"
+   ]
+  },
+  {
+   "tag": "v4.4.0-win",
+   "name": "DeepSeek Harness EAC v4.4.0 (Windows x64) 重传",
+   "published_at": "2026-08-19T13:54:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.4.0-win",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "v4.0.0",
+   "name": "v4.0.0",
+   "published_at": "2026-08-19T13:48:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Portable-x64.exe",
+    "Deepseek-Harness-EAC-Setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.4",
+   "name": "v2.0.4",
+   "published_at": "2026-08-19T13:47:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v2.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Portable-x64.exe",
+    "Deepseek-Harness-EAC-Setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "Deepseek Harness EAC v2.0.0",
+   "published_at": "2026-08-19T13:47:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v2.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-v2.0-Setup-x64.exe",
+    "Deepseek-Harness-EAC-v2.0-Portable-x64.exe"
+   ]
+  },
+  {
+   "tag": "v4.4.0-linux",
+   "name": "v4.4.0-linux",
+   "published_at": "2026-08-19T11:13:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.4.0-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "rpm",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-4.4.0-x86_64.AppImage",
+    "Deepseek-Harness-EAC-4.4.0.x86_64.rpm",
+    "Deepseek-Harness-EAC-4.4.0-amd64.deb"
+   ]
+  },
+  {
+   "tag": "v4.4-lite",
+   "name": "DeepSeek Harness EAC v4Lite 4.4.0 (Windows x64)",
+   "published_at": "2026-08-19T10:25:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.4-lite",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-x64.exe",
+    "Deepseek-Harness-EAC-v4Lite-Tauri-x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v4.4",
+   "name": "v4.4 - 更新备份回滚 / Skills 目录修复 / 结构化日志",
+   "published_at": "2026-08-19T05:32:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-x64.exe",
+    "Deepseek-Harness-EAC-Portable-x64.exe"
+   ]
+  },
+  {
+   "tag": "v4.2.0-linux",
+   "name": "v4.2.0-linux",
+   "published_at": "2026-08-18T09:28:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.2.0-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "rpm"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-4.2.0-amd64.deb",
+    "Deepseek-Harness-EAC-4.2.0-x86_64.AppImage",
+    "Deepseek-Harness-EAC-4.2.0.x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v4.1",
+   "name": "v4.1 - stream-crash / updater-hang / settings-nav fixes",
+   "published_at": "2026-08-17T06:56:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-x64.exe",
+    "Deepseek-Harness-EAC-Portable-x64.exe"
+   ]
+  },
+  {
+   "tag": "v4.1.0-linux",
+   "name": "v4.1.0-linux",
+   "published_at": "2026-08-17T06:20:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.1.0-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "rpm"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-4.1.0-amd64.deb",
+    "Deepseek-Harness-EAC-4.1.0-x86_64.AppImage",
+    "Deepseek-Harness-EAC-4.1.0.x86_64.rpm"
+   ]
+  },
+  {
+   "tag": "v4.0.2-linux",
+   "name": "v4.0.2-linux",
+   "published_at": "2026-08-17T05:55:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.0.2-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "rpm",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-4.0.2-x86_64.AppImage",
+    "Deepseek-Harness-EAC-4.0.2.x86_64.rpm",
+    "Deepseek-Harness-EAC-4.0.2-amd64.deb"
+   ]
+  },
+  {
+   "tag": "v4.0.1-linux",
+   "name": "v4.0.1-linux",
+   "published_at": "2026-08-17T04:32:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v4.0.1-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-4.0.1.x86_64.rpm",
+    "Deepseek-Harness-EAC-4.0.1-x86_64.AppImage",
+    "Deepseek-Harness-EAC-4.0.1-amd64.deb"
+   ]
+  },
+  {
+   "tag": "v3.0.2-linux",
+   "name": "v3.0.2-linux",
+   "published_at": "2026-08-16T15:52:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v3.0.2-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-3.0.2.x86_64.rpm",
+    "Deepseek-Harness-EAC-3.0.2-x86_64.AppImage",
+    "Deepseek-Harness-EAC-3.0.2-amd64.deb"
+   ]
+  },
+  {
+   "tag": "v3.0.1-linux",
+   "name": "v3.0.1-linux（有严重的 bug 无法构建除除ArchLinux 以外其他系统的安装包）",
+   "published_at": "2026-08-16T05:17:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v3.0.1-linux",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1 — 侧边栏遮挡 / 全新安装启动崩溃 / 更新无反应 修复",
+   "published_at": "2026-08-16T05:05:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v3.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Deepseek-Harness-EAC-Setup-x64.exe",
+    "Deepseek-Harness-EAC-Portable-x64.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.4-linux",
+   "name": "v2.0.4-linux",
+   "published_at": "2026-08-16T04:16:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Ebony-Vinyl/EAC-Desktop/releases/tag/v2.0.4-linux",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Deepseek-Harness-EAC-2.0.4-x86_64.AppImage",
+    "Deepseek-Harness-EAC-2.0.4-amd64.deb",
+    "Deepseek-Harness-EAC-2.0.4.x86_64.rpm"
+   ]
+  }
+ ]
+}
