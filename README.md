@@ -142,8 +142,9 @@ classification or improving the classifier are all welcome.
 
 ## Licence
 
-The code of AzDirectory is released under the [MIT licence](LICENSE). The
-catalogued projects keep their own licences - AzDirectory only stores metadata
+The code of AzDirectory is released under the
+[AzDirectory Community License v1.0](LICENSE) (based on GNU GPL v3).
+The catalogued projects keep their own licences - AzDirectory only stores metadata
 and links back to the original repository.
 
 [`scheduled`]: https://github.com/TheGreatAzizi/AzDirectory/actions/workflows/scan.yml
