@@ -1,0 +1,577 @@
+{
+ "slug": "ddosolitary-lxrunoffline",
+ "id": "DDoSolitary/LxRunOffline",
+ "name": "LxRunOffline",
+ "repo_name": "LxRunOffline",
+ "owner": "DDoSolitary",
+ "description": "A full-featured utility for managing Windows Subsystem for Linux (WSL)",
+ "homepage": "",
+ "repo_url": "https://github.com/DDoSolitary/LxRunOffline",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/25856103?v=4",
+ "icon_url": "https://github.com/DDoSolitary.png?size=200",
+ "stars": 4261,
+ "forks": 246,
+ "watchers": 68,
+ "open_issues": 22,
+ "language": "C++",
+ "license": "MIT",
+ "topics": [
+  "bash",
+  "bash-on-windows",
+  "installer",
+  "utility",
+  "windows-subsystem-linux",
+  "wsl"
+ ],
+ "tags": [
+  "bash",
+  "bash-on-windows",
+  "installer",
+  "utility",
+  "windows-subsystem-linux",
+  "wsl"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2017-01-08T05:05:55Z",
+ "updated_at": "2026-11-24T10:11:36Z",
+ "pushed_at": "2022-02-02T10:39:24Z",
+ "releases_count": 22,
+ "assets_count": 24,
+ "total_downloads": 234578,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.5.0",
+  "name": "v3.5.0",
+  "published_at": "2020-07-04T14:52:28Z",
+  "prerelease": false,
+  "url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.5.0",
+  "assets": [
+   {
+    "name": "LxRunOffline-v3.5.0-mingw.zip",
+    "size": 1825014,
+    "downloads": 50531,
+    "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.5.0/LxRunOffline-v3.5.0-mingw.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "LxRunOffline-v3.5.0-msvc.zip",
+    "size": 2668614,
+    "downloads": 107627,
+    "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.5.0/LxRunOffline-v3.5.0-msvc.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-01-09T08:11:41Z",
+ "last_release_at": "2020-07-04T14:52:28Z",
+ "releases": [
+  {
+   "tag": "v3.5.0",
+   "name": "v3.5.0",
+   "published_at": "2020-07-04T14:52:28Z",
+   "created_at": "2020-07-04T03:23:19Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.5.0",
+   "body": "**Release Notes** - Switched build system to CMake. - Fixed infinite recursion when copying into a sub-directory of the source directory. (#122) - Fixed support for paths starting with `\\\\?\\`. (#127) - Fixed the issue that the manifest file isn't embedded correctly. - Fixed some code with undefined behavior. (#112) - Added support for opening a distro from a context menu in Explorer. (#91)",
+   "assets": [
+    {
+     "name": "LxRunOffline-v3.5.0-mingw.zip",
+     "size": 1825014,
+     "downloads": 50531,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.5.0/LxRunOffline-v3.5.0-mingw.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "LxRunOffline-v3.5.0-msvc.zip",
+     "size": 2668614,
+     "downloads": 107627,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.5.0/LxRunOffline-v3.5.0-msvc.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.4.1",
+   "name": "v3.4.1",
+   "published_at": "2020-01-22T16:04:32Z",
+   "created_at": "2020-01-22T15:26:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.4.1",
+   "body": "**Release Notes** - Added basic support for WSL2. - Fixed incorrect behavior with paths containing \"?\". - Fixed some bugs related to exception handling. - Switched to static linking.",
+   "assets": [
+    {
+     "name": "LxRunOffline-v3.4.1-mingw.zip",
+     "size": 1761953,
+     "downloads": 5900,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.4.1/LxRunOffline-v3.4.1-mingw.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "LxRunOffline-v3.4.1-msvc.zip",
+     "size": 2442340,
+     "downloads": 14247,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.4.1/LxRunOffline-v3.4.1-msvc.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "v3.4.0",
+   "published_at": "2019-06-27T04:58:30Z",
+   "created_at": "2019-06-27T04:41:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.4.0",
+   "body": "**Release Notes** - Fix support for legacy distros. (#81) - Fix source directory not deleted after moving. - Automatically process config files on import/export. - Add new command `summary`.",
+   "assets": [
+    {
+     "name": "LxRunOffline-v3.4.0.zip",
+     "size": 3308311,
+     "downloads": 20706,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.4.0/LxRunOffline-v3.4.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 134,
+     "downloads": 283,
+     "url": "https://github.com/DDoSolitary/LxRunOffline/releases/download/v3.4.0/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.3.3",
+   "name": "v3.3.3",
+   "published_at": "2019-02-02T07:48:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.3.3.zip"
+   ]
+  },
+  {
+   "tag": "v3.3.2",
+   "name": "v3.3.2",
+   "published_at": "2018-12-08T03:10:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.3.2.zip"
+   ]
+  },
+  {
+   "tag": "v3.3.1",
+   "name": "v3.3.1",
+   "published_at": "2018-11-21T02:57:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.3.1.zip"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "v3.3.0",
+   "published_at": "2018-10-03T10:02:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.3.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "v3.2.0",
+   "published_at": "2018-09-15T05:52:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.2.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.1.1",
+   "name": "v3.1.1",
+   "published_at": "2018-08-23T01:44:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.1.1.zip"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "v3.1.0",
+   "published_at": "2018-08-07T09:49:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.1.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1",
+   "published_at": "2018-07-06T12:09:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.0.1.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "v3.0.0",
+   "published_at": "2018-07-06T07:52:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v3.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v3.0.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "v2.2.2",
+   "published_at": "2018-02-23T00:27:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.2.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.2.2.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "v2.2.1",
+   "published_at": "2018-02-07T13:06:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.2.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "v2.2.0",
+   "published_at": "2018-02-06T12:56:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.2.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "v2.1.3",
+   "published_at": "2018-01-13T07:50:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.1.3.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2017-12-24T08:06:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.1.2.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2017-11-24T15:57:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.1.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2017-11-11T14:22:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.1.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2017-11-09T09:41:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v2.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v2.0.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2017-04-07T14:13:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v1.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v1.1.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "published_at": "2017-01-09T08:11:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/DDoSolitary/LxRunOffline/releases/tag/v1.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "LxRunOffline-v1.0.0.zip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,684 @@
+{
+ "slug": "dom96-choosenim",
+ "id": "dom96/choosenim",
+ "name": "choosenim",
+ "repo_name": "choosenim",
+ "owner": "dom96",
+ "description": "Tool for easily installing and managing multiple versions of the Nim programming language.",
+ "homepage": "",
+ "repo_url": "https://github.com/dom96/choosenim",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/246651?v=4",
+ "icon_url": "https://github.com/dom96.png?size=200",
+ "stars": 698,
+ "forks": 61,
+ "watchers": 16,
+ "open_issues": 62,
+ "language": "Nim",
+ "license": "BSD-3-Clause",
+ "topics": [
+  "hacktoberfest",
+  "installer",
+  "nim",
+  "toolchains"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "installer",
+  "nim",
+  "toolchains"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2017-02-15T20:43:58Z",
+ "updated_at": "2026-10-31T10:33:21Z",
+ "pushed_at": "2024-04-03T18:41:11Z",
+ "releases_count": 19,
+ "assets_count": 31,
+ "total_downloads": 97835,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.8.4",
+  "name": "v0.8.4",
+  "published_at": "2022-07-06T14:51:07Z",
+  "prerelease": false,
+  "url": "https://github.com/dom96/choosenim/releases/tag/v0.8.4",
+  "assets": [
+   {
+    "name": "choosenim-0.8.4_linux_amd64",
+    "size": 1835456,
+    "downloads": 288113,
+    "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_linux_amd64",
+    "kind": "metadata",
+    "format": "4_linux_amd64",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "choosenim-0.8.4_macosx_amd64",
+    "size": 1848064,
+    "downloads": 41427,
+    "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_macosx_amd64",
+    "kind": "metadata",
+    "format": "4_macosx_amd64",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "choosenim-0.8.4_windows_amd64.exe",
+    "size": 2132224,
+    "downloads": 42644,
+    "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_windows_amd64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "choosenim-installer-0.8.4_windows_amd64-download-this-not-the-exe.zip",
+    "size": 625809,
+    "downloads": 6220,
+    "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-installer-0.8.4_windows_amd64-download-this-not-the-exe.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-05-06T10:31:11Z",
+ "last_release_at": "2022-07-06T14:51:07Z",
+ "releases": [
+  {
+   "tag": "v0.8.4",
+   "name": "v0.8.4",
+   "published_at": "2022-07-06T14:51:07Z",
+   "created_at": "2022-07-06T14:47:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.8.4",
+   "body": "This is minor release focusing on resolving issues with OpenSSL on newer Linux distributions. Big thanks to the contributors, especially @marcomq who's made putting together this release much easier thanks to the Github Action they contributed! ## What's Changed * add tests for 'show' command by @ilmanzo in https://github.com/dom96/choosenim/pull/276 * Error on 404 by @ire4ever1190 in https://github.com/dom96/choosenim/pull/277 * Add warning to nimble file about updating locked nimble ver by @dom96 in https://github.com/dom96/choosenim/pull/278 * fix init.sh script to use x86_64 binaries for ARM macs by @100phlecs in https://github.com/dom96/choosenim/pull/286 * Add FreeBSD support by @lbartoletti in https://github.com/dom96/choosenim/pull/282 * Update Puppy dep version by @guzba in https://github.com/dom96/choosenim/pull/293 * Adding workflow to automatically build and upload binaries by @marcomq in https://github.com/dom96/choosenim/pull/296 * build fat binaries on macosx by @elcritch in https://github.com/dom96/choosenim/pull/294 ## New Contributors * @100phlecs made their first contribution in https://github.com/dom96/choosenim/pull/286 * @lbartoletti made their first contribu…",
+   "assets": [
+    {
+     "name": "choosenim-0.8.4_linux_amd64",
+     "size": 1835456,
+     "downloads": 288113,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_linux_amd64",
+     "kind": "metadata",
+     "format": "4_linux_amd64",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.4_macosx_amd64",
+     "size": 1848064,
+     "downloads": 41427,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_macosx_amd64",
+     "kind": "metadata",
+     "format": "4_macosx_amd64",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.4_windows_amd64.exe",
+     "size": 2132224,
+     "downloads": 42644,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-0.8.4_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "choosenim-installer-0.8.4_windows_amd64-download-this-not-the-exe.zip",
+     "size": 625809,
+     "downloads": 6220,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.4/choosenim-installer-0.8.4_windows_amd64-download-this-not-the-exe.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "v0.8.2",
+   "published_at": "2021-10-05T20:24:34Z",
+   "created_at": "2021-10-05T20:19:47Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.8.2",
+   "body": "## What's Changed * add extra feature \"choosenim show path\" by @ilmanzo in https://github.com/dom96/choosenim/pull/273 ## New Contributors * @ilmanzo made their first contribution in https://github.com/dom96/choosenim/pull/273 **Full Changelog**: https://github.com/dom96/choosenim/compare/v0.8.0...v0.8.2",
+   "assets": [
+    {
+     "name": "choosenim-0.8.2_linux_amd64",
+     "size": 1230584,
+     "downloads": 73297,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.2/choosenim-0.8.2_linux_amd64",
+     "kind": "metadata",
+     "format": "2_linux_amd64",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.2_macosx_amd64",
+     "size": 866972,
+     "downloads": 11307,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.2/choosenim-0.8.2_macosx_amd64",
+     "kind": "metadata",
+     "format": "2_macosx_amd64",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.2_windows_amd64.exe",
+     "size": 1229184,
+     "downloads": 14860,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.2/choosenim-0.8.2_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.2_windows_amd64.zip",
+     "size": 492877,
+     "downloads": 1773,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.2/choosenim-0.8.2_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0",
+   "published_at": "2021-10-02T20:38:18Z",
+   "created_at": "2021-10-03T16:15:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.8.0",
+   "body": "See the changelog: https://github.com/dom96/choosenim/blob/v0.8.0/changelog.markdown#080---02102021",
+   "assets": [
+    {
+     "name": "choosenim-0.8.0_linux_amd64",
+     "size": 1225960,
+     "downloads": 978,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.0/choosenim-0.8.0_linux_amd64",
+     "kind": "metadata",
+     "format": "0_linux_amd64",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.0_macosx_amd64",
+     "size": 858404,
+     "downloads": 147,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.0/choosenim-0.8.0_macosx_amd64",
+     "kind": "metadata",
+     "format": "0_macosx_amd64",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.0_windows_amd64.exe",
+     "size": 1223714,
+     "downloads": 214,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.0/choosenim-0.8.0_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "choosenim-0.8.0_windows_amd64.zip",
+     "size": 490500,
+     "downloads": 56,
+     "url": "https://github.com/dom96/choosenim/releases/download/v0.8.0/choosenim-0.8.0_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.7.5-20210102-f338473",
+   "name": "v0.7.5-20210102-f338473",
+   "published_at": "2021-01-02T22:33:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.5-20210102-f338473",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.5-20201029-edc69bd",
+   "name": "v0.7.5-20201029-edc69bd",
+   "published_at": "2020-10-29T18:12:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.5-20201029-edc69bd",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "choosenim-0.7.5-20201029-edc69bd_windows_amd64.exe"
+   ]
+  },
+  {
+   "tag": "v0.7.4",
+   "name": "v0.7.4",
+   "published_at": "2020-10-20T17:23:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.7.4_windows_amd64.exe",
+    "choosenim-0.7.4_windows_amd64.zip"
+   ]
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "v0.7.2",
+   "published_at": "2020-10-17T14:56:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.7.2_windows_amd64.exe",
+    "choosenim-0.7.2_windows_amd64.zip"
+   ]
+  },
+  {
+   "tag": "v0.7.0-20201017",
+   "name": "v0.7.0-20201017",
+   "published_at": "2020-10-17T11:36:49Z",
+   "prerelease": true,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.0-20201017",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "choosenim-0.7.0-20201017_windows_amd64.exe"
+   ]
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "v0.7.0",
+   "published_at": "2020-10-16T22:40:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.7.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "choosenim-0.7.0_windows_amd64.exe"
+   ]
+  },
+  {
+   "tag": "v0.6.1-20201016",
+   "name": "v0.6.1-20201016",
+   "published_at": "2020-10-16T20:45:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.6.1-20201016",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "choosenim-0.6.1-20201016_windows_amd64.exe"
+   ]
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "v0.6.0",
+   "published_at": "2020-03-06T18:25:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.6.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.6.0_windows_amd64.exe",
+    "choosenim-0.6.0_windows_amd64.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.1",
+   "name": "v0.5.1",
+   "published_at": "2020-01-15T05:58:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.5.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.5.1_windows_amd64.exe",
+    "choosenim-0.5.1_windows_amd64.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "v0.5.0",
+   "published_at": "2019-12-18T16:22:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.5.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "choosenim-0.5.0_windows_i386.exe"
+   ]
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "v0.4.0",
+   "published_at": "2019-04-25T18:39:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.4.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.4.0_windows_i386.exe",
+    "choosenim-0.4.0_windows_i386.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "v0.3.2",
+   "published_at": "2018-02-27T20:53:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.3.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.3.2_windows_i386.exe",
+    "choosenim-0.3.2_windows_i386.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "v0.3.0",
+   "published_at": "2017-09-22T23:28:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.3.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.3.0_windows_i386.exe",
+    "choosenim-0.3.0_windows_i386.zip"
+   ]
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "v0.2.2",
+   "published_at": "2017-05-17T10:23:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.2.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.2.2_windows_i386.exe",
+    "choosenim-0.2.2_windows_i386.zip"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "v0.2.0",
+   "published_at": "2017-05-09T21:35:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.2.0_windows_i386.exe",
+    "choosenim-0.2.0_windows_i386.zip"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "v0.1.0",
+   "published_at": "2017-05-06T10:31:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dom96/choosenim/releases/tag/v0.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "choosenim-0.1.0_windows_i386.exe",
+    "choosenim-0.1.0_windows_i386.zip"
+   ]
+  }
+ ]
+}

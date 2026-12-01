@@ -1,0 +1,338 @@
+{
+ "slug": "elhizazi1-shizucorefetch",
+ "id": "elhizazi1/ShizuCoreFetch",
+ "name": "ShizuCoreFetch",
+ "repo_name": "ShizuCoreFetch",
+ "owner": "elhizazi1",
+ "description": "An advanced centralized platform for fetching and managing applications requiring core permissions.",
+ "homepage": "https://shizucorefetch.siwane.xyz",
+ "repo_url": "https://github.com/elhizazi1/ShizuCoreFetch",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/25406904?v=4",
+ "icon_url": "https://github.com/elhizazi1.png?size=200",
+ "stars": 568,
+ "forks": 11,
+ "watchers": 3,
+ "open_issues": 4,
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "topics": [
+  "android",
+  "apk-manager",
+  "app",
+  "application",
+  "installer",
+  "kotlin",
+  "kotlin-android",
+  "shizucorefetch",
+  "shizuku",
+  "shizuku-android",
+  "shizuku-api"
+ ],
+ "tags": [
+  "android",
+  "apk-manager",
+  "app",
+  "application",
+  "installer",
+  "kotlin",
+  "kotlin-android",
+  "shizucorefetch",
+  "shizuku",
+  "shizuku-android",
+  "shizuku-api"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2026-06-05T20:45:31Z",
+ "updated_at": "2026-12-01T03:20:18Z",
+ "pushed_at": "2026-11-28T07:45:10Z",
+ "releases_count": 12,
+ "assets_count": 11,
+ "total_downloads": 54540,
+ "platforms": [
+  "android"
+ ],
+ "formats": [
+  "apk"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.4.0",
+  "name": "ShizuCoreFetch v2.4.0",
+  "published_at": "2026-09-03T20:48:15Z",
+  "prerelease": false,
+  "url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.4.0",
+  "assets": [
+   {
+    "name": "app-release-sign.apk",
+    "size": 4918301,
+    "downloads": 21531,
+    "url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/2.4.0/app-release-sign.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-06-05T23:41:48Z",
+ "last_release_at": "2026-09-03T20:48:15Z",
+ "releases": [
+  {
+   "tag": "2.4.0",
+   "name": "ShizuCoreFetch v2.4.0",
+   "published_at": "2026-09-03T20:48:15Z",
+   "created_at": "2026-08-29T15:53:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.4.0",
+   "body": "🚀 ShizuCoreFetch v2.4.0 (Stable) — Store Curation & Smart Profiles This release focuses on quality-of-life improvements, bringing highly requested features for better app discovery, a cleaner storefront, and rock-solid stability. **✨ Discovery & Curation** * **The \"Newest\" Filter:** Discover fresh tools instantly! We implemented a surgical backend update that leverages GitHub's native `created_at` metadata. This allows the app to accurately display applications released within the last 14 days without consuming any additional GitHub API quota. * **Decluttered Storefront:** To keep the focus on new discoveries, the core apps \"Shizuku\" and \"ShizuCoreFetch\" are now officially hidden from the main feed via backend configuration, heavily reducing redundancy. **🛠️ Stability & UI Polish** * **Crash-Proof Developer Links:** Completely rebuilt the social link parsing in the Developer Profile screen. Whether a developer enters a full URL (`https://x.com/user`) or just a bare username (`user`), the app now intelligently constructs the correct, safe link for GitHub, Telegram, YouTube, X, and Instagram, completely eliminating the `ActivityNotFoundException` crash. * **Balanced UI Skeletons:**…",
+   "assets": [
+    {
+     "name": "app-release-sign.apk",
+     "size": 4918301,
+     "downloads": 21531,
+     "url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/2.4.0/app-release-sign.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.3.0",
+   "name": "ShizuCoreFetch v2.3.0",
+   "published_at": "2026-08-29T14:40:57Z",
+   "created_at": "2026-08-27T22:12:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.3.0",
+   "body": "🚀 ShizuCoreFetch v2.3.0 (Stable) — Smart Sync & Core Stability This stable release implements the most requested architectural suggestions, delivering a highly optimized, mature version that works exactly as users and developers expect. ⚡ Optimization & Smart Sync * **ETags & Bandwidth Efficiency:** The app now validates cached data to dramatically reduce bandwidth during pull-to-refresh actions. * **Manual Sync Button:** A new per-app sync button gives you a manual escape hatch to force updates without draining the global API quota. * **Event-Driven Updates:** By utilizing the GitHub Search API (`sort=updated`), the app now only fetches repositories modified since your last scan. * **Lazy-Loaded Version Index:** Heavy metadata is now isolated and lazy-loaded, ensuring maximum responsiveness as the repository list grows. 🛡️ A Solid Foundation & Future Suggestions This release acts as a definitive, highly stable version built directly on your collective feedback. It is designed to run smoothly and reliably for a long time without requiring constant fixes. While the core architecture is now rock-solid, I always welcome new ideas. If you have suggestions that fit the app's workflow,…",
+   "assets": [
+    {
+     "name": "app-release-sign.apk",
+     "size": 4914205,
+     "downloads": 3465,
+     "url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/2.3.0/app-release-sign.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.2.0",
+   "name": "ShizuCoreFetch v2.2.0",
+   "published_at": "2026-08-27T08:23:05Z",
+   "created_at": "2026-08-25T09:29:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.2.0",
+   "body": "🚀 ShizuCoreFetch v2.2.0 (Stable) — Gemini AI & Centralized Reviews This release introduces Gemini AI integration for smarter app discovery and a redesigned centralized review system. 🤖 Gemini AI Integration ShizuCoreFetch now uses Gemini AI to summarize complex app descriptions and translate changelogs into your device's language. - Privacy First (BYOK): Requests are sent directly from your device to Google. No intermediate server is involved. - Multiple API Keys: You can configure up to 5 different API keys. ShizuCoreFetch manages them automatically to help distribute requests across your configured keys. - 📺 Setup Tutorial: \"[Watch the 1-minute tutorial](https://youtube.com/shorts/l3alXQQ-TwY)\" (https://youtube.com/shorts/l3alXQQ-TwY) 🔄 Centralized Review System The review system has been redesigned to avoid opening review threads in third-party GitHub repositories. All user reviews are now routed to our dedicated central repository: \"elhizazi1/CoreFetch-Reviews\" Reviews use a consistent: \"AppName [package.name]\" format, making them easier to organize and manage while keeping third-party developer repositories free from unrelated review threads. 🗣️ Feedback Try the new AI featur…",
+   "assets": [
+    {
+     "name": "app-release-sign.apk",
+     "size": 4897821,
+     "downloads": 1850,
+     "url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/download/2.2.0/app-release-sign.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.1.0",
+   "name": "ShizuCoreFetch v2.1.0",
+   "published_at": "2026-08-22T17:39:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.1.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "2.0.0",
+   "name": "ShizuCoreFetch v2.0.0",
+   "published_at": "2026-08-18T22:08:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/2.0.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "1.5.0",
+   "name": "ShizuCoreFetch v1.5.0",
+   "published_at": "2026-08-08T16:23:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/1.5.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "1.4.0",
+   "name": "ShizuCoreFetch 1.4.0",
+   "published_at": "2026-07-23T14:56:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/1.4.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "1.3.0",
+   "name": "ShizuCoreFetch 1.3.0",
+   "published_at": "2026-07-21T04:20:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/1.3.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "1.2.0",
+   "name": "ShizuCoreFetch v1.2.0",
+   "published_at": "2026-07-19T20:12:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/1.2.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  },
+  {
+   "tag": "V1.1.0",
+   "name": "ShizuCoreFetch",
+   "published_at": "2026-06-10T16:35:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/V1.1.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release_sign.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.0-debug",
+   "name": "ShizuCoreFetch v1.0.0 (Debug Version)",
+   "published_at": "2026-06-05T23:56:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/v1.0.0-debug",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.0.0",
+   "name": "ShizuCoreFetch",
+   "published_at": "2026-06-05T23:41:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elhizazi1/ShizuCoreFetch/releases/tag/1.0.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release-sign.apk"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "slug": "asheroto-winget-install",
+ "id": "asheroto/winget-install",
+ "name": "winget-install",
+ "repo_name": "winget-install",
+ "owner": "asheroto",
+ "description": "Install WinGet using PowerShell! Prerequisites automatically installed. Works on Windows 10/11 and Server 2019/2022.",
+ "homepage": "https://bit.ly/winget-install",
+ "repo_url": "https://github.com/asheroto/winget-install",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/49938263?v=4",
+ "icon_url": "https://github.com/asheroto.png?size=200",
+ "stars": 658,
+ "forks": 63,
+ "watchers": 14,
+ "open_issues": 1,
+ "language": "PowerShell",
+ "license": "GPL-3.0",
+ "topics": [
+  "auto",
+  "automatically",
+  "cli",
+  "cmd",
+  "dependencies",
+  "dependency",
+  "fix",
+  "install",
+  "installer",
+  "microsoft",
+  "msix",
+  "msixbundle",
+  "powershell",
+  "prerequisites",
+  "script",
+  "windows",
+  "winget",
+  "xaml"
+ ],
+ "tags": [
+  "auto",
+  "automatically",
+  "cli",
+  "cmd",
+  "dependencies",
+  "dependency",
+  "fix",
+  "install",
+  "installer",
+  "microsoft",
+  "msix",
+  "msixbundle",
+  "powershell",
+  "prerequisites",
+  "script",
+  "windows",
+  "winget",
+  "xaml"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2022-04-24T17:44:57Z",
+ "updated_at": "2026-11-22T11:55:44Z",
+ "pushed_at": "2026-11-14T18:33:33Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 701693,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "ps1"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "ps1"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "5.4.1",
+  "name": "5.4.1",
+  "published_at": "2026-11-14T18:29:27Z",
+  "prerelease": false,
+  "url": "https://github.com/asheroto/winget-install/releases/tag/5.4.1",
+  "assets": [
+   {
+    "name": "winget-install.ps1",
+    "size": 89063,
+    "downloads": 8397,
+    "url": "https://github.com/asheroto/winget-install/releases/download/5.4.1/winget-install.ps1",
+    "kind": "script",
+    "format": "ps1",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2024-01-30T22:41:52Z",
+ "last_release_at": "2026-11-14T18:29:27Z",
+ "releases": [
+  {
+   "tag": "5.4.1",
+   "name": "5.4.1",
+   "published_at": "2026-11-14T18:29:27Z",
+   "created_at": "2026-11-14T18:25:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.4.1",
+   "body": "## Fixed - The script no longer hangs on a \"DLL was not found\" dialog when running as SYSTEM on a machine where winget is present but its dependencies are missing (#81) - Dependencies no longer fail to install with \"Unspecified error\" when running as SYSTEM on Server 2019 ## Changed - `-Force` now skips the check for an existing winget installation (#81) - When running as SYSTEM, the script exits with code 1 if winget does not run after installation **Full Changelog**: https://github.com/asheroto/winget-install/compare/5.4.0...5.4.1",
+   "assets": [
+    {
+     "name": "winget-install.ps1",
+     "size": 89063,
+     "downloads": 8397,
+     "url": "https://github.com/asheroto/winget-install/releases/download/5.4.1/winget-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.4.0",
+   "name": "5.4.0",
+   "published_at": "2026-10-31T18:00:12Z",
+   "created_at": "2026-10-31T17:54:20Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.4.0",
+   "body": "## Fixed - Fixed `UpdateSelf` and dependency version checks that compared versions as strings. Updates and newer dependencies were missed once a version component reached two digits. - Fixed dependencies on Windows Server 2019 and 2022 being reported as installed and skipped when they were not installed. This is a likely cause of the recurring `0x80073CF3` prerequisite errors. - Fixed `-PortableInstallMethod` also running the standard install and registration on Windows 10 and 11. - Fixed PATH handling. Entries such as `%LOCALAPPDATA%\\Microsoft\\WindowsApps` are now stored as `REG_EXPAND_SZ` so Windows expands them, and existing `%USERPROFILE%` style entries are no longer flattened to fixed paths. Repeated runs no longer add duplicate PATH entries. - Removed the GitHub token from `-Debug` and `-Verbose` output. ## Security - Portable extraction now refuses archive entries that would land outside the destination folder. - Package manifests are parsed with DTD processing disabled. ## Added - Help entries for `-AlternateInstallMethod`, `-PortableInstallMethod`, and `-WingetVersion`. - Pester test suite under `tests/`. Run with `Invoke-Pester -Path .\\tests`. ## Changed - Releases are n…",
+   "assets": [
+    {
+     "name": "winget-install.ps1",
+     "size": 85736,
+     "downloads": 10695,
+     "url": "https://github.com/asheroto/winget-install/releases/download/5.4.0/winget-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.3.8",
+   "name": "5.3.8",
+   "published_at": "2026-08-31T20:57:56Z",
+   "created_at": "2026-08-31T20:57:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.8",
+   "body": "- Fixed regression from 5.3.7 where the process exit code was not returned to non-interactive hosts (Intune, RMM, CI) when running the script with `irm | iex` **Full Changelog**: https://github.com/asheroto/winget-install/compare/5.3.7...5.3.8",
+   "assets": [
+    {
+     "name": "winget-install.ps1",
+     "size": 96378,
+     "downloads": 47632,
+     "url": "https://github.com/asheroto/winget-install/releases/download/5.3.8/winget-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.3.7",
+   "name": "5.3.7",
+   "published_at": "2026-08-31T20:57:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.7",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.3.6",
+   "name": "5.3.6",
+   "published_at": "2026-01-12T22:29:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.3.5",
+   "name": "5.3.5",
+   "published_at": "2025-12-22T22:39:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.3.4",
+   "name": "5.3.4",
+   "published_at": "2025-12-22T21:08:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.3.2",
+   "name": "5.3.2",
+   "published_at": "2025-12-22T20:57:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.3.1",
+   "name": "5.3.1",
+   "published_at": "2025-11-06T17:43:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.2.1",
+   "name": "5.2.1",
+   "published_at": "2025-10-20T21:24:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.2.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.2.0",
+   "name": "5.2.0",
+   "published_at": "2025-07-07T20:46:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.1.0",
+   "name": "5.1.0",
+   "published_at": "2025-04-24T20:08:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.9",
+   "name": "5.0.9",
+   "published_at": "2025-04-17T20:33:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.9",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.8",
+   "name": "5.0.8",
+   "published_at": "2025-04-17T20:17:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.8",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.7",
+   "name": "5.0.7",
+   "published_at": "2025-03-16T15:35:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.7",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.6",
+   "name": "5.0.6",
+   "published_at": "2025-03-05T16:13:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.5",
+   "name": "5.0.5",
+   "published_at": "2024-11-18T21:10:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.4",
+   "name": "5.0.4",
+   "published_at": "2024-11-09T15:40:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.3",
+   "name": "5.0.3",
+   "published_at": "2024-11-08T16:48:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.2",
+   "name": "5.0.2",
+   "published_at": "2024-11-08T16:31:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.1",
+   "name": "5.0.1",
+   "published_at": "2024-11-07T22:34:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "5.0.0",
+   "name": "5.0.0",
+   "published_at": "2024-11-07T22:30:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/5.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.1.2",
+   "name": "4.1.2",
+   "published_at": "2024-06-05T21:40:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.1.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.1.1",
+   "name": "4.1.1",
+   "published_at": "2024-06-05T21:24:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.1.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.1.0",
+   "name": "4.1.0",
+   "published_at": "2024-05-31T05:41:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.0.5",
+   "name": "4.0.5",
+   "published_at": "2024-04-29T14:06:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.0.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.0.4",
+   "name": "4.0.4",
+   "published_at": "2024-03-06T05:32:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.0.3",
+   "name": "4.0.3",
+   "published_at": "2024-02-29T18:27:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.0.2",
+   "name": "4.0.2",
+   "published_at": "2024-02-15T18:41:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  },
+  {
+   "tag": "4.0.1",
+   "name": "4.0.1",
+   "published_at": "2024-01-30T22:41:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/asheroto/winget-install/releases/tag/4.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "winget-install.ps1"
+   ]
+  }
+ ]
+}
