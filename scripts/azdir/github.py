@@ -54,7 +54,8 @@ class GitHubClient:
         self.api_url = api_url.rstrip("/")
         self.cache_dir = cache_dir
         self.cache_ttl = cache_ttl
-        self.timeout = timeout
+        env_timeout = os.environ.get("AZDIR_REQUEST_TIMEOUT")
+        self.timeout = int(env_timeout) if env_timeout else timeout
         self.max_retries = max_retries
         self.verbose = verbose
         self.request_count = 0
