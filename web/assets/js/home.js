@@ -45,7 +45,6 @@
       return '<a class="tile os-tile" data-os="' + meta.id + '" href="' + window.Az.base + meta.href + '">' +
         '<span class="tile-icon">' + meta.icon + "</span>" +
         "<h3>" + window.Az.escapeHtml(window.Az.platformLabel(meta.id)) + "</h3>" +
-        '<p>' + window.Az.escapeHtml(t("browse_by_os", "Browse by operating system")) + "</p>" +
         '<span class="tile-count">' + window.Az.formatNumber(count) + " " + window.Az.escapeHtml(t("applications", "applications")) + "</span>" +
         "</a>";
     }).join("");
