@@ -1,0 +1,1174 @@
+{
+ "slug": "elie222-rakazo",
+ "id": "elie222/rakazo",
+ "name": "rakazo",
+ "repo_name": "rakazo",
+ "owner": "elie222",
+ "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+ "homepage": "https://rakazo.com",
+ "repo_url": "https://github.com/elie222/rakazo",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/3090527?v=4",
+ "icon_url": "https://github.com/elie222.png?size=200",
+ "stars": 10577,
+ "forks": 1884,
+ "watchers": 41,
+ "open_issues": 510,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "ai-agents",
+  "ai-assistant",
+  "chatgpt",
+  "docker",
+  "electron",
+  "expo",
+  "grok",
+  "grok-bot",
+  "grok-bot-alternative",
+  "llm",
+  "open-source",
+  "self-hosted",
+  "typescript"
+ ],
+ "tags": [
+  "ai-agents",
+  "ai-assistant",
+  "chatgpt",
+  "docker",
+  "electron",
+  "expo",
+  "grok",
+  "grok-bot",
+  "grok-bot-alternative",
+  "llm",
+  "open-source",
+  "self-hosted",
+  "typescript"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-08-13T06:28:56Z",
+ "updated_at": "2026-12-01T14:31:07Z",
+ "pushed_at": "2026-12-01T14:34:13Z",
+ "releases_count": 29,
+ "assets_count": 100,
+ "total_downloads": 36931,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "dmg",
+  "exe",
+  "tar.xz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "universal"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "linux": [
+   "appimage"
+  ],
+  "macos": [
+   "dmg",
+   "tar.xz",
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "macos": [
+   "arm64",
+   "universal"
+  ]
+ },
+ "latest_release": {
+  "tag": "exact-v0.1.0-alpha.4",
+  "name": "Rakazo Exact 0.1.0-alpha.4",
+  "published_at": "2026-11-30T16:49:11Z",
+  "prerelease": true,
+  "url": "https://github.com/elie222/rakazo/releases/tag/exact-v0.1.0-alpha.4",
+  "assets": [
+   {
+    "name": "Rakazo-Exact-0.1.0-alpha.4-mac-arm64.dmg",
+    "size": 17079500,
+    "downloads": 17,
+    "url": "https://github.com/elie222/rakazo/releases/download/exact-v0.1.0-alpha.4/Rakazo-Exact-0.1.0-alpha.4-mac-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-13T19:01:25Z",
+ "last_release_at": "2026-11-30T16:49:11Z",
+ "releases": [
+  {
+   "tag": "exact-v0.1.0-alpha.4",
+   "name": "Rakazo Exact 0.1.0-alpha.4",
+   "published_at": "2026-11-30T16:49:11Z",
+   "created_at": "2026-11-30T16:10:42Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/exact-v0.1.0-alpha.4",
+   "body": "Rakazo Exact alpha for Apple silicon Macs running macOS 14 or later. Install the app from the disk image, then sign in using your Rakazo server.",
+   "assets": [
+    {
+     "name": "Rakazo-Exact-0.1.0-alpha.4-mac-arm64.dmg",
+     "size": 17079500,
+     "downloads": 17,
+     "url": "https://github.com/elie222/rakazo/releases/download/exact-v0.1.0-alpha.4/Rakazo-Exact-0.1.0-alpha.4-mac-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.16.0",
+   "name": "Rakazo v0.16.0",
+   "published_at": "2026-11-24T16:05:41Z",
+   "created_at": "2026-11-24T15:38:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.16.0",
+   "body": "### Security - Signed-in API requests sent by a browser from a page the deployment does not trust are now refused. Before, a page on a sibling subdomain could make a signed-in user's browser call the API. The web, desktop and mobile apps are unaffected. - Production servers no longer trust the local Expo dev-server addresses as browser origins. - `AUTH_RATE_LIMIT_ENABLED` turns the rate limit on sign-in, sign-up, password reset, email codes and passkeys on or off explicitly. Before, the limit ran only when `NODE_ENV=production`, so a server started without that variable had none ([configuration](docs/self-host-configuration.md)). - Servers that run Claude Code with its setup token no longer tell the model the operator's account email, so a bot can't repeat it to people it talks to ([models](docs/self-host-models.md)). - Bots running on their own (routines, webhooks, messages from other bots, a new bot's first task, tickets) can now use bot management tools. Reading the bot list just works, and every change waits on a fresh owner approval card that **Always allow** does not skip. - Saving an MCP server and the bots that can use it is now all or nothing, so a failed save no longer l…",
+   "assets": [
+    {
+     "name": "latest-linux.yml",
+     "size": 367,
+     "downloads": 5466,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 518,
+     "downloads": 47342,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/latest-mac.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 344,
+     "downloads": 27923,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.16.0-universal-mac.zip",
+     "size": 268284957,
+     "downloads": 1058,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0-universal-mac.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rakazo-0.16.0-universal-mac.zip.blockmap",
+     "size": 282686,
+     "downloads": 610,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0-universal-mac.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.16.0-universal.dmg",
+     "size": 278360596,
+     "downloads": 1567,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0-universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.16.0-universal.dmg.blockmap",
+     "size": 291041,
+     "downloads": 18,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0-universal.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.16.0.AppImage",
+     "size": 178027619,
+     "downloads": 737,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.16.0.AppImage.sig",
+     "size": 89,
+     "downloads": 113,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-0.16.0.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rakazo-server-darwin-arm64-0.16.0.tar.xz",
+     "size": 116753400,
+     "downloads": 598,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/rakazo-server-darwin-arm64-0.16.0.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rakazo-Setup-0.16.0.exe",
+     "size": 156061000,
+     "downloads": 2503,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-Setup-0.16.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-Setup-0.16.0.exe.blockmap",
+     "size": 163621,
+     "downloads": 698,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/Rakazo-Setup-0.16.0.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 1145,
+     "downloads": 231,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.16.0/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "tar.xz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.15.0",
+   "name": "Rakazo v0.15.0",
+   "published_at": "2026-11-23T11:09:31Z",
+   "created_at": "2026-11-23T10:45:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.15.0",
+   "body": "### Security - Changing an MCP server's URL no longer carries its stored bearer token, header values or an OAuth client that never signed in to the new address. Before, the connection check after saving sent the old token to the new URL. - `RAKAZO_NAV_LINKS` also rejects links to the app's own routes written in other letter cases or percent-encoded, such as `/API/me`, matching how the bundled proxy routes them. - Password managers no longer fill or save in the vault's login fields. - The web server refuses to start when its build id is not a plain timestamp, so a malformed id cannot touch files outside the asset archive. ### Added - Attach Word (.docx) and PowerPoint (.pptx) files to a chat, and bots can hand them back. Macro-enabled and legacy Office formats are still refused. - A routine's owner can switch on **Use my computer** so scheduled runs, Run now and @mentions use the computer paired in the desktop app, with the same approvals as in chat. Changing the routine's prompt, owner or bot, or the paired computers, turns it off. - Webhooks on private installs: set `INGRESS_PROVIDER` (`manual` with `INGRESS_PUBLIC_URL`, or `tailscale`) to publish only the inbound webhook routes…",
+   "assets": [
+    {
+     "name": "latest-linux.yml",
+     "size": 367,
+     "downloads": 861,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 518,
+     "downloads": 6899,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/latest-mac.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 344,
+     "downloads": 4247,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.15.0-universal-mac.zip",
+     "size": 268159178,
+     "downloads": 607,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0-universal-mac.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rakazo-0.15.0-universal-mac.zip.blockmap",
+     "size": 280282,
+     "downloads": 482,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0-universal-mac.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.15.0-universal.dmg",
+     "size": 278213985,
+     "downloads": 372,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0-universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.15.0-universal.dmg.blockmap",
+     "size": 291950,
+     "downloads": 6,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0-universal.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.15.0.AppImage",
+     "size": 177905052,
+     "downloads": 161,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-0.15.0.AppImage.sig",
+     "size": 89,
+     "downloads": 74,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-0.15.0.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rakazo-server-darwin-arm64-0.15.0.tar.xz",
+     "size": 116606604,
+     "downloads": 168,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/rakazo-server-darwin-arm64-0.15.0.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Rakazo-Setup-0.15.0.exe",
+     "size": 155942960,
+     "downloads": 803,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-Setup-0.15.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Rakazo-Setup-0.15.0.exe.blockmap",
+     "size": 163424,
+     "downloads": 539,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/Rakazo-Setup-0.15.0.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 1145,
+     "downloads": 47,
+     "url": "https://github.com/elie222/rakazo/releases/download/v0.15.0/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "tar.xz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.14.0",
+   "name": "Rakazo v0.14.0",
+   "published_at": "2026-11-22T09:36:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.14.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "tar.xz",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Rakazo-0.14.0-universal-mac.zip",
+    "Rakazo-0.14.0-universal.dmg",
+    "Rakazo-0.14.0.AppImage",
+    "rakazo-server-darwin-arm64-0.14.0.tar.xz",
+    "Rakazo-Setup-0.14.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.13.0",
+   "name": "Rakazo v0.13.0",
+   "published_at": "2026-11-18T23:25:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.13.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "tar.xz",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Rakazo-0.13.0-universal-mac.zip",
+    "Rakazo-0.13.0-universal.dmg",
+    "Rakazo-0.13.0.AppImage",
+    "rakazo-server-darwin-arm64-0.13.0.tar.xz",
+    "Rakazo-Setup-0.13.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.12.0",
+   "name": "Rakazo v0.12.0",
+   "published_at": "2026-11-16T19:57:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.12.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "tar.xz",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Rakazo-0.12.0-universal-mac.zip",
+    "Rakazo-0.12.0-universal.dmg",
+    "Rakazo-0.12.0.AppImage",
+    "rakazo-server-darwin-arm64-0.12.0.tar.xz",
+    "Rakazo-Setup-0.12.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.11.0",
+   "name": "Rakazo v0.11.0",
+   "published_at": "2026-11-12T14:44:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.11.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "tar.xz",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "Rakazo-0.11.0-universal-mac.zip",
+    "Rakazo-0.11.0-universal.dmg",
+    "Rakazo-0.11.0.AppImage",
+    "rakazo-server-darwin-arm64-0.11.0.tar.xz",
+    "Rakazo-Setup-0.11.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "Rakazo v0.10.0",
+   "published_at": "2026-11-11T17:33:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.10.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.10.0-universal-mac.zip",
+    "Rakazo-0.10.0-universal.dmg",
+    "Rakazo-0.10.0.AppImage",
+    "Rakazo-Setup-0.10.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "Rakazo v0.9.0",
+   "published_at": "2026-11-10T13:57:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.9.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.9.0-universal-mac.zip",
+    "Rakazo-0.9.0-universal.dmg",
+    "Rakazo-0.9.0.AppImage",
+    "Rakazo-Setup-0.9.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "Rakazo v0.8.0",
+   "published_at": "2026-11-04T21:20:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.8.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.8.0-universal-mac.zip",
+    "Rakazo-0.8.0-universal.dmg",
+    "Rakazo-0.8.0.AppImage",
+    "Rakazo-Setup-0.8.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "Rakazo v0.7.0",
+   "published_at": "2026-11-04T12:51:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.7.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.7.0-universal-mac.zip",
+    "Rakazo-0.7.0-universal.dmg",
+    "Rakazo-0.7.0.AppImage",
+    "Rakazo-Setup-0.7.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "Rakazo v0.6.0",
+   "published_at": "2026-11-04T00:29:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.6.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.6.0-universal-mac.zip",
+    "Rakazo-0.6.0-universal.dmg",
+    "Rakazo-0.6.0.AppImage",
+    "Rakazo-Setup-0.6.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "Rakazo v0.5.0",
+   "published_at": "2026-11-03T19:16:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.5.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.5.0-universal-mac.zip",
+    "Rakazo-0.5.0-universal.dmg",
+    "Rakazo-0.5.0.AppImage",
+    "Rakazo-Setup-0.5.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "Rakazo v0.4.0",
+   "published_at": "2026-11-01T21:49:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.4.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.4.0-universal-mac.zip",
+    "Rakazo-0.4.0-universal.dmg",
+    "Rakazo-0.4.0.AppImage",
+    "Rakazo-Setup-0.4.0.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.6",
+   "name": "Rakazo v0.3.6",
+   "published_at": "2026-10-28T22:42:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.3.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "Rakazo-0.3.6-universal-mac.zip",
+    "Rakazo-0.3.6-universal.dmg",
+    "Rakazo-0.3.6.AppImage",
+    "Rakazo.Setup.0.3.6.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.5",
+   "name": "Rakazo v0.3.5",
+   "published_at": "2026-10-25T15:17:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.3.5",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.3.5-universal-mac.zip",
+    "Rakazo-0.3.5-universal.dmg",
+    "Rakazo-0.3.5.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.3.4",
+   "name": "Rakazo v0.3.4",
+   "published_at": "2026-10-25T14:18:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.3.4",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.3.4-universal-mac.zip",
+    "Rakazo-0.3.4-universal.dmg",
+    "Rakazo-0.3.4.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.3.3",
+   "name": "Rakazo v0.3.3",
+   "published_at": "2026-10-22T10:40:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.3.3",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.3.3-universal-mac.zip",
+    "Rakazo-0.3.3-universal.dmg",
+    "Rakazo-0.3.3.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "Rakazo v0.3.1",
+   "published_at": "2026-10-19T22:42:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.3.1",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.3.1-universal-mac.zip",
+    "Rakazo-0.3.1-universal.dmg",
+    "Rakazo-0.3.1.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "Rakazo v0.2.0",
+   "published_at": "2026-10-10T22:46:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.2.0",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.2.0-universal-mac.zip",
+    "Rakazo-0.2.0-universal.dmg",
+    "Rakazo-0.2.0.AppImage"
+   ]
+  },
+  {
+   "tag": "android",
+   "name": "Rakazo for Android 1.0.22 (50)",
+   "published_at": "2026-10-10T22:04:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "rakazo.apk"
+   ]
+  },
+  {
+   "tag": "v0.1.6",
+   "name": "Rakazo v0.1.6",
+   "published_at": "2026-09-08T05:47:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.6",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.6-universal-mac.zip",
+    "Rakazo-0.1.6-universal.dmg",
+    "Rakazo-0.1.6.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.5",
+   "name": "Rakazo v0.1.5",
+   "published_at": "2026-09-07T22:36:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.5",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.5-universal-mac.zip",
+    "Rakazo-0.1.5-universal.dmg",
+    "Rakazo-0.1.5.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.4",
+   "name": "Rakazo v0.1.4",
+   "published_at": "2026-09-07T17:06:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.4",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.4-universal-mac.zip",
+    "Rakazo-0.1.4-universal.dmg",
+    "Rakazo-0.1.4.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.3",
+   "name": "Rakazo v0.1.3",
+   "published_at": "2026-09-07T13:32:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.3",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.3-universal-mac.zip",
+    "Rakazo-0.1.3-universal.dmg",
+    "Rakazo-0.1.3.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.2",
+   "name": "Rakazo v0.1.2",
+   "published_at": "2026-09-06T22:29:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.2",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.2-universal-mac.zip",
+    "Rakazo-0.1.2-universal.dmg",
+    "Rakazo-0.1.2.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.1",
+   "name": "Rakazo v0.1.1",
+   "published_at": "2026-09-03T14:45:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.1",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.1-universal-mac.zip",
+    "Rakazo-0.1.1-universal.dmg",
+    "Rakazo-0.1.1.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "Rakazo v0.1.0",
+   "published_at": "2026-09-03T13:10:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.0",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "dmg",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Rakazo-0.1.0-universal-mac.zip",
+    "Rakazo-0.1.0-universal.dmg",
+    "Rakazo-0.1.0.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.0-beta",
+   "name": "v0.1.0-beta",
+   "published_at": "2026-08-13T19:01:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/elie222/rakazo/releases/tag/v0.1.0-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}
