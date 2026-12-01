@@ -1,7 +1,7 @@
 {
  "slug": "grafana-loki",
  "id": "grafana/loki",
- "name": "Loki",
+ "name": "loki",
  "repo_name": "loki",
  "owner": "grafana",
  "description": "Like Prometheus, but for logs.",
@@ -9,10 +9,10 @@
  "repo_url": "https://github.com/grafana/loki",
  "owner_avatar": "https://avatars.githubusercontent.com/u/7195757?v=4",
  "icon_url": "https://github.com/grafana.png?size=200",
- "stars": 29305,
+ "stars": 29310,
  "forks": 4215,
  "watchers": 389,
- "open_issues": 1048,
+ "open_issues": 1054,
  "language": "Go",
  "license": "AGPL-3.0",
  "topics": [
@@ -34,11 +34,11 @@
  "category": "servers",
  "archived": false,
  "created_at": "2018-04-16T09:22:48Z",
- "updated_at": "2026-12-01T01:17:09Z",
- "pushed_at": "2026-12-01T02:09:20Z",
+ "updated_at": "2026-12-01T07:36:46Z",
+ "pushed_at": "2026-12-01T13:35:05Z",
  "releases_count": 30,
  "assets_count": 1242,
- "total_downloads": 540479,
+ "total_downloads": 546416,
  "platforms": [
   "windows",
   "linux",
@@ -98,7 +98,7 @@
    {
     "name": "logcli-4.0.0.rc.6-1.aarch64.rpm",
     "size": 28764778,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-4.0.0.rc.6-1.aarch64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -130,7 +130,7 @@
    {
     "name": "logcli-4.0.0.rc.6-1.x86_64.rpm",
     "size": 32140686,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-4.0.0.rc.6-1.x86_64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -146,7 +146,7 @@
    {
     "name": "logcli-darwin-amd64.zip",
     "size": 32264901,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-darwin-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -164,7 +164,7 @@
    {
     "name": "logcli-darwin-arm64.zip",
     "size": 29505052,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-darwin-arm64.zip",
     "kind": "archive",
     "format": "zip",
@@ -182,7 +182,7 @@
    {
     "name": "logcli-freebsd-amd64.zip",
     "size": 31548717,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-freebsd-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -200,7 +200,7 @@
    {
     "name": "logcli-linux-amd64.zip",
     "size": 31699056,
-    "downloads": 11,
+    "downloads": 12,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-linux-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -254,7 +254,7 @@
    {
     "name": "logcli-windows-amd64.exe.zip",
     "size": 32248647,
-    "downloads": 10,
+    "downloads": 16,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-windows-amd64.exe.zip",
     "kind": "archive",
     "format": "zip",
@@ -272,7 +272,7 @@
    {
     "name": "logcli_4.0.0.rc.6_amd64.deb",
     "size": 32136930,
-    "downloads": 3,
+    "downloads": 5,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli_4.0.0.rc.6_amd64.deb",
     "kind": "package",
     "format": "deb",
@@ -320,7 +320,7 @@
    {
     "name": "loki-4.0.0.rc.6-1.aarch64.rpm",
     "size": 38465609,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-4.0.0.rc.6-1.aarch64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -352,7 +352,7 @@
    {
     "name": "loki-4.0.0.rc.6-1.x86_64.rpm",
     "size": 42869803,
-    "downloads": 5,
+    "downloads": 6,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-4.0.0.rc.6-1.x86_64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -368,7 +368,7 @@
    {
     "name": "loki-canary-4.0.0.rc.6-1.aarch64.rpm",
     "size": 10168986,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-4.0.0.rc.6-1.aarch64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -400,7 +400,7 @@
    {
     "name": "loki-canary-4.0.0.rc.6-1.x86_64.rpm",
     "size": 11336109,
-    "downloads": 5,
+    "downloads": 6,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-4.0.0.rc.6-1.x86_64.rpm",
     "kind": "package",
     "format": "rpm",
@@ -416,7 +416,7 @@
    {
     "name": "loki-canary-darwin-amd64.zip",
     "size": 11489476,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-darwin-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -452,7 +452,7 @@
    {
     "name": "loki-canary-freebsd-amd64.zip",
     "size": 11205073,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-freebsd-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -470,7 +470,7 @@
    {
     "name": "loki-canary-linux-amd64.zip",
     "size": 11195522,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-linux-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -524,7 +524,7 @@
    {
     "name": "loki-canary-windows-amd64.exe.zip",
     "size": 11436603,
-    "downloads": 4,
+    "downloads": 6,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-windows-amd64.exe.zip",
     "kind": "archive",
     "format": "zip",
@@ -542,7 +542,7 @@
    {
     "name": "loki-canary_4.0.0.rc.6_amd64.deb",
     "size": 11332514,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary_4.0.0.rc.6_amd64.deb",
     "kind": "package",
     "format": "deb",
@@ -590,7 +590,7 @@
    {
     "name": "loki-darwin-amd64.zip",
     "size": 43090265,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-darwin-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -626,7 +626,7 @@
    {
     "name": "loki-freebsd-amd64.zip",
     "size": 42130540,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-freebsd-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -644,7 +644,7 @@
    {
     "name": "loki-linux-amd64.zip",
     "size": 42298612,
-    "downloads": 10,
+    "downloads": 12,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-linux-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -698,7 +698,7 @@
    {
     "name": "loki-linux-riscv64",
     "size": 115867808,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-linux-riscv64",
     "kind": "metadata",
     "format": "unknown",
@@ -714,7 +714,7 @@
    {
     "name": "loki-v4.0.0-rc.6.spdx.json",
     "size": 490966,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-v4.0.0-rc.6.spdx.json",
     "kind": "checksum",
     "format": "json",
@@ -726,7 +726,7 @@
    {
     "name": "loki-windows-amd64.exe.zip",
     "size": 43013930,
-    "downloads": 16,
+    "downloads": 27,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-windows-amd64.exe.zip",
     "kind": "archive",
     "format": "zip",
@@ -744,7 +744,7 @@
    {
     "name": "lokitool-darwin-amd64.zip",
     "size": 29124600,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-darwin-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -780,7 +780,7 @@
    {
     "name": "lokitool-freebsd-amd64.zip",
     "size": 28459282,
-    "downloads": 2,
+    "downloads": 3,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-freebsd-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -798,7 +798,7 @@
    {
     "name": "lokitool-linux-amd64.zip",
     "size": 28609055,
-    "downloads": 3,
+    "downloads": 5,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-linux-amd64.zip",
     "kind": "archive",
     "format": "zip",
@@ -852,7 +852,7 @@
    {
     "name": "lokitool-windows-amd64.exe.zip",
     "size": 29080695,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-windows-amd64.exe.zip",
     "kind": "archive",
     "format": "zip",
@@ -870,7 +870,7 @@
    {
     "name": "loki_4.0.0.rc.6_amd64.deb",
     "size": 42866264,
-    "downloads": 3,
+    "downloads": 4,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki_4.0.0.rc.6_amd64.deb",
     "kind": "package",
     "format": "deb",
@@ -918,7 +918,7 @@
    {
     "name": "SHA256SUMS",
     "size": 2559,
-    "downloads": 4,
+    "downloads": 6,
     "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/SHA256SUMS",
     "kind": "metadata",
     "format": "unknown",
@@ -945,7 +945,7 @@
     {
      "name": "logcli-4.0.0.rc.6-1.aarch64.rpm",
      "size": 28764778,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-4.0.0.rc.6-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -977,7 +977,7 @@
     {
      "name": "logcli-4.0.0.rc.6-1.x86_64.rpm",
      "size": 32140686,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-4.0.0.rc.6-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -993,7 +993,7 @@
     {
      "name": "logcli-darwin-amd64.zip",
      "size": 32264901,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1011,7 +1011,7 @@
     {
      "name": "logcli-darwin-arm64.zip",
      "size": 29505052,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-darwin-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1029,7 +1029,7 @@
     {
      "name": "logcli-freebsd-amd64.zip",
      "size": 31548717,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1047,7 +1047,7 @@
     {
      "name": "logcli-linux-amd64.zip",
      "size": 31699056,
-     "downloads": 11,
+     "downloads": 12,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1101,7 +1101,7 @@
     {
      "name": "logcli-windows-amd64.exe.zip",
      "size": 32248647,
-     "downloads": 10,
+     "downloads": 16,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -1119,7 +1119,7 @@
     {
      "name": "logcli_4.0.0.rc.6_amd64.deb",
      "size": 32136930,
-     "downloads": 3,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/logcli_4.0.0.rc.6_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -1167,7 +1167,7 @@
     {
      "name": "loki-4.0.0.rc.6-1.aarch64.rpm",
      "size": 38465609,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-4.0.0.rc.6-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1199,7 +1199,7 @@
     {
      "name": "loki-4.0.0.rc.6-1.x86_64.rpm",
      "size": 42869803,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-4.0.0.rc.6-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1215,7 +1215,7 @@
     {
      "name": "loki-canary-4.0.0.rc.6-1.aarch64.rpm",
      "size": 10168986,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-4.0.0.rc.6-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1247,7 +1247,7 @@
     {
      "name": "loki-canary-4.0.0.rc.6-1.x86_64.rpm",
      "size": 11336109,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-4.0.0.rc.6-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1263,7 +1263,7 @@
     {
      "name": "loki-canary-darwin-amd64.zip",
      "size": 11489476,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1299,7 +1299,7 @@
     {
      "name": "loki-canary-freebsd-amd64.zip",
      "size": 11205073,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1317,7 +1317,7 @@
     {
      "name": "loki-canary-linux-amd64.zip",
      "size": 11195522,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1371,7 +1371,7 @@
     {
      "name": "loki-canary-windows-amd64.exe.zip",
      "size": 11436603,
-     "downloads": 4,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -1389,7 +1389,7 @@
     {
      "name": "loki-canary_4.0.0.rc.6_amd64.deb",
      "size": 11332514,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-canary_4.0.0.rc.6_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -1437,7 +1437,7 @@
     {
      "name": "loki-darwin-amd64.zip",
      "size": 43090265,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1473,7 +1473,7 @@
     {
      "name": "loki-freebsd-amd64.zip",
      "size": 42130540,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1491,7 +1491,7 @@
     {
      "name": "loki-linux-amd64.zip",
      "size": 42298612,
-     "downloads": 10,
+     "downloads": 12,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1545,7 +1545,7 @@
     {
      "name": "loki-linux-riscv64",
      "size": 115867808,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-linux-riscv64",
      "kind": "metadata",
      "format": "unknown",
@@ -1561,7 +1561,7 @@
     {
      "name": "loki-v4.0.0-rc.6.spdx.json",
      "size": 490966,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-v4.0.0-rc.6.spdx.json",
      "kind": "checksum",
      "format": "json",
@@ -1573,7 +1573,7 @@
     {
      "name": "loki-windows-amd64.exe.zip",
      "size": 43013930,
-     "downloads": 16,
+     "downloads": 27,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -1591,7 +1591,7 @@
     {
      "name": "lokitool-darwin-amd64.zip",
      "size": 29124600,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1627,7 +1627,7 @@
     {
      "name": "lokitool-freebsd-amd64.zip",
      "size": 28459282,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1645,7 +1645,7 @@
     {
      "name": "lokitool-linux-amd64.zip",
      "size": 28609055,
-     "downloads": 3,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1699,7 +1699,7 @@
     {
      "name": "lokitool-windows-amd64.exe.zip",
      "size": 29080695,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/lokitool-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -1717,7 +1717,7 @@
     {
      "name": "loki_4.0.0.rc.6_amd64.deb",
      "size": 42866264,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/loki_4.0.0.rc.6_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -1765,7 +1765,7 @@
     {
      "name": "SHA256SUMS",
      "size": 2559,
-     "downloads": 4,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.6/SHA256SUMS",
      "kind": "metadata",
      "format": "unknown",
@@ -1801,7 +1801,7 @@
     {
      "name": "logcli-3.7.11-1.aarch64.rpm",
      "size": 35243461,
-     "downloads": 6,
+     "downloads": 10,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-3.7.11-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1833,7 +1833,7 @@
     {
      "name": "logcli-3.7.11-1.x86_64.rpm",
      "size": 39803625,
-     "downloads": 13,
+     "downloads": 17,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-3.7.11-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -1849,7 +1849,7 @@
     {
      "name": "logcli-darwin-amd64.zip",
      "size": 39935944,
-     "downloads": 27,
+     "downloads": 30,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1867,7 +1867,7 @@
     {
      "name": "logcli-darwin-arm64.zip",
      "size": 36200514,
-     "downloads": 50,
+     "downloads": 61,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-darwin-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1885,7 +1885,7 @@
     {
      "name": "logcli-freebsd-amd64.zip",
      "size": 39058480,
-     "downloads": 15,
+     "downloads": 17,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1903,7 +1903,7 @@
     {
      "name": "logcli-linux-amd64.zip",
      "size": 39229608,
-     "downloads": 506,
+     "downloads": 657,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1921,7 +1921,7 @@
     {
      "name": "logcli-linux-arm.zip",
      "size": 36170673,
-     "downloads": 22,
+     "downloads": 25,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-linux-arm.zip",
      "kind": "archive",
      "format": "zip",
@@ -1939,7 +1939,7 @@
     {
      "name": "logcli-linux-arm64.zip",
      "size": 34460688,
-     "downloads": 64,
+     "downloads": 83,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-linux-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -1957,7 +1957,7 @@
     {
      "name": "logcli-windows-amd64.exe.zip",
      "size": 39891712,
-     "downloads": 120,
+     "downloads": 147,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -1975,7 +1975,7 @@
     {
      "name": "logcli_3.7.11_amd64.deb",
      "size": 39838686,
-     "downloads": 728,
+     "downloads": 830,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli_3.7.11_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -2007,7 +2007,7 @@
     {
      "name": "logcli_3.7.11_arm64.deb",
      "size": 35340092,
-     "downloads": 8,
+     "downloads": 9,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/logcli_3.7.11_arm64.deb",
      "kind": "package",
      "format": "deb",
@@ -2023,7 +2023,7 @@
     {
      "name": "loki-3.7.11-1.aarch64.rpm",
      "size": 43499067,
-     "downloads": 7,
+     "downloads": 10,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-3.7.11-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2039,7 +2039,7 @@
     {
      "name": "loki-3.7.11-1.arm.rpm",
      "size": 45540872,
-     "downloads": 5,
+     "downloads": 7,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-3.7.11-1.arm.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2055,7 +2055,7 @@
     {
      "name": "loki-3.7.11-1.x86_64.rpm",
      "size": 48958697,
-     "downloads": 30,
+     "downloads": 39,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-3.7.11-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2071,7 +2071,7 @@
     {
      "name": "loki-canary-3.7.11-1.aarch64.rpm",
      "size": 12082190,
-     "downloads": 5,
+     "downloads": 8,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-3.7.11-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2087,7 +2087,7 @@
     {
      "name": "loki-canary-3.7.11-1.arm.rpm",
      "size": 12692215,
-     "downloads": 5,
+     "downloads": 7,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-3.7.11-1.arm.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2103,7 +2103,7 @@
     {
      "name": "loki-canary-3.7.11-1.x86_64.rpm",
      "size": 13430728,
-     "downloads": 6,
+     "downloads": 8,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-3.7.11-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2119,7 +2119,7 @@
     {
      "name": "loki-canary-darwin-amd64.zip",
      "size": 13582085,
-     "downloads": 8,
+     "downloads": 11,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2137,7 +2137,7 @@
     {
      "name": "loki-canary-darwin-arm64.zip",
      "size": 12442463,
-     "downloads": 4,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-darwin-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2155,7 +2155,7 @@
     {
      "name": "loki-canary-freebsd-amd64.zip",
      "size": 13270485,
-     "downloads": 8,
+     "downloads": 11,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2173,7 +2173,7 @@
     {
      "name": "loki-canary-linux-amd64.zip",
      "size": 13265624,
-     "downloads": 29,
+     "downloads": 32,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2191,7 +2191,7 @@
     {
      "name": "loki-canary-linux-arm.zip",
      "size": 12484225,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-linux-arm.zip",
      "kind": "archive",
      "format": "zip",
@@ -2209,7 +2209,7 @@
     {
      "name": "loki-canary-linux-arm64.zip",
      "size": 11844886,
-     "downloads": 13,
+     "downloads": 15,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-linux-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2227,7 +2227,7 @@
     {
      "name": "loki-canary-windows-amd64.exe.zip",
      "size": 13546193,
-     "downloads": 15,
+     "downloads": 19,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -2245,7 +2245,7 @@
     {
      "name": "loki-canary_3.7.11_amd64.deb",
      "size": 13468244,
-     "downloads": 14,
+     "downloads": 17,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary_3.7.11_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -2261,7 +2261,7 @@
     {
      "name": "loki-canary_3.7.11_arm.deb",
      "size": 12761960,
-     "downloads": 8,
+     "downloads": 9,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary_3.7.11_arm.deb",
      "kind": "package",
      "format": "deb",
@@ -2277,7 +2277,7 @@
     {
      "name": "loki-canary_3.7.11_arm64.deb",
      "size": 12149424,
-     "downloads": 7,
+     "downloads": 9,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-canary_3.7.11_arm64.deb",
      "kind": "package",
      "format": "deb",
@@ -2293,7 +2293,7 @@
     {
      "name": "loki-darwin-amd64.zip",
      "size": 49168941,
-     "downloads": 13,
+     "downloads": 16,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2311,7 +2311,7 @@
     {
      "name": "loki-darwin-arm64.zip",
      "size": 44670969,
-     "downloads": 99,
+     "downloads": 118,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-darwin-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2329,7 +2329,7 @@
     {
      "name": "loki-freebsd-amd64.zip",
      "size": 48108011,
-     "downloads": 8,
+     "downloads": 11,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2347,7 +2347,7 @@
     {
      "name": "loki-linux-amd64.zip",
      "size": 48290618,
-     "downloads": 1334,
+     "downloads": 1682,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2365,7 +2365,7 @@
     {
      "name": "loki-linux-arm.zip",
      "size": 44602424,
-     "downloads": 10,
+     "downloads": 12,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-linux-arm.zip",
      "kind": "archive",
      "format": "zip",
@@ -2383,7 +2383,7 @@
     {
      "name": "loki-linux-arm64.zip",
      "size": 42566280,
-     "downloads": 96,
+     "downloads": 122,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-linux-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2401,7 +2401,7 @@
     {
      "name": "loki-v3.7.11.spdx.json",
      "size": 632259,
-     "downloads": 10,
+     "downloads": 13,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-v3.7.11.spdx.json",
      "kind": "checksum",
      "format": "json",
@@ -2413,7 +2413,7 @@
     {
      "name": "loki-windows-amd64.exe.zip",
      "size": 49090904,
-     "downloads": 158,
+     "downloads": 198,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -2431,7 +2431,7 @@
     {
      "name": "lokitool-darwin-amd64.zip",
      "size": 31669804,
-     "downloads": 9,
+     "downloads": 12,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2449,7 +2449,7 @@
     {
      "name": "lokitool-darwin-arm64.zip",
      "size": 29237953,
-     "downloads": 15,
+     "downloads": 16,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-darwin-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2467,7 +2467,7 @@
     {
      "name": "lokitool-freebsd-amd64.zip",
      "size": 30937130,
-     "downloads": 8,
+     "downloads": 11,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2485,7 +2485,7 @@
     {
      "name": "lokitool-linux-amd64.zip",
      "size": 31100963,
-     "downloads": 631,
+     "downloads": 1000,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2503,7 +2503,7 @@
     {
      "name": "lokitool-linux-arm.zip",
      "size": 29189231,
-     "downloads": 4,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-linux-arm.zip",
      "kind": "archive",
      "format": "zip",
@@ -2521,7 +2521,7 @@
     {
      "name": "lokitool-linux-arm64.zip",
      "size": 27872701,
-     "downloads": 25,
+     "downloads": 35,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-linux-arm64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2539,7 +2539,7 @@
     {
      "name": "lokitool-windows-amd64.exe.zip",
      "size": 31571208,
-     "downloads": 13,
+     "downloads": 19,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/lokitool-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -2557,7 +2557,7 @@
     {
      "name": "loki_3.7.11_amd64.deb",
      "size": 49038690,
-     "downloads": 136,
+     "downloads": 158,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki_3.7.11_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -2573,7 +2573,7 @@
     {
      "name": "loki_3.7.11_arm.deb",
      "size": 45689490,
-     "downloads": 7,
+     "downloads": 9,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki_3.7.11_arm.deb",
      "kind": "package",
      "format": "deb",
@@ -2589,7 +2589,7 @@
     {
      "name": "loki_3.7.11_arm64.deb",
      "size": 43653534,
-     "downloads": 11,
+     "downloads": 18,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/loki_3.7.11_arm64.deb",
      "kind": "package",
      "format": "deb",
@@ -2605,7 +2605,7 @@
     {
      "name": "SHA256SUMS",
      "size": 2559,
-     "downloads": 1031,
+     "downloads": 1321,
      "url": "https://github.com/grafana/loki/releases/download/v3.7.11/SHA256SUMS",
      "kind": "metadata",
      "format": "unknown",
@@ -2641,7 +2641,7 @@
     {
      "name": "logcli-4.0.0.rc.5-1.aarch64.rpm",
      "size": 28764788,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-4.0.0.rc.5-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2673,7 +2673,7 @@
     {
      "name": "logcli-4.0.0.rc.5-1.x86_64.rpm",
      "size": 32140681,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-4.0.0.rc.5-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2689,7 +2689,7 @@
     {
      "name": "logcli-darwin-amd64.zip",
      "size": 32264923,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2725,7 +2725,7 @@
     {
      "name": "logcli-freebsd-amd64.zip",
      "size": 31548517,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2743,7 +2743,7 @@
     {
      "name": "logcli-linux-amd64.zip",
      "size": 31699065,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2797,7 +2797,7 @@
     {
      "name": "logcli-windows-amd64.exe.zip",
      "size": 32248652,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -2815,7 +2815,7 @@
     {
      "name": "logcli_4.0.0.rc.5_amd64.deb",
      "size": 32136944,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/logcli_4.0.0.rc.5_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -2863,7 +2863,7 @@
     {
      "name": "loki-4.0.0.rc.5-1.aarch64.rpm",
      "size": 38463263,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-4.0.0.rc.5-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2895,7 +2895,7 @@
     {
      "name": "loki-4.0.0.rc.5-1.x86_64.rpm",
      "size": 42870623,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-4.0.0.rc.5-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2911,7 +2911,7 @@
     {
      "name": "loki-canary-4.0.0.rc.5-1.aarch64.rpm",
      "size": 10168986,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-4.0.0.rc.5-1.aarch64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2943,7 +2943,7 @@
     {
      "name": "loki-canary-4.0.0.rc.5-1.x86_64.rpm",
      "size": 11336109,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-4.0.0.rc.5-1.x86_64.rpm",
      "kind": "package",
      "format": "rpm",
@@ -2959,7 +2959,7 @@
     {
      "name": "loki-canary-darwin-amd64.zip",
      "size": 11489464,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -2995,7 +2995,7 @@
     {
      "name": "loki-canary-freebsd-amd64.zip",
      "size": 11205072,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3013,7 +3013,7 @@
     {
      "name": "loki-canary-linux-amd64.zip",
      "size": 11195473,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3067,7 +3067,7 @@
     {
      "name": "loki-canary-windows-amd64.exe.zip",
      "size": 11436376,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -3085,7 +3085,7 @@
     {
      "name": "loki-canary_4.0.0.rc.5_amd64.deb",
      "size": 11332506,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-canary_4.0.0.rc.5_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -3133,7 +3133,7 @@
     {
      "name": "loki-darwin-amd64.zip",
      "size": 43084100,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3169,7 +3169,7 @@
     {
      "name": "loki-freebsd-amd64.zip",
      "size": 42133882,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3187,7 +3187,7 @@
     {
      "name": "loki-linux-amd64.zip",
      "size": 42301203,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3241,7 +3241,7 @@
     {
      "name": "loki-linux-riscv64",
      "size": 115867808,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-linux-riscv64",
      "kind": "metadata",
      "format": "unknown",
@@ -3257,7 +3257,7 @@
     {
      "name": "loki-v4.0.0-rc.5.spdx.json",
      "size": 490966,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-v4.0.0-rc.5.spdx.json",
      "kind": "checksum",
      "format": "json",
@@ -3269,7 +3269,7 @@
     {
      "name": "loki-windows-amd64.exe.zip",
      "size": 43012485,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -3287,7 +3287,7 @@
     {
      "name": "lokitool-darwin-amd64.zip",
      "size": 29124619,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/lokitool-darwin-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3323,7 +3323,7 @@
     {
      "name": "lokitool-freebsd-amd64.zip",
      "size": 28459299,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/lokitool-freebsd-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3341,7 +3341,7 @@
     {
      "name": "lokitool-linux-amd64.zip",
      "size": 28609101,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/lokitool-linux-amd64.zip",
      "kind": "archive",
      "format": "zip",
@@ -3395,7 +3395,7 @@
     {
      "name": "lokitool-windows-amd64.exe.zip",
      "size": 29080717,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/lokitool-windows-amd64.exe.zip",
      "kind": "archive",
      "format": "zip",
@@ -3413,7 +3413,7 @@
     {
      "name": "loki_4.0.0.rc.5_amd64.deb",
      "size": 42867192,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/loki_4.0.0.rc.5_amd64.deb",
      "kind": "package",
      "format": "deb",
@@ -3461,7 +3461,7 @@
     {
      "name": "SHA256SUMS",
      "size": 2559,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/grafana/loki/releases/download/v4.0.0-rc.5/SHA256SUMS",
      "kind": "metadata",
      "format": "unknown",
@@ -3555,7 +3555,7 @@
    "tag": "v4.0.0-rc.4",
    "name": "v4.0.0-rc.4",
    "published_at": "2026-11-20T10:31:13Z",
-   "prerelease": false,
+   "prerelease": true,
    "html_url": "https://github.com/grafana/loki/releases/tag/v4.0.0-rc.4",
    "platforms": [
     "linux",

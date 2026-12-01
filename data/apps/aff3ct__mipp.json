@@ -13,7 +13,7 @@
  "forks": 99,
  "watchers": 22,
  "open_issues": 20,
- "language": "C++",
+ "language": "Python",
  "license": "MIT",
  "topics": [
   "avx",
@@ -42,11 +42,11 @@
  "category": "other",
  "archived": false,
  "created_at": "2017-06-23T16:56:44Z",
- "updated_at": "2026-11-28T10:47:02Z",
- "pushed_at": "2026-11-27T20:39:44Z",
- "releases_count": 7,
- "assets_count": 14,
- "total_downloads": 81,
+ "updated_at": "2026-11-30T13:14:33Z",
+ "pushed_at": "2026-11-30T12:14:20Z",
+ "releases_count": 8,
+ "assets_count": 16,
+ "total_downloads": 83,
  "platforms": [
   "any"
  ],
@@ -63,17 +63,17 @@
  },
  "platform_arches": {},
  "latest_release": {
-  "tag": "v2.3.0",
-  "name": "v2.3.0 – Naming RFC, Rearrangements, Scalar Forms & Immediates",
-  "published_at": "2026-11-27T20:31:01Z",
-  "prerelease": false,
-  "url": "https://github.com/aff3ct/MIPP/releases/tag/v2.3.0",
+  "tag": "v2.4.0",
+  "name": "v2.4.0 – New Primitives, VNNI & Scalar Simulator",
+  "published_at": "2026-11-30T12:29:56Z",
+  "prerelease": true,
+  "url": "https://github.com/aff3ct/MIPP/releases/tag/v2.4.0",
   "assets": [
    {
-    "name": "mipp-v2.3.0-headers.tar.gz",
-    "size": 11625228,
+    "name": "mipp-v2.4.0-headers.tar.gz",
+    "size": 13905290,
     "downloads": 1,
-    "url": "https://github.com/aff3ct/MIPP/releases/download/v2.3.0/mipp-v2.3.0-headers.tar.gz",
+    "url": "https://github.com/aff3ct/MIPP/releases/download/v2.4.0/mipp-v2.4.0-headers.tar.gz",
     "kind": "archive",
     "format": "tar.gz",
     "platforms": [
@@ -87,10 +87,10 @@
     ]
    },
    {
-    "name": "mipp-v2.3.0-headers.zip",
-    "size": 54744105,
-    "downloads": 2,
-    "url": "https://github.com/aff3ct/MIPP/releases/download/v2.3.0/mipp-v2.3.0-headers.zip",
+    "name": "mipp-v2.4.0-headers.zip",
+    "size": 65662853,
+    "downloads": 1,
+    "url": "https://github.com/aff3ct/MIPP/releases/download/v2.4.0/mipp-v2.4.0-headers.zip",
     "kind": "archive",
     "format": "zip",
     "platforms": [
@@ -106,14 +106,68 @@
   ]
  },
  "first_release_at": "2026-09-10T13:15:53Z",
- "last_release_at": "2026-11-27T20:31:01Z",
+ "last_release_at": "2026-11-30T12:29:56Z",
  "releases": [
+  {
+   "tag": "v2.4.0",
+   "name": "v2.4.0 – New Primitives, VNNI & Scalar Simulator",
+   "published_at": "2026-11-30T12:29:56Z",
+   "created_at": "2026-11-30T12:12:04Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/aff3ct/MIPP/releases/tag/v2.4.0",
+   "body": "This release adds about forty functions (arithmetic, math, bit manipulation, searches, structure loads and stores, non-temporal memory), native VNNI dot products on x86, and a simulator in the [API Explorer](https://aff3ct.github.io/MIPP/explorer/) that runs the scalar reference of a function in the browser. ### ⚠️ Breaking Changes - **Register size macros:** `MIPP_<ISA>_RVD_SIZE_BIT`, `MIPP_<ISA>_RVD_SIZE_BYTE`, `MIPP_<ISA>_RVD_ALIGN_BYTE` and `MIPP_RVD_SIZE_BYTE` are renamed `MIPP_<ISA>_VD_*` and `MIPP_VD_SIZE_BYTE`, the last remains of the old register naming. - **Masks are `bool` in the C++ Functional and Object APIs:** `any`, `all`, `none`, `testz` and `get_k` return a `bool`. `set_k` takes a `bool` array and `set1_k` a `bool`. The `Vm` constructor from an array takes a `bool` array, and the `int32_t` one is deleted. The C API is unchanged. ### ✨ New Functions | Family | Functions | | :--- | :--- | | Arithmetic | `mulhi`, `avg`, `absdiff`, `wmul`, `dot2`, `dot4`, `dot4us` | | Math | `floor`, `ceil`, `rcp`, `log2`, `log10`, `log1p`, `expm1`, `cbrt`, `hypot` | | Comparison | `isnan`, `isinf`, `isfinite` | | Bit manipulation | `popcount`, `clz`, `ctz`, `rotl`, `rotr`, `byteswap`…",
+   "assets": [
+    {
+     "name": "mipp-v2.4.0-headers.tar.gz",
+     "size": 13905290,
+     "downloads": 1,
+     "url": "https://github.com/aff3ct/MIPP/releases/download/v2.4.0/mipp-v2.4.0-headers.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "mipp-v2.4.0-headers.zip",
+     "size": 65662853,
+     "downloads": 1,
+     "url": "https://github.com/aff3ct/MIPP/releases/download/v2.4.0/mipp-v2.4.0-headers.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
   {
    "tag": "v2.3.0",
    "name": "v2.3.0 – Naming RFC, Rearrangements, Scalar Forms & Immediates",
    "published_at": "2026-11-27T20:31:01Z",
    "created_at": "2026-11-27T20:26:28Z",
-   "prerelease": false,
+   "prerelease": true,
    "draft": false,
    "html_url": "https://github.com/aff3ct/MIPP/releases/tag/v2.3.0",
    "body": "## ⚠️ Breaking changes (naming RFC) - **Register types** `vd` / `vm`: C `vd_float32_t` / `vm_float32_t`, C++ `mipp::vd` / `mipp::vm`, Object API `mipp::Vd` / `mipp::Vm`, conversions `tovd` / `tovm`. - **Parameters and fields**: `vd0` / `vm0` / `vdsrc`, fields `.vd` / `.vm`, halves of a group `.lo` / `.hi`. - **Compact names**: `swap2`, `dupeven`, `ziplo`, `unziplo`, `bcast`, `slideup`, `zip` / `unzip`, `lo` / `hi`. - **Memory functions start with load / store**: `loadu_unzip`, `storeu_zip`, `storeu_compress`, `storeuf_compress`, `loadu_expand`. - The C names of `gather` / `scatter` carry the unsigned index type. - `sum` and `pack` are removed: use `hadd` / `hadds` and `ncvts(combine(a, b))`. - Every macro and include guard of the headers is prefixed with `MIPP_`. ## ✨ New features - **Lane rearrangements**: `reverse`, `rotate`, `zip` / `unzip`, `slide`, `bcast`, `dupeven` / `dupodd`, `swap2` and their `_b128` variants; `permute` / `permute2` / `permute_b128`; `compress` / `expand` / `count`; `transpose` / `transpose_b128`. - **Complex numbers** in the interleaved layout: `cmul`, `cmulconj`, `cfmadd`, `conj`, `cnorm`, `cabs`, `cdiv`. - **More functions**: `any` / `all`, `signbit`,…",
@@ -220,47 +274,8 @@
    "tag": "v2.1.0",
    "name": "v2.1.0 – Fine-Grained Modular Headers, Object API Polish & API Explorer Upgrade ",
    "published_at": "2026-10-08T11:57:12Z",
-   "created_at": "2026-10-08T11:55:22Z",
    "prerelease": true,
-   "draft": false,
    "html_url": "https://github.com/aff3ct/MIPP/releases/tag/v2.1.0",
-   "body": "## Summary MIPP v2.1.0 delivers a major architectural upgrade designed to eliminate compilation time and compiler memory bloat in large-scale HPC codes, stabilizes the high-level C++ Object API (`mipp::Rvd` / `mipp::Rvm`) across all vector widths and register groupings ($LMUL \\in \\{1, 2, 4, 8\\}$), and significantly upgrades the web-based interactive [**MIPP API Explorer**](https://aff3ct.github.io/MIPP/explorer/) with direct Compiler Explorer (Godbolt) integration. --- ## Highlights ### 1. Fine-Grained Modular Headers (`--granularity fine`) To solve the compilation scalability bottlenecks of modern C++ SIMD abstractions (where complex template metaprogramming and monolithic headers cause lexical parsing explosion and high memory consumption), MIPP's offline generator now supports two configurable granularity tiers: * **`--granularity coarse`**: Per-operation modular headers containing all vector widths and data types (`mipp/<dialect>/fun/<op>.hpp`). Ideal for standard modular integration. * **`--granularity fine`**: Maximum build isolation. Generates an atomic, self-contained header per **operation**, per **masking variant** (`u` unmasked, `m` masked, `z` zero-masked, `s` source-m…",
-   "assets": [
-    {
-     "name": "mipp-v2.1.0-headers.tar.gz",
-     "size": 2533272,
-     "downloads": 4,
-     "url": "https://github.com/aff3ct/MIPP/releases/download/v2.1.0/mipp-v2.1.0-headers.tar.gz",
-     "kind": "archive",
-     "format": "tar.gz",
-     "platforms": [
-      "any"
-     ],
-     "arches": [],
-     "is_binary": true,
-     "notes": [
-      "platform neutral build",
-      "archive, platform inferred from the file name"
-     ]
-    },
-    {
-     "name": "mipp-v2.1.0-headers.zip",
-     "size": 3238803,
-     "downloads": 4,
-     "url": "https://github.com/aff3ct/MIPP/releases/download/v2.1.0/mipp-v2.1.0-headers.zip",
-     "kind": "archive",
-     "format": "zip",
-     "platforms": [
-      "any"
-     ],
-     "arches": [],
-     "is_binary": true,
-     "notes": [
-      "platform neutral build",
-      "archive, platform inferred from the file name"
-     ]
-    }
-   ],
    "platforms": [
     "any"
    ],
@@ -268,7 +283,11 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 2
+   "asset_count": 2,
+   "assets": [
+    "mipp-v2.1.0-headers.tar.gz",
+    "mipp-v2.1.0-headers.zip"
+   ]
   },
   {
    "tag": "v2.0.3",
