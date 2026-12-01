@@ -143,7 +143,8 @@ classification or improving the classifier are all welcome.
 ## Licence
 
 The code of AzDirectory is released under the
-[AzDirectory Community License v1.0](LICENSE) (based on GNU GPL v3).
+[AzDirectory Community License v1.1](LICENSE) (based on GNU GPL v3,
+non-commercial, with mandatory attribution and linkage).
 The catalogued projects keep their own licences - AzDirectory only stores metadata
 and links back to the original repository.
 

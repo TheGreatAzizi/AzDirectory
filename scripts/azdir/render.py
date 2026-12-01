@@ -221,7 +221,7 @@ FOOTER = """<footer class="site-footer">
   </div>
   <div class="container footer-bottom">
     <p>Data comes from GitHub Releases. Every project keeps its own licence.</p>
-    <p><a href="{upstream}" rel="noopener" target="_blank">{site_name}</a> · <a href="{upstream}/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.0</a></p>
+    <p><a href="{upstream}" rel="noopener" target="_blank">{site_name}</a> · <a href="{upstream}/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a></p>
   </div>
 </footer>"""
 
