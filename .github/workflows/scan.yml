@@ -9,15 +9,15 @@ name: Scan GitHub Releases
 
 on:
   schedule:
-    # Every six hours, at a few minutes past the hour so the job does not
-    # start exactly on the hour (GitHub is busiest then).
-    - cron: "17 */6 * * *"
+    # Weekly update check: Thursday and Friday at 02:17 UTC
+    # (پنجشنبه و جمعه هر هفته برای بررسی نسخه‌های جدید)
+    - cron: "17 2 * * 4,5"
   workflow_dispatch:
     inputs:
       max_repos:
         description: "Maximum number of repositories to scan in this run"
         required: false
-        default: "400"
+        default: "300"
       discovery:
         description: "Run auto-discovery of new repositories"
         required: false
@@ -42,6 +42,9 @@ concurrency:
 
 env:
   PYTHONIOENCODING: utf-8
+  # Shorter per-request timeout so transient network hiccups fail fast and
+  # retry instead of hanging for a full minute each time.
+  AZDIR_REQUEST_TIMEOUT: "20"
   # GITHUB_TOKEN is available automatically and raises the API limit from
   # 60 to 5000 requests per hour.  A personal token (secret: GH_TOKEN) is
   # used as well when it exists.
@@ -51,7 +54,7 @@ jobs:
   scan:
     name: Scan releases and update the database
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     steps:
       - name: Checkout the repository
         uses: actions/checkout@v4
