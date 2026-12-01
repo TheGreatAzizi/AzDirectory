@@ -29,11 +29,15 @@
     var platforms = Object.keys(stats.by_platform || {}).length;
     var formats = Object.keys(stats.by_format || {}).length;
     var downloads = stats.total_downloads || 0;
-    target.innerHTML =
-      '<div class="stat"><strong>' + window.Az.formatNumber(stats.apps || 0) + "</strong><span>" + window.Az.escapeHtml(t("stat_apps", "indexed applications")) + "</span></div>" +
-      '<div class="stat"><strong>' + platforms + "</strong><span>" + window.Az.escapeHtml(t("stat_platforms", "operating systems")) + "</span></div>" +
-      '<div class="stat"><strong>' + formats + "</strong><span>" + window.Az.escapeHtml(t("stat_formats", "file formats")) + "</span></div>" +
-      '<div class="stat"><strong>' + window.Az.formatNumber(downloads) + "</strong><span>" + window.Az.escapeHtml(t("stat_downloads", "recorded downloads")) + "</span></div>";
+    var rows = [
+      [stats.apps || 0, t("stat_apps", "indexed applications")],
+      [platforms, t("stat_platforms", "operating systems")],
+      [formats, t("stat_formats", "file formats")],
+      [downloads, t("stat_downloads", "recorded downloads")]
+    ];
+    target.innerHTML = rows.map(function (row) {
+      return "<div class=\"panel-row\"><dt>" + window.Az.escapeHtml(String(row[1])) + "</dt><dd>" + window.Az.formatNumber(row[0]) + "</dd></div>";
+    }).join("");
   }
 
   function fillPlatforms(stats) {

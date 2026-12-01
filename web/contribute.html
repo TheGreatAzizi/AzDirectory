@@ -4,31 +4,41 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / Contribute</p>
     <h1>Contribute</h1>
-    <p class="lead">Missing a project? Found a wrong classification? Both are welcome.</p>
+    <p class="lead">Missing a project? Found a wrong classification? Both are welcome - the catalogue improves every time someone reports one.</p>
   </div>
 </section>
 
 <section class="container section">
-  <div class="grid-2">
-    <div class="card">
+  <div class="cta-grid">
+    <article class="cta">
       <h3>Add a project</h3>
-      <p class="muted">Open an issue with the repository URL and the operating systems it supports.</p>
+      <p>Tell us the repository URL and which operating systems it ships for. We add it to the seed list so it is scanned on the next run.</p>
       <p><a class="btn btn-primary" href="https://github.com/TheGreatAzizi/AzDirectory/issues/new?title=Add+project" rel="noopener" target="_blank">Open an issue</a></p>
-      <p class="small muted">Or add it to <code>seeds/seeds.yml</code> and send a pull request. The scanner picks it up on the next run.</p>
-    </div>
-    <div class="card">
-      <h3>Fix a classification</h3>
-      <p class="muted">If a project is listed under the wrong operating system or format, tell us which file name is wrong.</p>
-      <p><a class="btn" href="https://github.com/TheGreatAzizi/AzDirectory/issues/new" rel="noopener" target="_blank">Report an issue</a></p>
-      <p class="small muted">Classification rules live in <code>scripts/azdir/classify.py</code>. Pull requests that improve them are very welcome.</p>
-    </div>
-  </div>
+      <p class="cta-note">Or add it to <code>seeds/seeds.yml</code> and send a pull request.</p>
+    </article>
 
+    <article class="cta">
+      <h3>Fix a classification</h3>
+      <p>If a project appears under the wrong operating system or file format, tell us which release file name is wrong.</p>
+      <p><a class="btn btn-primary" href="https://github.com/TheGreatAzizi/AzDirectory/issues/new" rel="noopener" target="_blank">Report an issue</a></p>
+      <p class="cta-note">The classification rules live in <code>scripts/azdir/classify.py</code>.</p>
+    </article>
+
+    <article class="cta">
+      <h3>Improve the scanner</h3>
+      <p>The classifier is plain Python with no dependencies. A pull request that fixes one rule fixes every application that uses it.</p>
+      <p><a class="btn btn-primary" href="https://github.com/TheGreatAzizi/AzDirectory" rel="noopener" target="_blank">Open the repository</a></p>
+      <p class="cta-note">Please run the classifier tests before opening a pull request.</p>
+    </article>
+  </div>
+</section>
+
+<section class="container section">
   <div class="prose">
-    <h2>How to add a project by yourself</h2>
-    <p>Clone the repository, add your entry and run the scanner:</p>
+    <h2>Add a project by yourself</h2>
+    <p>Clone the repository, add your entry and run the scanner locally:</p>
     <pre><code>git clone https://github.com/TheGreatAzizi/AzDirectory.git
-cd AzDirectory-
+cd AzDirectory
 
 # add your repository to seeds/seeds.yml
 #   - repo: owner/name
@@ -37,13 +47,11 @@ cd AzDirectory-
 python scripts/scan.py --no-discovery --max-repos 20
 python scripts/build_site.py --serve</code></pre>
 
-    <h2>Improve the classifier</h2>
-    <p>
-      Every classification rule is a regular expression or an extension table in
-      <code>scripts/azdir/classify.py</code>. Add a case to
-      <code>tests/test_classify.py</code> and run the tests before opening a pull request:
-    </p>
-    <pre><code>python tests/test_classify.py</code></pre>
+    <h2>Run the tests</h2>
+    <p>Every classification rule needs a case in the test file. The tests need nothing but the Python standard library:</p>
+    <pre><code>python tests/test_classify.py
+python scripts/validate.py
+python scripts/build_site.py --quiet</code></pre>
 
     <h2>Report a bug</h2>
     <p>

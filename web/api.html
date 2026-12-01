@@ -4,17 +4,51 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / API</p>
     <h1>JSON API</h1>
-    <p class="lead">Everything the website shows is available as plain JSON. No key, no rate limit, no registration.</p>
+    <p class="lead">Everything this site shows is available as plain JSON. No key, no rate limit, no registration - every file is served from the same GitHub Pages host as the website.</p>
   </div>
 </section>
 
 <section class="container section">
-  <div class="prose">
-    <h2>Endpoints</h2>
+  <div class="endpoint-grid">
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/catalog.json</code>
+      </header>
+      <p>The compact catalogue. One entry per application, no release history. This is the file the browser UI loads.</p>
+      <p class="endpoint-size"><span data-i18n="ep_size">approx.</span> <span class="mono" id="cat-size">-</span></p>
+    </article>
 
-    <h3><code>GET /data/catalog.json</code></h3>
-    <p>The compact catalogue. One entry per application, no release history. This is the file the browser UI loads.</p>
-    <pre><code>[
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/apps/<owner>__<repo>.json</code>
+      </header>
+      <p>The full record of one application: every release and every classified asset. The file name joins <code>owner</code> and <code>repo</code> with a double underscore, e.g. <code>neovim__neovim.json</code>.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/stats.json</code>
+      </header>
+      <p>Aggregated counters: applications per platform, per format, per category, per architecture and per language.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/meta.json</code>
+      </header>
+      <p>Generation timestamp, generator version and the category definitions used by the site.</p>
+    </article>
+  </div>
+</section>
+
+<section class="container section">
+  <h2>Catalogue entry</h2>
+  <p class="section-lead">The shape of one record in <code>/data/catalog.json</code>.</p>
+  <pre><code>[
   {
     "slug": "neovim-neovim",
     "id": "neovim/neovim",
@@ -38,15 +72,12 @@
     "latest_tag": "v0.11.4"
   }
 ]</code></pre>
+</section>
 
-    <h3><code>GET /data/apps/<owner>__<repo>.json</code></h3>
-    <p>
-      The full record of one application, including every release and every classified asset.
-      The file name is the <code>owner</code> and <code>repo</code> joined with a double underscore,
-      for example <code>/data/apps/neovim__neovim.json</code>. The pretty URL of the same
-      application uses a single dash: <code>/app/neovim-neovim/</code>.
-    </p>
-    <pre><code>{
+<section class="container section">
+  <h2>Full application record</h2>
+  <p class="section-lead">The shape of <code>/data/apps/neovim__neovim.json</code> - the pretty URL is <code>/app/neovim-neovim/</code>.</p>
+  <pre><code>{
   "slug": "neovim-neovim",
   "id": "neovim/neovim",
   "releases": [
@@ -70,27 +101,56 @@
     }
   ]
 }</code></pre>
+</section>
 
-    <h3><code>GET /data/stats.json</code></h3>
-    <p>Aggregated counters: applications per platform, per format, per category, per architecture and per language.</p>
-
-    <h3><code>GET /data/meta.json</code></h3>
-    <p>Generation timestamp, version and the category definitions used by the site.</p>
-
-    <h2>Field reference</h2>
-    <ul>
-      <li><code>kind</code> - one of <code>executable</code>, <code>installer</code>, <code>package</code>, <code>archive</code>, <code>script</code>, <code>source</code>, <code>checksum</code>, <code>metadata</code>.</li>
-      <li><code>platforms</code> - <code>windows</code>, <code>linux</code>, <code>macos</code>, <code>android</code>, <code>ios</code>, <code>bsd</code>, <code>java</code>, <code>web</code>, <code>source</code>, <code>any</code> (a portable build without any operating system in the file name).</li>
-      <li><code>arches</code> - <code>x86_64</code>, <code>arm64</code>, <code>x86</code>, <code>arm</code>, <code>riscv64</code>, <code>universal</code>, <code>any</code>.</li>
-      <li><code>is_binary</code> - <code>true</code> when the asset is something a user can run or install.</li>
-      <li><code>format</code> - <code>exe</code>, <code>msi</code>, <code>appimage</code>, <code>deb</code>, <code>rpm</code>, <code>dmg</code>, <code>pkg</code>, <code>apk</code>, <code>ipa</code>, <code>whl</code>, <code>tar.gz</code>, <code>zip</code> and more.</li>
-      <li><code>license</code> - the licence of the <em>catalogued project</em> itself (as declared on GitHub), not the licence of AzDirectory. AzDirectory is licensed under the <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a>.</li>
-    </ul>
-
-    <h2>Example</h2>
-    <pre><code>curl -s https://thegreatazizi.github.io/AzDirectory/data/catalog.json \
-  | jq '[.[] | select(.platforms | index("windows"))] | length'</code></pre>
+<section class="container section">
+  <h2>Field reference</h2>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr><th>Field</th><th>Values</th><th>Meaning</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>kind</code></td>
+          <td class="mono">executable, installer, package, archive, script, source, checksum, metadata</td>
+          <td>What kind of file a release asset is, decided from the file name.</td>
+        </tr>
+        <tr>
+          <td><code>platforms</code></td>
+          <td class="mono">windows, linux, macos, android, ios, bsd, solaris, java, web, source, any</td>
+          <td>The operating systems the asset targets. <code>any</code> is a portable build with no OS marker in the file name.</td>
+        </tr>
+        <tr>
+          <td><code>arches</code></td>
+          <td class="mono">x86_64, arm64, x86, arm, riscv64, universal, any</td>
+          <td>CPU architecture tokens found in the file name.</td>
+        </tr>
+        <tr>
+          <td><code>is_binary</code></td>
+          <td class="mono">true / false</td>
+          <td><code>true</code> when the asset is something a user can run or install.</td>
+        </tr>
+        <tr>
+          <td><code>format</code></td>
+          <td class="mono">exe, msi, appimage, deb, rpm, dmg, pkg, apk, ipa, whl, tar.gz, zip, ...</td>
+          <td>The package format, derived from the file extension.</td>
+        </tr>
+        <tr>
+          <td><code>license</code></td>
+          <td class="mono">e.g. MIT, Apache-2.0, GPL-3.0</td>
+          <td>The licence of the <em>catalogued project</em> itself, as declared on GitHub. Not the licence of AzDirectory, which is the <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a>.</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
+</section>
+
+<section class="container section">
+  <h2>Example</h2>
+  <p class="section-lead">Count the Windows applications in the catalogue with a single request.</p>
+  <pre><code>curl -s https://thegreatazizi.github.io/AzDirectory/data/catalog.json \
+  | jq '[.[] | select(.platforms | index("windows"))] | length'</code></pre>
 </section>
 
 <!--include:footer-->

@@ -1,43 +1,52 @@
 <!--include:header-->
 
 <section class="hero">
-  <div class="container">
-    <h1 data-i18n="hero_title">Every app published on GitHub, sorted by OS and format</h1>
-    <p class="lead" data-i18n="hero_lead">AzDirectory indexes the releases of thousands of GitHub projects and splits them by operating system and file format.</p>
+  <div class="container hero-grid">
+    <div class="hero-main">
+      <p class="hero-kicker" data-i18n="hero_kicker">An index of GitHub Releases</p>
+      <h1 data-i18n="hero_title">Every application published on GitHub, filed by OS and format</h1>
+      <p class="lead" data-i18n="hero_lead">AzDirectory reads the release pages of thousands of GitHub projects and classifies every file by operating system, architecture and package format - EXE, MSI, AppImage, DEB, RPM, DMG, PKG, APK and more.</p>
 
-    <div class="hero-search">
-      <input type="search" id="search" data-search-input autocomplete="off"
-             placeholder="Search software, formats, platforms..." data-i18n-placeholder="search_placeholder"
-             aria-label="Search">
-      <p class="hint"><span data-i18n="hero_hint">Tip: press / to jump straight to the search box</span> &middot;
-        <a href="browse.html" data-i18n="hero_cta">Start browsing</a></p>
+      <div class="hero-search">
+        <input type="search" id="search" data-search-input autocomplete="off"
+               placeholder="Search applications, formats, platforms..." data-i18n-placeholder="search_placeholder"
+               aria-label="Search">
+        <p class="hint"><span data-i18n="hero_hint">Press / to jump to the search field</span> &middot;
+          <a href="browse.html" data-i18n="hero_cta">Browse the index</a></p>
+      </div>
     </div>
 
-    <div class="hero-stats" id="hero-stats"></div>
+    <aside class="hero-panel" aria-label="Catalogue summary">
+      <div class="hero-panel-head">
+        <span class="hero-panel-label" data-i18n="panel_label">Catalogue snapshot</span>
+      </div>
+      <dl class="hero-panel-list" id="hero-stats"></dl>
+      <p class="hero-panel-note" data-i18n="panel_note">Refreshed weekly from the GitHub Releases API.</p>
+    </aside>
   </div>
 </section>
 
 <section class="container section">
-  <h2 data-i18n="browse_by_os">Browse by operating system</h2>
-  <p class="section-lead" data-i18n="os_lead">Every application is classified by the operating system its release files target.</p>
+  <h2 data-i18n="browse_by_os">By operating system</h2>
+  <p class="section-lead" data-i18n="os_lead">Every application is filed under the operating system its release files target.</p>
   <div class="os-grid" id="os-tiles"></div>
 </section>
 
 <section class="container section">
-  <h2 data-i18n="browse_by_format">Browse by file format</h2>
+  <h2 data-i18n="browse_by_format">By file format</h2>
   <p class="section-lead" data-i18n="format_lead">EXE and MSI for Windows, AppImage, DEB and RPM for Linux, DMG and PKG for macOS, APK for Android.</p>
   <div class="os-grid" id="format-tiles"></div>
 </section>
 
 <section class="container section">
-  <h2 data-i18n="browse_by_category">Browse by category</h2>
-  <p class="section-lead" data-i18n="category_lead">Development tools, games, productivity, security, servers and more.</p>
+  <h2 data-i18n="browse_by_category">By category</h2>
+  <p class="section-lead" data-i18n="category_lead">Developer tools, games, productivity, security, servers and more.</p>
   <div class="os-grid" id="category-tiles"></div>
 </section>
 
 <section class="container section">
   <h2 data-i18n="recently_updated">Recently updated</h2>
-  <p class="section-lead" data-i18n="recent_lead">Projects that shipped a new release most recently.</p>
+  <p class="section-lead" data-i18n="recent_lead">The projects that shipped a new release most recently.</p>
   <div class="app-grid" id="recent-apps"></div>
 </section>
 

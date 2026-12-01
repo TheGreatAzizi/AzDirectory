@@ -54,6 +54,11 @@ PAGE_META: dict[str, dict[str, Any]] = {
         "description": "Add a missing project, fix a wrong classification or improve the classifier of AzDirectory.",
         "path": "contribute.html",
     },
+    "policy": {
+        "title": f"Policy - {SITE_NAME}",
+        "description": "The privacy, data-source, accuracy, licence and attribution policy of AzDirectory.",
+        "path": "policy.html",
+    },
     "stats": {
         "title": f"Statistics - {SITE_NAME}",
         "description": "How many applications AzDirectory knows per operating system, file format, category and architecture.",

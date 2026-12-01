@@ -9,6 +9,7 @@
     about: "About",
     api: "API",
     contribute: "Contribute",
+    policy: "Policy",
     explore: "Explore",
     project: "Project",
     data: "Data",
@@ -73,7 +74,9 @@
     stat_apps: "indexed applications",
     stat_platforms: "operating systems",
     stat_formats: "file formats",
-    stat_downloads: "recorded downloads"
+    stat_downloads: "recorded downloads",
+    panel_label: "Catalogue snapshot",
+    panel_note: "Refreshed weekly from the GitHub Releases API."
   };
 
   function translate(key) {

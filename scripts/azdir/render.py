@@ -199,6 +199,7 @@ FOOTER = """<footer class="site-footer">
       <h4 data-i18n="project">Project</h4>
       <ul>
         <li><a href="{base}about.html" data-i18n="about">About</a></li>
+        <li><a href="{base}policy.html" data-i18n="policy">Policy</a></li>
         <li><a href="{base}api.html" data-i18n="api">API</a></li>
         <li><a href="{base}contribute.html" data-i18n="contribute">Contribute</a></li>
         <li><a href="{upstream}" rel="noopener" target="_blank">Source code</a></li>

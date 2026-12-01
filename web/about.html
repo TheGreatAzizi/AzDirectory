@@ -9,6 +9,26 @@
 </section>
 
 <section class="container section">
+  <div class="feature-grid">
+    <article class="feature">
+      <span class="feature-icon" aria-hidden="true">&#9635;</span>
+      <h3>Every operating system</h3>
+      <p>Windows executables and installers, Linux packages, macOS disk images, Android and iOS packages, Java archives, WebAssembly builds and portable builds with no OS marker at all.</p>
+    </article>
+    <article class="feature">
+      <span class="feature-icon" aria-hidden="true">&#9881;</span>
+      <h3>File names only</h3>
+      <p>The scanner never downloads a release file. It reads the file name and the GitHub metadata, so a full scan of thousands of repositories costs a few minutes of API time.</p>
+    </article>
+    <article class="feature">
+      <span class="feature-icon" aria-hidden="true">&#8635;</span>
+      <h3>Always current</h3>
+      <p>A GitHub Actions workflow rescans the catalogue every week, commits the result and redeploys the site. Nothing here is edited by hand.</p>
+    </article>
+  </div>
+</section>
+
+<section class="container section">
   <div class="prose">
     <h2>What this is</h2>
     <p>
@@ -30,30 +50,30 @@
       <li><strong>The extension</strong> gives the first hint: <code>.exe</code> is Windows, <code>.dmg</code> is macOS, <code>.AppImage</code> is Linux, <code>.apk</code> is Android.</li>
       <li><strong>The file name</strong> refines it: <code>App-1.0-win-x64.zip</code> is a Windows build, <code>App-1.0-linux-arm64.tar.gz</code> is a Linux build, <code>App-1.0-apple-darwin.tar.gz</code> is a macOS build.</li>
       <li><strong>Architecture tokens</strong> such as <code>x86_64</code>, <code>amd64</code>, <code>arm64</code>, <code>aarch64</code> and <code>riscv64</code> are extracted as well.</li>
-      <li><strong>Noise is removed</strong>: checksums, signatures, SBOM files, debug symbols and source archives never count as a downloadable application.</li>
+      <li><strong>Noise is removed</strong>: checksums, signatures, SBOM files, debug symbols, source archives and rule or schema packages never count as a downloadable application.</li>
+      <li><strong>Honest unknowns</strong>: a file with no operating system in its name is reported as a portable build rather than guessed into the wrong bucket.</li>
     </ul>
 
     <h2>How it stays up to date</h2>
     <p>
-      A GitHub Actions workflow scans the catalogue on a schedule. It re-reads the curated seed list,
-      asks the GitHub search API for new candidates, fetches the releases of every repository and rewrites
-      the database. Everything is committed to this repository, so the history shows exactly when a project
-      published a new version.
+      A GitHub Actions workflow scans the catalogue every week. It re-reads the curated seed list,
+      asks the GitHub search API for new candidates, fetches the releases of repositories that are not
+      yet catalogued and rewrites the database. Everything is committed to
+      <a href="https://github.com/TheGreatAzizi/AzDirectory" rel="noopener" target="_blank">the repository</a>,
+      so the history shows exactly when a project published a new version.
     </p>
 
-    <h2>Data licence</h2>
+    <h2>Licence</h2>
     <p>
-      The catalogue only stores metadata (names, descriptions, links, file names and counters). The
-      <em>software itself</em> keeps its own licence, and every application links back to the project that
-      publishes it.
+      The scanner and this website are released under the
+      <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a>,
+      which is based on GNU GPL v3 and adds two conditions: no commercial use, and any fork must credit
+      and link back to the original project. See the <a href="policy.html">policy page</a> for the details.
     </p>
-
-    <h2>Source code &amp; licence</h2>
     <p>
-      The scanner and this website are open source and are licensed under the
-      <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License</a>
-      (version 1.1, based on GNU GPL v3, non-commercial).
-      <a href="https://github.com/TheGreatAzizi/AzDirectory" rel="noopener" target="_blank">github.com/TheGreatAzizi/AzDirectory</a>.
+      The catalogue itself only stores metadata (names, descriptions, links, file names and counters).
+      The <em>software</em> listed here keeps its own licence, and every application links back to the
+      project that publishes it.
     </p>
   </div>
 </section>

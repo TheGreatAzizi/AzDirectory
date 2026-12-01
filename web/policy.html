@@ -1,0 +1,100 @@
+<!--include:header-->
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">AzDirectory</a> / Policy</p>
+    <h1>Policy</h1>
+    <p class="lead">What this site stores, what it does not, how the data is produced and what you may do with it.</p>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="policy-grid">
+
+    <article class="policy-card">
+      <h3>Privacy</h3>
+      <p>
+        AzDirectory is a static website. It runs <strong>no analytics, no advertising, no cookies and no
+        trackers</strong>. There is no login, no newsletter and no contact form. The only network requests
+        your browser makes are for the pages, the stylesheet, the script and the JSON catalogue files -
+        all served from GitHub Pages.
+      </p>
+      <p class="policy-foot">No personal data is collected or processed.</p>
+    </article>
+
+    <article class="policy-card">
+      <h3>Data source</h3>
+      <p>
+        Every record is built from the public
+        <a href="https://docs.github.com/en/rest" rel="noopener" target="_blank">GitHub REST API</a>.
+        The scanner reads repository metadata and release assets; it never downloads a release file.
+        Download counters come from the GitHub release asset statistics.
+      </p>
+      <p class="policy-foot">Nothing here is produced by hand.</p>
+    </article>
+
+    <article class="policy-card">
+      <h3>Accuracy</h3>
+      <p>
+        Operating system, architecture and format are inferred from <strong>file names</strong>, because
+        that is the only signal a public release page exposes. A name that leaks no operating system is
+        filed as a portable build rather than guessed. Metadata such as star counts is a snapshot from
+        the last scan and drifts as projects change.
+      </p>
+      <p class="policy-foot">Treat the classification as a well-informed hint, not a contract.</p>
+    </article>
+
+    <article class="policy-card">
+      <h3>The catalogued software</h3>
+      <p>
+        AzDirectory is a directory, not a distributor. It <strong>does not host, mirror, re-package or
+        redistribute</strong> any of the listed software. Every entry links straight back to the original
+        GitHub release page, and every listed project keeps its own licence, which is the only licence
+        that applies to that software.
+      </p>
+      <p class="policy-foot">AzDirectory grants no rights over the listed software.</p>
+    </article>
+
+    <article class="policy-card">
+      <h3>Licence of this project</h3>
+      <p>
+        The scanner, the website and the catalogue metadata are released under the
+        <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a>.
+        It is based on GNU GPL v3 and adds two conditions: commercial use is not permitted, and any fork
+        must credit the original project and link back to it.
+      </p>
+      <p class="policy-foot">Source: <a href="https://github.com/TheGreatAzizi/AzDirectory" rel="noopener" target="_blank">github.com/TheGreatAzizi/AzDirectory</a></p>
+    </article>
+
+    <article class="policy-card">
+      <h3>Reuse and attribution</h3>
+      <p>
+        You are free to read, copy and build on the catalogue under the terms above. When you publish
+        something derived from it, you must keep a visible credit for AzDirectory and a working link to
+        the original repository. The
+        <a href="api.html">JSON API</a> is open for exactly this purpose.
+      </p>
+      <p class="policy-foot">Credit and a link. That is the whole ask.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="container section">
+  <div class="prose">
+    <h2>Removal requests</h2>
+    <p>
+      If a repository owner asks for their project to be removed from the directory, it is removed. The
+      catalogue only lists public repositories, and no listing is worth more to this project than the
+      wishes of the developers who publish the software.
+    </p>
+    <p>
+      To request a removal or correction,
+      <a href="https://github.com/TheGreatAzizi/AzDirectory/issues" rel="noopener" target="_blank">open an issue</a>
+      with the repository URL. A removal takes effect on the next scheduled scan, because the catalogue is
+      regenerated from the seed list rather than edited in place.
+    </p>
+  </div>
+</section>
+
+<!--include:footer-->
