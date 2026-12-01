@@ -269,6 +269,28 @@ def render_page(
 # --------------------------------------------------------------------------- #
 
 
+def monogram_mark(name: str, size: int = 76) -> str:
+    """A project monogram taken from the first letter of the name.
+
+    The catalogue deliberately does not render the GitHub owner avatar as the
+    application icon: that is the maintainer's identity, not the project's.
+    """
+    letter = "?"
+    for character in str(name or ""):
+        if character.isalnum():
+            letter = character.upper()
+            break
+    return (
+        f'<svg class="app-icon" viewBox="0 0 24 24" width="{size}" height="{size}" '
+        f'role="img" aria-label="{esc(str(name or "application"))}">'
+        f'<rect x="1" y="1" width="22" height="22" rx="6" fill="var(--color-canvas-inset)" '
+        f'stroke="currentColor" stroke-width="1.1"/>'
+        f'<text x="12" y="16.4" text-anchor="middle" '
+        f'font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
+        f'font-size="12" font-weight="700" fill="currentColor">{esc(letter)}</text></svg>'
+    )
+
+
 def platform_badge(platform: str) -> str:
     label = PLATFORM_LABELS.get(platform, platform.title())
     return f'<span class="badge badge-{esc(platform)}">{esc(label)}</span>'
@@ -432,7 +454,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
     body = f"""
 <section class="app-hero">
   <div class="container app-hero-grid">
-    <img class="app-icon" src="{esc(record.get('icon_url', ''))}" alt="" width="96" height="96" loading="lazy">
+    {monogram_mark(record.get("name", ""), 76)}
     <div class="app-hero-main">
       <p class="crumbs"><a href="{base}index.html">{esc(SITE_NAME)}</a> / <a href="{base}browse.html?category={esc(record.get('category', ''))}">{esc(record.get('category', '').replace('-', ' '))}</a></p>
       <h1>{esc(record.get('name', ''))}</h1>

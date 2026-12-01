@@ -88,6 +88,18 @@
     }).join("");
   }
 
+  /* Project mark: a monogram derived from the project name.  We deliberately
+   do not use the GitHub owner avatar, because that is the maintainer's
+   identity, not the project's. */
+  function monogram(name) {
+    var match = /[A-Za-z0-9]/.exec(String(name || ""));
+    var letter = match ? match[0].toUpperCase() : "?";
+    return '<svg class="app-mono" viewBox="0 0 24 24" width="42" height="42" aria-hidden="true" focusable="false">' +
+      '<rect x="1" y="1" width="22" height="22" rx="6" fill="var(--color-canvas-inset)" stroke="currentColor" stroke-width="1.2"/>' +
+      '<text x="12" y="16.4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" ' +
+      'font-size="12" font-weight="700" fill="currentColor">' + escapeHtml(letter) + "</text></svg>";
+  }
+
   function appCard(app) {
     var description = app.description || "";
     var tags = (app.tags || []).slice(0, 4).map(function (tag) {
@@ -95,7 +107,7 @@
     }).join("");
     return "" +
       '<a class="app-card" href="' + base + "app/" + encodeURIComponent(app.slug) + '/">' +
-        '<img src="' + escapeHtml(app.icon_url || "") + '" alt="" loading="lazy" width="46" height="46">' +
+        monogram(app.name) +
         '<div class="app-body">' +
           "<h3>" + escapeHtml(app.name) + "</h3>" +
           '<p class="app-owner">' + escapeHtml(app.id) + "</p>" +
