@@ -1,0 +1,1178 @@
+{
+ "slug": "windmill-labs-windmill",
+ "id": "windmill-labs/windmill",
+ "name": "Windmill",
+ "repo_name": "windmill",
+ "owner": "windmill-labs",
+ "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+ "homepage": "https://windmill.dev",
+ "repo_url": "https://github.com/windmill-labs/windmill",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/98025271?v=4",
+ "icon_url": "https://github.com/windmill-labs.png?size=200",
+ "stars": 18785,
+ "forks": 1180,
+ "watchers": 51,
+ "open_issues": 864,
+ "language": "Rust",
+ "license": "",
+ "topics": [
+  "ai-agents",
+  "airflow-alternative",
+  "internal-tools",
+  "open-source",
+  "orchestration",
+  "postgresql",
+  "python",
+  "rust",
+  "self-hostable",
+  "self-hosted",
+  "typescript",
+  "vibe-coding",
+  "workflow-engine"
+ ],
+ "tags": [
+  "ai-agents",
+  "airflow-alternative",
+  "internal-tools",
+  "open-source",
+  "orchestration",
+  "postgresql",
+  "python",
+  "rust",
+  "self-hostable",
+  "self-hosted",
+  "typescript",
+  "vibe-coding",
+  "workflow-engine"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2022-05-05T02:21:17Z",
+ "updated_at": "2026-12-01T01:53:48Z",
+ "pushed_at": "2026-12-01T01:18:02Z",
+ "releases_count": 30,
+ "assets_count": 58,
+ "total_downloads": 493,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.894.0",
+  "name": "v1.894.0",
+  "published_at": "2026-11-30T21:03:48Z",
+  "prerelease": false,
+  "url": "https://github.com/windmill-labs/windmill/releases/tag/v1.894.0",
+  "assets": [
+   {
+    "name": "windmill-ee-amd64",
+    "size": 863045632,
+    "downloads": 0,
+    "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-ee-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "windmill_duckdb_runner",
+    "size": 65834368,
+    "downloads": 0,
+    "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill_duckdb_runner",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "windmill-amd64",
+    "size": 720636888,
+    "downloads": 3,
+    "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "windmill-ee.exe",
+    "size": 563172352,
+    "downloads": 1,
+    "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-ee.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "windmill_duckdb_runner.exe",
+    "size": 40572416,
+    "downloads": 0,
+    "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill_duckdb_runner.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-11-12T19:25:13Z",
+ "last_release_at": "2026-11-30T21:03:48Z",
+ "releases": [
+  {
+   "tag": "v1.894.0",
+   "name": "v1.894.0",
+   "published_at": "2026-11-30T21:03:48Z",
+   "created_at": "2026-11-30T21:02:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.894.0",
+   "body": "## [1.894.0](https://github.com/windmill-labs/windmill/compare/v1.893.0...v1.894.0) (2026-11-30) ### Features * load a large result on request, ten render_all elements at a time ([#12664](https://github.com/windmill-labs/windmill/issues/12664)) ([d1abc75](https://github.com/windmill-labs/windmill/commit/d1abc75fa6afcf60ed1948830fb90d0a3c6ece94)) * show s3 csv and parquet results in the db table with filters ([#12712](https://github.com/windmill-labs/windmill/issues/12712)) ([8064fa8](https://github.com/windmill-labs/windmill/commit/8064fa8fb62fc30ce88777395bf69ca828374e23)) ### Bug Fixes * copy labels into forks and detect label changes in compare ([#12738](https://github.com/windmill-labs/windmill/issues/12738)) ([f79e4b6](https://github.com/windmill-labs/windmill/commit/f79e4b618dee54f25396e5b70eef9cca05781cef)) * forward ai proxy decisions requests on output-limited models ([#12770](https://github.com/windmill-labs/windmill/issues/12770)) ([39fb7f3](https://github.com/windmill-labs/windmill/commit/39fb7f34cb206a8087d2ca05c5e6a5c108302f44)) * give AI agent tools run locally a job span and log fields ([#12684](https://github.com/windmill-labs/windmill/issues/12684)) ([d482968](ht…",
+   "assets": [
+    {
+     "name": "windmill-ee-amd64",
+     "size": 863045632,
+     "downloads": 0,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-ee-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner",
+     "size": 65834368,
+     "downloads": 0,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill_duckdb_runner",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-amd64",
+     "size": 720636888,
+     "downloads": 3,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.exe",
+     "size": 563172352,
+     "downloads": 1,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill-ee.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner.exe",
+     "size": 40572416,
+     "downloads": 0,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.894.0/windmill_duckdb_runner.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.893.0",
+   "name": "v1.893.0",
+   "published_at": "2026-11-30T10:33:15Z",
+   "created_at": "2026-11-30T10:32:47Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.893.0",
+   "body": "## [1.893.0](https://github.com/windmill-labs/windmill/compare/v1.892.0...v1.893.0) (2026-11-30) ### Features * configurable CRAN repository url for R scripts ([#12759](https://github.com/windmill-labs/windmill/issues/12759)) ([5b6ee10](https://github.com/windmill-labs/windmill/commit/5b6ee1001c0092576bd1e4de5c8bfdca9698aeca)) ### Bug Fixes * keep the cli login form reachable under a long admin reliance notice ([#12761](https://github.com/windmill-labs/windmill/issues/12761)) ([0a4583b](https://github.com/windmill-labs/windmill/commit/0a4583b661cf36a30c1059c36adaf45b5b6e6765))",
+   "assets": [
+    {
+     "name": "windmill-ee.exe",
+     "size": 563219968,
+     "downloads": 3,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner.exe",
+     "size": 40572416,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill_duckdb_runner.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "windmill-amd64",
+     "size": 720387032,
+     "downloads": 23,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-amd64",
+     "size": 862803968,
+     "downloads": 6,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner",
+     "size": 65834368,
+     "downloads": 4,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill_duckdb_runner",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.cves.txt",
+     "size": 133813,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.trivy.json",
+     "size": 6690339,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.openvex.json",
+     "size": 162102,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.trivy.json",
+     "size": 3247733,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee-slim.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.openvex.json",
+     "size": 1588,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee-slim.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.cves.txt",
+     "size": 98522,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee-slim.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.cves.txt",
+     "size": 133819,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.trivy.json",
+     "size": 6833309,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.openvex.json",
+     "size": 162105,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-ee.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.openvex.json",
+     "size": 1585,
+     "downloads": 3,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-slim.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.cves.txt",
+     "size": 98516,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-slim.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.trivy.json",
+     "size": 3247705,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.893.0/windmill-slim.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.892.0",
+   "name": "v1.892.0",
+   "published_at": "2026-11-30T08:24:27Z",
+   "created_at": "2026-11-30T08:23:55Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.892.0",
+   "body": "## [1.892.0](https://github.com/windmill-labs/windmill/compare/v1.891.0...v1.892.0) (2026-11-30) ### Features * instance-wide IP allowlist on the Client IP settings page ([#12756](https://github.com/windmill-labs/windmill/issues/12756)) ([d62b195](https://github.com/windmill-labs/windmill/commit/d62b195f481c149dd20facaead07a92feda29d9f)) * make client IP trust settable from the instance settings ([#12755](https://github.com/windmill-labs/windmill/issues/12755)) ([de14e74](https://github.com/windmill-labs/windmill/commit/de14e74ec0e0d461072e4c3ee21083abdec7705d))",
+   "assets": [
+    {
+     "name": "windmill-ee.exe",
+     "size": 563078656,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner.exe",
+     "size": 40572416,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill_duckdb_runner.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.cves.txt",
+     "size": 98522,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee-slim.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.trivy.json",
+     "size": 3247731,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee-slim.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-slim.openvex.json",
+     "size": 1588,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee-slim.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.openvex.json",
+     "size": 162105,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.trivy.json",
+     "size": 6833189,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee.cves.txt",
+     "size": 133819,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.openvex.json",
+     "size": 1585,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-slim.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.trivy.json",
+     "size": 3247705,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-slim.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-slim.cves.txt",
+     "size": 98516,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-slim.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.trivy.json",
+     "size": 6690150,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill.trivy.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.openvex.json",
+     "size": 162102,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill.cves.txt",
+     "size": 133813,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill.cves.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill_duckdb_runner",
+     "size": 65834368,
+     "downloads": 1,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill_duckdb_runner",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-ee-amd64",
+     "size": 862660608,
+     "downloads": 2,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-ee-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "windmill-amd64",
+     "size": 720354264,
+     "downloads": 5,
+     "url": "https://github.com/windmill-labs/windmill/releases/download/v1.892.0/windmill-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.891.0",
+   "name": "v1.891.0",
+   "published_at": "2026-11-29T22:52:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.891.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.890.0",
+   "name": "v1.890.0",
+   "published_at": "2026-11-29T15:43:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.890.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.889.1",
+   "name": "v1.889.1",
+   "published_at": "2026-11-28T19:31:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.889.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.889.0",
+   "name": "v1.889.0",
+   "published_at": "2026-11-28T18:57:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.889.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.888.0",
+   "name": "v1.888.0",
+   "published_at": "2026-11-28T16:19:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.888.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.887.0",
+   "name": "v1.887.0",
+   "published_at": "2026-11-27T15:41:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.887.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.886.0",
+   "name": "v1.886.0",
+   "published_at": "2026-11-26T20:28:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.886.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.885.0",
+   "name": "v1.885.0",
+   "published_at": "2026-11-25T23:43:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.885.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.884.1",
+   "name": "v1.884.1",
+   "published_at": "2026-11-25T01:45:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.884.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.884.0",
+   "name": "v1.884.0",
+   "published_at": "2026-11-24T22:05:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.884.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.883.0",
+   "name": "v1.883.0",
+   "published_at": "2026-11-24T11:37:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.883.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.882.0",
+   "name": "v1.882.0",
+   "published_at": "2026-11-22T15:14:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.882.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.881.1",
+   "name": "v1.881.1",
+   "published_at": "2026-11-21T08:14:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.881.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.881.0",
+   "name": "v1.881.0",
+   "published_at": "2026-11-20T17:08:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.881.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.880.1",
+   "name": "v1.880.1",
+   "published_at": "2026-11-19T22:05:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.880.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.880.0",
+   "name": "v1.880.0",
+   "published_at": "2026-11-19T18:25:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.880.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.879.0",
+   "name": "v1.879.0",
+   "published_at": "2026-11-19T14:38:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.879.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.878.0",
+   "name": "v1.878.0",
+   "published_at": "2026-11-19T10:43:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.878.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.877.0",
+   "name": "v1.877.0",
+   "published_at": "2026-11-18T23:11:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.877.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.876.1",
+   "name": "v1.876.1",
+   "published_at": "2026-11-17T17:35:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.876.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.876.0",
+   "name": "v1.876.0",
+   "published_at": "2026-11-17T12:12:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.876.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.875.0",
+   "name": "v1.875.0",
+   "published_at": "2026-11-14T15:22:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.875.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.874.0",
+   "name": "v1.874.0",
+   "published_at": "2026-11-14T07:20:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.874.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.873.1",
+   "name": "v1.873.1",
+   "published_at": "2026-11-13T18:21:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.873.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.873.0",
+   "name": "v1.873.0",
+   "published_at": "2026-11-13T14:47:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.873.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.872.0",
+   "name": "v1.872.0",
+   "published_at": "2026-11-13T12:49:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.872.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  },
+  {
+   "tag": "v1.871.1",
+   "name": "v1.871.1",
+   "published_at": "2026-11-12T19:25:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/windmill-labs/windmill/releases/tag/v1.871.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "windmill-ee.exe",
+    "windmill_duckdb_runner.exe"
+   ]
+  }
+ ]
+}

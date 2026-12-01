@@ -1,0 +1,816 @@
+{
+ "slug": "archivebox-archivebox",
+ "id": "ArchiveBox/ArchiveBox",
+ "name": "ArchiveBox",
+ "repo_name": "ArchiveBox",
+ "owner": "ArchiveBox",
+ "description": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more...",
+ "homepage": "https://archivebox.io",
+ "repo_url": "https://github.com/ArchiveBox/ArchiveBox",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/74894248?v=4",
+ "icon_url": "https://github.com/ArchiveBox.png?size=200",
+ "stars": 29129,
+ "forks": 1640,
+ "watchers": 181,
+ "open_issues": 153,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "archivebox",
+  "backups",
+  "bookmark-archiver",
+  "browser-bookmarks",
+  "chromium",
+  "digipres",
+  "firefox",
+  "headless-browser",
+  "internet-archiving",
+  "pinboard",
+  "pocket",
+  "python",
+  "rss",
+  "self-hosted",
+  "singlefile",
+  "warc",
+  "wayback-machine",
+  "web-archiving",
+  "wget",
+  "youtube-dl"
+ ],
+ "tags": [
+  "archivebox",
+  "backups",
+  "bookmark-archiver",
+  "browser-bookmarks",
+  "chromium",
+  "digipres",
+  "firefox",
+  "headless-browser",
+  "internet-archiving",
+  "pinboard",
+  "pocket",
+  "python",
+  "rss",
+  "self-hosted",
+  "singlefile",
+  "warc",
+  "wayback-machine",
+  "web-archiving",
+  "wget",
+  "youtube-dl"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2017-05-05T08:50:14Z",
+ "updated_at": "2026-11-30T13:02:52Z",
+ "pushed_at": "2026-12-01T02:07:06Z",
+ "releases_count": 30,
+ "assets_count": 29,
+ "total_downloads": 9998,
+ "platforms": [
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "tar.gz",
+  "whl",
+  "zip"
+ ],
+ "arches": [
+  "any",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "whl"
+  ],
+  "linux": [
+   "deb"
+  ],
+  "macos": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any",
+   "arm64"
+  ],
+  "linux": [
+   "any"
+  ],
+  "macos": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.9.77",
+  "name": "v0.9.77: Reliable setup, extension updates, and faster browsing",
+  "published_at": "2026-10-27T22:10:48Z",
+  "prerelease": false,
+  "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.77",
+  "assets": [
+   {
+    "name": "archivebox-0.9.77-py3-none-any.whl",
+    "size": 1232053,
+    "downloads": 207,
+    "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/archivebox-0.9.77-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "archivebox-0.9.77.tar.gz",
+    "size": 1069996,
+    "downloads": 185,
+    "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/archivebox-0.9.77.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "COMMIT_SHA",
+    "size": 41,
+    "downloads": 73,
+    "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/COMMIT_SHA",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 269,
+    "downloads": 66,
+    "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2020-08-10T18:30:57Z",
+ "last_release_at": "2026-10-27T22:10:48Z",
+ "releases": [
+  {
+   "tag": "v0.9.77",
+   "name": "v0.9.77: Reliable setup, extension updates, and faster browsing",
+   "published_at": "2026-10-27T22:10:48Z",
+   "created_at": "2026-10-27T20:48:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.77",
+   "body": "## Changes since v0.9.76 A small follow-up release with fixes found while checking fresh installations and live captures. - 🛠️ **More reliable setup and installs.** Server settings stay saved when captures start, and Debian installations correctly install capture tools under the collection owner. - 🌐 **Chrome extensions update properly.** Existing installations can pick up newer extension versions instead of getting stuck on an older cached copy. - ⚡ **Faster browsing of large collections.** Snapshot and output API requests avoid repeatedly loading large crawl inputs and related records. - 📦 **Updated capture tools.** Includes the latest tested downloader and plugin packages, including upstream SingleFile improvements. See [v0.9.76](https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.76) for AI-powered social imports, chat bots, smoother replay, and screenshots of the new interfaces.",
+   "assets": [
+    {
+     "name": "archivebox-0.9.77-py3-none-any.whl",
+     "size": 1232053,
+     "downloads": 207,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/archivebox-0.9.77-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "archivebox-0.9.77.tar.gz",
+     "size": 1069996,
+     "downloads": 185,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/archivebox-0.9.77.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "COMMIT_SHA",
+     "size": 41,
+     "downloads": 73,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/COMMIT_SHA",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 269,
+     "downloads": 66,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.77/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.76",
+   "name": "v0.9.76: Automatic import from social media, new Slack bot, and way faster archiving",
+   "published_at": "2026-10-27T19:09:09Z",
+   "created_at": "2026-10-27T16:23:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.76",
+   "body": "## Highlights **Automatic social media archiving, chat bots, smoother mobile replay, and faster archiving @ ~1min/URL.** - 🤖 **NEW Automatic social media importing!** Back up posts, bookmarks, likes, photos, and more from X, Facebook, Instagram, Reddit, and other sites, alongside RSS feeds and spreadsheets. The new autoresearch-based engine uses AI to create a custom importer for your data and automatically heal it when the site changes. After that scheduled imports run the saved script without any AI. Connect your logged-in browser through a Persona, preview what will be saved, and schedule automatic imports. ![AI-powered importers: choose a source or create a custom importer](https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/importers.PNG) - 💬 **Save links straight from your chats.** The optional [ArchiveBox Chat Bot](https://github.com/ArchiveBox/ArchiveBox/wiki/Integrating-with-Slack) brings archiving to Slack, Telegram, WhatsApp, Zulip, and more. Send links in a DM, mention the bot in a thread, or ask ArchiveBox AI Bot to organize and archive a collection for you. - ⚡️ **Faster archiving and replay.** Archiving has been highly optimized for slower hard drives…",
+   "assets": [
+    {
+     "name": "archivebox-0.9.76-py3-none-any.whl",
+     "size": 1231472,
+     "downloads": 30,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/archivebox-0.9.76-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "archivebox-0.9.76.tar.gz",
+     "size": 1069279,
+     "downloads": 24,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/archivebox-0.9.76.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "COMMIT_SHA",
+     "size": 41,
+     "downloads": 27,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/COMMIT_SHA",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "importers.PNG",
+     "size": 363269,
+     "downloads": 2662,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/importers.PNG",
+     "kind": "metadata",
+     "format": "png",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "live.progress.ui.PNG",
+     "size": 2878056,
+     "downloads": 2703,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/live.progress.ui.PNG",
+     "kind": "metadata",
+     "format": "png",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 269,
+     "downloads": 26,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.76/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.73",
+   "name": "v0.9.73: Google Docs, Drive & Dropbox archiving, mobile replay, and faster archives",
+   "published_at": "2026-10-06T20:20:22Z",
+   "created_at": "2026-10-06T20:09:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.73",
+   "body": "## Changes since v0.9.71 **Four new plugins for cloud documents, shared folders, and better mobile replay — plus faster large archives and a more useful file browser.** - 📄 **Save Google Docs, Sheets, Slides, Google Drive, and Dropbox files.** The new [Google Drive plugin](https://plugins.archivebox.io/#googledrive), [Google Docs plugin](https://plugins.archivebox.io/#googledocs), and [Dropbox plugin](https://plugins.archivebox.io/#dropbox) export as ZIP, DOCX, XLSX, PPTX, CSV, PDF, SVG, and more. Supports both public & private docs using existing cookies, no separate OAuth setup needed. Automatically OCRs + full-text-search-indexes images PDFs, and other saved files with Liteparse too! <img width=\"400\" align=\"center\" src=\"https://github.com/user-attachments/assets/3dbb5956-d130-44e8-956f-cbd141b45890\" /> - 📱 **Fewer broken images when replaying on a phone.** The new [Mobile Size plugin](https://plugins.archivebox.io/#mobilesize) briefly visits a phone-width layout after saving desktop outputs, allowing you to view your saved pages nicely on a Mobile device even if the main capture was made in a dekstop browser. - 🗂️ **A better file explorer UI inside your snapshot cards.** - ⚡ **…",
+   "assets": [
+    {
+     "name": "archivebox-0.9.73-py3-none-any.whl",
+     "size": 1131665,
+     "downloads": 49,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.73/archivebox-0.9.73-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "archivebox-0.9.73.tar.gz",
+     "size": 984267,
+     "downloads": 48,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.73/archivebox-0.9.73.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "COMMIT_SHA",
+     "size": 41,
+     "downloads": 36,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.73/COMMIT_SHA",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 269,
+     "downloads": 44,
+     "url": "https://github.com/ArchiveBox/ArchiveBox/releases/download/v0.9.73/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.9.71",
+   "name": "v0.9.71: UI fixes for small screens, performance and correctness improvementns",
+   "published_at": "2026-09-28T22:13:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.71",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.9.71-py3-none-any.whl",
+    "archivebox-0.9.71.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.70",
+   "name": "v0.9.70: Performance improvements and bugfixes",
+   "published_at": "2026-09-27T06:11:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.70",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.9.70-py3-none-any.whl",
+    "archivebox-0.9.70.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.64",
+   "name": "v0.9.64: More compact UI on Snapshot detail and list pages",
+   "published_at": "2026-09-26T18:39:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.64",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.9.64-py3-none-any.whl",
+    "archivebox-0.9.64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.50",
+   "name": "v0.9.50: CLI live progress fixes and progress",
+   "published_at": "2026-09-23T04:24:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.50",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.9.50-py3-none-any.whl",
+    "archivebox-0.9.50.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.36",
+   "name": "v0.9.36: ⭐️ MAJOR RELEASE - TONS OF IMPROVEMENTS",
+   "published_at": "2026-09-22T19:03:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.36",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.9.36-py3-none-any.whl",
+    "archivebox-0.9.36.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.31-rc",
+   "name": "v0.9.31-rc: New abx-dl runtime, split-out plugin ecosystem, resumable migrations, and isolated snapshot replay",
+   "published_at": "2026-05-18T16:51:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.31-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.4",
+   "name": "v0.7.4: Updates for Docker container's SingleFile, YT-DLP, Chrome, Node, gosu, and other dependencies",
+   "published_at": "2026-05-18T09:01:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.7.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.3",
+   "name": "v0.7.3: Updates for Docker container's SingleFile, YT-DLP, Chrome, and other dependencies only",
+   "published_at": "2024-12-15T10:18:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.7.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.5-rc",
+   "name": "v0.8.5-rc: Prettier + faster CLI for InstalledBinaries, Machines/NetworkInterfaces health now audit logged",
+   "published_at": "2024-10-03T11:37:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.8.5-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.4-rc",
+   "name": "v0.8.4-rc: New background worker system w/ huey+supervisord, plugin dependency auto-installing w/ Ansible/Pyinfra",
+   "published_at": "2024-09-11T23:27:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.8.4-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.3-rc",
+   "name": "v0.8.3-rc: New UI Buttons, adding/updating is now non-blocking, Daphne ASGI, Rich CLI logs, Byte Range support, ABIDs, and more...",
+   "published_at": "2024-09-06T10:23:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.8.3-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.2-rc",
+   "name": "v0.8.2-rc: New Snapshot UI ✨, Admin UI speedups, more REST API endpoints, Django 5.1, and bugfixes",
+   "published_at": "2024-08-21T03:27:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.8.2-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.0-rc",
+   "name": "v0.8.0-rc: New REST API ✨, Django 5.0, S3/B2/SMB/NFS remote storage support, VNC viewer, and more",
+   "published_at": "2024-03-27T00:03:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.8.0-rc",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "v0.7.2: Make scheduled imports taggable, fix admin buttons, readability, Docker permissions",
+   "published_at": "2024-01-04T19:25:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.7.2-py3-none-any.whl",
+    "archivebox-0.7.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "v0.7.1: Minor new features, bugfixes, and new dependency versions",
+   "published_at": "2023-05-04T05:53:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.7.1",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl",
+    "deb"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "archivebox--0.7.1-1.arm64_sonoma.bottle.1.tar.gz",
+    "archivebox-0.7.1-py3-none-any.whl",
+    "archivebox-0.7.1.deb",
+    "archivebox-0.7.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "v0.6.2: >10x performance gain, new Admin UI & CLI features, and more",
+   "published_at": "2021-04-10T12:24:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.6.2",
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl",
+    "deb",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "archivebox--0.6.2-1.big_sur.bottle.tar.gz",
+    "archivebox-0.6.2-py3-none-any.whl",
+    "archivebox-0.6.2.tar.gz",
+    "archivebox_0.6.2-1_all.deb",
+    "Electron-ArchiveBox-macOS-x64-0.6.2.app.zip"
+   ]
+  },
+  {
+   "tag": "v0.5.6",
+   "name": "v0.5.6: Bugfixes and packaging improvements",
+   "published_at": "2021-02-09T14:25:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.5.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.4",
+   "name": "v0.5.4: New Snapshot detail UI, lots of bugfixes, speed improvements, and limit media downloads to 750mb by default",
+   "published_at": "2021-02-01T08:11:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.5.4",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "whl",
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "archivebox-0.5.4-py3-none-any.whl",
+    "archivebox_0.5.4-1_all.deb"
+   ]
+  },
+  {
+   "tag": "v0.5.3",
+   "name": "v0.5.3: New grid UI, full-text search, oneshot subcommand, Pocket API and Wallabag importers, bufixes, and packaging improvements",
+   "published_at": "2021-01-06T19:46:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.5.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.24",
+   "name": "v0.4.24: Packaging improvements, UI improvements, and bugfixes",
+   "published_at": "2020-12-03T16:57:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.24",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.21",
+   "name": "v0.4.21: Better Node dependency version checking and sdist PATH fixes",
+   "published_at": "2020-08-18T23:44:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.21",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.17",
+   "name": "v0.4.17: Bugfixes and CLI experience improvements",
+   "published_at": "2020-08-18T13:50:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.17",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.16",
+   "name": "v0.4.16: Fix issue with readability archiving timing out",
+   "published_at": "2020-08-18T06:15:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.16",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.15",
+   "name": "v0.4.15: Add support for scheduled archiving in docker",
+   "published_at": "2020-08-18T06:03:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.15",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.14",
+   "name": "v0.4.14: Add support for Readability article text extraction, make Docker image smaller and add ARM support",
+   "published_at": "2020-08-14T17:17:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.14",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.13",
+   "name": "v0.4.13: Bugfixes, change docs submodule remote URL",
+   "published_at": "2020-08-10T18:43:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.13",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.12",
+   "name": "v0.4.12: Docker UX improvements, singlefile help text",
+   "published_at": "2020-08-10T18:30:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.4.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

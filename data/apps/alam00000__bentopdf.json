@@ -1,0 +1,756 @@
+{
+ "slug": "alam00000-bentopdf",
+ "id": "alam00000/bentopdf",
+ "name": "Bentopdf",
+ "repo_name": "bentopdf",
+ "owner": "alam00000",
+ "description": "The Privacy First PDF Toolkit",
+ "homepage": "https://bentopdf.com/",
+ "repo_url": "https://github.com/alam00000/bentopdf",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/50314772?v=4",
+ "icon_url": "https://github.com/alam00000.png?size=200",
+ "stars": 16561,
+ "forks": 1491,
+ "watchers": 33,
+ "open_issues": 180,
+ "language": "JavaScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "adobe-acrobat",
+  "docker",
+  "hacktoberfest",
+  "javascript",
+  "jpgtopdf",
+  "pdf",
+  "pdf-converter",
+  "pdf-editor",
+  "pdf-generation",
+  "pdf-ocr",
+  "pdf-tools",
+  "pdf-viewer",
+  "pdf-viewer-component",
+  "pdffiller",
+  "pdfjs",
+  "privacy",
+  "self-hosted",
+  "self-hosting",
+  "toolkit",
+  "typescript"
+ ],
+ "tags": [
+  "adobe-acrobat",
+  "docker",
+  "hacktoberfest",
+  "javascript",
+  "jpgtopdf",
+  "pdf",
+  "pdf-converter",
+  "pdf-editor",
+  "pdf-generation",
+  "pdf-ocr",
+  "pdf-tools",
+  "pdf-viewer",
+  "pdf-viewer-component",
+  "pdffiller",
+  "pdfjs",
+  "privacy",
+  "self-hosted",
+  "self-hosting",
+  "toolkit",
+  "typescript"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2025-10-12T13:30:08Z",
+ "updated_at": "2026-12-01T01:40:56Z",
+ "pushed_at": "2026-11-30T21:52:30Z",
+ "releases_count": 30,
+ "assets_count": 41,
+ "total_downloads": 18237,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.8.12",
+  "name": "Sort and nginx fix - v2.8.12",
+  "published_at": "2026-11-19T17:42:56Z",
+  "prerelease": false,
+  "url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.12",
+  "assets": [
+   {
+    "name": "dist-2.8.12.zip",
+    "size": 143511650,
+    "downloads": 456,
+    "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.12/dist-2.8.12.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "dist-simple-2.8.12.zip",
+    "size": 134181686,
+    "downloads": 613,
+    "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.12/dist-simple-2.8.12.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-12-27T16:29:08Z",
+ "last_release_at": "2026-11-19T17:42:56Z",
+ "releases": [
+  {
+   "tag": "v2.8.12",
+   "name": "Sort and nginx fix - v2.8.12",
+   "published_at": "2026-11-19T17:42:56Z",
+   "created_at": "2026-11-19T17:34:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.12",
+   "body": "> [!WARNING] > Docker images now ship nginx 1.31.9, which fixes the ten nginx CVEs published on Nov 18, 2026 (including CVE-2026-123007) affecting all versions up to and including **v2.8.11**. > These are not BentoPDF CVEs. They are in nginx, the web server inside our Docker image, and the default BentoPDF setup does not use any of the affected features (HTTP/2, HTTP/3, TLS, mail, stream, proxying). > However, anyone whose setup matches the conditions described in those CVEs is at risk, for example if you changed the nginx config inside the container. So I decided it was better to ship a release with the fixed nginx than to leave it. > **All users are strongly advised to upgrade to v2.8.12 immediately.** ## New - Sort your file lists by name, modified date or size, ascending or descending. Works in Merge PDF, Alternate Merge, and the image and text to PDF tools. - Top bar buttons now show hover text when their labels are hidden. Thanks @AB527. ## Fixes - Validate Signature now detects and verifies document timestamps, and flags weak ones. Thanks @AB527. - Workflows: pages with JPEG2000 images no longer render blank, and the Remove Blank Pages node works again. - Polish is now dete…",
+   "assets": [
+    {
+     "name": "dist-2.8.12.zip",
+     "size": 143511650,
+     "downloads": 456,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.12/dist-2.8.12.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "dist-simple-2.8.12.zip",
+     "size": 134181686,
+     "downloads": 613,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.12/dist-simple-2.8.12.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.8.11",
+   "name": "Measurement Tools and A Year of BentoPDF! - v2.8.11",
+   "published_at": "2026-10-31T11:31:39Z",
+   "created_at": "2026-10-31T11:20:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.11",
+   "body": "## Dad Joke Of the Release Why don't skeletons fight each other? Because they don't have the guts 🤣 ## BentoPDF Is One Year Old! 🎉 I didn't realize this. The [first release of BentoPDF, v1.0.0](https://github.com/alam00000/bentopdf/releases/tag/v1.0.0), went out on **20 October 2025**, which means BentoPDF is now **one year old**! I'm so thankful to every one of you who used it, shared it, reported bugs, translated it and sent PRs. None of this would have happened without you. ❤️ ### Also I need your support to keep going BentoPDF has grown into a lot more than one tool, but behind it there is still **just one core maintainer: me**. Every feature, every engine, every bug fix, every PR review and every issue reply goes through one person, and keeping this pace up on my own is getting really hard. **Your support goes directly into:** * **BentoPDF**, with faster releases and faster fixes * **[Kura](https://www.bentopdf.com/kura)**, our PDF standards and preflight engine * **[Hyper Compress](https://www.bentopdf.com/hyper-compress)**, our compression engine * **BentoParse**, our new document parsing engine * **Hiring a second core maintainer** to work full time on BentoPDF, so the pro…",
+   "assets": [
+    {
+     "name": "dist-2.8.11.zip",
+     "size": 143471787,
+     "downloads": 689,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.11/dist-2.8.11.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "dist-simple-2.8.11.zip",
+     "size": 134135482,
+     "downloads": 906,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.11/dist-simple-2.8.11.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.8.10",
+   "name": "v2.8.10",
+   "published_at": "2026-10-19T10:14:20Z",
+   "created_at": "2026-10-19T10:03:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.10",
+   "body": "> [!WARNING] > This release addresses security vulnerabilities (`GHSA-v77x-cvmx-ggp4`, `GHSA-qch9-77q9-j7p6`) affecting all versions up to and including **v2.8.9**. > **All users are strongly advised to upgrade to v2.8.10 immediately.** > > Full technical details will be published after the coordinated-disclosure window has passed. Thanks to **@marek-mraz**, and **@musicsms** for responsibly disclosing these. ## A little update from me Hey everyone! First off, I want to apologize for the slower releases lately. I haven't been doing too well health wise, so things slowed down quite a bit, and I haven't been able to review PRs or reply to issues as fast as possible I'm doing much better now, though, and I'm happy to say that **BentoPDF is going back to weekly releases!** I've been working on quite a few things behind the scenes, and the next update is going to be a big one. Here's what's coming: - **Measurement tools:** You'll be able to measure distances, perimeters, and areas directly on your PDFs. - **Favorite tools:** Pin the tools you use most so you don't have to keep looking for them. - **Air-gapped by default:** I'm gradually removing dependencies on third-party engines like…",
+   "assets": [
+    {
+     "name": "dist-2.8.10.zip",
+     "size": 148843014,
+     "downloads": 465,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.10/dist-2.8.10.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "dist-simple-2.8.10.zip",
+     "size": 139788451,
+     "downloads": 574,
+     "url": "https://github.com/alam00000/bentopdf/releases/download/v2.8.10/dist-simple-2.8.10.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.8.9",
+   "name": "v2.8.9",
+   "published_at": "2026-10-18T19:33:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.9.zip",
+    "dist-simple-2.8.9.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.8",
+   "name": "Text Editing In BentoPDF! and many more - v2.8.8",
+   "published_at": "2026-08-29T09:26:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.8.zip",
+    "dist-simple-2.8.8.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.7",
+   "name": "CVE Fixes - v2.8.7",
+   "published_at": "2026-07-27T07:40:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.7.zip",
+    "dist-simple-2.8.7.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.6",
+   "name": "v2.8.6",
+   "published_at": "2026-06-28T06:33:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.6.zip",
+    "dist-simple-2.8.6.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.5",
+   "name": "Bug Fixes - v2.8.5",
+   "published_at": "2026-05-23T09:34:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.5.zip",
+    "dist-simple-2.8.5.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.4",
+   "name": "v2.8.4",
+   "published_at": "2026-04-21T14:11:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.4.zip",
+    "dist-simple-2.8.4.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.3",
+   "name": "CVE Fix - v2.8.3",
+   "published_at": "2026-04-18T15:58:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.3.zip",
+    "dist-simple-2.8.3.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.2",
+   "name": "v2.8.2",
+   "published_at": "2026-04-05T08:29:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dist-2.8.2.zip",
+    "dist-simple-2.8.2.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.1",
+   "name": "HOTFIX - v2.8.1",
+   "published_at": "2026-04-01T14:16:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.8.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "v2.8.0",
+   "published_at": "2026-04-01T12:56:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.8.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "PDF to CBZ - v2.7.0",
+   "published_at": "2026-03-24T09:37:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.7.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "Edit Page Labels - v2.6.0",
+   "published_at": "2026-03-18T08:15:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.6.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "Comparison Tool Revamp - v2.5.0",
+   "published_at": "2026-03-10T08:40:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.5.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "v2.4.1",
+   "published_at": "2026-03-07T09:14:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.4.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "Revamped Form Creator - v2.4.0",
+   "published_at": "2026-03-01T14:25:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.4.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.3.3",
+   "name": "Bug Fixes - v2.3.3",
+   "published_at": "2026-02-27T08:40:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.3.3.zip"
+   ]
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "Bates Stamping - v2.3.1",
+   "published_at": "2026-02-21T09:04:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.3.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2026-02-21T08:42:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.3.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "v2.2.1",
+   "published_at": "2026-02-14T16:33:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.2.1.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "Automate PDF - v2.2.0",
+   "published_at": "2026-02-09T07:07:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.2.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2026-02-02T14:30:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.1.0.zip"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2026-01-31T10:13:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v2.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-2.0.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.16.1",
+   "name": "Docker Hub Migration & Podman Support - v1.16.1",
+   "published_at": "2026-01-26T08:27:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v1.16.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-1.16.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.16.0",
+   "name": "Digitally Sign PDF - v1.16.0",
+   "published_at": "2026-01-14T16:45:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v1.16.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-1.16.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.15.4",
+   "name": "PDF/A Fix - v1.15.4",
+   "published_at": "2026-01-02T16:20:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v1.15.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-1.15.4.zip"
+   ]
+  },
+  {
+   "tag": "v1.15.3",
+   "name": "Mermaid support for Markdown - v1.15.3",
+   "published_at": "2025-12-29T09:33:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v1.15.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-1.15.3.zip"
+   ]
+  },
+  {
+   "tag": "v1.15.1",
+   "name": "Biggest Update for BentoPDF - v1.15.1",
+   "published_at": "2025-12-27T16:29:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/alam00000/bentopdf/releases/tag/v1.15.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "dist-1.15.1.zip"
+   ]
+  }
+ ]
+}

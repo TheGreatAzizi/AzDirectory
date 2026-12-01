@@ -1,0 +1,818 @@
+{
+ "slug": "agentscope-ai-qwenpaw",
+ "id": "agentscope-ai/QwenPaw",
+ "name": "QwenPaw",
+ "repo_name": "QwenPaw",
+ "owner": "agentscope-ai",
+ "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+ "homepage": "http://qwenpaw.agentscope.io/",
+ "repo_url": "https://github.com/agentscope-ai/QwenPaw",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
+ "icon_url": "https://github.com/agentscope-ai.png?size=200",
+ "stars": 38349,
+ "forks": 3326,
+ "watchers": 111,
+ "open_issues": 1183,
+ "language": "Python",
+ "license": "Apache-2.0",
+ "topics": [
+  "agent",
+  "agent-harness",
+  "agentscope",
+  "ai-agent",
+  "ai-agents",
+  "chatbot",
+  "harness-engineering",
+  "llm-tools",
+  "llms",
+  "loop-engineering",
+  "mcp",
+  "personal-ai-assistant",
+  "self-hosted",
+  "skills",
+  "super-agent",
+  "webui"
+ ],
+ "tags": [
+  "agent",
+  "agent-harness",
+  "agentscope",
+  "ai-agent",
+  "ai-agents",
+  "chatbot",
+  "harness-engineering",
+  "llm-tools",
+  "llms",
+  "loop-engineering",
+  "mcp",
+  "personal-ai-assistant",
+  "self-hosted",
+  "skills",
+  "super-agent",
+  "webui"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2026-02-24T03:42:56Z",
+ "updated_at": "2026-12-01T02:05:27Z",
+ "pushed_at": "2026-11-30T08:50:42Z",
+ "releases_count": 30,
+ "assets_count": 62,
+ "total_downloads": 22865,
+ "platforms": [
+  "windows",
+  "macos"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.3.1-beta.1",
+  "name": "v2.3.1-beta.1",
+  "published_at": "2026-11-23T05:02:57Z",
+  "prerelease": true,
+  "url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1-beta.1",
+  "assets": [
+   {
+    "name": "QwenPaw-Tauri-2.3.1b1-macOS.zip",
+    "size": 660494384,
+    "downloads": 45,
+    "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.1-beta.1/QwenPaw-Tauri-2.3.1b1-macOS.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "QwenPaw-Tauri-2.3.1b1-Windows-setup.exe",
+    "size": 475006298,
+    "downloads": 180,
+    "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.1-beta.1/QwenPaw-Tauri-2.3.1b1-Windows-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-13T10:48:15Z",
+ "last_release_at": "2026-11-23T05:02:57Z",
+ "releases": [
+  {
+   "tag": "v2.3.1-beta.1",
+   "name": "v2.3.1-beta.1",
+   "published_at": "2026-11-23T05:02:57Z",
+   "created_at": "2026-11-23T02:21:49Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1-beta.1",
+   "body": "## What's Changed * fix(pawapp): disable proxy buffering on chat and tool-call SSE streams by @pcbeingused333 in https://github.com/agentscope-ai/QwenPaw/pull/8730 * chore: bump the version to 2.3.1b1 by @cuiyuebing in https://github.com/agentscope-ai/QwenPaw/pull/8809 * fix(loop): record tool calls appended to one reply message by @weweeeeee in https://github.com/agentscope-ai/QwenPaw/pull/8701 * fix(security): require approval for shell-based email sends, HTTP writes, and uploads by @cuiyuebing in https://github.com/agentscope-ai/QwenPaw/pull/8810 * fix(qq): support full group messages and honor mention-only filtering by @hongxicheng in https://github.com/agentscope-ai/QwenPaw/pull/8658 * fix(dingtalk): separate Markdown tables from preceding paragraphs in AI cards by @vincy-ch in https://github.com/agentscope-ai/QwenPaw/pull/8601 * feat(xiaoyi): add optional streaming and harden channel transport by @hongxicheng in https://github.com/agentscope-ai/QwenPaw/pull/8694 * feat(channels): add QQ C2C streaming message support by @no-teasy in https://github.com/agentscope-ai/QwenPaw/pull/8409 * feat(local whisper): Convert local Whisper into an SDK plugin with framework-managed lifecyc…",
+   "assets": [
+    {
+     "name": "QwenPaw-Tauri-2.3.1b1-macOS.zip",
+     "size": 660494384,
+     "downloads": 45,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.1-beta.1/QwenPaw-Tauri-2.3.1b1-macOS.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "QwenPaw-Tauri-2.3.1b1-Windows-setup.exe",
+     "size": 475006298,
+     "downloads": 180,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.1-beta.1/QwenPaw-Tauri-2.3.1b1-Windows-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.3.0.post1",
+   "name": "v2.3.0.post1",
+   "published_at": "2026-11-18T08:25:14Z",
+   "created_at": "2026-11-18T06:15:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0.post1",
+   "body": "## What's Changed * feat(agent): extract third-party agent into plugins by @Luohh5 in https://github.com/agentscope-ai/QwenPaw/pull/8426 * feat(console): quote response selections in follow-up drafts by @yang0228 in https://github.com/agentscope-ai/QwenPaw/pull/8609 * fix(console): restore Safari message queue action icons by @zhaozhuang521 in https://github.com/agentscope-ai/QwenPaw/pull/8670 * fix(cron): track scheduled agent runs by @zhijianma in https://github.com/agentscope-ai/QwenPaw/pull/8634 * fix(console): gate terminal status checks on auth by @zhijianma in https://github.com/agentscope-ai/QwenPaw/pull/8660 * feat(shell): add intent titles to command cards by @zhijianma in https://github.com/agentscope-ai/QwenPaw/pull/8638 * fix(console): follow active chat name in browser tab title by @zhaozhuang521 in https://github.com/agentscope-ai/QwenPaw/pull/8631 * feat(transcription): make the Whisper API model name configurable by @BeiMu-new in https://github.com/agentscope-ai/QwenPaw/pull/8052 * fix(community): rely on deployment access controls for password login by @Osier-Yi in https://github.com/agentscope-ai/QwenPaw/pull/8679 * docs: fix 5 dead external links in docs, e2e R…",
+   "assets": [
+    {
+     "name": "QwenPaw-Tauri-2.3.0.post1-macOS.zip",
+     "size": 1121469614,
+     "downloads": 307,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.0.post1/QwenPaw-Tauri-2.3.0.post1-macOS.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "QwenPaw-Tauri-2.3.0.post1-Windows-setup.exe",
+     "size": 769097340,
+     "downloads": 1354,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.0.post1/QwenPaw-Tauri-2.3.0.post1-Windows-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2026-11-11T12:41:27Z",
+   "created_at": "2026-11-11T10:54:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0",
+   "body": "## What's Changed ## ✨ Added **Piccolo Local Decision Models** - Add Piccolo 4B, 9B, and 27B as local decision models for tool review and context compaction, with BF16 and Q8_0 recommendations, runtime installation and updates, and Hugging Face or ModelScope downloads. Review and compaction remain opt-in; the local runtime serves one model at a time ([#8463](https://github.com/agentscope-ai/QwenPaw/pull/8463), [#8573](https://github.com/agentscope-ai/QwenPaw/pull/8573)) **QwenPaw Community** - Browse, sort, and comment on QwenPaw Community posts from the Console, draft resource-linked issue reports with model assistance, and open the community editor. Connect an account to sync selected message categories to the Inbox and desktop notifications ([#7903](https://github.com/agentscope-ai/QwenPaw/pull/7903)) **Console & Desktop** - Add the optional OpenUI plugin to display interactive forms and components within replies, preserve their state during streaming, and submit actions to the originating conversation ([#8239](https://github.com/agentscope-ai/QwenPaw/pull/8239), [#8248](https://github.com/agentscope-ai/QwenPaw/pull/8248)) - Add an unread-only filter to Inbox push messages so o…",
+   "assets": [
+    {
+     "name": "QwenPaw-Tauri-2.3.0-macOS.zip",
+     "size": 1275856528,
+     "downloads": 201,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.0/QwenPaw-Tauri-2.3.0-macOS.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "QwenPaw-Tauri-2.3.0-Windows-setup.exe",
+     "size": 968953703,
+     "downloads": 1376,
+     "url": "https://github.com/agentscope-ai/QwenPaw/releases/download/v2.3.0/QwenPaw-Tauri-2.3.0-Windows-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.3.0-beta.4",
+   "name": "v2.3.0-beta.4",
+   "published_at": "2026-11-10T14:46:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0-beta.4",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.3.0b4-macOS.zip",
+    "QwenPaw-Tauri-2.3.0b4-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.3.0-beta.3",
+   "name": "v2.3.0-beta.3",
+   "published_at": "2026-11-09T11:44:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0-beta.3",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.3.0b3-macOS.zip",
+    "QwenPaw-Tauri-2.3.0b3-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.3.0-beta.2",
+   "name": "v2.3.0-beta.2",
+   "published_at": "2026-11-02T06:08:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0-beta.2",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.3.0b2-macOS.zip",
+    "QwenPaw-Tauri-2.3.0b2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.3.0-beta.1",
+   "name": "v2.3.0-beta.1",
+   "published_at": "2026-10-27T12:42:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.0-beta.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.3.0b1-macOS.zip",
+    "QwenPaw-Tauri-2.3.0b1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2.post1",
+   "name": "v2.2.2.post1",
+   "published_at": "2026-10-22T11:49:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2.post1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2.post1-macOS.zip",
+    "QwenPaw-Tauri-2.2.2.post1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "v2.2.2",
+   "published_at": "2026-10-15T07:10:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2-macOS.zip",
+    "QwenPaw-Tauri-2.2.2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2-beta.6",
+   "name": "v2.2.2-beta.6",
+   "published_at": "2026-10-14T10:50:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2-beta.6",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2b6-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b6-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2-beta.5",
+   "name": "v2.2.2-beta.5",
+   "published_at": "2026-10-14T06:15:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2-beta.5",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2b5-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b5-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2-beta.4",
+   "name": "v2.2.2-beta.4",
+   "published_at": "2026-09-30T08:35:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2-beta.4",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2b4-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b4-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2-beta.3",
+   "name": "v2.2.2-beta.3",
+   "published_at": "2026-09-20T03:07:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2-beta.3",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2b3-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b3-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.2-beta.1",
+   "name": "v2.2.2-beta.1",
+   "published_at": "2026-09-18T03:59:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.2-beta.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "QwenPaw-Tauri-2.2.2b1-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b1-Windows-setup.exe",
+    "QwenPaw-Tauri-2.2.2b2-macOS.zip",
+    "QwenPaw-Tauri-2.2.2b2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "v2.2.1",
+   "published_at": "2026-09-11T04:19:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.1-macOS.zip",
+    "QwenPaw-Tauri-2.2.1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.1-beta.2",
+   "name": "v2.2.1-beta.2",
+   "published_at": "2026-09-10T10:20:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.1-beta.2",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.1b2-macOS.zip",
+    "QwenPaw-Tauri-2.2.1b2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.1-beta.1",
+   "name": "v2.2.1-beta.1",
+   "published_at": "2026-09-08T11:45:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.1-beta.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Desktop-Tauri-macOS-2.2.1b1.zip",
+    "QwenPaw-Tauri-2.2.1b1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "v2.2.0",
+   "published_at": "2026-09-03T03:25:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0-macOS.zip",
+    "QwenPaw-Tauri-2.2.0-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.7",
+   "name": "v2.2.0-beta.7",
+   "published_at": "2026-09-02T10:50:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.7",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b7-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b7-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.6",
+   "name": "v2.2.0-beta.6",
+   "published_at": "2026-09-01T13:59:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.6",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b6-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b6-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.5",
+   "name": "v2.2.0-beta.5",
+   "published_at": "2026-08-31T14:41:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.5",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b5-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b5-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.4",
+   "name": "v2.2.0-beta.4",
+   "published_at": "2026-08-31T13:01:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.4",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b4-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b4-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.3",
+   "name": "v2.2.0-beta.3",
+   "published_at": "2026-08-28T15:17:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.3",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b3-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b3-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.2",
+   "name": "v2.2.0-beta.2",
+   "published_at": "2026-08-28T09:45:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.2",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b2-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.2.0-beta.1",
+   "name": "v2.2.0-beta.1",
+   "published_at": "2026-08-27T02:52:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.2.0-beta.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.2.0b1-macOS.zip",
+    "QwenPaw-Tauri-2.2.0b1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.1-beta.3",
+   "name": "v2.1.1-beta.3",
+   "published_at": "2026-08-25T13:51:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.1.1-beta.3",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.1.1b3-macOS.zip",
+    "QwenPaw-Tauri-2.1.1b3-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.1-beta.2",
+   "name": "v2.1.1-beta.2",
+   "published_at": "2026-08-24T10:37:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.1.1-beta.2",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.1.1b2-macOS.zip",
+    "QwenPaw-Tauri-2.1.1b2-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.1-beta.1",
+   "name": "v2.1.1-beta.1",
+   "published_at": "2026-08-20T10:42:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.1.1-beta.1",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.1.1b1-macOS.zip",
+    "QwenPaw-Tauri-2.1.1b1-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2026-08-13T12:43:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.1.0",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.1.0-macOS.zip",
+    "QwenPaw-Tauri-2.1.0-Windows-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.5",
+   "name": "v2.1.0-beta.5",
+   "published_at": "2026-08-13T10:48:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.1.0-beta.5",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QwenPaw-Tauri-2.1.0b5-macOS.zip",
+    "QwenPaw-Tauri-2.1.0b5-Windows-setup.exe"
+   ]
+  }
+ ]
+}
