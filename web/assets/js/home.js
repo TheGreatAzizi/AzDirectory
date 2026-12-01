@@ -94,11 +94,11 @@
       var byDate = apps.slice().sort(function (a, b) {
         return String(b.last_release_at || "").localeCompare(String(a.last_release_at || ""));
       });
-      window.Az.renderGrid(recent, byDate.slice(0, 12));
+      window.Az.renderGrid(recent, byDate.slice(0, 24));
     }
     if (popular) {
       var byStars = apps.slice().sort(function (a, b) { return (b.stars || 0) - (a.stars || 0); });
-      window.Az.renderGrid(popular, byStars.slice(0, 12));
+      window.Az.renderGrid(popular, byStars.slice(0, 24));
     }
   }
 

@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var PAGE_SIZE = 48;
+  var PAGE_SIZE = 200;
 
   var state = {
     apps: [],
