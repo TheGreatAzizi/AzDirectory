@@ -1,0 +1,673 @@
+{
+ "slug": "pallets-click",
+ "id": "pallets/click",
+ "name": "click",
+ "repo_name": "click",
+ "owner": "pallets",
+ "description": "Python composable command line interface toolkit",
+ "homepage": "https://click.palletsprojects.com",
+ "repo_url": "https://github.com/pallets/click",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/16748505?v=4",
+ "icon_url": "https://github.com/pallets.png?size=200",
+ "stars": 17856,
+ "forks": 2954,
+ "watchers": 182,
+ "open_issues": 82,
+ "language": "Python",
+ "license": "BSD-3-Clause",
+ "topics": [
+  "cli",
+  "click",
+  "pallets",
+  "python"
+ ],
+ "tags": [
+  "cli",
+  "click",
+  "pallets",
+  "python"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2014-04-24T09:52:19Z",
+ "updated_at": "2026-12-01T14:48:04Z",
+ "pushed_at": "2026-11-16T17:03:40Z",
+ "releases_count": 30,
+ "assets_count": 34,
+ "total_downloads": 7182,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "whl"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "whl"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "8.5.1",
+  "name": "8.5.1",
+  "published_at": "2026-11-06T17:38:44Z",
+  "prerelease": false,
+  "url": "https://github.com/pallets/click/releases/tag/8.5.1",
+  "assets": [
+   {
+    "name": "click-8.5.1-py3-none-any.whl",
+    "size": 126163,
+    "downloads": 66,
+    "url": "https://github.com/pallets/click/releases/download/8.5.1/click-8.5.1-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "click-8.5.1.tar.gz",
+    "size": 399151,
+    "downloads": 27,
+    "url": "https://github.com/pallets/click/releases/download/8.5.1/click-8.5.1.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2020-03-09T19:01:33Z",
+ "last_release_at": "2026-11-06T17:38:44Z",
+ "releases": [
+  {
+   "tag": "8.5.1",
+   "name": "8.5.1",
+   "published_at": "2026-11-06T17:38:44Z",
+   "created_at": "2026-11-06T06:28:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.5.1",
+   "body": "This is the Click 8.5.1 fix release, which fixes bugs but does not otherwise change behavior and should not result in breaking changes compared to the latest feature release. PyPI: https://pypi.org/project/click/8.5.1/ Changes: https://click.palletsprojects.com/page/changes/#version-8-5-1 Milestone: https://github.com/pallets/click/milestone/66 - Fix `copy.deepcopy()` and `pickle` on a `Parameter`, `Option` or `Command`. #3805 - A `KeyboardInterrupt` arriving while `Command.main()` reports an abort or an error, or while it exits, no longer escapes as an unhandled traceback. The command still exits with the intended code; only the message may be lost. #3802 - Add `Option.get_help_spec()`, which returns the option's left help column even when the option is hidden. `Option.get_help_record()` still returns `None` for hidden options, so help screens are unchanged. #3821 - The `Positional arguments` help section lists every argument of the command, not only the documented ones. An argument with no `help` gets an empty description, the same way an option with no `help` does. #3860 - `Argument.get_help_record()` always returns a tuple. It used to return `None` for an argument with no `hel…",
+   "assets": [
+    {
+     "name": "click-8.5.1-py3-none-any.whl",
+     "size": 126163,
+     "downloads": 66,
+     "url": "https://github.com/pallets/click/releases/download/8.5.1/click-8.5.1-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "click-8.5.1.tar.gz",
+     "size": 399151,
+     "downloads": 27,
+     "url": "https://github.com/pallets/click/releases/download/8.5.1/click-8.5.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.5.0",
+   "name": "8.5.0",
+   "published_at": "2026-08-27T04:00:53Z",
+   "created_at": "2026-08-22T04:41:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.5.0",
+   "body": "This is the Click 8.5.0 feature release. A feature release may include new features, remove previously deprecated code, add new deprecation, or introduce potentially breaking changes. We encourage everyone to upgrade. You can read more about our [Version Support Policy][version] on our website. [version]: https://palletsprojects.com/versions PyPI: https://pypi.org/project/click/8.5.0/ Changes: https://click.palletsprojects.com/page/changes/#version-8-5-0 Milestone https://github.com/pallets/click/milestone/33 - Add built-in shell completion support for PowerShell (Windows PowerShell 5.1+ and pwsh 7+) alongside the existing `bash`, `zsh`, and `fish` completers. Use `_FOO_BAR_COMPLETE=powershell_source foo-bar` to generate the completion script. #2672 #3637 - Supported versions of Windows enable ANSI terminal styles by default. Colorama is no longer a dependency and is not used. #2986 #3505 - {class}`Argument` accepts a `help` parameter, and help output includes a `Positional arguments` section when argument help is available. #2983 #3473 - `confirm()` and `prompt()` strip ANSI color and style codes from the prompt when the output stream does not support them, matching `echo()`. Thi…",
+   "assets": [
+    {
+     "name": "click-8.5.0-py3-none-any.whl",
+     "size": 125251,
+     "downloads": 146,
+     "url": "https://github.com/pallets/click/releases/download/8.5.0/click-8.5.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "click-8.5.0.tar.gz",
+     "size": 382235,
+     "downloads": 299,
+     "url": "https://github.com/pallets/click/releases/download/8.5.0/click-8.5.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.4.2",
+   "name": "8.4.2",
+   "published_at": "2026-06-26T16:11:15Z",
+   "created_at": "2026-06-24T06:24:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.4.2",
+   "body": "This is the Click 8.4.1 fix release, which fixes bugs but does not otherwise change behavior and should not result in breaking changes compared to the latest feature release. PyPI: https://pypi.org/project/click/8.4.2/ Changes: https://click.palletsprojects.com/page/changes/#version-8-4-2 Milestone: https://github.com/pallets/click/milestone/34 - Fix Fish shell completion broken in `8.4.0` by #3126. Newlines and tabs in option help text are now escaped, keeping the original completion format while still supporting multi-line help. #3502 #3043 #3504 #3508 - Deprecated commands and options with empty or missing help text no longer render a stray leading space before the `(DEPRECATED)` label. #3509 - A {class}`Group` with `invoke_without_command=True` marks its subcommand as optional in the usage help, showing `[COMMAND]` instead of `COMMAND`. #3059 #3507 - `echo_via_pager` flushes after each write, so passing a generator streams output to the pager incrementally instead of staying hidden until the pipe buffer fills. #3242 #2542 #3534 - `echo_via_pager` and `get_pager_file` no longer close a borrowed stdout stream when no external pager runs, completing the partial `I/O operation on…",
+   "assets": [
+    {
+     "name": "click-8.4.2-py3-none-any.whl",
+     "size": 119243,
+     "downloads": 58,
+     "url": "https://github.com/pallets/click/releases/download/8.4.2/click-8.4.2-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "click-8.4.2.tar.gz",
+     "size": 338000,
+     "downloads": 69,
+     "url": "https://github.com/pallets/click/releases/download/8.4.2/click-8.4.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.4.1",
+   "name": "8.4.1",
+   "published_at": "2026-05-22T04:08:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.4.1-py3-none-any.whl",
+    "click-8.4.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.4.0",
+   "name": "8.4.0",
+   "published_at": "2026-05-17T05:12:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.4.0-py3-none-any.whl",
+    "click-8.4.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.3",
+   "name": "8.3.3",
+   "published_at": "2026-04-22T16:22:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.3.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.3.3-py3-none-any.whl",
+    "click-8.3.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.2",
+   "name": "8.3.2",
+   "published_at": "2026-04-03T19:14:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.3.2-py3-none-any.whl",
+    "click-8.3.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.1",
+   "name": "8.3.1",
+   "published_at": "2025-11-15T20:46:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.3.1-py3-none-any.whl",
+    "click-8.3.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.3.0",
+   "name": "8.3.0",
+   "published_at": "2025-09-18T17:34:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.3.0-py3-none-any.whl",
+    "click-8.3.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.2.2",
+   "name": "8.2.2",
+   "published_at": "2025-08-02T02:25:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.2.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.2.2-py3-none-any.whl",
+    "click-8.2.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.2.1",
+   "name": "8.2.1",
+   "published_at": "2025-05-20T23:20:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.2.1-py3-none-any.whl",
+    "click-8.2.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.2.0",
+   "name": "8.2.0",
+   "published_at": "2025-05-10T22:22:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.2.0-py3-none-any.whl",
+    "click-8.2.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.8",
+   "name": "8.1.8",
+   "published_at": "2024-12-21T18:39:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.1.8-py3-none-any.whl",
+    "click-8.1.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.7",
+   "name": "8.1.7",
+   "published_at": "2023-08-17T17:29:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.1.7-py3-none-any.whl",
+    "click-8.1.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.6",
+   "name": "8.1.6",
+   "published_at": "2023-07-18T20:05:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.1.6-py3-none-any.whl",
+    "click-8.1.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.5",
+   "name": "8.1.5",
+   "published_at": "2023-07-13T15:08:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.1.5-py3-none-any.whl",
+    "click-8.1.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.4",
+   "name": "8.1.4",
+   "published_at": "2023-07-06T18:28:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "click-8.1.4-py3-none-any.whl",
+    "click-8.1.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "8.1.3",
+   "name": "8.1.3",
+   "published_at": "2022-04-28T17:37:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.1.2",
+   "name": "8.1.2",
+   "published_at": "2022-03-31T20:55:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.1.1",
+   "name": "8.1.1",
+   "published_at": "2022-03-30T20:17:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.1.0",
+   "name": "8.1.0",
+   "published_at": "2022-03-28T17:42:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.4",
+   "name": "8.0.4",
+   "published_at": "2022-02-18T20:32:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.3",
+   "name": "8.0.3",
+   "published_at": "2021-10-10T18:08:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.2",
+   "name": "8.0.2",
+   "published_at": "2021-10-08T22:38:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.1",
+   "name": "8.0.1",
+   "published_at": "2021-05-19T21:02:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.0",
+   "name": "8.0.0",
+   "published_at": "2021-05-12T00:10:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.0rc1",
+   "name": "8.0.0rc1",
+   "published_at": "2021-04-16T14:10:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.0rc1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "8.0.0a1",
+   "name": "8.0.0a1",
+   "published_at": "2020-11-29T14:42:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pallets/click/releases/tag/8.0.0a1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "7.1.2",
+   "name": "7.1.2",
+   "published_at": "2020-04-27T21:02:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/7.1.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "7.1.1",
+   "name": "7.1.1",
+   "published_at": "2020-03-09T19:01:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pallets/click/releases/tag/7.1.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

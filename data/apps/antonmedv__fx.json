@@ -1,0 +1,999 @@
+{
+ "slug": "antonmedv-fx",
+ "id": "antonmedv/fx",
+ "name": "fx",
+ "repo_name": "fx",
+ "owner": "antonmedv",
+ "description": "Terminal JSON viewer & processor",
+ "homepage": "https://fx.wtf",
+ "repo_url": "https://github.com/antonmedv/fx",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/141232?v=4",
+ "icon_url": "https://github.com/antonmedv.png?size=200",
+ "stars": 20726,
+ "forks": 507,
+ "watchers": 114,
+ "open_issues": 14,
+ "language": "Go",
+ "license": "MIT",
+ "topics": [
+  "cli",
+  "command-line",
+  "json",
+  "tui"
+ ],
+ "tags": [
+  "cli",
+  "command-line",
+  "json",
+  "tui"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2018-01-25T17:29:43Z",
+ "updated_at": "2026-12-01T16:18:33Z",
+ "pushed_at": "2026-11-20T15:15:06Z",
+ "releases_count": 30,
+ "assets_count": 60,
+ "total_downloads": 21898,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "40.0.2",
+  "name": "fx 40.0.2",
+  "published_at": "2026-11-20T15:15:06Z",
+  "prerelease": false,
+  "url": "https://github.com/antonmedv/fx/releases/tag/40.0.2",
+  "assets": [
+   {
+    "name": "fx_darwin_amd64",
+    "size": 22557968,
+    "downloads": 66,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "fx_darwin_arm64",
+    "size": 21407762,
+    "downloads": 282,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "fx_linux_amd64",
+    "size": 22334088,
+    "downloads": 969,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "fx_linux_arm64",
+    "size": 21026733,
+    "downloads": 239,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "fx_windows_amd64.exe",
+    "size": 22725632,
+    "downloads": 725,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fx_windows_arm64.exe",
+    "size": 21158912,
+    "downloads": 86,
+    "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-09-17T14:21:48Z",
+ "last_release_at": "2026-11-20T15:15:06Z",
+ "releases": [
+  {
+   "tag": "40.0.2",
+   "name": "fx 40.0.2",
+   "published_at": "2026-11-20T15:15:06Z",
+   "created_at": "2026-11-20T15:14:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/40.0.2",
+   "body": "## Fixes - A `__proto__` key in JSON input is now kept as a regular field instead of being dropped, and `walk` and `sortKeys` keep it too (#449). Thanks @anishpentyala for the report! - `groupBy` no longer drops items whose group is `__proto__` (#448). Thanks @yuxino! - Block comments ending in `**/` now close correctly (#445). Thanks @HoneyPaptan! - `zip()` with no inputs returns `[]` instead of looping forever (#442). Thanks @nk-batman21! - Errors in YAML, TOML or XML input are printed to stderr instead of stdout (#441). Thanks @jdotc1! - Arrays with holes keep their indexes in output: `[1, , 3]` prints as `[1,null,3]` (#443). Thanks @nk-batman21!",
+   "assets": [
+    {
+     "name": "fx_darwin_amd64",
+     "size": 22557968,
+     "downloads": 66,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_darwin_arm64",
+     "size": 21407762,
+     "downloads": 282,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_darwin_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_amd64",
+     "size": 22334088,
+     "downloads": 969,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_arm64",
+     "size": 21026733,
+     "downloads": 239,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_linux_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_amd64.exe",
+     "size": 22725632,
+     "downloads": 725,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_arm64.exe",
+     "size": 21158912,
+     "downloads": 86,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.2/fx_windows_arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "40.0.1",
+   "name": "fx 40.0.1",
+   "published_at": "2026-10-22T13:49:58Z",
+   "created_at": "2026-10-22T13:49:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/40.0.1",
+   "body": "## Fixes - Fixed rendering of Unicode characters in go-to-symbol matches (#440). Thanks @Rajvira10! ## Maintenance - Bumped `golang.org/x/net` to 0.55.0 (#439).",
+   "assets": [
+    {
+     "name": "fx_darwin_amd64",
+     "size": 21627056,
+     "downloads": 295,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_darwin_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_darwin_arm64",
+     "size": 20640674,
+     "downloads": 935,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_darwin_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_amd64",
+     "size": 21323893,
+     "downloads": 4046,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_linux_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_arm64",
+     "size": 20193994,
+     "downloads": 876,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_linux_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_amd64.exe",
+     "size": 21801472,
+     "downloads": 1669,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_arm64.exe",
+     "size": 20424192,
+     "downloads": 237,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.1/fx_windows_arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "40.0.0",
+   "name": "fx 40.0.0",
+   "published_at": "2026-10-05T16:01:34Z",
+   "created_at": "2026-10-05T15:50:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/40.0.0",
+   "body": "This is the biggest fx release yet. You can now write queries inside the viewer and watch the result update as you type, with Tab completion for keys. fx also reads six new input formats, runs on Bubble Tea v2, and has vim-style commands. <p align=\"center\"><img src=\"https://github.com/antonmedv/fx/raw/master/.github/images/query.gif\" width=\"600\" alt=\"Interactive query in fx\"></p> ## ⚡ Interactive queries Press <kbd>.</kbd> in the viewer and start typing. As you type: - **Live preview.** The result updates on every keystroke, so you see what your query does before you press Enter. - **Tab completion.** Tab completes keys from your data, even inside lambdas. On arrays it walks every element and document. `.items.` on an array becomes `.items[].key`. - **The fx syntax you know**, with multiple arguments: `.users ?.active @.name` filters and then maps, like on the command line. - **JS syntax highlighting** in the query input. - **History.** <kbd>↑</kbd>/<kbd>↓</kbd> go through earlier queries, and your unfinished draft is kept. - **Esc to cancel.** The query is dropped and the original document comes back. - **Streams and slow queries work.** A query that never ends can be cancelled,…",
+   "assets": [
+    {
+     "name": "fx_darwin_amd64",
+     "size": 22522848,
+     "downloads": 136,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_darwin_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_darwin_arm64",
+     "size": 21388898,
+     "downloads": 542,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_darwin_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_amd64",
+     "size": 22306758,
+     "downloads": 2561,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_linux_amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_linux_arm64",
+     "size": 21018603,
+     "downloads": 789,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_linux_arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_amd64.exe",
+     "size": 22693376,
+     "downloads": 835,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fx_windows_arm64.exe",
+     "size": 21131776,
+     "downloads": 89,
+     "url": "https://github.com/antonmedv/fx/releases/download/40.0.0/fx_windows_arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "39.2.0",
+   "name": "39.2.0",
+   "published_at": "2025-11-12T09:45:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.1.0",
+   "name": "39.1.0",
+   "published_at": "2025-09-07T12:17:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.0.4",
+   "name": "39.0.4",
+   "published_at": "2025-08-31T11:34:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.0.3",
+   "name": "39.0.3",
+   "published_at": "2025-08-28T12:31:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.0.2",
+   "name": "39.0.2",
+   "published_at": "2025-08-21T18:40:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.0.1",
+   "name": "39.0.1",
+   "published_at": "2025-08-08T20:22:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "39.0.0",
+   "name": "39.0.0",
+   "published_at": "2025-08-08T19:27:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/39.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "38.0.0",
+   "name": "38.0.0",
+   "published_at": "2025-07-22T09:10:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/38.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "37.0.1",
+   "name": "37.0.1",
+   "published_at": "2025-07-11T20:06:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/37.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "37.0.0",
+   "name": "37.0.0",
+   "published_at": "2025-06-23T21:11:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/37.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "36.0.4",
+   "name": "36.0.4",
+   "published_at": "2025-06-18T20:23:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/36.0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "36.0.3",
+   "name": "36.0.3",
+   "published_at": "2025-05-25T15:16:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/36.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "36.0.2",
+   "name": "36.0.2",
+   "published_at": "2025-05-16T08:20:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/36.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "36.0.1",
+   "name": "36.0.1",
+   "published_at": "2025-05-14T10:02:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/36.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "36.0.0",
+   "name": "36.0.0",
+   "published_at": "2025-05-13T06:52:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/36.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "35.0.0",
+   "name": "35.0.0",
+   "published_at": "2024-06-27T10:05:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/35.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "34.0.0",
+   "name": "34.0.0",
+   "published_at": "2024-03-28T15:07:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/34.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "33.0.0",
+   "name": "33.0.0",
+   "published_at": "2024-03-15T20:33:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/33.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "32.0.0",
+   "name": "32.0.0",
+   "published_at": "2024-03-11T21:03:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/32.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "31.0.0",
+   "name": "31.0.0",
+   "published_at": "2023-11-10T22:14:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/31.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.2.0",
+   "name": "30.2.0",
+   "published_at": "2023-09-26T19:36:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.1.1",
+   "name": "30.1.1",
+   "published_at": "2023-09-25T19:59:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.1.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.1.0",
+   "name": "30.1.0",
+   "published_at": "2023-09-24T13:06:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.0.3",
+   "name": "30.0.3",
+   "published_at": "2023-09-19T19:51:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.0.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.0.2",
+   "name": "30.0.2",
+   "published_at": "2023-09-19T11:36:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.0.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.0.1",
+   "name": "30.0.1",
+   "published_at": "2023-09-19T08:08:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  },
+  {
+   "tag": "30.0.0",
+   "name": "30.0.0",
+   "published_at": "2023-09-17T14:21:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/antonmedv/fx/releases/tag/30.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "fx_windows_amd64.exe",
+    "fx_windows_arm64.exe"
+   ]
+  }
+ ]
+}
