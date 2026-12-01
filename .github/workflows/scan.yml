@@ -54,7 +54,7 @@ jobs:
   scan:
     name: Scan releases and update the database
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 120
     steps:
       - name: Checkout the repository
         uses: actions/checkout@v4
