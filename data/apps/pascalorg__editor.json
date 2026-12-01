@@ -1,0 +1,658 @@
+{
+ "slug": "pascalorg-editor",
+ "id": "pascalorg/editor",
+ "name": "editor",
+ "repo_name": "editor",
+ "owner": "pascalorg",
+ "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+ "homepage": "https://editor.pascal.app",
+ "repo_url": "https://github.com/pascalorg/editor",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
+ "icon_url": "https://github.com/pascalorg.png?size=200",
+ "stars": 25926,
+ "forks": 3236,
+ "watchers": 131,
+ "open_issues": 68,
+ "language": "TypeScript",
+ "license": "MIT",
+ "topics": [
+  "3d",
+  "3d-scanning",
+  "aec",
+  "agent-skills",
+  "ai-agents",
+  "bim",
+  "building-design",
+  "cad",
+  "cli",
+  "floor-plan",
+  "ifc",
+  "interior-design",
+  "local-first",
+  "mcp",
+  "mcp-server",
+  "openbim",
+  "point-cloud",
+  "scan-to-bim",
+  "threejs",
+  "webgpu"
+ ],
+ "tags": [
+  "3d",
+  "3d-scanning",
+  "aec",
+  "agent-skills",
+  "ai-agents",
+  "bim",
+  "building-design",
+  "cad",
+  "cli",
+  "floor-plan",
+  "ifc",
+  "interior-design",
+  "local-first",
+  "mcp",
+  "mcp-server",
+  "openbim",
+  "point-cloud",
+  "scan-to-bim",
+  "threejs",
+  "webgpu"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2025-10-16T19:35:06Z",
+ "updated_at": "2026-12-01T16:19:06Z",
+ "pushed_at": "2026-11-28T06:46:10Z",
+ "releases_count": 30,
+ "assets_count": 18,
+ "total_downloads": 27125,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "tgz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "tgz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "@pascal-app/cli@1.1.6",
+  "name": "@pascal-app/cli@1.1.6",
+  "published_at": "2026-11-17T18:56:45Z",
+  "prerelease": false,
+  "url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.6",
+  "assets": [
+   {
+    "name": "pascal-web-runtime-1.1.6.tar.gz",
+    "size": 133836799,
+    "downloads": 1303,
+    "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.6/pascal-web-runtime-1.1.6.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pascal-web-runtime-1.1.6.tar.gz.sha256",
+    "size": 98,
+    "downloads": 37,
+    "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.6/pascal-web-runtime-1.1.6.tar.gz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-05-10T00:47:25Z",
+ "last_release_at": "2026-11-17T18:56:45Z",
+ "releases": [
+  {
+   "tag": "@pascal-app/cli@1.1.6",
+   "name": "@pascal-app/cli@1.1.6",
+   "published_at": "2026-11-17T18:56:45Z",
+   "created_at": "2026-11-17T18:56:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.6",
+   "body": "The Pascal web editor runtime for `@pascal-app/cli@1.1.6`. The CLI downloads `pascal-web-runtime-1.1.6.tar.gz` the first time a command starts the editor and verifies it against the digest published inside the npm package. Offline installs can pass the archive directly: `pascal editor --runtime pascal-web-runtime-1.1.6.tar.gz`.",
+   "assets": [
+    {
+     "name": "pascal-web-runtime-1.1.6.tar.gz",
+     "size": 133836799,
+     "downloads": 1303,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.6/pascal-web-runtime-1.1.6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pascal-web-runtime-1.1.6.tar.gz.sha256",
+     "size": 98,
+     "downloads": 37,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.6/pascal-web-runtime-1.1.6.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.5",
+   "name": "@pascal-app/cli@1.1.5",
+   "published_at": "2026-11-17T12:38:27Z",
+   "created_at": "2026-11-17T12:38:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.5",
+   "body": "The Pascal web editor runtime for `@pascal-app/cli@1.1.5`. The CLI downloads `pascal-web-runtime-1.1.5.tar.gz` the first time a command starts the editor and verifies it against the digest published inside the npm package. Offline installs can pass the archive directly: `pascal editor --runtime pascal-web-runtime-1.1.5.tar.gz`.",
+   "assets": [
+    {
+     "name": "pascal-web-runtime-1.1.5.tar.gz",
+     "size": 133803727,
+     "downloads": 42,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.5/pascal-web-runtime-1.1.5.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pascal-web-runtime-1.1.5.tar.gz.sha256",
+     "size": 98,
+     "downloads": 12,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.5/pascal-web-runtime-1.1.5.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.4",
+   "name": "@pascal-app/cli@1.1.4",
+   "published_at": "2026-11-12T21:05:15Z",
+   "created_at": "2026-11-12T21:05:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.4",
+   "body": "The Pascal web editor runtime for `@pascal-app/cli@1.1.4`. The CLI downloads `pascal-web-runtime-1.1.4.tar.gz` the first time a command starts the editor and verifies it against the digest published inside the npm package. Offline installs can pass the archive directly: `pascal editor --runtime pascal-web-runtime-1.1.4.tar.gz`.",
+   "assets": [
+    {
+     "name": "pascal-web-runtime-1.1.4.tar.gz",
+     "size": 133805825,
+     "downloads": 445,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.4/pascal-web-runtime-1.1.4.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pascal-web-runtime-1.1.4.tar.gz.sha256",
+     "size": 98,
+     "downloads": 17,
+     "url": "https://github.com/pascalorg/editor/releases/download/%40pascal-app/cli%401.1.4/pascal-web-runtime-1.1.4.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.3",
+   "name": "@pascal-app/cli@1.1.3",
+   "published_at": "2026-11-12T18:11:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.1.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.2",
+   "name": "@pascal-app/cli@1.1.2",
+   "published_at": "2026-11-12T16:05:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.1.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.1",
+   "name": "@pascal-app/cli@1.1.1",
+   "published_at": "2026-11-11T18:12:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.1.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.1.0",
+   "name": "@pascal-app/cli@1.1.0",
+   "published_at": "2026-11-10T14:36:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.1.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.7",
+   "name": "@pascal-app/cli@1.0.7",
+   "published_at": "2026-11-08T03:26:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.6",
+   "name": "@pascal-app/cli@1.0.6",
+   "published_at": "2026-10-23T00:51:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.5",
+   "name": "@pascal-app/cli@1.0.5",
+   "published_at": "2026-10-22T04:02:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.4",
+   "name": "@pascal-app/cli@1.0.4",
+   "published_at": "2026-10-13T12:11:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.0.3",
+   "name": "v1.0.3 — Export and visibility fixes",
+   "published_at": "2026-09-24T16:38:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v1.0.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.3",
+   "name": "@pascal-app/cli@1.0.3",
+   "published_at": "2026-09-24T16:33:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "pascal-next-media-2026-09-21",
+   "name": "Pascal Next — creator video kit",
+   "published_at": "2026-09-21T20:18:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-next-media-2026-09-21",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.2",
+   "name": "@pascal-app/cli@1.0.2",
+   "published_at": "2026-09-18T15:23:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.1",
+   "name": "@pascal-app/cli@1.0.1",
+   "published_at": "2026-09-18T05:16:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "v1.0.0 — Stable packages, capture inside core & viewer, agent distribution",
+   "published_at": "2026-09-12T00:20:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v1.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "@pascal-app/cli@1.0.0",
+   "name": "@pascal-app/cli@1.0.0",
+   "published_at": "2026-09-12T00:19:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/%40pascal-app/cli%401.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-web-runtime-1.0.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "pascal-agent-skills--v0.1.8",
+   "name": "Pascal agent skills 0.1.8",
+   "published_at": "2026-09-10T06:14:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-agent-skills--v0.1.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "cli-v1.0.0-beta.2-status.0",
+   "name": "Pascal CLI 1.0.0-beta.2.status.0 preview",
+   "published_at": "2026-09-10T05:26:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/cli-v1.0.0-beta.2-status.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-app-cli-1.0.0-beta.2.status.0.tgz"
+   ]
+  },
+  {
+   "tag": "cli-v1.0.0-beta.2-claim.0",
+   "name": "Pascal CLI 1.0.0-beta.2.claim.0 preview",
+   "published_at": "2026-09-10T04:41:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/cli-v1.0.0-beta.2-claim.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-app-cli-1.0.0-beta.2.claim.0.tgz"
+   ]
+  },
+  {
+   "tag": "pascal-agent-skills--v0.1.7",
+   "name": "Pascal agent skills 0.1.7",
+   "published_at": "2026-09-09T22:22:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-agent-skills--v0.1.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "pascal-agent-skills--v0.1.6",
+   "name": "Pascal agent skills 0.1.6",
+   "published_at": "2026-09-09T17:31:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-agent-skills--v0.1.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "pascal-agent-skills--v0.1.4",
+   "name": "Pascal agent skills 0.1.4",
+   "published_at": "2026-09-09T16:29:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-agent-skills--v0.1.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "pascal-agent-skills--v0.1.3",
+   "name": "Pascal agent skills 0.1.3",
+   "published_at": "2026-09-09T10:45:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/pascal-agent-skills--v0.1.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "cli-v1.0.0-beta.1-agent-skills.0",
+   "name": "Pascal CLI 1.0.0-beta.1.agent-skills.0 preview",
+   "published_at": "2026-09-08T06:16:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/cli-v1.0.0-beta.1-agent-skills.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pascal-app-cli-1.0.0-beta.1.agent-skills.0.tgz"
+   ]
+  },
+  {
+   "tag": "v1.0.0-beta.1",
+   "name": "Pascal Editor 1.0.0-beta.1",
+   "published_at": "2026-07-30T10:42:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v1.0.0-beta.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "v0.9.1 — Preset System, Rooms & Templates, Building Manipulation",
+   "published_at": "2026-06-10T03:17:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v0.9.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0 — In-World Handles, Render Modes & IFC Importer",
+   "published_at": "2026-05-27T18:48:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v0.9.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0 — Community Sync & MCP on npm",
+   "published_at": "2026-05-10T00:47:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pascalorg/editor/releases/tag/v0.8.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

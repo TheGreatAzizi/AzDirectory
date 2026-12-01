@@ -1,0 +1,730 @@
+{
+ "slug": "tqdm-tqdm",
+ "id": "tqdm/tqdm",
+ "name": "tqdm",
+ "repo_name": "tqdm",
+ "owner": "tqdm",
+ "description": ":zap: A Fast, Extensible Progress Bar for Python and CLI",
+ "homepage": "https://tqdm.github.io",
+ "repo_url": "https://github.com/tqdm/tqdm",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/12731565?v=4",
+ "icon_url": "https://github.com/tqdm.png?size=200",
+ "stars": 31405,
+ "forks": 2044,
+ "watchers": 248,
+ "open_issues": 707,
+ "language": "Python",
+ "license": "",
+ "topics": [
+  "cli",
+  "closember",
+  "console",
+  "discord",
+  "gui",
+  "jupyter",
+  "keras",
+  "meter",
+  "pandas",
+  "parallel",
+  "progress",
+  "progress-bar",
+  "progressbar",
+  "progressmeter",
+  "python",
+  "rate",
+  "telegram",
+  "terminal",
+  "time",
+  "utilities"
+ ],
+ "tags": [
+  "cli",
+  "closember",
+  "console",
+  "discord",
+  "gui",
+  "jupyter",
+  "keras",
+  "meter",
+  "pandas",
+  "parallel",
+  "progress",
+  "progress-bar",
+  "progressbar",
+  "progressmeter",
+  "python",
+  "rate",
+  "telegram",
+  "terminal",
+  "time",
+  "utilities"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2015-06-03T13:13:14Z",
+ "updated_at": "2026-12-01T09:09:26Z",
+ "pushed_at": "2026-11-02T22:10:31Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 6779,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "whl"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "any": [
+   "whl"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "v4.70.1",
+  "name": "tqdm v4.70.1 stable",
+  "published_at": "2026-09-11T08:35:05Z",
+  "prerelease": false,
+  "url": "https://github.com/tqdm/tqdm/releases/tag/v4.70.1",
+  "assets": [
+   {
+    "name": "tqdm-4.70.1-py3-none-any.whl",
+    "size": 80199,
+    "downloads": 127,
+    "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.1/tqdm-4.70.1-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "tqdm-4.70.1-py3-none-any.whl.asc",
+    "size": 488,
+    "downloads": 65,
+    "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.1/tqdm-4.70.1-py3-none-any.whl.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-08-23T15:04:14Z",
+ "last_release_at": "2026-09-11T08:35:05Z",
+ "releases": [
+  {
+   "tag": "v4.70.1",
+   "name": "tqdm v4.70.1 stable",
+   "published_at": "2026-09-11T08:35:05Z",
+   "created_at": "2026-09-11T07:09:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.70.1",
+   "body": "- `contrib.concurrent`: fix no-len iterables (#1830 <- #1828) - tests: major overhaul (#1819) - update AI policy in PR template - misc lint & tidy - CI: bump workflow actions & pre-commit hooks",
+   "assets": [
+    {
+     "name": "tqdm-4.70.1-py3-none-any.whl",
+     "size": 80199,
+     "downloads": 127,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.1/tqdm-4.70.1-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "tqdm-4.70.1-py3-none-any.whl.asc",
+     "size": 488,
+     "downloads": 65,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.1/tqdm-4.70.1-py3-none-any.whl.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.70.0",
+   "name": "tqdm v4.70.0 stable",
+   "published_at": "2026-07-27T11:43:52Z",
+   "created_at": "2026-07-27T11:23:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.70.0",
+   "body": "- `contrib.concurrent`: major improvements + support `process_map(mp_context, max_tasks_per_child)`, `thread_map(thread_name_prefix)` (#1265) + fix `total` based on shortest iterable length (#1473) + use default `max_workers` (#1543 <- #1530, #1518) + support `timeout`, `buffersize` (#1576) + improve ETA (#1708 <- #1161) + update `as_completed` (#1709 <- #1565) + add `tqdm.concurrent.intepreter_map` (#1777) - `asyncio`: support iterables with only `__aiter__` (#1714 <- #1686) - support `reset(float(\"inf\"))` (#1783 <- #1781, #651) - framework: test & reduce wheel size (#1782)",
+   "assets": [
+    {
+     "name": "tqdm-4.70.0-py3-none-any.whl",
+     "size": 80184,
+     "downloads": 45,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.0/tqdm-4.70.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "tqdm-4.70.0-py3-none-any.whl.asc",
+     "size": 488,
+     "downloads": 22,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.70.0/tqdm-4.70.0-py3-none-any.whl.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.69.1",
+   "name": "tqdm v4.69.1 stable",
+   "published_at": "2026-07-24T15:48:22Z",
+   "created_at": "2026-07-24T13:35:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.69.1",
+   "body": "- `contrib.logging`: preserve filters (#1775 <- #1581) - `rich`: misc fixes (#1773) + support generators (without `len`) (#1391) + fix potential `AttributeError` on exit (#1674) - fix `total=float('inf')` (#1781 <- #651) - fix potential `AttributeError` on exit (#1778 <- #1668, #1537, #261) - fix minor docs typos (#1780, #1746)",
+   "assets": [
+    {
+     "name": "tqdm-4.69.1-py3-none-any.whl.asc",
+     "size": 488,
+     "downloads": 19,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.69.1/tqdm-4.69.1-py3-none-any.whl.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "tqdm-4.69.1-py3-none-any.whl",
+     "size": 675452,
+     "downloads": 22,
+     "url": "https://github.com/tqdm/tqdm/releases/download/v4.69.1/tqdm-4.69.1-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.69.0",
+   "name": "tqdm v4.69.0 stable",
+   "published_at": "2026-07-17T18:12:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.69.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.69.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.68.4",
+   "name": "tqdm v4.68.4 stable",
+   "published_at": "2026-07-07T10:17:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.68.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.68.4-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.68.3",
+   "name": "tqdm v4.68.3 stable",
+   "published_at": "2026-06-17T09:22:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.68.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.68.3-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.68.2",
+   "name": "tqdm v4.68.2 stable",
+   "published_at": "2026-06-09T13:39:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.68.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.68.2-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.68.1",
+   "name": "tqdm v4.68.1 stable",
+   "published_at": "2026-06-05T21:08:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.68.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.68.1-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.68.0",
+   "name": "tqdm v4.68.0 stable",
+   "published_at": "2026-06-05T13:28:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.68.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.68.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.67.3",
+   "name": "tqdm v4.67.3 stable",
+   "published_at": "2026-02-03T18:07:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.67.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.67.3-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.67.2",
+   "name": "tqdm v4.67.2 stable",
+   "published_at": "2026-01-30T23:18:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.67.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.67.2-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.67.1",
+   "name": "tqdm v4.67.1 stable",
+   "published_at": "2024-11-27T19:23:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.67.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.67.1-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.67.0",
+   "name": "tqdm v4.67.0 stable",
+   "published_at": "2024-11-06T16:58:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.67.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.67.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.6",
+   "name": "tqdm v4.66.6 stable",
+   "published_at": "2024-10-28T12:58:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.6-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.5",
+   "name": "tqdm v4.66.5 stable",
+   "published_at": "2024-08-03T22:39:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.5-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.4",
+   "name": "tqdm v4.66.4 stable",
+   "published_at": "2024-05-02T23:06:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.4-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.3",
+   "name": "tqdm v4.66.3 stable",
+   "published_at": "2024-05-02T21:54:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.3-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.2",
+   "name": "tqdm v4.66.2 stable",
+   "published_at": "2024-02-10T19:02:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.2-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.1",
+   "name": "tqdm v4.66.1 stable",
+   "published_at": "2023-08-10T11:59:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.1-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.66.0",
+   "name": "tqdm v4.66.0 stable",
+   "published_at": "2023-08-09T11:04:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.66.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.66.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.65.2",
+   "name": "tqdm v4.65.2 stable",
+   "published_at": "2023-08-08T23:16:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.65.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.65.2-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.65.1",
+   "name": "tqdm v4.65.1 stable",
+   "published_at": "2023-08-08T10:04:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.65.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.65.1-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.65.0",
+   "name": "tqdm v4.65.0 stable",
+   "published_at": "2023-03-03T21:28:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.65.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.65.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.64.1",
+   "name": "tqdm v4.64.1 stable",
+   "published_at": "2022-09-03T18:04:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.64.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.64.1-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.64.0",
+   "name": "tqdm v4.64.0 stable",
+   "published_at": "2022-04-04T17:56:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.64.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.64.0-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.63.2",
+   "name": "tqdm v4.63.2 stable",
+   "published_at": "2022-04-04T01:22:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.63.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.63.2-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.63.1",
+   "name": "tqdm v4.63.1 stable",
+   "published_at": "2022-03-23T23:58:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.63.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.63.1-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.63.0",
+   "name": "tqdm v4.63.0 stable",
+   "published_at": "2022-02-28T16:11:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.63.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.63.0-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.62.3",
+   "name": "tqdm v4.62.3 stable",
+   "published_at": "2021-09-20T15:24:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.62.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.62.3-py2.py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v4.62.2",
+   "name": "tqdm v4.62.2 stable",
+   "published_at": "2021-08-23T15:04:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/tqdm/tqdm/releases/tag/v4.62.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "tqdm-4.62.2-py2.py3-none-any.whl"
+   ]
+  }
+ ]
+}

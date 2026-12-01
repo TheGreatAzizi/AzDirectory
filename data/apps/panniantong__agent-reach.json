@@ -1,0 +1,372 @@
+{
+ "slug": "panniantong-agent-reach",
+ "id": "Panniantong/Agent-Reach",
+ "name": "Agent-Reach",
+ "repo_name": "Agent-Reach",
+ "owner": "Panniantong",
+ "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+ "homepage": "",
+ "repo_url": "https://github.com/Panniantong/Agent-Reach",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/73925474?v=4",
+ "icon_url": "https://github.com/Panniantong.png?size=200",
+ "stars": 116399,
+ "forks": 10489,
+ "watchers": 362,
+ "open_issues": 177,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "agent-infrastructure",
+  "ai-agent",
+  "ai-search",
+  "automation",
+  "bilibili",
+  "claude-code",
+  "cli",
+  "cursor",
+  "free-api",
+  "llm-tools",
+  "mcp",
+  "python",
+  "reddit-scraper",
+  "twitter-scraper",
+  "web-scraper",
+  "xiaohongshu",
+  "youtube-transcript"
+ ],
+ "tags": [
+  "agent-infrastructure",
+  "ai-agent",
+  "ai-search",
+  "automation",
+  "bilibili",
+  "claude-code",
+  "cli",
+  "cursor",
+  "free-api",
+  "llm-tools",
+  "mcp",
+  "python",
+  "reddit-scraper",
+  "twitter-scraper",
+  "web-scraper",
+  "xiaohongshu",
+  "youtube-transcript"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2026-02-24T02:10:24Z",
+ "updated_at": "2026-12-01T16:07:16Z",
+ "pushed_at": "2026-11-24T12:25:18Z",
+ "releases_count": 9,
+ "assets_count": 6,
+ "total_downloads": 193759,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "whl",
+  "zip"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "whl",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.6.1",
+  "name": "v1.6.1",
+  "published_at": "2026-11-01T07:24:15Z",
+  "prerelease": false,
+  "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
+  "assets": [
+   {
+    "name": "agent-reach.zip",
+    "size": 687490,
+    "downloads": 136351,
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "agent_reach-1.6.1-py3-none-any.whl",
+    "size": 164630,
+    "downloads": 4552,
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "agent_reach-1.6.1.tar.gz",
+    "size": 628630,
+    "downloads": 381,
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-02-25T13:14:44Z",
+ "last_release_at": "2026-11-01T07:24:15Z",
+ "releases": [
+  {
+   "tag": "v1.6.1",
+   "name": "v1.6.1",
+   "published_at": "2026-11-01T07:24:15Z",
+   "created_at": "2026-11-01T07:23:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1",
+   "body": "中文： - 全网搜索、Reddit、小红书、B站在 1.6.0 里会出现的几种\"明明能查却报错\"或\"显示成功但内容是空的\"，这版都修好了。 - 电脑上别的软件占用了浏览器端口时，可以换一个端口，不用关掉那个软件。 - 复制登录失败时会如实告诉你，不再假装成功。 - Windows 上小红书带特殊符号的链接能正常打开了。 English: - Several 1.6.0 cases where web search, Reddit, Xiaohongshu or Bilibili failed although the content was reachable, or reported success with empty content, are fixed. - When another program on your computer uses the browser port, Agent Reach can use a different one; you don't have to close that program. - A login copy that fails now says so instead of reporting success. - On Windows, Xiaohongshu links with special characters open correctly. 中文（技术细节）： - 全网搜索：请求统一带上 `agent-reach/<版本号>` 标识，避免被 Exa 的防护拦截（#877）。 - Reddit：站内工具临时失败（比如返回网页而不是数据）时，自动改用公开网页搜索和阅读（#880）。 - 小红书：适配 OpenCLI 2.0 的返回格式，阅读不再\"成功但内容全空\"；搜索和评论没有结果时也不再返回一条空数据（#861、#895）。 - B站：扫码后如果没存下有效登录，不再显示登录成功；提示改为运行 `agent-reach login bilibili`（#866、#883）。 - 专用浏览器端口可以改：`agent-reach configure browser-port <端口>`，9222 被别的软件占用时用（#848）。 - 复制登录：浏览器后台程序没开时不再记一次\"复制了 0 条\"；手动 `login <渠道> --import-existing` 一条都没复制到时会明确报错（#879）。 - Windows：链接里带 `&` 的小红书笔记能正常阅读和查看评论（#860）。 English (technical): - Web search: every request identifies itself as `agent-reach/<version>`, so Exa's Clou…",
+   "assets": [
+    {
+     "name": "agent-reach.zip",
+     "size": 687490,
+     "downloads": 136351,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "agent_reach-1.6.1-py3-none-any.whl",
+     "size": 164630,
+     "downloads": 4552,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "agent_reach-1.6.1.tar.gz",
+     "size": 628630,
+     "downloads": 381,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent_reach-1.6.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "v1.6.0",
+   "published_at": "2026-10-23T06:45:50Z",
+   "created_at": "2026-10-23T06:44:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.0",
+   "body": "中文： - 从旧版升级：把\"帮我更新 Agent Reach\"那句话发给你的 AI 就行。你的密钥和设置都保留，旧版程序会自动删掉。 - 加一个平台只要说一句，需要的软件都会自动装好，不需要管理员密码；你只需要登录或者填一个 Key。 - 小红书、推特这类要登录的平台，改用 Agent Reach 自己的专用浏览器，不弹窗、不占用你的浏览器；多个 AI 可以同时查。 - RSS 订阅和 Exa 全网搜索合并进了\"网页\"。以后有新版本，AI 会用大白话告诉你改了什么，你同意了才更新。 English: - Upgrading from an older version: just send your AI the \"update Agent Reach\" sentence. Your keys and settings are kept, and the old program is removed for you. - Adding a platform takes one sentence. Everything it needs is installed for you, with no admin password; you only log in or enter a key. - Platforms that need a login, such as Xiaohongshu and X, now use Agent Reach's own browser in the background, never yours, and several AIs can search at once. - RSS and Exa search are now part of \"web\". When a new version is out, your AI tells you in plain words what changed and updates only if you say yes. 1.6 is a rebuild. Agents call one command, `agent-reach`; everything Agent Reach installs or stores lives under `~/.agent-reach/`. 1.6 是重构版本：Agent 只调一个命令 `agent-reach`，Agent Reach 装的、存的东西全部在 `~/.agent-reach/` 下。 中文（技术细节）： - 本版发布前已真实测通 28/40 个动作；以下未在发布机上测通，经维护者批准随本版发布：Reddit（测试网络被拦）、Instagram（限流）、B站字幕、LinkedIn、雪球热帖热股（未登录）、小宇宙（未配 Key）。 -…",
+   "assets": [
+    {
+     "name": "agent-reach.zip",
+     "size": 676536,
+     "downloads": 49569,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.0/agent-reach.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "agent_reach-1.6.0-py3-none-any.whl",
+     "size": 162228,
+     "downloads": 2740,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.0/agent_reach-1.6.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "agent_reach-1.6.0.tar.gz",
+     "size": 619981,
+     "downloads": 166,
+     "url": "https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.0/agent_reach-1.6.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "whl",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "v1.5.0 — 能力层:多后端路由 + 真体检 + OpenCLI",
+   "published_at": "2026-06-11T12:29:59Z",
+   "created_at": "2026-06-11T12:23:00Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.5.0",
+   "body": "## 这一版是什么 **Agent Reach 从「工具集合」升级为「能力层」**:每个平台 = 首选 + 备选的有序后端列表,当下最稳的接入方式替你实测选好、装好、体检好——接入方式换代,你无感。本版全部选型基于 2026-06 真机实测(32 项端到端测试)。 ## 平台路由变化 | 平台 | 现在的路 | |------|---------| | 小红书 | **OpenCLI**(桌面,复用浏览器登录态零配置)▸ xiaohongshu-mcp(服务器,扫码)▸ xhs-cli(存量备选,上游已停更) | | Reddit | **OpenCLI** ▸ rdt-cli。诚实口径:Reddit 没有零配置路径(匿名接口已被全面封锁、官方 API 审批制),必须登录态 | | B站 | **bili-cli**(搜索/热门/详情,无需登录)▸ OpenCLI(字幕)▸ 搜索 API 兜底。**yt-dlp 退出 B站**(被 412 风控全面拦截,实测最新版+代理+Cookie 均无效);yt-dlp 继续服务 YouTube | | Twitter | twitter-cli 守门(实测稳定)▸ OpenCLI 备选,探测加重试 | ## doctor 成了真体检 - 真跑命令探测,而不是只看文件存在——能识别「装了但坏了」(典型:系统 Python 升级后 venv 断链),并给出可直接复制的重装处方 - 报告每个多后端平台**当前在用哪条路**(`doctor --json` 的 `active_backend`) - 一个渠道崩了不再拖垮整个体检 ## 收纳 OpenCLI(桌面后端) `agent-reach install --channels opencli`:npm 自动装,Chrome 扩展商店点一次(Chrome 安全模型,无法代点)。复用你浏览器的登录态——刷过小红书、登过 Reddit 就直接能用。需要桌面 + Chrome,服务器自动跳过。 ## 安装与更新体验 - 安装一句话:`帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/install.md` - 更新一句话:`帮我更新 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md`(本体+上游工具+skill 一次跟上) - skill 重写:「全网调研」「帮我调研」可靠触发;agent 干完大活会顺手查版本,有新版在收尾时提示一句(不打断、不重复唠叨) - `check-update` 修复:本地版本领先于最新 release…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.4.2",
+   "name": "v1.4.2 — 诚实瘦身：移除失修渠道，新增转写与 doctor --json",
+   "published_at": "2026-06-10T08:02:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.4.1",
+   "name": "v1.4.1 — 修复源码安装失败(wheel 重复打包)",
+   "published_at": "2026-06-10T03:47:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.4.0",
+   "name": "v1.4.0 — 上游大迁移：更稳定、更简单、更可靠",
+   "published_at": "2026-03-31T10:26:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "v1.3.0 — WeChat 公众号 + Windows 修复",
+   "published_at": "2026-03-04T10:18:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "v1.2.0 — 新增抖音，移除 Instagram",
+   "published_at": "2026-02-26T12:34:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0 — Instagram, LinkedIn & Boss直聘",
+   "published_at": "2026-02-25T13:14:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

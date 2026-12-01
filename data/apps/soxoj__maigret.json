@@ -1,0 +1,531 @@
+{
+ "slug": "soxoj-maigret",
+ "id": "soxoj/maigret",
+ "name": "maigret",
+ "repo_name": "maigret",
+ "owner": "soxoj",
+ "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+ "homepage": "https://maigret.app/gh",
+ "repo_url": "https://github.com/soxoj/maigret",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/31013580?v=4",
+ "icon_url": "https://github.com/soxoj.png?size=200",
+ "stars": 41492,
+ "forks": 3384,
+ "watchers": 187,
+ "open_issues": 77,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "cli",
+  "cybersecurity",
+  "identification",
+  "information-gathering",
+  "infosec",
+  "investigation",
+  "open-source",
+  "osint",
+  "osint-framework",
+  "osint-python",
+  "pentesting",
+  "python",
+  "python3",
+  "reconnaissance",
+  "redteam",
+  "scraping",
+  "sherlock",
+  "social-network",
+  "socmint",
+  "username"
+ ],
+ "tags": [
+  "cli",
+  "cybersecurity",
+  "identification",
+  "information-gathering",
+  "infosec",
+  "investigation",
+  "open-source",
+  "osint",
+  "osint-framework",
+  "osint-python",
+  "pentesting",
+  "python",
+  "python3",
+  "reconnaissance",
+  "redteam",
+  "scraping",
+  "sherlock",
+  "social-network",
+  "socmint",
+  "username"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-06-27T14:16:42Z",
+ "updated_at": "2026-12-01T16:25:43Z",
+ "pushed_at": "2026-12-01T16:26:37Z",
+ "releases_count": 30,
+ "assets_count": 8,
+ "total_downloads": 23449,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.6.7",
+  "name": "v0.6.7",
+  "published_at": "2026-11-21T13:45:03Z",
+  "prerelease": false,
+  "url": "https://github.com/soxoj/maigret/releases/tag/v0.6.7",
+  "assets": [
+   {
+    "name": "maigret_standalone.exe",
+    "size": 53349905,
+    "downloads": 1385,
+    "url": "https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-01-28T17:46:58Z",
+ "last_release_at": "2026-11-21T13:45:03Z",
+ "releases": [
+  {
+   "tag": "v0.6.7",
+   "name": "v0.6.7",
+   "published_at": "2026-11-21T13:45:03Z",
+   "created_at": "2026-11-21T13:40:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.7",
+   "body": "### Highlights - **Over 10,000 live sites**: 10,335 of the 11,071 entries in the database are enabled. - **Fewer false positives**: on random usernames, the share of sites reporting a nonexistent account fell from about 0.6% in late October to under 0.1%. - **The Windows exe is built from the released code**, natively on Windows and with PDF support, so `-P` no longer fails with a RuntimeError. - **Four crashes are gone**: a site entry without a check type aborted the whole scan, `--submit --db` failed on the last step of the dialog, `--stats` crashed on an empty database, and the AI analysis crashed on a non-UTF-8 terminal. - **The web interface** no longer mixes up results: each username now gets a report built from its own run, and the Permute setting is applied. - **Database auto-update no longer gets stuck**: a failed download used to block the next check for a day, and CI now verifies the metadata against the database. - **Up to 318 forums and wikis** briefly relied on the HTTP status alone, which read as a found account; the database is repaired and every client picks that up by itself. - **New `--diagnose`** explains why a site check behaves the way it does. - **The startu…",
+   "assets": [
+    {
+     "name": "maigret_standalone.exe",
+     "size": 53349905,
+     "downloads": 1385,
+     "url": "https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.6.6",
+   "name": "v0.6.6",
+   "published_at": "2026-09-18T08:17:59Z",
+   "created_at": "2026-09-18T08:09:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.6",
+   "body": "## What's Changed * Bump to 0.6.5 by @soxoj in https://github.com/soxoj/maigret/pull/3014 * Add a website link to the snap metadata by @soxoj in https://github.com/soxoj/maigret/pull/3017 * Drop the zero-width joiner from the snap summary by @soxoj in https://github.com/soxoj/maigret/pull/3022 * [LAPOINTE] Add 3 sites by @soxoj in https://github.com/soxoj/maigret/pull/3023 * [LAPOINTE] Disable fuzzies.wtf by @soxoj in https://github.com/soxoj/maigret/pull/3025 * Detect status-code checks in --submit fallback by @juliosuas in https://github.com/soxoj/maigret/pull/3024 * [LAPOINTE] Add 13 sites by @soxoj in https://github.com/soxoj/maigret/pull/3027 * build(deps): bump platformdirs from 4.11.3 to 4.11.4 by @dependabot[bot] in https://github.com/soxoj/maigret/pull/3030 * XenForo: count the Hebrew and Persian login notice as presence by @soxoj in https://github.com/soxoj/maigret/pull/3029 * [LAPOINTE] Add 12 sites by @soxoj in https://github.com/soxoj/maigret/pull/3028 * fix: keep every cookie of a domain when importing a cookies.txt by @ashvinctrl in https://github.com/soxoj/maigret/pull/3031 * Fixes of false positives by @soxoj in https://github.com/soxoj/maigret/pull/3032 * [LAPOIN…",
+   "assets": [
+    {
+     "name": "maigret_standalone.exe",
+     "size": 43391135,
+     "downloads": 8216,
+     "url": "https://github.com/soxoj/maigret/releases/download/v0.6.6/maigret_standalone.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.6.5",
+   "name": "v0.6.5",
+   "published_at": "2026-08-25T12:24:28Z",
+   "created_at": "2026-08-25T12:08:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.5",
+   "body": "## What's Changed * Bump to 0.6.4 by @soxoj in https://github.com/soxoj/maigret/pull/2960 * Fix SOCKS5 proxy scheme mismatch between the two HTTP transports by @felicabrera in https://github.com/soxoj/maigret/pull/2966 * build(deps): bump pyinstaller from 6.21.0 to 6.22.0 by @dependabot[bot] in https://github.com/soxoj/maigret/pull/2964 * Fix ReverbNation false-positive check by @juliosuas in https://github.com/soxoj/maigret/pull/2929 * Link to the new socid-extractor documentation by @felicabrera in https://github.com/soxoj/maigret/pull/2967 * Add \"Fork me on GitHub\" ribbon to web interface by @soxoj in https://github.com/soxoj/maigret/pull/2969 * build(deps): bump platformdirs from 4.11.1 to 4.11.2 by @dependabot[bot] in https://github.com/soxoj/maigret/pull/2970 * Update of README by @soxoj in https://github.com/soxoj/maigret/pull/2971 * Fix dev release holding the Latest marker and shadowing branch names by @felicabrera in https://github.com/soxoj/maigret/pull/2963 * fix: update HuggingFace URL to API endpoint for accurate profile extractions by @kaifcodec in https://github.com/soxoj/maigret/pull/2957 * Automated Sites List Update by @github-actions[bot] in https://github.com/…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "nightly-main",
+   "name": "Nightly Windows build [main] 2026-12-01 (4abfff7)",
+   "published_at": "2026-08-14T20:20:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/nightly-main",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone.exe"
+   ]
+  },
+  {
+   "tag": "v0.6.4",
+   "name": "v0.6.4",
+   "published_at": "2026-08-11T16:16:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.3",
+   "name": "v0.6.3",
+   "published_at": "2026-07-13T16:06:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.2",
+   "name": "v0.6.2",
+   "published_at": "2026-07-01T15:28:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "v0.6.1",
+   "published_at": "2026-05-16T09:58:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "v0.6.0",
+   "published_at": "2026-04-10T10:36:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "v0.5.0",
+   "published_at": "2025-08-10T11:12:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.4",
+   "name": "v0.4.4",
+   "published_at": "2022-09-03T11:31:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.4.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone_win32.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.3",
+   "name": "v0.4.3",
+   "published_at": "2022-04-13T20:00:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.4.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone_win32_0.4.3.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.2",
+   "name": "v0.4.2",
+   "published_at": "2022-03-07T17:17:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.4.1",
+   "name": "v0.4.1",
+   "published_at": "2022-01-15T09:53:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.4.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone_win32.zip"
+   ]
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "v0.4.0",
+   "published_at": "2022-01-02T22:44:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.4.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone_win32.1.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "v0.3.1",
+   "published_at": "2021-10-31T15:38:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "maigret_standalone_win32.zip"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "v0.3.0",
+   "published_at": "2021-06-02T21:15:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.4",
+   "name": "v0.2.4",
+   "published_at": "2021-05-17T22:20:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.2.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.3",
+   "name": "v0.2.3",
+   "published_at": "2021-05-12T19:40:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.2.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "v0.2.2",
+   "published_at": "2021-05-07T09:31:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.2.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "v0.2.1",
+   "published_at": "2021-05-02T17:14:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "v0.2.0",
+   "published_at": "2021-05-02T09:05:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.19",
+   "name": "v0.1.19",
+   "published_at": "2021-04-14T20:17:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.19",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.18",
+   "name": "v0.1.18",
+   "published_at": "2021-03-29T22:16:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.18",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.17",
+   "name": "v0.1.17",
+   "published_at": "2021-03-29T21:37:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.17",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.16",
+   "name": "v0.1.16",
+   "published_at": "2021-03-21T15:59:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.16",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.1.15",
+   "name": "v0.1.15",
+   "published_at": "2021-03-14T17:15:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/0.1.15",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.14",
+   "name": "v0.1.14",
+   "published_at": "2021-02-25T19:48:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.14",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.13",
+   "name": "v0.1.13",
+   "published_at": "2021-02-06T15:34:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.13",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.1.12",
+   "name": "v0.1.12",
+   "published_at": "2021-01-28T17:46:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/soxoj/maigret/releases/tag/v0.1.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

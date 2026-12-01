@@ -1,0 +1,734 @@
+{
+ "slug": "raphire-win11debloat",
+ "id": "Raphire/Win11Debloat",
+ "name": "Win11Debloat",
+ "repo_name": "Win11Debloat",
+ "owner": "Raphire",
+ "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
+ "homepage": "",
+ "repo_url": "https://github.com/Raphire/Win11Debloat",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/9938813?v=4",
+ "icon_url": "https://github.com/Raphire.png?size=200",
+ "stars": 64103,
+ "forks": 2868,
+ "watchers": 262,
+ "open_issues": 35,
+ "language": "PowerShell",
+ "license": "MIT",
+ "topics": [
+  "automated",
+  "bloatware",
+  "bloatware-removal",
+  "cleanup",
+  "cli",
+  "debloat",
+  "debloater",
+  "interactive",
+  "optimize",
+  "powershell",
+  "powershell-script",
+  "privacy",
+  "ps1",
+  "registry-tweaks",
+  "tweaks",
+  "windows",
+  "windows-10",
+  "windows-11",
+  "windows10",
+  "windows11"
+ ],
+ "tags": [
+  "automated",
+  "bloatware",
+  "bloatware-removal",
+  "cleanup",
+  "cli",
+  "debloat",
+  "debloater",
+  "interactive",
+  "optimize",
+  "powershell",
+  "powershell-script",
+  "privacy",
+  "ps1",
+  "registry-tweaks",
+  "tweaks",
+  "windows",
+  "windows-10",
+  "windows-11",
+  "windows10",
+  "windows11"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-10-27T22:26:59Z",
+ "updated_at": "2026-12-01T16:14:04Z",
+ "pushed_at": "2026-11-15T16:27:00Z",
+ "releases_count": 30,
+ "assets_count": 32,
+ "total_downloads": 3824213,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "ps1",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "ps1"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2026.10.30",
+  "name": "Release 2026.10.30",
+  "published_at": "2026-10-31T00:58:26Z",
+  "prerelease": false,
+  "url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
+  "assets": [
+   {
+    "name": "Get.ps1",
+    "size": 12163,
+    "downloads": 279125,
+    "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Get.ps1",
+    "kind": "script",
+    "format": "ps1",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 83,
+    "downloads": 248384,
+    "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Win11Debloat.zip",
+    "size": 759285,
+    "downloads": 305060,
+    "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Win11Debloat.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-09-27T12:43:26Z",
+ "last_release_at": "2026-10-31T00:58:26Z",
+ "releases": [
+  {
+   "tag": "2026.10.30",
+   "name": "Release 2026.10.30",
+   "published_at": "2026-10-31T00:58:26Z",
+   "created_at": "2026-10-30T21:51:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.10.30",
+   "body": "> [!NOTE] > Win11Debloat now stores user data, including your last used settings, preferences, and logs, in `%LOCALAPPDATA%\\Win11Debloat` instead of the script directory. The script will still fall back to the script directory when it is run in system context. This release introduces one of the most requested features for Win11Debloat: localization support! Made possible by contributions from the community, the GUI now supports 13 languages. Special thanks to @SashankBhamidi for laying the foundation for this! Beyond localization, this update brings several new features, expanded app removal support, and numerous improvements to the user interface, security, reliability, and performance. ## New Features & Enhancements * Localization support * Add localization framework for the GUI (en-US baseline) by @SashankBhamidi in https://github.com/Raphire/Win11Debloat/pull/764 * Add localization for app names and descriptions by @SashankBhamidi in https://github.com/Raphire/Win11Debloat/pull/769 * Add Brazilian Portuguese (pt-BR) translation by @2ButAqUxVy in https://github.com/Raphire/Win11Debloat/pull/768 * Add Dutch (nl-NL) translations by @Raphire in https://github.com/Raphire/Win11Debl…",
+   "assets": [
+    {
+     "name": "Get.ps1",
+     "size": 12163,
+     "downloads": 279125,
+     "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Get.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 83,
+     "downloads": 248384,
+     "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Win11Debloat.zip",
+     "size": 759285,
+     "downloads": 305060,
+     "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.10.30/Win11Debloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "ps1",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2026.08.24",
+   "name": "Release 2026.08.24",
+   "published_at": "2026-08-24T20:24:34Z",
+   "created_at": "2026-08-24T20:13:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.08.24",
+   "body": "> [!NOTE] > As of this release, the `NoRestartExplorer` parameter has been deprecated in favor of the new `SkipExplorerRestart` parameter. The behaviour has not changed. Support for the old parameter will be removed in an upcoming release, so please take the time to update any scripts or automations as soon as possible. ## What's Changed * fix: honor cancellation during changes by @ShiroKSH in https://github.com/Raphire/Win11Debloat/pull/700 * fix: escape Windows Terminal path by @ShiroKSH in https://github.com/Raphire/Win11Debloat/pull/702 * fix(registry-restore): reject Data/Kind mismatches before restore begins by @STiFLeR7 in https://github.com/Raphire/Win11Debloat/pull/704 * feat: add comprehensive test suite by @Raphire in https://github.com/Raphire/Win11Debloat/pull/708 * refactor: rename function and file names to match approved verbs by @Raphire in https://github.com/Raphire/Win11Debloat/pull/708 * refactor: rename `NoRestartExplorer` parameter to `SkipExplorerRestart` by @Raphire in https://github.com/Raphire/Win11Debloat/pull/709 * fix: force stop widget processes to prevent prompt by @Raphire in https://github.com/Raphire/Win11Debloat/pull/713 * feat: improve registry…",
+   "assets": [
+    {
+     "name": "Get.ps1",
+     "size": 9071,
+     "downloads": 650779,
+     "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.08.24/Get.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2026.07.11",
+   "name": "Release 2026.07.11",
+   "published_at": "2026-07-11T18:07:54Z",
+   "created_at": "2026-07-11T18:07:47Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.07.11",
+   "body": "## What's Changed * Add WhatIf support to Get.ps1 by @Raphire in https://github.com/Raphire/Win11Debloat/pull/681 * Add feature to disable Windows Notifications by @Sqidy-P in https://github.com/Raphire/Win11Debloat/pull/690 * Add feature to prevent automatic driver companion app installation by @Raphire in https://github.com/Raphire/Win11Debloat/pull/695 * Refuse to run under PowerShell 7 with a clear message by @HetCreep in https://github.com/Raphire/Win11Debloat/pull/676 * Fix: Properly surface registry-backup load failures to the user by @HetCreep in https://github.com/Raphire/Win11Debloat/pull/685 * Fix broken contributing link in README.md by @HetCreep in https://github.com/Raphire/Win11Debloat/pull/688 * Fix resetting permissions when re-enabling store suggestions in search by @HetCreep in https://github.com/Raphire/Win11Debloat/pull/684 * Fix main script admin relaunch not working correctly for paths with certain characters by @HetCreep in https://github.com/Raphire/Win11Debloat/pull/683 * Fix icons not loading correctly on Windows 10 by @Raphire in https://github.com/Raphire/Win11Debloat/pull/696 * Fix issues with domain accounts by @Raphire in https://github.com/Raphire/…",
+   "assets": [
+    {
+     "name": "Get.ps1",
+     "size": 8644,
+     "downloads": 395080,
+     "url": "https://github.com/Raphire/Win11Debloat/releases/download/2026.07.11/Get.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2026.06.24",
+   "name": "Release 2026.06.24",
+   "published_at": "2026-06-24T20:41:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.06.24",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.06.14",
+   "name": "Release 2026.06.14",
+   "published_at": "2026-06-14T20:11:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.06.14",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.06.11",
+   "name": "Release 2026.06.11",
+   "published_at": "2026-06-11T20:17:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.06.11",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.06.10",
+   "name": "Release 2026.06.10",
+   "published_at": "2026-06-10T16:09:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.06.10",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.05.20",
+   "name": "Release 2026.05.20",
+   "published_at": "2026-05-20T14:45:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.05.20",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.05.11",
+   "name": "Release 2026.05.11",
+   "published_at": "2026-05-12T05:30:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.05.11",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.05.10",
+   "name": "Release 2026.05.10",
+   "published_at": "2026-05-10T20:29:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.05.10",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.04.26",
+   "name": "Release 2026.04.26",
+   "published_at": "2026-04-26T18:31:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.04.26",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.04.05",
+   "name": "Release 2026.04.05",
+   "published_at": "2026-04-05T18:25:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.04.05",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.04.04-R2",
+   "name": "Release 2026.04.04-R2",
+   "published_at": "2026-04-04T20:36:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.04.04-R2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.03.15",
+   "name": "Release 2026.03.15",
+   "published_at": "2026-03-15T22:59:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.03.15",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.03.09",
+   "name": "Release 2026.03.09",
+   "published_at": "2026-03-09T23:42:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.03.09",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.03.07",
+   "name": "Release 2026.03.07",
+   "published_at": "2026-03-07T19:52:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.03.07",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.19",
+   "name": "Release 2026.02.19",
+   "published_at": "2026-02-19T21:46:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.19",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.18",
+   "name": "Release 2026.02.18",
+   "published_at": "2026-02-18T20:55:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.18",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.15",
+   "name": "Release 2026.02.15",
+   "published_at": "2026-02-15T22:51:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.15",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.12",
+   "name": "Release 2026.02.12",
+   "published_at": "2026-02-12T22:21:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.07",
+   "name": "Release 2026.02.07",
+   "published_at": "2026-02-07T18:36:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.07",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.04",
+   "name": "Release 2026.02.04",
+   "published_at": "2026-02-04T13:11:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.04",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.01-R2",
+   "name": "Release 2026.02.01-R2",
+   "published_at": "2026-02-01T12:49:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.01-R2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2026.02.01",
+   "name": "Release 2026.02.01-R1",
+   "published_at": "2026-02-01T12:17:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2026.02.01",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2025.12.29",
+   "name": "Release 2025.12.29",
+   "published_at": "2025-12-29T01:25:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.12.29",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Get.ps1",
+    "MigrateSavedSettings.ps1"
+   ]
+  },
+  {
+   "tag": "2025.12.16",
+   "name": "Release 2025.12.16",
+   "published_at": "2025-12-16T22:26:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.12.16",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2025.11.30",
+   "name": "Release 2025.11.30",
+   "published_at": "2025-11-30T00:36:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.11.30",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2025.10.06",
+   "name": "Release 2025.10.06",
+   "published_at": "2025-10-06T21:51:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.10.06",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2025.09.28",
+   "name": "Release 2025.09.28",
+   "published_at": "2025-09-28T21:31:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.09.28",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  },
+  {
+   "tag": "2025.09.27",
+   "name": "Release 2025.09.27",
+   "published_at": "2025-09-27T12:43:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Raphire/Win11Debloat/releases/tag/2025.09.27",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Get.ps1"
+   ]
+  }
+ ]
+}
