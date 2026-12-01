@@ -1,0 +1,849 @@
+{
+ "slug": "bramble-sh-bramble",
+ "id": "bramble-sh/bramble",
+ "name": "bramble",
+ "repo_name": "bramble",
+ "owner": "bramble-sh",
+ "description": "Local-first password manager with direct device-to-device sync",
+ "homepage": "https://bramble.sh",
+ "repo_url": "https://github.com/bramble-sh/bramble",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/348627466?v=4",
+ "icon_url": "https://github.com/bramble-sh.png?size=200",
+ "stars": 681,
+ "forks": 32,
+ "watchers": 7,
+ "open_issues": 49,
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "topics": [
+  "android",
+  "chrome-extension",
+  "firefox-addon",
+  "ios",
+  "passkeys",
+  "password-manager",
+  "security",
+  "security-tools",
+  "totp-authenticator",
+  "yubikey"
+ ],
+ "tags": [
+  "android",
+  "chrome-extension",
+  "firefox-addon",
+  "ios",
+  "passkeys",
+  "password-manager",
+  "security",
+  "security-tools",
+  "totp-authenticator",
+  "yubikey"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2026-06-01T02:30:43Z",
+ "updated_at": "2026-12-01T13:00:48Z",
+ "pushed_at": "2026-12-01T05:51:59Z",
+ "releases_count": 30,
+ "assets_count": 80,
+ "total_downloads": 5354,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "universal",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.gz",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "universal"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "0.36.0-android",
+  "name": "Android 0.36.0",
+  "published_at": "2026-11-29T21:09:58Z",
+  "prerelease": false,
+  "url": "https://github.com/bramble-sh/bramble/releases/tag/0.36.0-android",
+  "assets": [
+   {
+    "name": "bramble_android_0.36.0.apk",
+    "size": 12314826,
+    "downloads": 236,
+    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/bramble_android_0.36.0.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 93,
+    "downloads": 3,
+    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-11-09T02:17:58Z",
+ "last_release_at": "2026-11-29T21:09:58Z",
+ "releases": [
+  {
+   "tag": "0.36.0-android",
+   "name": "Android 0.36.0",
+   "published_at": "2026-11-29T21:09:58Z",
+   "created_at": "2026-11-29T21:09:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.36.0-android",
+   "body": "Adding a device now checks your master password before any of your vault is sent. - Adding a device now checks that both devices know your master password before any of your vault is sent. - A new device syncs only once your other devices confirm it was added with your master password. Settings → Sync shows which devices are confirmed, and you can remove one that's waiting. - A device that unlocks without your master password asks for it once, in Settings → Sync, so it can check new devices. - The recovery code is now called the emergency code. - When your own mailbox server doesn't accept the access token, Bramble now says so. ## All changes (31) ### Features - call the recovery code the emergency code - admission is enforced - inviting hosts hand pairing the admission material - pairing proves the master password before anything is sent - reach the pairing exchange from every host - CPace in the Rust core for pairing - show which devices are confirmed and which are waiting - a new device waits until this device can check it - a password change carries the group's admissions to the new key - a joining device proves the master password before the vault is sent - a device derives i…",
+   "assets": [
+    {
+     "name": "bramble_android_0.36.0.apk",
+     "size": 12314826,
+     "downloads": 236,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/bramble_android_0.36.0.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 93,
+     "downloads": 3,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.42.0-firefox",
+   "name": "Firefox Extension 1.42.0",
+   "published_at": "2026-11-29T21:00:57Z",
+   "created_at": "2026-11-29T21:00:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.42.0-firefox",
+   "body": "Adding a device now checks your master password before any of your vault is sent. - Adding a device now checks that both devices know your master password before any of your vault is sent. - A new device syncs only once your other devices confirm it was added with your master password. Settings → Sync shows which devices are confirmed, and you can remove one that's waiting. - A device that unlocks without your master password asks for it once, in Settings → Sync, so it can check new devices. - The recovery code is now called the emergency code. - When your own mailbox server doesn't accept the access token, Bramble now says so. ## All changes (37) ### Features - call the recovery code the emergency code - admission is enforced - inviting hosts hand pairing the admission material - pairing proves the master password before anything is sent - reach the pairing exchange from every host - CPace in the Rust core for pairing - show which devices are confirmed and which are waiting - a new device waits until this device can check it - a password change carries the group's admissions to the new key - a joining device proves the master password before the vault is sent - a device derives i…",
+   "assets": [
+    {
+     "name": "bramble_firefox_1.42.0.zip",
+     "size": 1663382,
+     "downloads": 4,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/1.42.0-firefox/bramble_firefox_1.42.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 93,
+     "downloads": 4,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/1.42.0-firefox/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.45.0-chromium",
+   "name": "Chromium Extension 1.45.0",
+   "published_at": "2026-11-29T21:00:30Z",
+   "created_at": "2026-11-29T21:00:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.45.0-chromium",
+   "body": "Adding a device now checks your master password before any of your vault is sent. - Adding a device now checks that both devices know your master password before any of your vault is sent. - A new device syncs only once your other devices confirm it was added with your master password. Settings → Sync shows which devices are confirmed, and you can remove one that's waiting. - A device that unlocks without your master password asks for it once, in Settings → Sync, so it can check new devices. - The recovery code is now called the emergency code. - When your own mailbox server doesn't accept the access token, Bramble now says so. ## All changes (37) ### Features - call the recovery code the emergency code - admission is enforced - inviting hosts hand pairing the admission material - pairing proves the master password before anything is sent - reach the pairing exchange from every host - CPace in the Rust core for pairing - show which devices are confirmed and which are waiting - a new device waits until this device can check it - a password change carries the group's admissions to the new key - a joining device proves the master password before the vault is sent - a device derives i…",
+   "assets": [
+    {
+     "name": "bramble_chromium_1.45.0.crx",
+     "size": 1649085,
+     "downloads": 3,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/1.45.0-chromium/bramble_chromium_1.45.0.crx",
+     "kind": "metadata",
+     "format": "crx",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "bramble_chromium_1.45.0.zip",
+     "size": 1658348,
+     "downloads": 3,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/1.45.0-chromium/bramble_chromium_1.45.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 188,
+     "downloads": 3,
+     "url": "https://github.com/bramble-sh/bramble/releases/download/1.45.0-chromium/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.23.0-desktop",
+   "name": "Desktop 0.23.0",
+   "published_at": "2026-11-28T14:24:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.23.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "Bramble-0.23.0-1.aarch64.rpm",
+    "Bramble-0.23.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.23.0_aarch64.AppImage",
+    "Bramble_0.23.0_amd64.AppImage",
+    "Bramble_0.23.0_amd64.deb",
+    "Bramble_0.23.0_arm64.deb",
+    "Bramble_0.23.0_universal.dmg",
+    "Bramble_0.23.0_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "0.35.0-android",
+   "name": "Android 0.35.0",
+   "published_at": "2026-11-28T05:30:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.35.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.35.0.apk"
+   ]
+  },
+  {
+   "tag": "1.41.0-firefox",
+   "name": "Firefox Extension 1.41.0",
+   "published_at": "2026-11-28T05:20:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.41.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.41.0.zip"
+   ]
+  },
+  {
+   "tag": "1.44.0-chromium",
+   "name": "Chromium Extension 1.44.0",
+   "published_at": "2026-11-28T05:16:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.44.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.44.0.zip"
+   ]
+  },
+  {
+   "tag": "0.22.0-desktop",
+   "name": "Desktop 0.22.0",
+   "published_at": "2026-11-24T05:36:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.22.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.22.0-1.aarch64.rpm",
+    "Bramble-0.22.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.22.0_aarch64.AppImage",
+    "Bramble_0.22.0_amd64.AppImage",
+    "Bramble_0.22.0_amd64.deb",
+    "Bramble_0.22.0_arm64.deb",
+    "Bramble_0.22.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.34.0-android",
+   "name": "Android 0.34.0",
+   "published_at": "2026-11-24T05:16:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.34.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.34.0.apk"
+   ]
+  },
+  {
+   "tag": "1.40.0-firefox",
+   "name": "Firefox Extension 1.40.0",
+   "published_at": "2026-11-24T05:08:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.40.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.40.0.zip"
+   ]
+  },
+  {
+   "tag": "1.43.0-chromium",
+   "name": "Chromium Extension 1.43.0",
+   "published_at": "2026-11-24T05:07:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.43.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.43.0.zip"
+   ]
+  },
+  {
+   "tag": "0.21.0-desktop",
+   "name": "Desktop 0.21.0",
+   "published_at": "2026-11-21T18:39:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.21.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.21.0-1.aarch64.rpm",
+    "Bramble-0.21.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.21.0_aarch64.AppImage",
+    "Bramble_0.21.0_amd64.AppImage",
+    "Bramble_0.21.0_amd64.deb",
+    "Bramble_0.21.0_arm64.deb",
+    "Bramble_0.21.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.33.0-android",
+   "name": "Android 0.33.0",
+   "published_at": "2026-11-21T18:23:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.33.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.33.0.apk"
+   ]
+  },
+  {
+   "tag": "1.39.0-firefox",
+   "name": "Firefox Extension 1.39.0",
+   "published_at": "2026-11-21T18:11:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.39.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.39.0.zip"
+   ]
+  },
+  {
+   "tag": "1.42.0-chromium",
+   "name": "Chromium Extension 1.42.0",
+   "published_at": "2026-11-21T18:11:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.42.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.42.0.zip"
+   ]
+  },
+  {
+   "tag": "0.20.0-desktop",
+   "name": "Desktop 0.20.0",
+   "published_at": "2026-11-20T02:50:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.20.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.20.0-1.aarch64.rpm",
+    "Bramble-0.20.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.20.0_aarch64.AppImage",
+    "Bramble_0.20.0_amd64.AppImage",
+    "Bramble_0.20.0_amd64.deb",
+    "Bramble_0.20.0_arm64.deb",
+    "Bramble_0.20.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.32.0-android",
+   "name": "Android 0.32.0",
+   "published_at": "2026-11-20T02:37:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.32.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.32.0.apk"
+   ]
+  },
+  {
+   "tag": "1.38.0-firefox",
+   "name": "Firefox Extension 1.38.0",
+   "published_at": "2026-11-20T02:25:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.38.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.38.0.zip"
+   ]
+  },
+  {
+   "tag": "1.41.0-chromium",
+   "name": "Chromium Extension 1.41.0",
+   "published_at": "2026-11-20T02:23:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.41.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.41.0.zip"
+   ]
+  },
+  {
+   "tag": "0.19.0-desktop",
+   "name": "Desktop 0.19.0",
+   "published_at": "2026-11-15T00:46:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.19.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.19.0-1.aarch64.rpm",
+    "Bramble-0.19.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.19.0_aarch64.AppImage",
+    "Bramble_0.19.0_amd64.AppImage",
+    "Bramble_0.19.0_amd64.deb",
+    "Bramble_0.19.0_arm64.deb",
+    "Bramble_0.19.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.31.0-android",
+   "name": "Android 0.31.0",
+   "published_at": "2026-11-15T00:41:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.31.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.31.0.apk"
+   ]
+  },
+  {
+   "tag": "1.37.0-firefox",
+   "name": "Firefox Extension 1.37.0",
+   "published_at": "2026-11-15T00:21:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.37.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.37.0.zip"
+   ]
+  },
+  {
+   "tag": "1.40.0-chromium",
+   "name": "Chromium Extension 1.40.0",
+   "published_at": "2026-11-15T00:19:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.40.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.40.0.zip"
+   ]
+  },
+  {
+   "tag": "0.18.0-desktop",
+   "name": "Desktop 0.18.0",
+   "published_at": "2026-11-13T03:05:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.18.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.18.0-1.aarch64.rpm",
+    "Bramble-0.18.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.18.0_aarch64.AppImage",
+    "Bramble_0.18.0_amd64.AppImage",
+    "Bramble_0.18.0_amd64.deb",
+    "Bramble_0.18.0_arm64.deb",
+    "Bramble_0.18.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.30.0-android",
+   "name": "Android 0.30.0",
+   "published_at": "2026-11-13T03:03:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.30.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.30.0.apk"
+   ]
+  },
+  {
+   "tag": "1.36.0-firefox",
+   "name": "Firefox Extension 1.36.0",
+   "published_at": "2026-11-13T02:51:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.36.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.36.0.zip"
+   ]
+  },
+  {
+   "tag": "1.39.0-chromium",
+   "name": "Chromium Extension 1.39.0",
+   "published_at": "2026-11-13T02:47:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.39.0-chromium",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_chromium_1.39.0.zip"
+   ]
+  },
+  {
+   "tag": "0.17.0-desktop",
+   "name": "Desktop 0.17.0",
+   "published_at": "2026-11-09T02:39:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.17.0-desktop",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "rpm",
+    "tar.gz",
+    "appimage",
+    "deb",
+    "dmg"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "Bramble-0.17.0-1.aarch64.rpm",
+    "Bramble-0.17.0-1.x86_64.rpm",
+    "Bramble.app.tar.gz",
+    "Bramble_0.17.0_aarch64.AppImage",
+    "Bramble_0.17.0_amd64.AppImage",
+    "Bramble_0.17.0_amd64.deb",
+    "Bramble_0.17.0_arm64.deb",
+    "Bramble_0.17.0_universal.dmg"
+   ]
+  },
+  {
+   "tag": "0.29.0-android",
+   "name": "Android 0.29.0",
+   "published_at": "2026-11-09T02:30:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.29.0-android",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_android_0.29.0.apk"
+   ]
+  },
+  {
+   "tag": "1.35.0-firefox",
+   "name": "Firefox Extension 1.35.0",
+   "published_at": "2026-11-09T02:17:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.35.0-firefox",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bramble_firefox_1.35.0.zip"
+   ]
+  }
+ ]
+}

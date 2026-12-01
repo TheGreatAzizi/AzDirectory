@@ -1,0 +1,780 @@
+{
+ "slug": "geluk-pass-winmenu",
+ "id": "geluk/pass-winmenu",
+ "name": "pass-winmenu",
+ "repo_name": "pass-winmenu",
+ "owner": "geluk",
+ "description": "An easy-to-use password manager for Windows, compatible with pass.",
+ "homepage": "",
+ "repo_url": "https://github.com/geluk/pass-winmenu",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1516985?v=4",
+ "icon_url": "https://github.com/geluk.png?size=200",
+ "stars": 425,
+ "forks": 30,
+ "watchers": 5,
+ "open_issues": 14,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "cryptography",
+  "csharp",
+  "gpg",
+  "pass",
+  "password-manager",
+  "password-store",
+  "windows"
+ ],
+ "tags": [
+  "cryptography",
+  "csharp",
+  "gpg",
+  "pass",
+  "password-manager",
+  "password-store",
+  "windows"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2016-03-02T20:08:20Z",
+ "updated_at": "2026-11-19T19:54:46Z",
+ "pushed_at": "2026-08-18T11:15:50Z",
+ "releases_count": 30,
+ "assets_count": 53,
+ "total_downloads": 23575,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.14",
+  "name": "v1.14",
+  "published_at": "2024-01-14T19:38:23Z",
+  "prerelease": false,
+  "url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.14",
+  "assets": [
+   {
+    "name": "pass-winmenu-nogpg.zip",
+    "size": 10694191,
+    "downloads": 3088,
+    "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pass-winmenu-nogpg.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pass-winmenu.zip",
+    "size": 15011435,
+    "downloads": 1653,
+    "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pass-winmenu.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pw.exe",
+    "size": 31145659,
+    "downloads": 728,
+    "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pw.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2016-09-14T14:50:59Z",
+ "last_release_at": "2024-01-14T19:38:23Z",
+ "releases": [
+  {
+   "tag": "v1.14",
+   "name": "v1.14",
+   "published_at": "2024-01-14T19:38:23Z",
+   "created_at": "2024-01-14T15:33:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.14",
+   "body": "## New features - A commmandline `pw.exe` application is now additionally supplied. Like `pass-winmenu`, it expects a `pass-winmenu.yaml` configuration file telling it where to find passwords and how to decrypt them. It is mainly intended for scripting, as a simple alternative to installing `pass` on Windows. ## Changes - Pass-winmenu has now been updated to .NET 6 (#82). - When editing a password, the save button will be disabled if no changes have been made to the file (#121). - The edit window for passwords now has a `Replace` button allowing you to easily replace the password in a file with a newly generated one (#122). - Delay checking for presence of a valid password store directory. This was previously done on startup, but is now done just before the first invocation (#126). ## Bugfixes - Fixed `.gpg` extension mistakenly being included in the `$filename` variable (#120) - Consistently use `\\n` as line terminator in edited password files (#123) Thanks to everyone who submitted issues, and especially @scerzh for submitting several PR's for this release.",
+   "assets": [
+    {
+     "name": "pass-winmenu-nogpg.zip",
+     "size": 10694191,
+     "downloads": 3088,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pass-winmenu-nogpg.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pass-winmenu.zip",
+     "size": 15011435,
+     "downloads": 1653,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pass-winmenu.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pw.exe",
+     "size": 31145659,
+     "downloads": 728,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.14/pw.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.1",
+   "name": "v1.13.1",
+   "published_at": "2022-10-17T16:39:31Z",
+   "created_at": "2022-10-17T16:33:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.13.1",
+   "body": "## End of support for .NET 4.6.2 Starting from the next major version (1.14), pass-winmenu will be retargeted to .NET 6. Along with this, support for Windows 8.1 and older can no longer be guaranteed, and future releases will require you to have the [.NET Desktop Runtime 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) installed. If you expect to run into problems as a result of this change, please let me know by opening an issue. ## Bugfixes - Fixed an issue preventing re-encryption of directories that do not contain any password files, when their subdirectories do contain password files (#105). - Improved detection of the GPG home directory when updating `gpg-agent.conf` - Fixed 'open shell' option not working if GPG or the GPG home directory is located at a path containing an apostrophe. ## Changes - Removed the `pinentry-fix` feature, which was meant to work around a bug GPG, where the pinentry window would not appear in the foreground. This workaround only sometimes managed to fix the issue, but it often still failed. If you run into issues with pinentry not appearing in the foreground, the recommended solution is to install [Gpg4win](https://www.gpg4win.org/) ins…",
+   "assets": [
+    {
+     "name": "pass-winmenu-nogpg.zip",
+     "size": 2626361,
+     "downloads": 1252,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.13.1/pass-winmenu-nogpg.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pass-winmenu.zip",
+     "size": 6939523,
+     "downloads": 969,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.13.1/pass-winmenu.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.13",
+   "name": "v1.13",
+   "published_at": "2022-03-20T19:03:53Z",
+   "created_at": "2022-01-12T12:21:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.13",
+   "body": "## New features - Added support for generating TOTP codes (thanks @colemickens for the initial PR for this!) To use this feature, add a TOTP code to the password metadata like so: ``` TOTP: <secret> ``` You can also directly copy an `otpauth` URL. ``` OTPAUTH: otpauth://otp/account?secret=<secret> ``` To generate a TOTP code, select `generate TOTP code` in the right-click menu of the notification area icon, or create a hotkey binding using `generate-totp-code` as action name. ## Bugfixes - Improved reliability of the hotkey parser (#103)",
+   "assets": [
+    {
+     "name": "pass-winmenu-nogpg.zip",
+     "size": 2273025,
+     "downloads": 986,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.13/pass-winmenu-nogpg.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pass-winmenu.zip",
+     "size": 6586180,
+     "downloads": 573,
+     "url": "https://github.com/geluk/pass-winmenu/releases/download/v1.13/pass-winmenu.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.12.1",
+   "name": "v1.12.1",
+   "published_at": "2021-10-11T19:40:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.12.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.12",
+   "name": "v1.12",
+   "published_at": "2021-09-02T22:02:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.11.1",
+   "name": "v1.11.1",
+   "published_at": "2021-02-06T13:03:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.11.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.11",
+   "name": "v1.11",
+   "published_at": "2020-11-10T18:22:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.10.1",
+   "name": "v1.10.1",
+   "published_at": "2020-03-30T14:59:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.10",
+   "name": "v1.10",
+   "published_at": "2020-03-27T21:32:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "v1.9.1",
+   "published_at": "2019-06-09T22:44:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.9",
+   "name": "v1.9",
+   "published_at": "2019-01-28T00:41:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "v1.8.1",
+   "published_at": "2018-11-04T13:28:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.8",
+   "name": "v1.8",
+   "published_at": "2018-10-27T13:13:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "v1.7.1",
+   "published_at": "2018-08-25T19:14:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.7",
+   "name": "v1.7",
+   "published_at": "2018-04-07T12:53:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.7-pre2",
+   "name": "v1.7-pre2",
+   "published_at": "2018-04-01T16:56:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.7-pre2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.7-pre",
+   "name": "v1.7-pre",
+   "published_at": "2018-04-01T02:42:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.7-pre",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.6.1",
+   "name": "v1.6.1",
+   "published_at": "2017-10-26T10:10:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.6",
+   "name": "v1.6",
+   "published_at": "2017-09-12T09:08:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.6-pre",
+   "name": "v1.6-pre",
+   "published_at": "2017-09-04T12:21:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.6-pre",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-nogpg.zip",
+    "pass-winmenu.zip"
+   ]
+  },
+  {
+   "tag": "v1.5",
+   "name": "v1.5",
+   "published_at": "2017-07-17T18:13:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu-v1.5.zip"
+   ]
+  },
+  {
+   "tag": "v1.4",
+   "name": "v1.4",
+   "published_at": "2017-03-13T16:15:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu-v1.4.zip"
+   ]
+  },
+  {
+   "tag": "v1.4-pre",
+   "name": "v1.4-pre",
+   "published_at": "2017-02-13T21:37:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.4-pre",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu-v1.4-pre.zip"
+   ]
+  },
+  {
+   "tag": "v1.3",
+   "name": "v1.3",
+   "published_at": "2017-01-12T08:41:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.3",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-v1.3.zip",
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v1.3-pre",
+   "name": "v1.3-pre",
+   "published_at": "2017-01-06T02:38:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.3-pre",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "pass-winmenu-v1.3-pre.zip",
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v1.2.1",
+   "name": "v1.2.1",
+   "published_at": "2016-12-09T16:59:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.2.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v1.1",
+   "name": "v1.1",
+   "published_at": "2016-11-11T10:39:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v1.0",
+   "name": "v1.0",
+   "published_at": "2016-10-15T19:14:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v1.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v0.4",
+   "name": "v0.4",
+   "published_at": "2016-09-26T15:05:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v0.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "v0.3.1",
+   "published_at": "2016-09-14T14:50:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/geluk/pass-winmenu/releases/tag/v0.3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pass-winmenu.exe"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "slug": "brisk4t-toothpaste",
+ "id": "Brisk4t/ToothPaste",
+ "name": "ToothPaste",
+ "repo_name": "ToothPaste",
+ "owner": "Brisk4t",
+ "description": "Secure Wireless Data-Transfer over BLE and USB for Passwords, Pentesting and Media Control.",
+ "homepage": "https://www.toothpasteapp.com",
+ "repo_url": "https://github.com/Brisk4t/ToothPaste",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/31730769?v=4",
+ "icon_url": "https://github.com/Brisk4t.png?size=200",
+ "stars": 255,
+ "forks": 21,
+ "watchers": 9,
+ "open_issues": 11,
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "argon2",
+  "atecc608b",
+  "ble",
+  "cryptography",
+  "cybersecurity",
+  "ecdh",
+  "embedded-systems",
+  "encryption",
+  "esp32",
+  "hardware",
+  "infiltration",
+  "keystroke-injection",
+  "mbedtls",
+  "open-source",
+  "password-manager",
+  "pentesting",
+  "usb-hid",
+  "web-ble-api"
+ ],
+ "tags": [
+  "argon2",
+  "atecc608b",
+  "ble",
+  "cryptography",
+  "cybersecurity",
+  "ecdh",
+  "embedded-systems",
+  "encryption",
+  "esp32",
+  "hardware",
+  "infiltration",
+  "keystroke-injection",
+  "mbedtls",
+  "open-source",
+  "password-manager",
+  "pentesting",
+  "usb-hid",
+  "web-ble-api"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2026-02-16T04:43:01Z",
+ "updated_at": "2026-11-29T10:00:51Z",
+ "pushed_at": "2026-09-30T19:51:48Z",
+ "releases_count": 3,
+ "assets_count": 10,
+ "total_downloads": 358,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "bin"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "bin"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.0.0",
+  "name": "v2.0.0",
+  "published_at": "2026-06-01T03:18:36Z",
+  "prerelease": false,
+  "url": "https://github.com/Brisk4t/ToothPaste/releases/tag/v2.0.0",
+  "assets": [
+   {
+    "name": "ToothPasteFirmware_4MB_MBEDTLS_LED10.bin",
+    "size": 795488,
+    "downloads": 76,
+    "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_4MB_MBEDTLS_LED10.bin",
+    "kind": "archive",
+    "format": "bin",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ToothPasteFirmware_4MB_MBEDTLS_LED48.bin",
+    "size": 795488,
+    "downloads": 72,
+    "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_4MB_MBEDTLS_LED48.bin",
+    "kind": "archive",
+    "format": "bin",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ToothPasteFirmware_8MB_ATECC.bin",
+    "size": 806736,
+    "downloads": 73,
+    "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_8MB_ATECC.bin",
+    "kind": "archive",
+    "format": "bin",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ToothPasteFirmware_8MB_MBEDTLS.bin",
+    "size": 795488,
+    "downloads": 84,
+    "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_8MB_MBEDTLS.bin",
+    "kind": "archive",
+    "format": "bin",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-02-16T04:46:37Z",
+ "last_release_at": "2026-06-01T03:18:36Z",
+ "releases": [
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2026-06-01T03:18:36Z",
+   "created_at": "2026-06-01T03:12:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Brisk4t/ToothPaste/releases/tag/v2.0.0",
+   "body": "# Changelog ## Hardware Crypto (ATECC608) - **Added `esp-cryptoauthlib` component**, enabling ATECC608A/B integration for on-chip key operations - **Full hardware ECDH + HKDF** — private key generation and shared-secret derivation; the shared secret goes directly to TempKey and never touches RAM. Key derivation using the ATECC608's on-chip KDF command (`atcab_kdf`), with the PRK staying in TempKey throughout. - **Dual crypto paths** — compile-time `USE_SOFTWARE_CRYPTO` guard selects between PSA/mbedTLS (software) and ATECC608 (hardware) for keygen, ECDH, and HKDF; a log line at startup identifies which mode is active ## Performance - **LRU slot manager** (`SlotManager`) — tracks which ATECC EEPROM slots are in use with a least-recently-used eviction policy, supporting up to 5 paired devices. Keys are reserved before ECDH completes and only committed once the peer public key is known. - **Heap reduction** — minimised dynamic allocations in the crypto and BLE paths - **Logging** — migrated from `Serial.print` to `ESP_LOGx` throughout, giving per-tag log level control and timestamps ## BLE - **Large BLE refactor** — split responsibilities across `ble.cpp`, `ble_auth.cpp`, and `ble_ta…",
+   "assets": [
+    {
+     "name": "ToothPasteFirmware_4MB_MBEDTLS_LED10.bin",
+     "size": 795488,
+     "downloads": 76,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_4MB_MBEDTLS_LED10.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_4MB_MBEDTLS_LED48.bin",
+     "size": 795488,
+     "downloads": 72,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_4MB_MBEDTLS_LED48.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8MB_ATECC.bin",
+     "size": 806736,
+     "downloads": 73,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_8MB_ATECC.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8MB_MBEDTLS.bin",
+     "size": 795488,
+     "downloads": 84,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v2.0.0/ToothPasteFirmware_8MB_MBEDTLS.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "bin"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2026-06-01T03:02:13Z",
+   "created_at": "2026-06-01T02:56:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Brisk4t/ToothPaste/releases/tag/v1.1.0",
+   "body": "## What's Changed * Fix README.md files by @cendern in https://github.com/Brisk4t/ToothPaste/pull/3 * Added Service worker to enable use when offline. by @Ado77 in https://github.com/Brisk4t/ToothPaste/pull/8 ## New Contributors * @cendern made their first contribution in https://github.com/Brisk4t/ToothPaste/pull/3 * @Ado77 made their first contribution in https://github.com/Brisk4t/ToothPaste/pull/8 **Full Changelog**: https://github.com/Brisk4t/ToothPaste/compare/firmware...v1.1.0",
+   "assets": [
+    {
+     "name": "ToothPasteFirmware_4MB_MBEDTLS.bin",
+     "size": 795488,
+     "downloads": 4,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v1.1.0/ToothPasteFirmware_4MB_MBEDTLS.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8MB_ATECC.bin",
+     "size": 806736,
+     "downloads": 5,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v1.1.0/ToothPasteFirmware_8MB_ATECC.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8MB_MBEDTLS.bin",
+     "size": 795488,
+     "downloads": 6,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/v1.1.0/ToothPasteFirmware_8MB_MBEDTLS.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "bin"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "firmware",
+   "name": "Firmware 0.9.0",
+   "published_at": "2026-02-16T04:46:37Z",
+   "created_at": "2026-02-16T04:36:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Brisk4t/ToothPaste/releases/tag/firmware",
+   "body": "ToothPaste receiver device firmware. Flash using esptool. Use the correct flash size to avoid undefined behavior. _Cant imagine anyone needing the PCBv1 version since it maps the led pin to GPIO12 instead of the standard GPIO48 on most dev boards_",
+   "assets": [
+    {
+     "name": "ToothPasteFirmware_4M.bin",
+     "size": 785312,
+     "downloads": 25,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/firmware/ToothPasteFirmware_4M.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8M_Dev.bin",
+     "size": 785312,
+     "downloads": 9,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/firmware/ToothPasteFirmware_8M_Dev.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ToothPasteFirmware_8M_PCBv1.bin",
+     "size": 785312,
+     "downloads": 4,
+     "url": "https://github.com/Brisk4t/ToothPaste/releases/download/firmware/ToothPasteFirmware_8M_PCBv1.bin",
+     "kind": "archive",
+     "format": "bin",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "bin"
+   ],
+   "asset_count": 3
+  }
+ ]
+}

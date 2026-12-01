@@ -1,0 +1,722 @@
+{
+ "slug": "jitpass-jit",
+ "id": "jitpass/jit",
+ "name": "jit",
+ "repo_name": "jit",
+ "owner": "jitpass",
+ "description": "Find the plaintext secrets on your Mac and move them behind Touch ID, injected just in time without breaking the tools that read them. Free and local-first.",
+ "homepage": "https://jitpass.com",
+ "repo_url": "https://github.com/jitpass/jit",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/302428041?v=4",
+ "icon_url": "https://github.com/jitpass.png?size=200",
+ "stars": 165,
+ "forks": 4,
+ "watchers": 3,
+ "open_issues": 2,
+ "language": "Go",
+ "license": "",
+ "topics": [
+  "cli",
+  "developer-tools",
+  "devsecops",
+  "dotenv",
+  "information-security",
+  "macos",
+  "password-manager",
+  "secrets",
+  "secrets-management",
+  "security",
+  "supply-chain-security",
+  "touch-id"
+ ],
+ "tags": [
+  "cli",
+  "developer-tools",
+  "devsecops",
+  "dotenv",
+  "information-security",
+  "macos",
+  "password-manager",
+  "secrets",
+  "secrets-management",
+  "security",
+  "supply-chain-security",
+  "touch-id"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2026-07-13T03:58:28Z",
+ "updated_at": "2026-11-29T18:25:49Z",
+ "pushed_at": "2026-10-05T06:16:52Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 456,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "macos": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "macos": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v2.4.0",
+  "name": "jit 2.4.0",
+  "published_at": "2026-10-03T12:13:04Z",
+  "prerelease": false,
+  "url": "https://github.com/jitpass/jit/releases/tag/v2.4.0",
+  "assets": [
+   {
+    "name": "checksums.txt",
+    "size": 94,
+    "downloads": 15,
+    "url": "https://github.com/jitpass/jit/releases/download/v2.4.0/checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jitpass_darwin_arm64.tar.gz",
+    "size": 6168238,
+    "downloads": 16,
+    "url": "https://github.com/jitpass/jit/releases/download/v2.4.0/jitpass_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-09-17T04:28:14Z",
+ "last_release_at": "2026-10-03T12:13:04Z",
+ "releases": [
+  {
+   "tag": "v2.4.0",
+   "name": "jit 2.4.0",
+   "published_at": "2026-10-03T12:13:04Z",
+   "created_at": "2026-10-03T12:03:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.4.0",
+   "body": "# jit 2.4.0 ## Headline: CLI logins sealed in the vault Cloud CLIs leave refresh tokens in plaintext files, and anyone who copies the file is you, often for weeks. 2.4.0 takes them off disk. - **`jit wrap gcloud`.** The Google Cloud CLI's login is sealed in the vault and unsealed into a private folder only while each command runs. One wrap covers `gcloud`, `bq`, `gsutil` and the docker and git credential helpers, and `kubectl` on GKE goes through `gcloud`. - **`jit wrap az`.** The same for the Azure CLI: its Entra ID refresh tokens and service-principal secrets. - The Azure SDKs, Terraform's `azurerm` and `kubelogin -l azurecli` all borrow the login through `az`, so they're covered too. - Two `az` commands running at once merge their changes instead of overwriting each other. - **AWS SSO and `aws login` sign-ins.** `jit migrate ~/.aws/config` seals both kinds of sign-in. Every AWS tool keeps working, because each credential fetch runs AWS's own CLI on the unsealed login. - New: `jit aws-sso login --profile <p>` signs in straight into the vault (`--remote` over SSH), and `jit aws-sso logout` signs out. - **AWS credential cache in the service.** Fetched AWS credentials are kept in t…",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 94,
+     "downloads": 15,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.4.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jitpass_darwin_arm64.tar.gz",
+     "size": 6168238,
+     "downloads": 16,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.4.0/jitpass_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.7",
+   "name": "v2.3.7",
+   "published_at": "2026-09-30T12:56:45Z",
+   "created_at": "2026-09-30T12:47:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.7",
+   "body": "## Changelog * 025af1dea3cd9ac1030e83088536e8823b347b45 Merge pull request #204 from jitpass/gh-auth-switch * b82a53b8d07e65790b4def1a6a8ba24fcabdb4b0 wrap: review fixes for account commands, docs checked against each tool * 366b0c2ee2a77ebcfc2e5442581432554d162afa wrap: fix railway, circleci and pulumi wraps; say what codex's covers * a44d836823aa151cb8be2ddd8908764c484fba86 wrap: answer a wrapped tool's own account commands * 4946f71b31e0b85192b2c3c65225f1c5a7607055 Merge pull request #203 from jitpass/docs-2.3.6 * 84f0f43c17cc8f926d8e7d8461326827aca4e2ea docs: say what 2.3.6 does, now that the Touch ID dialog is the whole question",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 94,
+     "downloads": 21,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.3.7/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jitpass_darwin_arm64.tar.gz",
+     "size": 6002022,
+     "downloads": 22,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.3.7/jitpass_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.6",
+   "name": "v2.3.6",
+   "published_at": "2026-09-30T07:33:32Z",
+   "created_at": "2026-09-30T05:55:00Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.6",
+   "body": "## Changelog * 7e0e51b8b346a2b2ae8d37fe24df08d973a12fb1 Merge pull request #202 from jitpass/remove-consent-broker * 64e55bf6a74a0dbfc5cbff102ee26a2490a1e407 agent: remove consent brokering, both modes * 87e40e41c2655e3a4fd66e861085ffa908607d65 keystores: back to the plain Touch ID, as 2.3.5 shipped it * b6db3f1717dd2107bffa79ce5bd3a463c5c98444 agent: the trust prompt says what launched the run * 264f84356bfa251ad86eea10a8a2ddd1422e65e2 agent: no name can rewrite the Touch ID sentence * 074de996052689535a8e20c404b78531d4c20f87 agent: an app can show job proposals without brokering consent * 97d77eec500c36db05226d5ae66f8d06cc617805 agent: the Touch ID sentence says who, then what, and no more * 64e85b4db278e706392c5d2f2c538e44fde7b687 secureenclave: ask first only on a real access control, and say when it could not * 486c820d92fd181d97eec72cbbf3c62b2ab95044 secureenclave: a dialog the service can really take down * 34269d040b138122a216f1f12970322123343bbd consent: an approval answers only in the session it was given in * 45cc1e89e52d4d844591316a791e2c7aef1dd9ab Merge pull request #201 from jitpass/consent-review-fixes * e36fed4ea1a82541d43200ac2db5807ca9847e69 Merge pull request #2…",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 94,
+     "downloads": 9,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.3.6/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jitpass_darwin_arm64.tar.gz",
+     "size": 5971813,
+     "downloads": 6,
+     "url": "https://github.com/jitpass/jit/releases/download/v2.3.6/jitpass_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.5",
+   "name": "v2.3.5",
+   "published_at": "2026-09-29T07:17:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.4",
+   "name": "v2.3.4",
+   "published_at": "2026-09-28T19:21:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.3",
+   "name": "v2.3.3",
+   "published_at": "2026-09-28T12:35:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.2",
+   "name": "v2.3.2",
+   "published_at": "2026-09-27T20:37:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "v2.3.1",
+   "published_at": "2026-09-27T19:41:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2026-09-26T18:05:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.8",
+   "name": "v2.2.8",
+   "published_at": "2026-09-24T04:25:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.7",
+   "name": "v2.2.7",
+   "published_at": "2026-09-23T18:55:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.6",
+   "name": "v2.2.6",
+   "published_at": "2026-09-22T16:22:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.5",
+   "name": "v2.2.5",
+   "published_at": "2026-09-21T18:47:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.4",
+   "name": "v2.2.4",
+   "published_at": "2026-09-20T14:35:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.3",
+   "name": "v2.2.3",
+   "published_at": "2026-09-20T11:21:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "v2.2.2",
+   "published_at": "2026-09-20T08:39:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "v2.2.1",
+   "published_at": "2026-09-20T07:35:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "v2.2.0",
+   "published_at": "2026-09-20T07:10:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2026-09-19T13:17:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2026-09-19T11:55:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v2.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "v1.9.0",
+   "published_at": "2026-09-19T09:32:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.9.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "v1.8.1",
+   "published_at": "2026-09-18T14:42:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.8.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "v1.8.0",
+   "published_at": "2026-09-18T13:15:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.8.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "v1.7.0",
+   "published_at": "2026-09-18T09:19:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.6.3",
+   "name": "v1.6.3",
+   "published_at": "2026-09-18T07:57:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.6.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.6.2",
+   "name": "v1.6.2",
+   "published_at": "2026-09-17T16:47:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.6.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.6.1",
+   "name": "v1.6.1",
+   "published_at": "2026-09-17T13:50:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.6.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "v1.6.0",
+   "published_at": "2026-09-17T11:54:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.5.8",
+   "name": "v1.5.8",
+   "published_at": "2026-09-17T07:50:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.5.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v1.5.7",
+   "name": "v1.5.7",
+   "published_at": "2026-09-17T04:28:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jitpass/jit/releases/tag/v1.5.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "jitpass_darwin_arm64.tar.gz"
+   ]
+  }
+ ]
+}
