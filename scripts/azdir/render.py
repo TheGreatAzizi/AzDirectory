@@ -171,13 +171,8 @@ HEADER = """<header class="site-header">
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:menu">☰</button>
     <nav id="site-nav" class="site-nav">
       <a href="{base}browse.html" data-i18n="browse">Browse</a>
-      <a href="{base}browse.html?os=windows" data-os-link="windows">Windows</a>
-      <a href="{base}browse.html?os=linux">Linux</a>
-      <a href="{base}browse.html?os=macos">macOS</a>
-      <a href="{base}browse.html?format=exe">EXE</a>
       <a href="{base}stats.html" data-i18n="stats">Stats</a>
       <a href="{base}about.html" data-i18n="about">About</a>
-      <a href="{base}api.html" data-i18n="api">API</a>
       <a href="{base}contribute.html" data-i18n="contribute">Contribute</a>
       <a href="{upstream}" rel="noopener" target="_blank" class="btn btn-ghost">GitHub</a>
     </nav>
