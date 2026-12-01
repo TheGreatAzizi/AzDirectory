@@ -1,0 +1,670 @@
+{
+ "slug": "jimuzhe-tiez-clipboard",
+ "id": "jimuzhe/tiez-clipboard",
+ "name": "tiez-clipboard",
+ "repo_name": "tiez-clipboard",
+ "owner": "jimuzhe",
+ "description": "TieZ 是一款基于 Tauri 的跨平台剪贴板管理器 / A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows.",
+ "homepage": "https://tiez.name666.top",
+ "repo_url": "https://github.com/jimuzhe/tiez-clipboard",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/89593868?v=4",
+ "icon_url": "https://github.com/jimuzhe.png?size=200",
+ "stars": 3164,
+ "forks": 159,
+ "watchers": 3,
+ "open_issues": 65,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "clipboard-manager",
+  "desktop-app",
+  "macos",
+  "mqtt",
+  "react",
+  "rust",
+  "tauri",
+  "webdav",
+  "windows"
+ ],
+ "tags": [
+  "clipboard-manager",
+  "desktop-app",
+  "macos",
+  "mqtt",
+  "react",
+  "rust",
+  "tauri",
+  "webdav",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2026-03-09T06:49:34Z",
+ "updated_at": "2026-12-01T16:12:02Z",
+ "pushed_at": "2026-11-20T02:55:45Z",
+ "releases_count": 14,
+ "assets_count": 34,
+ "total_downloads": 35772,
+ "platforms": [
+  "windows",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "exe",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz",
+   "zip"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "beta-mac-v1.0.0-rc.1",
+  "name": "TieZ macOS beta v1.0.0-rc.1",
+  "published_at": "2026-10-22T09:31:29Z",
+  "prerelease": true,
+  "url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-mac-v1.0.0-rc.1",
+  "assets": [
+   {
+    "name": "latest.json",
+    "size": 2499,
+    "downloads": 36,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/latest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "TieZ_1.0.0-rc.1_aarch64.dmg",
+    "size": 6009352,
+    "downloads": 60,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_1.0.0-rc.1_aarch64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "TieZ_1.0.0-rc.1_x64.dmg",
+    "size": 6316318,
+    "downloads": 18,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_1.0.0-rc.1_x64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "TieZ_aarch64.app.tar.gz",
+    "size": 5667477,
+    "downloads": 6,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_aarch64.app.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "TieZ_aarch64.app.tar.gz.sig",
+    "size": 400,
+    "downloads": 3,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_aarch64.app.tar.gz.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "TieZ_x64.app.tar.gz",
+    "size": 5925081,
+    "downloads": 6,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_x64.app.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "TieZ_x64.app.tar.gz.sig",
+    "size": 400,
+    "downloads": 3,
+    "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_x64.app.tar.gz.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-03-09T11:31:12Z",
+ "last_release_at": "2026-10-22T09:31:29Z",
+ "releases": [
+  {
+   "tag": "beta-mac-v1.0.0-rc.1",
+   "name": "TieZ macOS beta v1.0.0-rc.1",
+   "published_at": "2026-10-22T09:31:29Z",
+   "created_at": "2026-10-22T03:50:15Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-mac-v1.0.0-rc.1",
+   "body": "> **候选版（rc.1）**：这是 1.0.0 正式版前的候选版，可能还有问题，欢迎在测试群或 [GitHub Issues](https://github.com/jimuzhe/tiez-clipboard/issues) 反馈。测试版会通过「检查更新」收到之后的测试版和正式版。 **相比 beta.8**（上一个公开测试版）：这一版主要是问题修复，另有拖拽、键盘操作和设置上的几项改进。 **新增与改进** - **拖到其他软件**：拖动记录改用系统自己的拖拽。图片、视频和文件拖出去是真实的文件（之前拖进访达或聊天软件没有反应），文字类记录保留格式或链接；拖动时的预览不再发虚。少数嵌在记录里、没有对应文件的旧图片仍按原来的方式拖动。 - **鼠标和方向键共用一个选中**：鼠标移到哪条，方向键就从哪条接着走，同一时间只高亮一条。用方向键时，停着不动的鼠标不会抢走选中，双栏右侧的详情也不会切到鼠标下的记录；移动鼠标后再交回鼠标。关闭「方向键选择」时，鼠标悬停和以前一样。 - 方向键选中记录后，按 Delete（macOS 也可以用 ⌘⌫）删除（已固定的记录不会被删）；Tab / Shift+Tab 切换分类；Shift+Enter 只复制不粘贴，窗口保持打开。 - 纯文本粘贴快捷键粘贴最新复制的一条，不再是置顶的那条；窗口打开并用方向键选中时，粘贴选中的那条。 - 带格式粘贴时一并带上复制时的图片，由目标软件自己选用：聊天软件得到图片，办公软件得到可编辑的表格。 - AI 助手：添加了带 Key 的模型后，没有 Key 的预设任务会自动改用它；DeepSeek 关闭「思考」后不再思考。 - 「打开方式」每种类型都可以改回「系统默认」。 - 历史记录很多时，搜索更快，搜索和删除时界面不再卡顿。 - **磨砂主题**：去掉了叠在系统磨砂材质上的那层灰色，看起来更干净；「面板透明度」现在从 0 开始，往上调会叠加白色（深色模式为黑色），最多约 40%。 **稳定性** - 修复一个罕见的卡死：TieZ 停止记录、不再响应，只能重启。 - 修复复制某些内容时 TieZ 闪退的问题。 - 修复顺序粘贴结束时可能卡死的问题。 - 一条记录读不出来时，不再导致整个列表加载失败。 **剪贴板与粘贴** - 从历史记录打开图片不再提示「内部错误」。数据文件夹换过位置后（比如升级时旧文件夹被改名、恢复了备份），列表里显示的图片可以正常打开；文件确实不在了，提示「文件已被移动或删除」。 - 从 Excel、Word 带格式粘贴时，表格和格式不再丢失。 - 清理规则设为「不记录」时真正不记录；规则里的「=>」和换行会原样保留。 - 复制规则里关闭某个应用的记录后，它的图片、文件和视频也不再记录。 - 编辑过的图片不会因为再次复制原图而被换回去。 - 「另存为」选到原文件时不再把…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 2499,
+     "downloads": 36,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-rc.1_aarch64.dmg",
+     "size": 6009352,
+     "downloads": 60,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_1.0.0-rc.1_aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-rc.1_x64.dmg",
+     "size": 6316318,
+     "downloads": 18,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_1.0.0-rc.1_x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TieZ_aarch64.app.tar.gz",
+     "size": 5667477,
+     "downloads": 6,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_aarch64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TieZ_aarch64.app.tar.gz.sig",
+     "size": 400,
+     "downloads": 3,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_aarch64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "TieZ_x64.app.tar.gz",
+     "size": 5925081,
+     "downloads": 6,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_x64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TieZ_x64.app.tar.gz.sig",
+     "size": 400,
+     "downloads": 3,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-mac-v1.0.0-rc.1/TieZ_x64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "beta-v1.0.0-rc.1",
+   "name": "TieZ Windows beta v1.0.0-rc.1",
+   "published_at": "2026-10-22T09:31:06Z",
+   "created_at": "2026-10-22T03:50:15Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-v1.0.0-rc.1",
+   "body": "> **候选版（rc.1）**：这是 1.0.0 正式版前的候选版，可能还有问题，欢迎在测试群或 [GitHub Issues](https://github.com/jimuzhe/tiez-clipboard/issues) 反馈。测试版会通过「检查更新」收到之后的测试版和正式版。 **相比 beta.8**（上一个公开测试版）：这一版主要是问题修复，另有拖拽、键盘操作和设置上的几项改进。 **新增与改进** - **拖到其他软件**：拖动记录改用系统自己的拖拽。图片、视频和文件拖出去是真实的文件（之前拖进资源管理器或聊天软件没有反应），文字类记录保留格式或链接。少数嵌在记录里、没有对应文件的旧图片仍按原来的方式拖动。 - **鼠标和方向键共用一个选中**：鼠标移到哪条，方向键就从哪条接着走，同一时间只高亮一条。用方向键时，停着不动的鼠标不会抢走选中，双栏右侧的详情也不会切到鼠标下的记录；移动鼠标后再交回鼠标。关闭「方向键选择」时，鼠标悬停和以前一样。 - 方向键选中记录后，按 Delete 删除（已固定的记录不会被删）；Tab / Shift+Tab 切换分类（窗口获得焦点时）；Shift+Enter 只复制不粘贴，窗口保持打开。 - 纯文本粘贴快捷键粘贴最新复制的一条，不再是置顶的那条；窗口打开并用方向键选中时，粘贴选中的那条。 - 带格式粘贴时一并带上复制时的图片，由目标软件自己选用：聊天软件得到图片，办公软件得到可编辑的表格。 - AI 助手：添加了带 Key 的模型后，没有 Key 的预设任务会自动改用它；DeepSeek 关闭「思考」后不再思考。 - 「打开方式」每种类型都可以改回「系统默认」。 - 历史记录很多时，搜索更快，搜索和删除时界面不再卡顿。 - **磨砂主题**：去掉了叠在系统磨砂材质上的那层灰色，看起来更干净；「面板透明度」现在从 0 开始，往上调会叠加白色（深色模式为黑色），最多约 40%。 **稳定性** - 修复一个罕见的卡死：TieZ 停止记录、不再响应，只能重启。 - 修复复制某些内容时 TieZ 闪退的问题。 - 修复顺序粘贴结束时可能卡死的问题。 - 一条记录读不出来时，不再导致整个列表加载失败。 **剪贴板与粘贴** - 从历史记录打开图片不再提示「内部错误」。数据文件夹换过位置后（比如升级时旧文件夹被改名、恢复了备份），列表里显示的图片可以正常打开；文件确实不在了，提示「文件已被移动或删除」。 - 从 Excel、Word 带格式粘贴时，表格和格式不再丢失。 - 清理规则设为「不记录」时真正不记录；规则里的「=>」和换行会原样保留。 - 复制规则里关闭某个应用的记录后，它的图片、文件和视频也不再记录。 - 编辑过的图片不会因为再次复制原图而被换回去。 - 「另存为」选到原文件时不再把文件清空。 - 把长内容拖…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 1402,
+     "downloads": 72,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-rc.1/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-rc.1_x64-setup.exe",
+     "size": 4217118,
+     "downloads": 1217,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-rc.1/TieZ_1.0.0-rc.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-rc.1_x64-setup.exe.sig",
+     "size": 420,
+     "downloads": 21,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-rc.1/TieZ_1.0.0-rc.1_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "beta-v1.0.0-beta.8",
+   "name": "TieZ Windows beta v1.0.0-beta.8",
+   "published_at": "2026-10-17T13:07:53Z",
+   "created_at": "2026-10-17T12:48:33Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-v1.0.0-beta.8",
+   "body": "> **测试版**：这是 1.0.0 的测试版，可能还有问题，欢迎在测试群或 [GitHub Issues](https://github.com/jimuzhe/tiez-clipboard/issues) 反馈。测试版会通过「检查更新」收到之后的测试版和正式版。 **相比 beta.7**：改进 TieZ 对自己写入剪贴板的识别。之前只比对内容，带格式内容（如公式、图片）粘贴时写出的内容和记录不同，会被当成新复制收录，还被记成粘贴目标软件的来源；现在按写入本身识别，粘贴后不再多出多余的记录。「以管理员身份自启」改为不受系统计划任务默认限制（如用电池时不启动、连续运行 3 天后被结束），在笔记本等设备上也能正常生效，下次登录 Windows 时生效。 TieZ 1.0.0 是一次大版本更新，相比上一个公开版本 **Windows v0.3.3（2026-04-11）** 重写了大部分功能。下面按使用场景列出主要变化。 ## Windows 专属 - **重装系统后**：数据文件夹从旧系统带过来时，旧系统加密的密码在新系统上无法读取。TieZ 会正常启动，其他设置都在，读不出的那一项在设置里标红色「!」，点开后重新填写；无法打开的旧密钥文件会改名保留（`master.key.dpapi.unreadable`），不会删除。 - **打开文件夹**：不再在成功打开后仍提示「打开失败」。 - **WPS / Excel 带格式粘贴**：剪贴板改为一次写完，不会再被其他程序中途读取打断而粘贴失败；个别格式写不进去时跳过，不影响粘贴。 - **新图标**：换成与 macOS 一致的新图案，圆角、四周透明。 - **外观**：「磨砂」主题在 Windows 11 22H2 及以上改用真正的亚克力模糊，窗口失去焦点后依然保持（需要在系统设置中开启「透明效果」，拖动时可能略卡）；Windows 11 的窗口边框改由系统绘制，四边完整；不透明的内置主题文字更清晰。 - **开机自启**：自启时不再弹出主窗口；新增「以管理员身份自启」（需要确认一次 UAC，用电池时也能生效）。 - **粘贴方式新增「自动」（默认）**：按目标应用选择按键：QQ、Telegram、微信，以及 Chrome、Edge 等 Chromium 内核的浏览器和应用用 Ctrl+V；Windows Terminal 和命令提示符、PowerShell 用 Ctrl+Shift+V；Git Bash、PuTTY、ConEmu、Firefox 等用 Shift+Insert。选择「Shift+Insert」则所有应用都固定用 Shift+Insert。从旧版升级时，原来的默认设置会自动改为「自动」，使用习惯不变。 - **WPS**：收录带格式内容时不再读取链接类格式，避免个别情况下 WPS 崩溃。 -…",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 1420,
+     "downloads": 11,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-beta.8/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-beta.8_x64-setup.exe",
+     "size": 4193364,
+     "downloads": 221,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-beta.8/TieZ_1.0.0-beta.8_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TieZ_1.0.0-beta.8_x64-setup.exe.sig",
+     "size": 424,
+     "downloads": 6,
+     "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/beta-v1.0.0-beta.8/TieZ_1.0.0-beta.8_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "beta-mac-v1.0.0-beta.8",
+   "name": "TieZ macOS beta v1.0.0-beta.8",
+   "published_at": "2026-10-17T13:07:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-mac-v1.0.0-beta.8",
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "TieZ_1.0.0-beta.8_aarch64.dmg",
+    "TieZ_1.0.0-beta.8_x64.dmg",
+    "TieZ_aarch64.app.tar.gz",
+    "TieZ_x64.app.tar.gz"
+   ]
+  },
+  {
+   "tag": "beta-v1.0.0-beta.6",
+   "name": "TieZ Windows beta v1.0.0-beta.6",
+   "published_at": "2026-10-15T12:34:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-v1.0.0-beta.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TieZ_1.0.0-beta.6_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "beta-mac-v1.0.0-beta.6",
+   "name": "TieZ macOS beta v1.0.0-beta.6",
+   "published_at": "2026-10-15T12:34:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-mac-v1.0.0-beta.6",
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "TieZ_1.0.0-beta.6_aarch64.dmg",
+    "TieZ_1.0.0-beta.6_x64.dmg",
+    "TieZ_aarch64.app.tar.gz",
+    "TieZ_x64.app.tar.gz"
+   ]
+  },
+  {
+   "tag": "beta-mac-v1.0.0-beta.5",
+   "name": "TieZ macOS beta v1.0.0-beta.5",
+   "published_at": "2026-10-15T07:40:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-mac-v1.0.0-beta.5",
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "TieZ_1.0.0-beta.5_aarch64.dmg",
+    "TieZ_1.0.0-beta.5_x64.dmg",
+    "TieZ_aarch64.app.tar.gz",
+    "TieZ_x64.app.tar.gz"
+   ]
+  },
+  {
+   "tag": "beta-v1.0.0-beta.5",
+   "name": "TieZ Windows beta v1.0.0-beta.5",
+   "published_at": "2026-10-15T06:09:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/beta-v1.0.0-beta.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TieZ_1.0.0-beta.5_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "mac-v0.1.3",
+   "name": "TieZ macOS v0.1.3",
+   "published_at": "2026-04-11T11:52:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/mac-v0.1.3",
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "TieZ_0.1.3_aarch64.dmg",
+    "TieZ_0.1.3_x64.dmg",
+    "TieZ_aarch64.app.tar.gz",
+    "TieZ_x64.app.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.3.3",
+   "name": "TieZ v0.3.3",
+   "published_at": "2026-04-11T11:52:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/v0.3.3",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TieZ_0.3.3-portable.zip",
+    "TieZ_0.3.3_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "TieZ v0.3.2",
+   "published_at": "2026-03-22T17:57:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/v0.3.2",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TieZ.0.3.2.zip",
+    "TieZ_0.3.2_x64-setup.exe"
+   ]
+  },
+  {
+   "tag": "mac-v0.1.1",
+   "name": "TieZ macos v0.1.1",
+   "published_at": "2026-03-22T17:46:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/mac-v0.1.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TieZ_0.1.1_mac_apple_silicon.dmg",
+    "TieZ_0.1.1_mac_intel.dmg"
+   ]
+  },
+  {
+   "tag": "mac-v0.1.0",
+   "name": "TieZ macos v0.1.0",
+   "published_at": "2026-03-09T11:52:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/mac-v0.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TieZ_0.1.0_mac_apple_silicon.dmg",
+    "TieZ_0.1.0_mac_intel.dmg"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "TieZ v0.3.1",
+   "published_at": "2026-03-09T11:31:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jimuzhe/tiez-clipboard/releases/tag/v0.3.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TieZ.0.3.1.zip",
+    "TieZ_0.3.1_x64-setup.exe"
+   ]
+  }
+ ]
+}
