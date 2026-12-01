@@ -1,7 +1,7 @@
 {
  "slug": "rust-lang-rust-analyzer",
  "id": "rust-lang/rust-analyzer",
- "name": "Rust Analyzer",
+ "name": "rust-analyzer",
  "repo_name": "rust-analyzer",
  "owner": "rust-lang",
  "description": "A Rust compiler front-end for IDEs",
@@ -9,7 +9,7 @@
  "repo_url": "https://github.com/rust-lang/rust-analyzer",
  "owner_avatar": "https://avatars.githubusercontent.com/u/5430905?v=4",
  "icon_url": "https://github.com/rust-lang.png?size=200",
- "stars": 17032,
+ "stars": 17036,
  "forks": 2310,
  "watchers": 90,
  "open_issues": 1872,
@@ -28,11 +28,11 @@
  "category": "developer-tools",
  "archived": false,
  "created_at": "2017-12-21T19:24:42Z",
- "updated_at": "2026-11-30T22:46:15Z",
+ "updated_at": "2026-12-01T11:31:00Z",
  "pushed_at": "2026-12-01T00:57:27Z",
  "releases_count": 30,
  "assets_count": 90,
- "total_downloads": 272914,
+ "total_downloads": 275894,
  "platforms": [
   "windows"
  ],
@@ -66,7 +66,7 @@
    {
     "name": "rust-analyzer-aarch64-apple-darwin.gz",
     "size": 14383587,
-    "downloads": 2,
+    "downloads": 10,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-apple-darwin.gz",
     "kind": "metadata",
     "format": "gz",
@@ -82,7 +82,7 @@
    {
     "name": "rust-analyzer-aarch64-pc-windows-msvc.zip",
     "size": 16253855,
-    "downloads": 3,
+    "downloads": 8,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-pc-windows-msvc.zip",
     "kind": "archive",
     "format": "zip",
@@ -100,7 +100,7 @@
    {
     "name": "rust-analyzer-aarch64-unknown-linux-gnu.gz",
     "size": 15190455,
-    "downloads": 2,
+    "downloads": 6,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-unknown-linux-gnu.gz",
     "kind": "metadata",
     "format": "gz",
@@ -116,7 +116,7 @@
    {
     "name": "rust-analyzer-alpine-x64.vsix",
     "size": 16802949,
-    "downloads": 3,
+    "downloads": 9,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-alpine-x64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -132,7 +132,7 @@
    {
     "name": "rust-analyzer-arm-unknown-linux-gnueabihf.gz",
     "size": 16029684,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-arm-unknown-linux-gnueabihf.gz",
     "kind": "metadata",
     "format": "gz",
@@ -148,7 +148,7 @@
    {
     "name": "rust-analyzer-darwin-arm64.vsix",
     "size": 15768738,
-    "downloads": 2,
+    "downloads": 6,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-darwin-arm64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -164,7 +164,7 @@
    {
     "name": "rust-analyzer-darwin-x64.vsix",
     "size": 16191431,
-    "downloads": 3,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-darwin-x64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -180,7 +180,7 @@
    {
     "name": "rust-analyzer-i686-pc-windows-msvc.zip",
     "size": 15901574,
-    "downloads": 3,
+    "downloads": 8,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-i686-pc-windows-msvc.zip",
     "kind": "archive",
     "format": "zip",
@@ -198,7 +198,7 @@
    {
     "name": "rust-analyzer-linux-arm64.vsix",
     "size": 16618230,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-arm64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -214,7 +214,7 @@
    {
     "name": "rust-analyzer-linux-armhf.vsix",
     "size": 17345989,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-armhf.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -230,7 +230,7 @@
    {
     "name": "rust-analyzer-linux-x64.vsix",
     "size": 16956625,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-x64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -246,7 +246,7 @@
    {
     "name": "rust-analyzer-no-server.vsix",
     "size": 838546,
-    "downloads": 3,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-no-server.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -258,7 +258,7 @@
    {
     "name": "rust-analyzer-win32-arm64.vsix",
     "size": 17841892,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-win32-arm64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -275,7 +275,7 @@
    {
     "name": "rust-analyzer-win32-x64.vsix",
     "size": 19611017,
-    "downloads": 2,
+    "downloads": 9,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-win32-x64.vsix",
     "kind": "metadata",
     "format": "vsix",
@@ -291,7 +291,7 @@
    {
     "name": "rust-analyzer-x86_64-apple-darwin.gz",
     "size": 15061369,
-    "downloads": 2,
+    "downloads": 7,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-apple-darwin.gz",
     "kind": "metadata",
     "format": "gz",
@@ -307,7 +307,7 @@
    {
     "name": "rust-analyzer-x86_64-pc-windows-msvc.zip",
     "size": 18175131,
-    "downloads": 2,
+    "downloads": 13,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-pc-windows-msvc.zip",
     "kind": "archive",
     "format": "zip",
@@ -325,7 +325,7 @@
    {
     "name": "rust-analyzer-x86_64-unknown-linux-gnu.gz",
     "size": 15755924,
-    "downloads": 5,
+    "downloads": 21,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-unknown-linux-gnu.gz",
     "kind": "metadata",
     "format": "gz",
@@ -341,7 +341,7 @@
    {
     "name": "rust-analyzer-x86_64-unknown-linux-musl.gz",
     "size": 15865998,
-    "downloads": 3,
+    "downloads": 8,
     "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-unknown-linux-musl.gz",
     "kind": "metadata",
     "format": "gz",
@@ -372,7 +372,7 @@
     {
      "name": "rust-analyzer-aarch64-apple-darwin.gz",
      "size": 14383587,
-     "downloads": 2,
+     "downloads": 10,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -388,7 +388,7 @@
     {
      "name": "rust-analyzer-aarch64-pc-windows-msvc.zip",
      "size": 16253855,
-     "downloads": 3,
+     "downloads": 8,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -406,7 +406,7 @@
     {
      "name": "rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "size": 15190455,
-     "downloads": 2,
+     "downloads": 6,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -422,7 +422,7 @@
     {
      "name": "rust-analyzer-alpine-x64.vsix",
      "size": 16802949,
-     "downloads": 3,
+     "downloads": 9,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-alpine-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -438,7 +438,7 @@
     {
      "name": "rust-analyzer-arm-unknown-linux-gnueabihf.gz",
      "size": 16029684,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-arm-unknown-linux-gnueabihf.gz",
      "kind": "metadata",
      "format": "gz",
@@ -454,7 +454,7 @@
     {
      "name": "rust-analyzer-darwin-arm64.vsix",
      "size": 15768738,
-     "downloads": 2,
+     "downloads": 6,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-darwin-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -470,7 +470,7 @@
     {
      "name": "rust-analyzer-darwin-x64.vsix",
      "size": 16191431,
-     "downloads": 3,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-darwin-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -486,7 +486,7 @@
     {
      "name": "rust-analyzer-i686-pc-windows-msvc.zip",
      "size": 15901574,
-     "downloads": 3,
+     "downloads": 8,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-i686-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -504,7 +504,7 @@
     {
      "name": "rust-analyzer-linux-arm64.vsix",
      "size": 16618230,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -520,7 +520,7 @@
     {
      "name": "rust-analyzer-linux-armhf.vsix",
      "size": 17345989,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-armhf.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -536,7 +536,7 @@
     {
      "name": "rust-analyzer-linux-x64.vsix",
      "size": 16956625,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-linux-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -552,7 +552,7 @@
     {
      "name": "rust-analyzer-no-server.vsix",
      "size": 838546,
-     "downloads": 3,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-no-server.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -564,7 +564,7 @@
     {
      "name": "rust-analyzer-win32-arm64.vsix",
      "size": 17841892,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-win32-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -581,7 +581,7 @@
     {
      "name": "rust-analyzer-win32-x64.vsix",
      "size": 19611017,
-     "downloads": 2,
+     "downloads": 9,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-win32-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -597,7 +597,7 @@
     {
      "name": "rust-analyzer-x86_64-apple-darwin.gz",
      "size": 15061369,
-     "downloads": 2,
+     "downloads": 7,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -613,7 +613,7 @@
     {
      "name": "rust-analyzer-x86_64-pc-windows-msvc.zip",
      "size": 18175131,
-     "downloads": 2,
+     "downloads": 13,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -631,7 +631,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "size": 15755924,
-     "downloads": 5,
+     "downloads": 21,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -647,7 +647,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-musl.gz",
      "size": 15865998,
-     "downloads": 3,
+     "downloads": 8,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/nightly/rust-analyzer-x86_64-unknown-linux-musl.gz",
      "kind": "metadata",
      "format": "gz",
@@ -682,7 +682,7 @@
     {
      "name": "rust-analyzer-aarch64-apple-darwin.gz",
      "size": 14382831,
-     "downloads": 1911,
+     "downloads": 2900,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-aarch64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -698,7 +698,7 @@
     {
      "name": "rust-analyzer-aarch64-pc-windows-msvc.zip",
      "size": 16264612,
-     "downloads": 44,
+     "downloads": 54,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-aarch64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -716,7 +716,7 @@
     {
      "name": "rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "size": 15192179,
-     "downloads": 120,
+     "downloads": 171,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -764,7 +764,7 @@
     {
      "name": "rust-analyzer-darwin-arm64.vsix",
      "size": 15768429,
-     "downloads": 20,
+     "downloads": 23,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-darwin-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -780,7 +780,7 @@
     {
      "name": "rust-analyzer-darwin-x64.vsix",
      "size": 16191883,
-     "downloads": 22,
+     "downloads": 23,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-darwin-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -796,7 +796,7 @@
     {
      "name": "rust-analyzer-i686-pc-windows-msvc.zip",
      "size": 15880810,
-     "downloads": 25,
+     "downloads": 30,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-i686-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -846,7 +846,7 @@
     {
      "name": "rust-analyzer-linux-x64.vsix",
      "size": 16954372,
-     "downloads": 35,
+     "downloads": 39,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-linux-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -862,7 +862,7 @@
     {
      "name": "rust-analyzer-no-server.vsix",
      "size": 838546,
-     "downloads": 11,
+     "downloads": 20,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-no-server.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -891,7 +891,7 @@
     {
      "name": "rust-analyzer-win32-x64.vsix",
      "size": 19610253,
-     "downloads": 33,
+     "downloads": 40,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-win32-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -907,7 +907,7 @@
     {
      "name": "rust-analyzer-x86_64-apple-darwin.gz",
      "size": 15061747,
-     "downloads": 100,
+     "downloads": 136,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-x86_64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -923,7 +923,7 @@
     {
      "name": "rust-analyzer-x86_64-pc-windows-msvc.zip",
      "size": 18174482,
-     "downloads": 2040,
+     "downloads": 2926,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-x86_64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -941,7 +941,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "size": 15754079,
-     "downloads": 3361,
+     "downloads": 4832,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -957,7 +957,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-musl.gz",
      "size": 15857756,
-     "downloads": 25,
+     "downloads": 26,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-x86_64-unknown-linux-musl.gz",
      "kind": "metadata",
      "format": "gz",
@@ -992,7 +992,7 @@
     {
      "name": "rust-analyzer-aarch64-apple-darwin.gz",
      "size": 14346545,
-     "downloads": 11753,
+     "downloads": 11894,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-aarch64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -1008,7 +1008,7 @@
     {
      "name": "rust-analyzer-aarch64-pc-windows-msvc.zip",
      "size": 16194559,
-     "downloads": 186,
+     "downloads": 190,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-aarch64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -1026,7 +1026,7 @@
     {
      "name": "rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "size": 15161142,
-     "downloads": 1597,
+     "downloads": 1622,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-aarch64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -1042,7 +1042,7 @@
     {
      "name": "rust-analyzer-alpine-x64.vsix",
      "size": 16740437,
-     "downloads": 38,
+     "downloads": 39,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-alpine-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1058,7 +1058,7 @@
     {
      "name": "rust-analyzer-arm-unknown-linux-gnueabihf.gz",
      "size": 15982975,
-     "downloads": 25,
+     "downloads": 26,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-arm-unknown-linux-gnueabihf.gz",
      "kind": "metadata",
      "format": "gz",
@@ -1074,7 +1074,7 @@
     {
      "name": "rust-analyzer-darwin-arm64.vsix",
      "size": 15735091,
-     "downloads": 79,
+     "downloads": 80,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-darwin-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1090,7 +1090,7 @@
     {
      "name": "rust-analyzer-darwin-x64.vsix",
      "size": 16160666,
-     "downloads": 40,
+     "downloads": 41,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-darwin-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1106,7 +1106,7 @@
     {
      "name": "rust-analyzer-i686-pc-windows-msvc.zip",
      "size": 15848208,
-     "downloads": 69,
+     "downloads": 72,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-i686-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -1124,7 +1124,7 @@
     {
      "name": "rust-analyzer-linux-arm64.vsix",
      "size": 16577212,
-     "downloads": 29,
+     "downloads": 30,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-linux-arm64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1156,7 +1156,7 @@
     {
      "name": "rust-analyzer-linux-x64.vsix",
      "size": 16937189,
-     "downloads": 213,
+     "downloads": 232,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-linux-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1172,7 +1172,7 @@
     {
      "name": "rust-analyzer-no-server.vsix",
      "size": 838546,
-     "downloads": 30,
+     "downloads": 33,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-no-server.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1201,7 +1201,7 @@
     {
      "name": "rust-analyzer-win32-x64.vsix",
      "size": 19582063,
-     "downloads": 115,
+     "downloads": 116,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-win32-x64.vsix",
      "kind": "metadata",
      "format": "vsix",
@@ -1217,7 +1217,7 @@
     {
      "name": "rust-analyzer-x86_64-apple-darwin.gz",
      "size": 15030141,
-     "downloads": 547,
+     "downloads": 550,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-x86_64-apple-darwin.gz",
      "kind": "metadata",
      "format": "gz",
@@ -1233,7 +1233,7 @@
     {
      "name": "rust-analyzer-x86_64-pc-windows-msvc.zip",
      "size": 18147240,
-     "downloads": 8963,
+     "downloads": 9020,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-x86_64-pc-windows-msvc.zip",
      "kind": "archive",
      "format": "zip",
@@ -1251,7 +1251,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "size": 15737791,
-     "downloads": 19923,
+     "downloads": 20339,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-x86_64-unknown-linux-gnu.gz",
      "kind": "metadata",
      "format": "gz",
@@ -1267,7 +1267,7 @@
     {
      "name": "rust-analyzer-x86_64-unknown-linux-musl.gz",
      "size": 15798053,
-     "downloads": 105,
+     "downloads": 107,
      "url": "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-23/rust-analyzer-x86_64-unknown-linux-musl.gz",
      "kind": "metadata",
      "format": "gz",
