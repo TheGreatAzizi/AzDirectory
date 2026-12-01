@@ -275,14 +275,18 @@ pre {
 .app-mono { flex: none; display: block; border-radius: var(--radius-sm); }
 .app-card .app-mono { color: var(--color-accent-emphasis); }
 .app-card .app-body { min-width: 0; flex: 1; }
-.app-card h3 { margin: 0 0 var(--space-1); font-size: 0.95rem; line-height: 1.3; font-weight: 600; }
-.app-card .app-owner { color: var(--color-text-tertiary); font-size: 0.74rem; margin: 0 0 var(--space-2); font-family: var(--mono); }
+.app-card h3 { margin: 0 0 var(--space-1); font-size: 0.95rem; line-height: 1.3; font-weight: 600; overflow-wrap: anywhere; }
+.app-card .app-owner { color: var(--color-text-tertiary); font-size: 0.74rem; margin: 0 0 var(--space-2); font-family: var(--mono); overflow-wrap: anywhere; }
 .app-card .app-desc {
   color: var(--color-text-secondary); font-size: 0.81rem; margin: 0 0 var(--space-2);
   display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
-.app-card .app-meta { color: var(--color-text-tertiary); font-size: 0.74rem; display: flex; gap: var(--space-2); flex-wrap: wrap; font-family: var(--mono); align-items: center; }
-.app-card .app-meta span { display: inline-flex; align-items: center; gap: 4px; }
+.app-card .app-meta { color: var(--color-text-tertiary); font-size: 0.74rem; display: flex; gap: var(--space-2); flex-wrap: wrap; font-family: var(--mono); align-items: center; min-width: 0; max-width: 100%; }
+.app-card .app-meta > span {
+  display: inline-flex; align-items: center; gap: 4px;
+  min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.app-card .app-meta .meta-stars { flex: none; }
 .meta-icon { flex: none; color: var(--color-text-tertiary); }
 .app-stats { display: flex; gap: var(--space-3); flex-wrap: wrap; color: var(--color-text-tertiary); font-size: 0.8rem; margin-top: var(--space-2); font-family: var(--mono); align-items: center; }
 .app-stats > span { display: inline-flex; align-items: center; gap: 4px; }

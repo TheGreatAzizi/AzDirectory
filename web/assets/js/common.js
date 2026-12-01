@@ -102,9 +102,6 @@
 
   function appCard(app) {
     var description = app.description || "";
-    var tags = (app.tags || []).slice(0, 4).map(function (tag) {
-      return "<span>" + escapeHtml(tag) + "</span>";
-    }).join("");
     return "" +
       '<a class="app-card" href="' + base + "app/" + encodeURIComponent(app.slug) + '/">' +
         monogram(app.name) +
@@ -113,10 +110,10 @@
           '<p class="app-owner">' + escapeHtml(app.id) + "</p>" +
           '<p class="app-desc">' + escapeHtml(description) + "</p>" +
           '<div class="badges">' + badges(app.platforms, 4) + "</div>" +
-          '<div class="app-meta"><span><svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>' + formatNumber(app.stars) + "</span>" +
+          '<div class="app-meta">' +
+            '<span class="meta-stars"><svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>' + formatNumber(app.stars) + "</span>" +
             "<span>" + escapeHtml(app.language || "-") + "</span>" +
             (app.license ? "<span>" + escapeHtml(app.license) + "</span>" : "") +
-            (tags ? "<span>" + tags + "</span>" : "") +
           "</div>" +
         "</div>" +
       "</a>";
