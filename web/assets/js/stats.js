@@ -1,49 +1,105 @@
-/* AzDirectory - statistics page */
+/* AzDirectory - statistics page: summary band and a tabbed distribution ledger */
 (function () {
   "use strict";
 
-  function renderBars(target, entries, labelFn) {
-    if (!target) return;
-    var values = Object.keys(entries || {});
-    if (!values.length) { target.innerHTML = '<li class="muted">No data yet.</li>'; return; }
-    var max = Math.max.apply(null, values.map(function (key) { return entries[key]; }));
-    target.innerHTML = values.map(function (key) {
-      var label = labelFn ? labelFn(key) : key;
-      var width = max ? Math.round((entries[key] / max) * 100) : 0;
-      return '<li><span>' + window.Az.escapeHtml(label) + "</span>" +
-        '<span class="bar-track"><span class="bar-fill" style="width:' + width + '%"></span></span>' +
-        '<span class="num">' + window.Az.formatNumber(entries[key]) + "</span></li>";
+  var DIMENSIONS = {
+    platform: { source: "by_platform", label: "platformLabel" },
+    format: { source: "by_format", label: "formatLabel" },
+    category: { source: "by_category", label: "categoryLabel" },
+    arch: { source: "by_arch", label: "plainLabel" },
+    language: { source: "by_language", label: "plainLabel" }
+  };
+
+  function resolveLabel(kind, value) {
+    if (kind === "platformLabel") return window.Az.platformLabel(value);
+    if (kind === "formatLabel") return window.Az.formatLabel(value);
+    if (kind === "categoryLabel") return String(value).replace(/-/g, " ");
+    return String(value);
+  }
+
+  var activeDim = "platform";
+
+  function formatNumber(value) {
+    return window.Az.formatNumber(value);
+  }
+
+  function renderSummary(stats) {
+    var apps = document.getElementById("stat-apps");
+    if (apps) apps.textContent = formatNumber(stats.apps || 0);
+
+    var side = document.getElementById("stat-side");
+    if (!side) return;
+    var platforms = Object.keys(stats.by_platform || {}).length;
+    var formats = Object.keys(stats.by_format || {}).length;
+    var items = [
+      ["releases", stats.releases || 0],
+      ["binary files", stats.assets || 0],
+      ["operating systems", platforms],
+      ["file formats", formats],
+      ["recorded downloads", stats.total_downloads || 0]
+    ];
+    side.innerHTML = items.map(function (item) {
+      return '<div class="summary-item"><dt>' + window.Az.escapeHtml(String(item[0])) +
+        '</dt><dd>' + formatNumber(item[1]) + '</dd></div>';
     }).join("");
   }
 
-  function renderHeadline(stats) {
-    var target = document.getElementById("stats-headline");
-    if (!target || !stats) return;
-    var platforms = Object.keys(stats.by_platform || {}).length;
-    var formats = Object.keys(stats.by_format || {}).length;
-    target.innerHTML =
-      '<div class="stat-box"><strong>' + window.Az.formatNumber(stats.apps || 0) + "</strong><span>applications</span></div>" +
-      '<div class="stat-box"><strong>' + window.Az.formatNumber(stats.releases || 0) + "</strong><span>releases</span></div>" +
-      '<div class="stat-box"><strong>' + window.Az.formatNumber(stats.assets || 0) + "</strong><span>binary files</span></div>" +
-      '<div class="stat-box"><strong>' + window.Az.formatNumber(stats.total_downloads || 0) + "</strong><span>recorded downloads</span></div>" +
-      '<div class="stat-box"><strong>' + platforms + "</strong><span>operating systems</span></div>" +
-      '<div class="stat-box"><strong>' + formats + "</strong><span>file formats</span></div>";
+  function renderLedger(stats, dim) {
+    var config = DIMENSIONS[dim];
+    var body = document.getElementById("ledger-body");
+    if (!body || !config) return;
+
+    var entries = stats[config.source] || {};
+    var keys = Object.keys(entries);
+    if (!keys.length) {
+      body.innerHTML = '<tr><td colspan="3" class="empty">No data for this dimension yet.</td></tr>';
+      return;
+    }
+
+    keys.sort(function (a, b) { return entries[b] - entries[a]; });
+    var max = entries[keys[0]];
+
+    body.innerHTML = keys.map(function (key) {
+      var count = entries[key];
+      var percent = max ? Math.round((count / max) * 100) : 0;
+      var label;
+      try {
+        label = resolveLabel(config.label, key) || key;
+      } catch (error) {
+        label = key;
+      }
+      return '<tr>' +
+        '<td>' + window.Az.escapeHtml(String(label)) + '</td>' +
+        '<td><span class="ledger-bar"><span class="ledger-bar-fill" style="width:' + percent + '%"></span></span></td>' +
+        '<td class="num">' + formatNumber(count) + '</td>' +
+        '</tr>';
+    }).join("");
   }
 
-  function renderAll(stats) {
-    if (!stats) return;
-    renderHeadline(stats);
-    renderBars(document.getElementById("stats-platform"), stats.by_platform, window.Az.platformLabel);
-    renderBars(document.getElementById("stats-format"), stats.by_format, window.Az.formatLabel);
-    renderBars(document.getElementById("stats-category"), stats.by_category, function (value) { return value.replace(/-/g, " "); });
-    renderBars(document.getElementById("stats-arch"), stats.by_arch);
-    renderBars(document.getElementById("stats-language"), stats.by_language);
+  function setupTabs(stats) {
+    var tabs = document.querySelectorAll(".ledger-tab");
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        tabs.forEach(function (other) {
+          other.classList.remove("is-active");
+          other.setAttribute("aria-selected", "false");
+        });
+        tab.classList.add("is-active");
+        tab.setAttribute("aria-selected", "true");
+        activeDim = tab.getAttribute("data-dim");
+        renderLedger(stats, activeDim);
+      });
+    });
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    window.Az.loadStats().then(renderAll).catch(function (error) {
-      var target = document.getElementById("stats-headline");
-      if (target) target.innerHTML = '<p class="empty">Could not load the statistics.</p>';
+    window.Az.loadStats().then(function (stats) {
+      renderSummary(stats);
+      renderLedger(stats, activeDim);
+      setupTabs(stats);
+    }).catch(function () {
+      var body = document.getElementById("ledger-body");
+      if (body) body.innerHTML = '<tr><td colspan="3" class="empty">Could not load the statistics.</td></tr>';
     });
   });
 })();

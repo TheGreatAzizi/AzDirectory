@@ -4,39 +4,55 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / Stats</p>
     <h1>Catalogue statistics</h1>
-    <p class="lead">What is inside the database right now.</p>
+    <p class="lead">What the database contains right now, and how it splits across operating systems, formats, categories and architectures.</p>
   </div>
 </section>
 
 <section class="container section">
-  <div class="stat-grid" id="stats-headline"></div>
+  <div class="summary-band">
+    <div class="summary-focal">
+      <span class="summary-num" id="stat-apps">-</span>
+      <span class="summary-label">applications indexed</span>
+    </div>
+    <dl class="summary-side" id="stat-side"></dl>
+  </div>
 </section>
 
 <section class="container section">
-  <div class="grid-2">
-    <div class="card">
-      <h3>Applications per operating system</h3>
-      <ul class="bar-list" id="stats-platform"></ul>
+  <h2>Distribution</h2>
+  <p class="section-lead">Pick a dimension to see how the catalogue splits. Every bar is proportional to the largest value in that dimension.</p>
+
+  <div class="ledger">
+    <div class="ledger-tabs" role="tablist" aria-label="Distribution dimension">
+      <button class="ledger-tab is-active" role="tab" aria-selected="true" data-dim="platform">Operating system</button>
+      <button class="ledger-tab" role="tab" aria-selected="false" data-dim="format">File format</button>
+      <button class="ledger-tab" role="tab" aria-selected="false" data-dim="category">Category</button>
+      <button class="ledger-tab" role="tab" aria-selected="false" data-dim="arch">Architecture</button>
+      <button class="ledger-tab" role="tab" aria-selected="false" data-dim="language">Language</button>
     </div>
-    <div class="card">
-      <h3>Applications per file format</h3>
-      <ul class="bar-list" id="stats-format"></ul>
-    </div>
-    <div class="card">
-      <h3>Applications per category</h3>
-      <ul class="bar-list" id="stats-category"></ul>
-    </div>
-    <div class="card">
-      <h3>Applications per architecture</h3>
-      <ul class="bar-list" id="stats-arch"></ul>
+
+    <div class="table-wrap ledger-wrap">
+      <table class="ledger-table">
+        <thead>
+          <tr><th>Value</th><th>Share</th><th class="num">Applications</th></tr>
+        </thead>
+        <tbody id="ledger-body">
+          <tr><td colspan="3" class="loading" data-i18n="loading">Loading the catalogue...</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
 <section class="container section">
-  <div class="card">
-    <h3>Most used languages</h3>
-    <ul class="bar-list" id="stats-language"></ul>
+  <div class="prose">
+    <h2>Where these numbers come from</h2>
+    <p>
+      Counters are produced by the same scan that builds the catalogue. Each application is counted
+      once per operating system its release files target, and once per file format it ships, so the
+      dimension totals are larger than the number of applications. The catalogue is refreshed every
+      week, so these figures drift slowly as projects publish new versions.
+    </p>
   </div>
 </section>
 
