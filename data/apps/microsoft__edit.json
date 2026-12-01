@@ -1,0 +1,518 @@
+{
+ "slug": "microsoft-edit",
+ "id": "microsoft/edit",
+ "name": "edit",
+ "repo_name": "edit",
+ "owner": "microsoft",
+ "description": "We all edit.",
+ "homepage": "",
+ "repo_url": "https://github.com/microsoft/edit",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+ "icon_url": "https://github.com/microsoft.png?size=200",
+ "stars": 14830,
+ "forks": 753,
+ "watchers": 77,
+ "open_issues": 164,
+ "language": "Rust",
+ "license": "MIT",
+ "topics": [
+  "editor",
+  "rust",
+  "terminal",
+  "text-editor"
+ ],
+ "tags": [
+  "editor",
+  "rust",
+  "terminal",
+  "text-editor"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2025-03-21T18:58:21Z",
+ "updated_at": "2026-12-01T04:48:14Z",
+ "pushed_at": "2026-11-30T20:37:34Z",
+ "releases_count": 5,
+ "assets_count": 19,
+ "total_downloads": 347027,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "tar.gz",
+  "tar.zst",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "tar.gz",
+   "tar.zst"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v2.0.0",
+  "name": "2.0.0 - A compiler for syntax highlighting!",
+  "published_at": "2026-04-28T16:03:19Z",
+  "prerelease": false,
+  "url": "https://github.com/microsoft/edit/releases/tag/v2.0.0",
+  "assets": [
+   {
+    "name": "edit-2.0.0-aarch64-apple-darwin.tar.gz",
+    "size": 123931,
+    "downloads": 1687,
+    "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-apple-darwin.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edit-2.0.0-aarch64-linux-gnu.tar.gz",
+    "size": 155921,
+    "downloads": 2248,
+    "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edit-2.0.0-aarch64-windows.zip",
+    "size": 1123851,
+    "downloads": 3082,
+    "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edit-2.0.0-x86_64-linux-gnu.tar.gz",
+    "size": 142673,
+    "downloads": 13558,
+    "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edit-2.0.0-x86_64-windows.zip",
+    "size": 1152332,
+    "downloads": 61950,
+    "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-05-18T22:08:01Z",
+ "last_release_at": "2026-04-28T16:03:19Z",
+ "releases": [
+  {
+   "tag": "v2.0.0",
+   "name": "2.0.0 - A compiler for syntax highlighting!",
+   "published_at": "2026-04-28T16:03:19Z",
+   "created_at": "2026-04-28T15:26:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/microsoft/edit/releases/tag/v2.0.0",
+   "body": "⚠️ If you're a package maintainer, please read the last section at the end. # Syntax Highlighting Edit v2 adds the **L**ightweight **S**yntax **H**ighlighter. It has a ~40kB footprint for a dozen languages plus runtime, barely grows with each language added, and runs at >100MB/s. The highlighter is based on a simple programming language that combines regular expressions with explicit control flow. It's designed such that the runtime can be easily ported to other languages, including JavaScript. ![Screenshot of Microsoft Edit with Syntax Highlighting](https://github.com/user-attachments/assets/041f5968-a82b-4cc4-8257-8ac2f65658d7) The list of languages will surely grow over time, and contributions for widely used languages are very welcome. If you're an experienced compiler developer, we'd greatly appreciate any advice and contributions to [the LSH compiler](https://github.com/microsoft/edit/tree/main/crates/lsh). If you're interested in ports of the runtime, please let us know! See you in v3, with the introduction of a tiny CSS parser for UI theming. # Changes * Syntax highlighting (#753, #776, #777, #624, #795)<br>The whole LSH stack: compiler, runtime, integration, and initial l…",
+   "assets": [
+    {
+     "name": "edit-2.0.0-aarch64-apple-darwin.tar.gz",
+     "size": 123931,
+     "downloads": 1687,
+     "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-apple-darwin.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-2.0.0-aarch64-linux-gnu.tar.gz",
+     "size": 155921,
+     "downloads": 2248,
+     "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-2.0.0-aarch64-windows.zip",
+     "size": 1123851,
+     "downloads": 3082,
+     "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-2.0.0-x86_64-linux-gnu.tar.gz",
+     "size": 142673,
+     "downloads": 13558,
+     "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-linux-gnu.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-2.0.0-x86_64-windows.zip",
+     "size": 1152332,
+     "downloads": 61950,
+     "url": "https://github.com/microsoft/edit/releases/download/v2.0.0/edit-2.0.0-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.2.1",
+   "name": "1.2.1",
+   "published_at": "2025-10-15T14:26:15Z",
+   "created_at": "2025-06-17T16:59:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/microsoft/edit/releases/tag/v1.2.1",
+   "body": "This release contains the final binaries that ship with Windows 11 25H2. Linux distributions _**do not**_ need to update to v1.2.1. # Changes * Added an executable icon for Windows (#475, #478)",
+   "assets": [
+    {
+     "name": "edit-1.2.0-aarch64-linux-gnu.tar.zst",
+     "size": 126833,
+     "downloads": 2085,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.1/edit-1.2.0-aarch64-linux-gnu.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.0-x86_64-linux-gnu.tar.zst",
+     "size": 117403,
+     "downloads": 8826,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.1/edit-1.2.0-x86_64-linux-gnu.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.1-aarch64-windows.zip",
+     "size": 913532,
+     "downloads": 2289,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.1/edit-1.2.1-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.1-x86_64-windows.zip",
+     "size": 970468,
+     "downloads": 56149,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.1/edit-1.2.1-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "1.2.0",
+   "published_at": "2025-06-11T21:46:26Z",
+   "created_at": "2025-06-11T21:26:27Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/microsoft/edit/releases/tag/v1.2.0",
+   "body": "As Steve Ballmer famously said: Fixes! Fixes! Fixes! We do one better and also have new features. I expect the rate of releases to rise quadratically from now on. 1.1e19.0 should be out in a few weeks. To Linux package maintainers: We now added an official recommendation for package names to our README. # Changes * The Open/Save file dialog now features filename autocompletion (#185, #464) (thanks @haoruilee) * The encoding picker is now 100% less confusing and has a fuzzy search field (#255) (thanks @b6k)<br>If you couldn't find Shift-JIS before, because we called it \"ibm-943_P15A-2003\", rest easy: It's now called \"Shift_JIS\" as you'd expect. * Control characters are now shown in yellow (#378)<br>This will make it a lot easier to spot them at a glance! * You can now duplicate lines by simply pressing Ctrl+C, Ctrl+V (#405) * We'll now detect if your terminal treats \"ambiguous\" characters as \"wide\" (#406)<br>This may be a welcome change for those of you who use CJK characters on Linux. It also fixes issues with the older Windows Console when you use fonts such as \"MS Gothic\". * Seeking across lines is now up to hundreds of times faster (#408)<br>If you had issues browsing 1GB+ file…",
+   "assets": [
+    {
+     "name": "edit-1.2.0-aarch64-linux-gnu.tar.zst",
+     "size": 126833,
+     "downloads": 53088,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.0/edit-1.2.0-aarch64-linux-gnu.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.0-aarch64-windows.zip",
+     "size": 901784,
+     "downloads": 3963,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.0/edit-1.2.0-aarch64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.0-x86_64-linux-gnu.tar.zst",
+     "size": 117403,
+     "downloads": 13882,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.0/edit-1.2.0-x86_64-linux-gnu.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edit-1.2.0-x86_64-windows.zip",
+     "size": 951931,
+     "downloads": 68457,
+     "url": "https://github.com/microsoft/edit/releases/download/v1.2.0/edit-1.2.0-x86_64-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "1.1.0",
+   "published_at": "2025-05-28T22:02:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/microsoft/edit/releases/tag/v1.1.0",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "edit-1.1.0-aarch64-linux-gnu.tar.zst",
+    "edit-1.1.0-aarch64-windows.zip",
+    "edit-1.1.0-x86_64-linux-gnu.tar.zst",
+    "edit-1.1.0-x86_64-windows.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "1.0.0",
+   "published_at": "2025-05-18T22:08:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/microsoft/edit/releases/tag/v1.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "edit-1.0.0-aarch64-windows.zip",
+    "edit-1.0.0-x86_64-windows.zip"
+   ]
+  }
+ ]
+}

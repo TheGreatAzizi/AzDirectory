@@ -1,0 +1,1198 @@
+{
+ "slug": "fish-shell-fish-shell",
+ "id": "fish-shell/fish-shell",
+ "name": "fish-shell",
+ "repo_name": "fish-shell",
+ "owner": "fish-shell",
+ "description": "The user-friendly command line shell.",
+ "homepage": "https://fishshell.com",
+ "repo_url": "https://github.com/fish-shell/fish-shell",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1828073?v=4",
+ "icon_url": "https://github.com/fish-shell.png?size=200",
+ "stars": 34588,
+ "forks": 2434,
+ "watchers": 275,
+ "open_issues": 596,
+ "language": "Rust",
+ "license": "",
+ "topics": [
+  "fish",
+  "rust",
+  "shell",
+  "terminal"
+ ],
+ "tags": [
+  "fish",
+  "rust",
+  "shell",
+  "terminal"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2012-05-10T03:00:55Z",
+ "updated_at": "2026-12-01T16:03:17Z",
+ "pushed_at": "2026-12-01T15:16:19Z",
+ "releases_count": 30,
+ "assets_count": 142,
+ "total_downloads": 574488,
+ "platforms": [
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "pkg",
+  "tar.xz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.xz",
+   "zip"
+  ],
+  "linux": [
+   "tar.xz"
+  ],
+  "macos": [
+   "pkg"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "4.9.3",
+  "name": "fish 4.9.3",
+  "published_at": "2026-09-08T19:27:08Z",
+  "prerelease": false,
+  "url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.3",
+  "assets": [
+   {
+    "name": "fish-4.9.3-linux-aarch64.tar.xz",
+    "size": 2916008,
+    "downloads": 7268,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fish-4.9.3-linux-x86_64.tar.xz",
+    "size": 3217572,
+    "downloads": 143109,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fish-4.9.3.app.zip",
+    "size": 17049060,
+    "downloads": 3158,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.app.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fish-4.9.3.pkg",
+    "size": 23868345,
+    "downloads": 22114,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fish-4.9.3.tar.xz",
+    "size": 2628460,
+    "downloads": 10575,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fish-4.9.3.tar.xz.asc",
+    "size": 687,
+    "downloads": 654,
+    "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-12-05T14:41:19Z",
+ "last_release_at": "2026-09-08T19:27:08Z",
+ "releases": [
+  {
+   "tag": "4.9.3",
+   "name": "fish 4.9.3",
+   "published_at": "2026-09-08T19:27:08Z",
+   "created_at": "2026-09-08T18:53:36Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.3",
+   "body": "This release fixes another macOS issue where dead keys, for example the two-key sequence `\",space` on the US International keyboard layout would incorrectly insert space ([#12979](https://github.com/fish-shell/fish-shell/issues/12979)). --- A GPG signature for `fish-4.9.3.tar.xz` using [this key](https://github.com/krobelus.gpg) is available as `fish-4.9.3.tar.xz.asc`. The files called `fish-4.9.3-linux-*.tar.xz` contain [standalone fish binaries](https://github.com/fish-shell/fish-shell/?tab=readme-ov-file#building-fish-with-cargo) for any Linux with the given CPU architecture.",
+   "assets": [
+    {
+     "name": "fish-4.9.3-linux-aarch64.tar.xz",
+     "size": 2916008,
+     "downloads": 7268,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.3-linux-x86_64.tar.xz",
+     "size": 3217572,
+     "downloads": 143109,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.3.app.zip",
+     "size": 17049060,
+     "downloads": 3158,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.3.pkg",
+     "size": 23868345,
+     "downloads": 22114,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fish-4.9.3.tar.xz",
+     "size": 2628460,
+     "downloads": 10575,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.3.tar.xz.asc",
+     "size": 687,
+     "downloads": 654,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "tar.xz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "4.9.2",
+   "name": "fish 4.9.2",
+   "published_at": "2026-09-05T11:15:05Z",
+   "created_at": "2026-09-05T10:34:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.2",
+   "body": "This release corrects the fix for macOS terminals from 4.9.1 ([#12973](https://github.com/fish-shell/fish-shell/issues/12973)) --- A GPG signature for `fish-4.9.2.tar.xz` using [this key](https://github.com/krobelus.gpg) is available as `fish-4.9.2.tar.xz.asc`. The files called `fish-4.9.2-linux-*.tar.xz` contain [standalone fish binaries](https://github.com/fish-shell/fish-shell/?tab=readme-ov-file#building-fish-with-cargo) for any Linux with the given CPU architecture.",
+   "assets": [
+    {
+     "name": "fish-4.9.2-linux-aarch64.tar.xz",
+     "size": 2916104,
+     "downloads": 310,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2-linux-aarch64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.2-linux-x86_64.tar.xz",
+     "size": 3214148,
+     "downloads": 1109,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2-linux-x86_64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.2.app.zip",
+     "size": 17050556,
+     "downloads": 136,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.2.pkg",
+     "size": 23875306,
+     "downloads": 360,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fish-4.9.2.tar.xz",
+     "size": 2628824,
+     "downloads": 2011,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.2.tar.xz.asc",
+     "size": 687,
+     "downloads": 43,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.2/fish-4.9.2.tar.xz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "tar.xz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "4.9.1",
+   "name": "fish 4.9.1",
+   "published_at": "2026-09-04T11:42:57Z",
+   "created_at": "2026-09-04T11:36:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.1",
+   "body": "This release fixes the following problems identified in fish 4.9.0: - On non-default keyboard layouts, fish executed bindings for physical keys instead of only bindings for the layout’s key. For example, on the Dvorak layout, typing `s` would insert `;` because there is a default binding for `;` ([#12968](https://github.com/fish-shell/fish-shell/issues/12968)). - When typing `space` to accept a character entered via certain IMEs, fish would insert a space instead of the desired character, which has been fixed ([#12974](https://github.com/fish-shell/fish-shell/issues/12974)). - On macOS terminals, keys like `option`-`l` would execute bindings for `alt`-`l` instead of the historical behavior of inserting a character (like `@` on a German layout) ([#12973](https://github.com/fish-shell/fish-shell/issues/12973)). --- A GPG signature for `fish-4.9.1.tar.xz` using [this key](https://github.com/krobelus.gpg) is available as `fish-4.9.1.tar.xz.asc`. The files called `fish-4.9.1-linux-*.tar.xz` contain [standalone fish binaries](https://github.com/fish-shell/fish-shell/?tab=readme-ov-file#building-fish-with-cargo) for any Linux with the given CPU architecture.",
+   "assets": [
+    {
+     "name": "fish-4.9.1-linux-aarch64.tar.xz",
+     "size": 2914956,
+     "downloads": 118,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1-linux-aarch64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.1-linux-x86_64.tar.xz",
+     "size": 3214176,
+     "downloads": 517,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1-linux-x86_64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.1.app.zip",
+     "size": 17050050,
+     "downloads": 38,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.1.pkg",
+     "size": 23875025,
+     "downloads": 126,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "fish-4.9.1.tar.xz",
+     "size": 2628532,
+     "downloads": 1417,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "fish-4.9.1.tar.xz.asc",
+     "size": 687,
+     "downloads": 25,
+     "url": "https://github.com/fish-shell/fish-shell/releases/download/4.9.1/fish-4.9.1.tar.xz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "tar.xz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "4.9.0",
+   "name": "fish 4.9.0",
+   "published_at": "2026-09-03T16:51:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.9.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.9.0-linux-aarch64.tar.xz",
+    "fish-4.9.0-linux-x86_64.tar.xz",
+    "fish-4.9.0.app.zip",
+    "fish-4.9.0.pkg",
+    "fish-4.9.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.8.1",
+   "name": "fish 4.8.1",
+   "published_at": "2026-07-13T23:48:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.8.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.8.1-linux-aarch64.tar.xz",
+    "fish-4.8.1-linux-x86_64.tar.xz",
+    "fish-4.8.1.app.zip",
+    "fish-4.8.1.pkg",
+    "fish-4.8.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.8.0",
+   "name": "fish 4.8.0",
+   "published_at": "2026-06-24T10:07:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.8.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.8.0-linux-aarch64.tar.xz",
+    "fish-4.8.0-linux-x86_64.tar.xz",
+    "fish-4.8.0.app.zip",
+    "fish-4.8.0.pkg",
+    "fish-4.8.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.7.1",
+   "name": "fish 4.7.1",
+   "published_at": "2026-05-07T16:58:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.7.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.7.1-linux-aarch64.tar.xz",
+    "fish-4.7.1-linux-x86_64.tar.xz",
+    "fish-4.7.1.app.zip",
+    "fish-4.7.1.pkg",
+    "fish-4.7.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.7.0",
+   "name": "fish 4.7.0",
+   "published_at": "2026-05-06T06:51:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.7.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.7.0-linux-aarch64.tar.xz",
+    "fish-4.7.0-linux-x86_64.tar.xz",
+    "fish-4.7.0.app.zip",
+    "fish-4.7.0.pkg",
+    "fish-4.7.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.6.0",
+   "name": "fish 4.6.0",
+   "published_at": "2026-03-28T05:16:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.6.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.6.0-linux-aarch64.tar.xz",
+    "fish-4.6.0-linux-x86_64.tar.xz",
+    "fish-4.6.0.app.zip",
+    "fish-4.6.0.pkg",
+    "fish-4.6.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.5.0",
+   "name": "fish 4.5.0",
+   "published_at": "2026-02-17T00:53:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.5.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.5.0-linux-aarch64.tar.xz",
+    "fish-4.5.0-linux-x86_64.tar.xz",
+    "fish-4.5.0.app.zip",
+    "fish-4.5.0.pkg",
+    "fish-4.5.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.4.0",
+   "name": "fish 4.4.0",
+   "published_at": "2026-02-03T01:39:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.4.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.4.0-linux-aarch64.tar.xz",
+    "fish-4.4.0-linux-x86_64.tar.xz",
+    "fish-4.4.0.app.zip",
+    "fish-4.4.0.pkg",
+    "fish-4.4.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.3.3",
+   "name": "fish 4.3.3",
+   "published_at": "2026-01-07T07:52:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.3",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.3.3-linux-aarch64.tar.xz",
+    "fish-4.3.3-linux-x86_64.tar.xz",
+    "fish-4.3.3.app.zip",
+    "fish-4.3.3.pkg",
+    "fish-4.3.3.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.3.2",
+   "name": "fish 4.3.2",
+   "published_at": "2025-12-30T16:42:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.2",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.3.2-linux-aarch64.tar.xz",
+    "fish-4.3.2-linux-x86_64.tar.xz",
+    "fish-4.3.2.app.zip",
+    "fish-4.3.2.pkg",
+    "fish-4.3.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.3.1",
+   "name": "fish 4.3.1",
+   "published_at": "2025-12-28T16:16:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.3.1-linux-aarch64.tar.xz",
+    "fish-4.3.1-linux-x86_64.tar.xz",
+    "fish-4.3.1.app.zip",
+    "fish-4.3.1.pkg",
+    "fish-4.3.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.3.0",
+   "name": "fish 4.3.0",
+   "published_at": "2025-12-28T09:45:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.3.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.3.0-linux-aarch64.tar.xz",
+    "fish-4.3.0-linux-x86_64.tar.xz",
+    "fish-4.3.0.app.zip",
+    "fish-4.3.0.pkg",
+    "fish-4.3.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.2.1",
+   "name": "fish 4.2.1",
+   "published_at": "2025-11-13T12:32:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.2.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.2.1-linux-aarch64.tar.xz",
+    "fish-4.2.1-linux-x86_64.tar.xz",
+    "fish-4.2.1.app.zip",
+    "fish-4.2.1.pkg",
+    "fish-4.2.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.2.0",
+   "name": "fish 4.2.0",
+   "published_at": "2025-11-10T09:18:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.2.0",
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "fish-4.2.0-linux-aarch64.tar.xz",
+    "fish-4.2.0-linux-x86_64.tar.xz",
+    "fish-4.2.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.1.2",
+   "name": "fish 4.1.2",
+   "published_at": "2025-10-07T21:20:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.2",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.1.2-linux-aarch64.tar.xz",
+    "fish-4.1.2-linux-x86_64.tar.xz",
+    "fish-4.1.2.app.zip",
+    "fish-4.1.2.pkg",
+    "fish-4.1.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.1.1",
+   "name": "fish 4.1.1",
+   "published_at": "2025-09-30T17:50:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.1",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.1.1-linux-aarch64.tar.xz",
+    "fish-4.1.1-linux-x86_64.tar.xz",
+    "fish-4.1.1.app.zip",
+    "fish-4.1.1.pkg",
+    "fish-4.1.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.1.0",
+   "name": "fish 4.1.0",
+   "published_at": "2025-09-27T20:41:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.1.0",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.1.0-linux-aarch64.tar.xz",
+    "fish-4.1.0-linux-x86_64.tar.xz",
+    "fish-4.1.0.app.zip",
+    "fish-4.1.0.pkg",
+    "fish-4.1.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.9",
+   "name": "fish 4.0.9",
+   "published_at": "2025-09-27T20:17:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.9",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.9-linux-aarch64.tar.xz",
+    "fish-4.0.9-linux-x86_64.tar.xz",
+    "fish-4.0.9.app.zip",
+    "fish-4.0.9.pkg",
+    "fish-4.0.9.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.8",
+   "name": "fish 4.0.8",
+   "published_at": "2025-09-18T08:19:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.8",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.8-linux-aarch64.tar.xz",
+    "fish-4.0.8-linux-x86_64.tar.xz",
+    "fish-4.0.8.app.zip",
+    "fish-4.0.8.pkg",
+    "fish-4.0.8.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.6",
+   "name": "fish 4.0.6",
+   "published_at": "2025-09-12T10:30:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.6",
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "tar.xz",
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.6-linux-aarch64.tar.xz",
+    "fish-4.0.6-linux-x86_64.tar.xz",
+    "fish-4.0.6.app.zip",
+    "fish-4.0.6.pkg",
+    "fish-4.0.6.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.2",
+   "name": "fish 4.0.2 (released April 20, 2025)",
+   "published_at": "2025-04-20T13:35:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.2",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.2.app.zip",
+    "fish-4.0.2.pkg",
+    "fish-4.0.2.tar.xz",
+    "fish-static-aarch64-4.0.2.tar.xz",
+    "fish-static-amd64-4.0.2.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.1",
+   "name": "fish 4.0.1 (released March 12, 2025)",
+   "published_at": "2025-03-13T03:25:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.1",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.1.app.zip",
+    "fish-4.0.1.pkg",
+    "fish-4.0.1.tar.xz",
+    "fish-static-aarch64-4.0.1.tar.xz",
+    "fish-static-x86_64-4.0.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0.0",
+   "name": "fish 4.0.0 (released February 27, 2025)",
+   "published_at": "2025-02-27T13:03:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0.0",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0.0.app.zip",
+    "fish-4.0.0.pkg",
+    "fish-4.0.0.tar.xz",
+    "fish-static-aarch64-4.0.0.tar.xz",
+    "fish-static-amd64-4.0.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "4.0b1",
+   "name": "fish 4.0b1 (released December 17, 2024)",
+   "published_at": "2024-12-17T15:22:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/4.0b1",
+   "platforms": [
+    "any",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "fish-4.0b1.app.zip",
+    "fish-4.0b1.pkg",
+    "fish-4.0b1.tar.xz",
+    "fish-static-linux-aarch64.tar.xz",
+    "fish-static-linux-x86_64.tar.xz"
+   ]
+  },
+  {
+   "tag": "3.7.1",
+   "name": "fish 3.7.1 (released March 19, 2024)",
+   "published_at": "2024-03-19T05:29:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/3.7.1",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "fish-3.7.1.app.zip",
+    "fish-3.7.1.pkg",
+    "fish-3.7.1.tar.xz"
+   ]
+  },
+  {
+   "tag": "3.7.0",
+   "name": "fish 3.7.0 (released January 1, 2024)",
+   "published_at": "2024-01-01T15:28:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/3.7.0",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "fish-3.7.0.app.zip",
+    "fish-3.7.0.pkg",
+    "fish-3.7.0.tar.xz"
+   ]
+  },
+  {
+   "tag": "3.6.4",
+   "name": "fish 3.6.4 (released December 5, 2023)",
+   "published_at": "2023-12-05T14:41:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/fish-shell/fish-shell/releases/tag/3.6.4",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg",
+    "tar.xz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "fish-3.6.4.app.zip",
+    "fish-3.6.4.pkg",
+    "fish-3.6.4.tar.xz"
+   ]
+  }
+ ]
+}

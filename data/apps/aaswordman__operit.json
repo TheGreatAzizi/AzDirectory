@@ -1,0 +1,646 @@
+{
+ "slug": "aaswordman-operit",
+ "id": "AAswordman/Operit",
+ "name": "Operit",
+ "repo_name": "Operit",
+ "owner": "AAswordman",
+ "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent",
+ "homepage": "https://operit.app",
+ "repo_url": "https://github.com/AAswordman/Operit",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/66207760?v=4",
+ "icon_url": "https://github.com/AAswordman.png?size=200",
+ "stars": 9966,
+ "forks": 892,
+ "watchers": 50,
+ "open_issues": 221,
+ "language": "Kotlin",
+ "license": "LGPL-3.0",
+ "topics": [
+  "agent",
+  "ai",
+  "android",
+  "compose",
+  "kotlin",
+  "llama",
+  "llm",
+  "mnn",
+  "terminal"
+ ],
+ "tags": [
+  "agent",
+  "ai",
+  "android",
+  "compose",
+  "kotlin",
+  "llama",
+  "llm",
+  "mnn",
+  "terminal"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2025-03-15T04:24:12Z",
+ "updated_at": "2026-12-01T16:17:22Z",
+ "pushed_at": "2026-11-18T19:48:56Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 2687858,
+ "platforms": [
+  "android"
+ ],
+ "formats": [
+  "apk"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v1.12.2",
+  "name": "Operit AI V1.12.2",
+  "published_at": "2026-09-18T04:20:29Z",
+  "prerelease": false,
+  "url": "https://github.com/AAswordman/Operit/releases/tag/v1.12.2",
+  "assets": [
+   {
+    "name": "app-release.apk",
+    "size": 404265417,
+    "downloads": 799626,
+    "url": "https://github.com/AAswordman/Operit/releases/download/v1.12.2/app-release.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-05-11T09:58:53Z",
+ "last_release_at": "2026-09-18T04:20:29Z",
+ "releases": [
+  {
+   "tag": "v1.12.2",
+   "name": "Operit AI V1.12.2",
+   "published_at": "2026-09-18T04:20:29Z",
+   "created_at": "2026-09-18T02:30:36Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.12.2",
+   "body": "本次更新重点围绕模型兼容性、工具调用、聊天稳定性和数据管理展开，同时补充 ToolPkg、统计、恢复与性能监控能力。 ## 增加 - 新增 Token 用量账本、统计看板、活动视图、价格覆盖、缓存命中率、生成速度和安全删除能力 - 新增独立 TTS/STT 服务档案，支持创建、复制、切换、删除和旧配置迁移 - 新增按窗口或指定日期范围重建聊天记忆 - Compose DSL 文件选择器新增文档、图片、视频、媒体、目录和相机模式 - 新增 `AiChat`、`AdaptiveSidePanel`、Compose DSL 对话框和聊天消息长按菜单 - 新增 DeepSeek Harness 运行时侧栏和完整 ToolPkg 运行时支持 - 新增 MiniMax、OpenCode Zen/Go、xAI Grok 和 OpenAI Codex OAuth 提供商，并支持 Codex 配额查询和 PDF 输入 - 新增按提供商和模型动态配置思考深度，补充 DeepSeek Responses、Qwen、Gemini 等端点规则 - 新增 DeepSeek Responses Web Search、服务端工具记录和 reasoning 回放 - ToolPkg 新增版本化 API、包依赖、加载顺序、运行态 Hook、消息持久化 Hook 和聊天消息菜单 - 新增数据库、DataStore 配置健康检查和手动修复流程，并在修复前归档原始文件 - 新增主进程、插件 QuickJS、终端和设备 CPU/内存/网络性能监控 - 新增日语本地化、xAI 绘图自定义 API 地址、ToolPkg Logo 和已选聊天记录导出 ## 修复 - 修复并行或分段工具结果在流式展示、历史记录和下一轮请求中的顺序不一致问题 - 修复 Claude、DeepSeek、Gemini、Kimi、OpenAI 等 Provider 的工具调用与结果配对问题 - 修复未匹配工具结果被误报为“用户取消”，并补充缺失结果的诊断信息 - 修复 DeepSeek Responses commentary/reasoning 回放、工具历史和正文流式输出问题 - 修复 OpenAI Responses 中 `video_url`/`input_video` 内容丢失问题 - 修复长工具结果、超大聊天导出、被中断的流式回复和多工具结果被提前丢弃的问题 - 修复群聊编排重复发送用户消息，以及消息变体事件使用旧快照的问题 - 修复 Compose DSL 文本框光标跳动、复制预览回弹、输入法遮挡和 Markdown 表格链接点击问题 - 修复 MCP 工具发现成功后未及时注册，以及并发权限描述注册的数据竞争 - 修复媒体能力测试把“已连通”误判为“能力已验证”的问题 - 修复浏览器桌面 viewport、截图尺寸、…",
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 404265417,
+     "downloads": 799626,
+     "url": "https://github.com/AAswordman/Operit/releases/download/v1.12.2/app-release.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.12.1",
+   "name": "Operit AI V1.12.1",
+   "published_at": "2026-08-08T20:33:14Z",
+   "created_at": "2026-08-08T20:00:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.12.1",
+   "body": "本次更新重点围绕角色与记忆、插件开发、远程协议、市场发布和聊天稳定性展开。用户资料升级为 Markdown 档案，角色主题可以独立管理；ToolPkg 新增 WASM 与消息 Hook，远程 MCP 和 A2A 接入；同时修复长消息、流式渲染、取消生成、待发队列和市场修订等问题。 ## 增加 - 用户资料升级为可自由编辑和预览的 Markdown 档案，并支持自动更新开关、锁定和自定义记忆提取规则 - 角色卡和角色组可以分别保存主题；主题编辑支持草稿、目标切换确认和未保存修改保护 - 新增独立的聊天标题生成模型配置，可根据第一条消息自动生成标题 - 工具提示、ToolPkg 和 Skill 支持拖拽排序；长粘贴文本可以自动转换为文本附件 - 消息复制新增“纯文本 / Markdown 源码”模式，表格、代码块、链接和公式可以转换为可读文本 - 远程 MCP 支持 Streamable HTTP、SSE、Bearer Token、自定义 Header、工具分页和结构化结果 - 外部 HTTP 服务新增 A2A 1.0，支持消息发送、流式输出、任务查询、取消和订阅 - ToolPkg 新增 `wasm_modules` 和 `ToolPkg.wasm.call()`，支持 `i32`、`i64`、`f32`、`f64` 参数及多返回值，并支持 AssemblyScript `abort` - ToolPkg 新增 `message_persisted` 消息持久化 Hook；聊天输入、Prompt 和 Summary 前置 Hook 增加整轮时间限制，默认 10 秒，可配置为 1–60 秒 - 新增角色卡管理工具，以及截图、聊天消息范围读取、指定终端会话操作和带地址的定位接口 - 市场发布支持直接上传文件或选择已有 GitHub Release 文件，并支持审核退回后的修订发布 - Worldbook 示例新增分组管理、条目复制、角色卡多绑定和分组删除处理 - 新增罗马尼亚语，并补充多种既有语言中的市场、工作流和设置文本 ## 修复 - 修复多个模型服务中思考内容丢失、工具调用 ID 不稳定、历史工具调用无法正确重放等问题 - 修复五档思考深度在 Claude、DeepSeek、Gemini、NVIDIA、OpenRouter、Qwen 等服务中的映射问题 - 修复切换角色卡后，发送、重新生成或记忆处理仍可能使用错误角色的问题 - 修复取消生成时部分回复、Token 和耗时信息丢失，以及旧任务干扰新一轮生成的问题 - 修复切换聊天或页面重组后待发送消息丢失、错发到其他聊天的问题 - 修复超大消息和消息分支无法正常读取、导出或参与记忆处理的问题 - 修复流式工具调用被截断、末尾内容不刷新、Markdown 节点错误复用和表格滚动位置重置的问题 - 修复自动续写误…",
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 402201560,
+     "downloads": 643825,
+     "url": "https://github.com/AAswordman/Operit/releases/download/v1.12.1/app-release.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.12.0",
+   "name": "Operit AI V1.12.0",
+   "published_at": "2026-07-01T14:47:17Z",
+   "created_at": "2026-07-01T09:57:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.12.0",
+   "body": "本次更新重点围绕新市场、工具能力、聊天体验和稳定性展开。统一市场继续重构，新增音乐、蓝牙、系统操作和语音相关工具，聊天附件、滚动导航和历史加载更稳定，同时补充多语言、崩溃恢复、安全配置和模型兼容性修复。 ## 增加 - 新增统一市场的浏览、详情、作者、管理和发布流程，市场项目、安装状态、统计、审核状态和 GitHub 发布链路更完整 - 新增音乐播放工具和播放队列工具，支持通过工具调用控制音乐播放，并同步补充 JS/TypeScript 类型声明 - 新增蓝牙设备工具和更多系统操作工具，扩展 `system_tools` 示例包和工具开发文档 - 新增 Mimo 语音、Doubao TTS、MIMO TTS 声音克隆和 TTS 排队播放能力 - 新增工具 Hook 拦截能力，工具包可以参与工具生命周期处理 - 新增长 MCP 结果保存为文件的能力，避免超长工具结果直接挤占聊天内容 - 新增崩溃后的数据恢复流程和启动隔离机制，异常后更容易进入修复界面 - 新增自定义总结提示词设置，并支持在设置页中自动保存 - 新增 HTTP/WebUI 自定义 bearer token 设置，方便外部访问时配置鉴权 - 新增 Claude 1 小时 prompt cache 配置、群组编排模式和基于时间戳的聊天历史加载 - 新增韩语本地化，并继续补充西班牙语、葡萄牙语等语言资源 ## 修复 - 修复 `grep_code` 在复杂目录中过度处理 ripgrep 结果的问题 - 修复 Claude Opus 4.8/4.7 thinking 参数不兼容导致请求失败的问题 - 修复云端 embedding endpoint 校验不准确的问题 - 修复 DashScope 兼容模式音频识别可能返回 400 的问题 - 修复自定义总结提示词不会自动保存的问题 - 修复默认配置中硬编码 DeepSeek API Key 的安全问题 - 修复进程限制页面按钮文字可能溢出的问题 - 修复模型提供商显示名称不一致的问题 - 修复中文文案中重复出现“未”的问题 - 修复新市场发布、统计、审核状态、详情页和多语言文案中的多处问题 ## 优化 - 聊天滚动到底部功能整合进滚动导航器，Android 和 Web Chat 的长历史浏览体验更一致 - 附件状态管理重构，重复附件文件名会被去重，图片附件处理也更稳定 - 默认显示角色名和用户名，多角色聊天、群组编排和历史定位更清晰 - 主题设置页拆分为多个 Tab，背景、基础、聊天、输入和界面设置更容易维护 - 工具选择弹窗增加工具描述，管理员更容易理解每个工具的用途 - Markdown、表格、代码块和文本选择体验继续改进，长内容展示更稳定 - 工具包运行时管理拆分为加载器和管理器，工作区变更追踪与附件处理更清晰 - 模型服务、OpenAI/Qwen…",
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 398753547,
+     "downloads": 855239,
+     "url": "https://github.com/AAswordman/Operit/releases/download/v1.12.0/app-release.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.11.0",
+   "name": "Operit AI V1.11.0",
+   "published_at": "2026-05-16T11:45:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.11.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.10.1",
+   "name": "Operit AI V1.10.1",
+   "published_at": "2026-04-17T09:44:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.10.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "Operit AI V1.10.0",
+   "published_at": "2026-03-18T13:27:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.10.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "Operit AI V1.9.1",
+   "published_at": "2026-02-20T07:53:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.9.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "Operit AI V1.9.0",
+   "published_at": "2026-02-16T17:49:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.9.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "Operit AI V1.8.1",
+   "published_at": "2026-02-03T05:33:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.8.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "Operit AI V1.8.0",
+   "published_at": "2026-01-12T16:52:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.8.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "Operit AI V1.7.1",
+   "published_at": "2025-12-31T14:35:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.7.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "Operit AI V1.7.0",
+   "published_at": "2025-12-19T09:41:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.7.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.6.4",
+   "name": "Operit AI V1.6.4",
+   "published_at": "2025-12-12T06:09:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.6.4",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.6.3",
+   "name": "Operit AI V1.6.3",
+   "published_at": "2025-12-07T14:26:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.6.3",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.6.2",
+   "name": "Operit AI V1.6.2",
+   "published_at": "2025-11-22T07:36:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.6.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.6.1",
+   "name": "Operit AI V1.6.1",
+   "published_at": "2025-11-16T05:46:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.6.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "Operit AI V1.6.0",
+   "published_at": "2025-10-21T06:36:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.6.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.5.2",
+   "name": "Operit AI V1.5.2",
+   "published_at": "2025-10-05T07:34:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.5.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.5.1",
+   "name": "Operit AI V1.5.1",
+   "published_at": "2025-09-25T11:01:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.5.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "Operit AI V1.5.0",
+   "published_at": "2025-09-20T06:51:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.5.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.4.0",
+   "name": "Operit AI V1.4.0",
+   "published_at": "2025-09-01T13:41:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.4.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "Operit AI V1.3.0",
+   "published_at": "2025-08-04T09:24:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.3.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.2.3",
+   "name": "Operit AI V1.2.3",
+   "published_at": "2025-07-25T17:38:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.2.3",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.2.2",
+   "name": "Operit AI V1.2.2",
+   "published_at": "2025-07-14T17:13:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.2.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "Operit AI V1.2.0",
+   "published_at": "2025-07-04T09:52:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.2.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.7",
+   "name": "Operit AI V1.1.7",
+   "published_at": "2025-06-19T09:48:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.1.7",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.5",
+   "name": "Operit AI V1.1.5",
+   "published_at": "2025-06-04T09:15:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.1.5",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.3",
+   "name": "Operit AI V1.1.3",
+   "published_at": "2025-05-28T05:17:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.1.3",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "Operit AI V1.1.2",
+   "published_at": "2025-05-19T08:30:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.1.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2025-05-11T09:58:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AAswordman/Operit/releases/tag/v1.1.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-release.apk"
+   ]
+  }
+ ]
+}
