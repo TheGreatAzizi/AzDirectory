@@ -49,7 +49,7 @@ python scripts/build_site.py --serve --open
 3. **Do not break the classifier tests.** Every new rule needs a case in
    `tests/test_classify.py`.
 4. **Paths in the generated HTML are relative** (`../../assets/...`), because
-   the site is served from a sub-directory (`/AzDirectory-/`). Use the `base`
+   the site is served from a sub-directory (`/AzDirectory/`). Use the `base`
    variable of the page instead of an absolute path.
 5. **The website has no build step and no external CDN.** Plain HTML, CSS and
    ES5-compatible JavaScript only.

@@ -14,7 +14,7 @@ What is rendered
 ``data/``                      a copy of the catalogue for the browser UI
 
 All paths inside the generated HTML are relative, so the site works from a
-sub-directory (``/AzDirectory-/``) and from ``file://`` as well.
+sub-directory (``/AzDirectory/``) and from ``file://`` as well.
 """
 
 from __future__ import annotations
@@ -180,7 +180,6 @@ HEADER = """<header class="site-header">
       <a href="{base}api.html" data-i18n="api">API</a>
       <a href="{base}contribute.html" data-i18n="contribute">Contribute</a>
       <a href="{upstream}" rel="noopener" target="_blank" class="btn btn-ghost">GitHub</a>
-      <button class="lang-toggle" data-lang-toggle title="Switch language">EN / فارسی</button>
     </nav>
   </div>
 </header>"""
@@ -694,7 +693,7 @@ def build_site(
         slug = category.get("slug", "")
         if not slug:
             continue
-        label = category.get("en", slug)
+        label = category.get("label") or category.get("en") or slug
         page = render_listing_page(
             title=f"{label} open source software - {SITE_NAME}",
             description=f"Open source {label} projects published on GitHub Releases.",

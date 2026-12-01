@@ -40,34 +40,34 @@ SITE_LANG = "en"
 SITE_AUTHOR = "TheGreatAzizi"
 
 #: The GitHub repository that hosts the project (used for links in the UI).
-UPSTREAM_REPO = "https://github.com/TheGreatAzizi/AzDirectory-"
+UPSTREAM_REPO = "https://github.com/TheGreatAzizi/AzDirectory"
 
 #: Where the deployed site lives.
-SITE_URL = "https://thegreatazizi.github.io/AzDirectory-"
+SITE_URL = "https://thegreatazizi.github.io/AzDirectory"
 
 # --------------------------------------------------------------------------- #
 # Categories
 # --------------------------------------------------------------------------- #
 
-#: slug -> (english label, persian label, icon key)
-CATEGORY_DEFINITIONS: dict[str, dict[str, str]] = {
-    "developer-tools": {"en": "Developer Tools", "fa": "ابزارهای توسعه", "icon": "code"},
-    "ai-ml": {"en": "AI & Machine Learning", "fa": "هوش مصنوعی و یادگیری ماشین", "icon": "robot"},
-    "productivity": {"en": "Productivity", "fa": "بهره‌وری", "icon": "bolt"},
-    "multimedia": {"en": "Multimedia", "fa": "چندرسانه‌ای", "icon": "play"},
-    "graphics": {"en": "Graphics & Design", "fa": "گرافیک و طراحی", "icon": "palette"},
-    "games": {"en": "Games", "fa": "بازی‌ها", "icon": "gamepad"},
-    "internet": {"en": "Internet & Network", "fa": "اینترنت و شبکه", "icon": "globe"},
-    "communication": {"en": "Communication", "fa": "ارتباطات", "icon": "chat"},
-    "security": {"en": "Security & Privacy", "fa": "امنیت و حریم خصوصی", "icon": "shield"},
-    "utilities": {"en": "Utilities & System", "fa": "ابزارهای سیستمی", "icon": "wrench"},
-    "science": {"en": "Science & Research", "fa": "علم و پژوهش", "icon": "flask"},
-    "education": {"en": "Education", "fa": "آموزش", "icon": "book"},
-    "servers": {"en": "Servers & Infrastructure", "fa": "سرور و زیرساخت", "icon": "server"},
-    "office": {"en": "Office & Documents", "fa": "دفتر و اسناد", "icon": "doc"},
-    "audio": {"en": "Audio", "fa": "صدا", "icon": "music"},
-    "video": {"en": "Video", "fa": "ویدیو", "icon": "film"},
-    "other": {"en": "Other", "fa": "سایر", "icon": "package"},
+#: slug -> English display label of the category.
+CATEGORY_DEFINITIONS: dict[str, str] = {
+    "developer-tools": "Developer Tools",
+    "ai-ml": "AI & Machine Learning",
+    "productivity": "Productivity",
+    "multimedia": "Multimedia",
+    "graphics": "Graphics & Design",
+    "games": "Games",
+    "internet": "Internet & Network",
+    "communication": "Communication",
+    "security": "Security & Privacy",
+    "utilities": "Utilities & System",
+    "science": "Science & Research",
+    "education": "Education",
+    "servers": "Servers & Infrastructure",
+    "office": "Office & Documents",
+    "audio": "Audio",
+    "video": "Video",
+    "other": "Other",
 }
 
 #: Maps GitHub topics to a category slug.

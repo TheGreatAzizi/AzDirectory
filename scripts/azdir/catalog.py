@@ -48,52 +48,21 @@ MAX_CATALOG_RELEASES = 3
 #: Maximum length of the release notes that are stored.
 MAX_BODY_LENGTH = 1200
 
-_ACRONYMS = {
-    "cli": "CLI",
-    "api": "API",
-    "ui": "UI",
-    "ide": "IDE",
-    "sdk": "SDK",
-    "html": "HTML",
-    "css": "CSS",
-    "js": "JS",
-    "sql": "SQL",
-    "os": "OS",
-    "db": "DB",
-    "ai": "AI",
-    "ml": "ML",
-    "llm": "LLM",
-    "vpn": "VPN",
-    "ftp": "FTP",
-    "ssh": "SSH",
-    "pdf": "PDF",
-    "gpu": "GPU",
-    "cpu": "CPU",
-    "ffmpeg": "FFmpeg",
-    "obs": "OBS",
-    "dav": "DAV",
-    "rss": "RSS",
-    "tts": "TTS",
-    "stt": "STT",
-    "ocr": "OCR",
-}
-
 
 def pretty_name(repo_name: str) -> str:
-    """Turn ``my-cool_app`` into ``My Cool App`` (keeping known acronyms)."""
-    words = re.split(r"[-_\s.]+", repo_name.strip())
-    parts: list[str] = []
-    for word in words:
-        if not word:
-            continue
-        lower = word.lower()
-        if lower in _ACRONYMS:
-            parts.append(_ACRONYMS[lower])
-        elif word.isupper() and len(word) > 1:
-            parts.append(word)
-        else:
-            parts.append(word[:1].upper() + word[1:])
-    return " ".join(parts) or repo_name
+    """Turn ``my_cool_app`` into ``my cool app``.
+
+    The original capitalisation of the repository name is kept on purpose.
+    Brands such as ``yt-dlp``, ``v2rayN``, ``llama.cpp`` or ``fzf`` only look
+    right when they are written the way their author wrote them - turning them
+    into ``Yt Dlp`` or ``V2rayn`` would be a lie.
+    """
+    name = repo_name.strip()
+    if not name:
+        return repo_name
+    if "_" in name:
+        name = name.replace("_", " ")
+    return name
 
 
 def infer_category(topics: Iterable[str], description: str, seed_category: str | None = None) -> str:

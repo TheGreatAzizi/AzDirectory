@@ -369,7 +369,7 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
         "apps": len(records),
         "categories": categories,
         "platforms": {key: value for key, value in PLATFORM_LABELS.items()},
-        "source_repository": "https://github.com/TheGreatAzizi/AzDirectory-",
+        "source_repository": "https://github.com/TheGreatAzizi/AzDirectory",
     }
     write_json(META_FILE, meta_payload)
 

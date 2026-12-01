@@ -20,7 +20,7 @@ from typing import Any
 
 from .util import utcnow
 
-USER_AGENT = "AzDirectory/1.0 (+https://github.com/TheGreatAzizi/AzDirectory-)"
+USER_AGENT = "AzDirectory/1.0 (+https://github.com/TheGreatAzizi/AzDirectory)"
 
 
 class GitHubError(RuntimeError):

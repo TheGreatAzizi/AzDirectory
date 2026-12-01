@@ -11,9 +11,9 @@ browsable, searchable catalogue. Every release file is classified by
 > `.deb` / `.rpm` / `.snap` / Flatpak, macOS `.dmg` / `.pkg`, Android `.apk`,
 > iOS `.ipa`, Java `.jar`, WebAssembly and plain archives are all indexed.
 
-* **Website:** <https://thegreatazizi.github.io/AzDirectory-/>
-* **Repository:** <https://github.com/TheGreatAzizi/AzDirectory-/>
-* **Public JSON API:** <https://thegreatazizi.github.io/AzDirectory-/data/catalog.json>
+* **Website:** <https://thegreatazizi.github.io/AzDirectory/>
+* **Repository:** <https://github.com/TheGreatAzizi/AzDirectory>
+* **Public JSON API:** <https://thegreatazizi.github.io/AzDirectory/data/catalog.json>
 
 ---
 
@@ -24,7 +24,7 @@ browsable, searchable catalogue. Every release file is classified by
 | **Operating systems** | Windows, Linux, macOS, Android, iOS, BSD, Java, WebAssembly, portable builds without an OS marker |
 | **Formats** | EXE, MSI, MSIX, APPX, AppImage, DEB, RPM, Snap, Flatpak, DMG, PKG, APK, IPA, JAR, WASM, Python wheels, ZIP, tar.gz, 7z and more |
 | **Architectures** | x86_64, ARM64, x86, ARM, RISC-V, universal, any |
-| **Languages** | English and Persian, with a light and a dark theme |
+| **Language** | English |
 | **Freshness** | The database is rebuilt automatically every six hours by GitHub Actions |
 | **Dependencies** | The scanner uses the Python standard library only - no `pip install` needed |
 
@@ -81,7 +81,7 @@ site/               the generated website (not committed)
 ## Local development
 
 ```bash
-git clone https://github.com/TheGreatAzizi/AzDirectory-.git
+git clone https://github.com/TheGreatAzizi/AzDirectory.git
 cd AzDirectory-
 
 # run the classifier tests
@@ -146,4 +146,4 @@ The code of AzDirectory is released under the [MIT licence](LICENSE). The
 catalogued projects keep their own licences - AzDirectory only stores metadata
 and links back to the original repository.
 
-[`scheduled`]: https://github.com/TheGreatAzizi/AzDirectory-/actions/workflows/scan.yml
+[`scheduled`]: https://github.com/TheGreatAzizi/AzDirectory/actions/workflows/scan.yml
