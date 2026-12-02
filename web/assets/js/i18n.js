@@ -79,7 +79,7 @@
     platform_any: "Any / portable",
     hero_kicker: "An index of GitHub Releases",
     hero_title: "Every application published on GitHub, filed by OS and format",
-    hero_lead: "AzDirectory reads the release pages of thousands of GitHub projects and classifies every file by operating system, architecture and package format - EXE, MSI, AppImage, DEB, RPM, DMG, PKG, APK and more.",
+    hero_lead: "AzDirectory reads the release pages of thousands of GitHub projects and classifies every file by operating system, architecture and package format - EXE, MSI, AppImage, DEB, RPM, DMG, PKG, APK and more. Bootable installation media, such as an Ubuntu, Armbian or CoreELEC image, is catalogued too.",
     hero_cta: "Browse the index",
     hero_hint: "Press / to jump to the search field",
     stat_apps: "indexed applications",
