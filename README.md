@@ -122,6 +122,7 @@ that folder works just as well.
 | Workflow | What it does |
 |---|---|
 | [`scan.yml`](.github/workflows/scan.yml) | Every Thursday and Friday: scan GitHub Releases, rebuild `data/`, validate it and commit the result. |
+| [`scan-os.yml`](.github/workflows/scan-os.yml) | **Manual only** (`workflow_dispatch`): hunt for operating systems - runs every discovery query of the `os` group instead of the weekly round-robin, then commits what it finds. |
 | [`pages.yml`](.github/workflows/pages.yml) | Render `site/` and deploy it to GitHub Pages. |
 | [`validate.yml`](.github/workflows/validate.yml) | On every push and pull request: run the tests, validate the data and render the site. |
 
@@ -139,6 +140,14 @@ access token as the `GH_TOKEN` repository secret.
 2. **Auto-discovery** (`seeds/discovery.yml`) runs a list of GitHub search
    queries. Every run picks the next query, adds what it finds to the candidate
    list and remembers its position in `data/state/discovery.json`.
+Queries carry a `group` tag, and the [`scan-os.yml`](.github/workflows/scan-os.yml)
+workflow runs the whole `os` group at once - that is how you ask for more
+operating systems without waiting for the weekly round-robin:
+
+```bash
+python scripts/scan.py --discovery-group os      # every os query
+python scripts/scan.py --discovery-ids topic-iso # one specific query
+```
 3. **The scanner** reads the releases of every candidate, classifies the assets
    and writes the result to `data/`.
 

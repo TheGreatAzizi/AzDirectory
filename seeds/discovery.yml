@@ -158,23 +158,54 @@ queries:
     sort: stars
 
   - id: topic-iso
+    group: os
     q: "topic:iso archived:false stars:>50"
     sort: stars
   - id: topic-operating-system
+    group: os
     q: "topic:operating-system archived:false stars:>30"
     sort: stars
   - id: topic-linux-distribution
+    group: os
     q: "topic:linux-distribution archived:false stars:>100"
     sort: stars
   - id: topic-distro
+    group: os
     q: "topic:distro archived:false stars:>200"
     sort: stars
   - id: topic-livecd
+    group: os
     q: "topic:livecd archived:false stars:>50"
     sort: stars
   - id: topic-bootable
+    group: os
     q: "topic:bootable archived:false stars:>100"
     sort: stars
   - id: topic-firmware
     q: "topic:firmware archived:false stars:>500"
+    sort: stars
+
+  - id: topic-rescue-disk
+    group: os
+    q: "topic:rescue-disk archived:false stars:>50"
+    sort: stars
+  - id: topic-sbc
+    group: os
+    q: "topic:single-board-computer archived:false stars:>200"
+    sort: stars
+  - id: os-in-name
+    group: os
+    q: "operating system in:name,description archived:false stars:>100"
+    sort: stars
+  - id: linux-distribution-in-readme
+    group: os
+    q: "linux distribution in:name,description,readme archived:false stars:>150"
+    sort: stars
+  - id: bootable-image-in-name
+    group: os
+    q: "bootable in:name,description archived:false stars:>100"
+    sort: stars
+  - id: live-image-in-name
+    group: os
+    q: "live image in:name,description archived:false stars:>100"
     sort: stars

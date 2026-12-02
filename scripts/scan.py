@@ -33,6 +33,16 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--discovery-per-query", type=int, default=100, help="repositories fetched per discovery query")
     parser.add_argument("--rescan-hours", type=int, default=24, help="re-scan a repository after this many hours")
     parser.add_argument("--no-discovery", action="store_true", help="disable auto-discovery")
+    parser.add_argument(
+        "--discovery-group",
+        default="",
+        help="run only the discovery queries of this group (e.g. 'os' for the operating system hunt)",
+    )
+    parser.add_argument(
+        "--discovery-ids",
+        default="",
+        help="run only these discovery ids (comma separated, e.g. 'topic-iso,topic-livecd')",
+    )
     parser.add_argument("--no-cache", action="store_true", help="ignore the local HTTP cache")
     parser.add_argument("--cache-ttl", type=int, default=21600, help="cache lifetime in seconds")
     parser.add_argument("--quiet", action="store_true", help="less output")
@@ -50,6 +60,8 @@ def main(argv: list[str] | None = None) -> int:
         discovery_per_query=args.discovery_per_query,
         rescan_hours=args.rescan_hours,
         discover=not args.no_discovery,
+        discovery_group=args.discovery_group,
+        discovery_ids=args.discovery_ids,
         verbose=not args.quiet,
     )
 

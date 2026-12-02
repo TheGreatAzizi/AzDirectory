@@ -43,6 +43,12 @@ class ScanOptions:
     discovery_file: Path = DISCOVERY_FILE
     data_dir: Path = DATA_DIR
     state_file: Path = DISCOVERY_STATE_FILE
+    #: Only run the discovery queries whose ``group`` matches (e.g. ``os`` for
+    #: the operating-system hunt).  Empty means "every query".
+    discovery_group: str = ""
+    #: Only run these discovery ids (comma separated).  Empty means "every
+    #: query".  Both filters are used together when both are set.
+    discovery_ids: str = ""
     max_repos: int = 500
     max_seconds: int = 2400
     discovery_per_query: int = 100
@@ -112,9 +118,35 @@ def load_discovery_queries(path: Path) -> list[dict[str, Any]]:
                 "id": query.get("id") or f"query-{index}",
                 "q": query["q"],
                 "sort": query.get("sort", "stars"),
+                #: Queries can be grouped ("os" for the operating system hunt),
+                #: so a workflow can run only the part it cares about.
+                "group": str(query.get("group") or ""),
             }
         )
     return result
+
+
+def selected_queries(
+    queries: list[dict[str, Any]], *, group: str = "", ids: str = "",
+) -> list[dict[str, Any]]:
+    """Filter the discovery queries for this run.
+
+    Empty ``group`` and empty ``ids`` mean "every query".  A group such as
+    ``os`` selects the queries that hunt for operating systems, which is what
+    the manual ``scan-os.yml`` workflow uses.
+    """
+    wanted_ids = {item.strip() for item in (ids or "").split(",") if item.strip()}
+    wanted_group = (group or "").strip()
+    if not wanted_ids and not wanted_group:
+        return queries
+    chosen: list[dict[str, Any]] = []
+    for query in queries:
+        if wanted_ids and query["id"] not in wanted_ids:
+            continue
+        if wanted_group and query.get("group") != wanted_group:
+            continue
+        chosen.append(query)
+    return chosen
 
 
 def load_categories(path: Path) -> list[dict[str, Any]]:
@@ -162,7 +194,10 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
 
     seeds = load_seeds(options.seeds_file)
     categories = load_categories(options.categories_file)
-    queries = load_discovery_queries(options.discovery_file)
+    all_queries = load_discovery_queries(options.discovery_file)
+    queries = selected_queries(
+        all_queries, group=options.discovery_group, ids=options.discovery_ids,
+    )
     state = load_state(options.state_file)
 
     log(options, f"AzDirectory scan - {len(seeds)} seed repositories, {len(queries)} discovery queries")
@@ -174,29 +209,38 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
     discovered_now: list[str] = []
     if options.discover and queries:
         cursor = int(state.get("query_cursor", 0)) % len(queries)
-        query = queries[cursor]
-        log(options, f"discovering with query [{query['id']}] {query['q']}")
-        try:
-            results = client.search_repositories(
-                query["q"],
-                per_page=min(100, max(10, options.discovery_per_query)),
-                max_pages=1,
-                sort=query.get("sort", "stars"),
-            )
-            for item in results:
-                full_name = (item.get("full_name") or "").lower()
-                if not full_name or full_name in seeds:
-                    continue
-                if full_name in state["repos"] and state["repos"][full_name].get("source") == "discovery":
-                    continue
-                discovered_now.append(full_name)
-            report.discovered = len(discovered_now)
-            log(options, f"  discovered {len(discovered_now)} new candidate repositories")
-        except (GitHubError, RateLimitError) as exc:
-            report.messages.append(f"discovery failed: {exc}")
-            log(options, f"  discovery failed: {exc}")
-        state["query_cursor"] = (cursor + 1) % len(queries)
-        state.setdefault("query_runs", {})[query["id"]] = int(state.get("query_runs", {}).get(query["id"], 0)) + 1
+        # A focused run (``--discovery-group os``) walks every selected query
+        # so one manual run covers the whole theme; the regular scan keeps its
+        # round-robin behaviour of one query per run.
+        focused = bool(options.discovery_group or options.discovery_ids)
+        order = list(range(len(queries)))
+        if not focused:
+            order = [cursor]
+        for index in order:
+            query = queries[index]
+            log(options, f"discovering with query [{query['id']}] {query['q']}")
+            try:
+                results = client.search_repositories(
+                    query["q"],
+                    per_page=min(100, max(10, options.discovery_per_query)),
+                    max_pages=1,
+                    sort=query.get("sort", "stars"),
+                )
+                for item in results:
+                    full_name = (item.get("full_name") or "").lower()
+                    if not full_name or full_name in seeds:
+                        continue
+                    if full_name in state["repos"] and state["repos"][full_name].get("source") == "discovery":
+                        continue
+                    if full_name not in discovered_now:
+                        discovered_now.append(full_name)
+                report.discovered = len(discovered_now)
+                log(options, f"  discovered {len(discovered_now)} new candidate repositories so far")
+            except (GitHubError, RateLimitError) as exc:
+                report.messages.append(f"discovery failed: {exc}")
+                log(options, f"  discovery failed: {exc}")
+            state.setdefault("query_runs", {})[query["id"]] = int(state.get("query_runs", {}).get(query["id"], 0)) + 1
+            state["query_cursor"] = (index + 1) % len(queries)
 
     # ------------------------------------------------------------------ #
     # 2. build the work list

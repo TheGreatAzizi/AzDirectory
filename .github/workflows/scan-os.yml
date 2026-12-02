@@ -1,0 +1,120 @@
+name: Hunt for operating systems
+
+# Manually run discovery for operating systems only.
+#
+# The regular scan walks the whole theme list one query per week, so the
+# operating systems grow slowly and the category stays small.  This workflow
+# ignores the round-robin and runs every discovery query of the ``os`` group
+# in one go, which is how you ask for more distributions and bootable
+# installation media.
+#
+# Nothing else runs: the seeds are skipped when a repository is already on
+# the site, so the only work left is the new candidates these queries find.
+# Use it whenever the "Operating Systems & Images" category looks thin.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_repos:
+        description: "Maximum number of repositories to scan in this run"
+        required: false
+        default: "120"
+      discovery_per_query:
+        description: "Results fetched per discovery query"
+        required: false
+        default: "100"
+      discovery_ids:
+        description: "Optional: comma separated query ids to run instead of the whole os group"
+        required: false
+        default: ""
+      dry_run:
+        description: "Only report what would change, do not commit"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan-os
+  cancel-in-progress: false
+
+env:
+  PYTHONIOENCODING: utf-8
+  AZDIR_REQUEST_TIMEOUT: "45"
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover and scan operating systems
+        run: |
+          ARGS="--no-cache --max-repos ${{ inputs.max_repos }} \
+              --discovery-per-query ${{ inputs.discovery_per_query }} \
+              --discovery-group os"
+          if [ -n "${{ inputs.discovery_ids }}" ]; then
+            ARGS="$ARGS --discovery-ids '${{ inputs.discovery_ids }}'"
+          fi
+          python scripts/scan.py $ARGS | tee scan.log
+          echo "### Operating system hunt" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          grep -E "^(discovering|  discovered|scanned|added|updated|removed|discovered|skipped|errors|catalogue|duration)" scan.log >> "$GITHUB_STEP_SUMMARY" || true
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Re-classify the catalogue
+        if: inputs.dry_run != 'true'
+        run: python scripts/reclassify.py
+
+      - name: Validate the catalogue
+        if: inputs.dry_run != 'true'
+        run: python scripts/validate.py
+
+      - name: Build the website
+        if: inputs.dry_run != 'true'
+        run: python scripts/build_site.py --quiet
+
+      - name: Report the new operating systems
+        if: inputs.dry_run != 'true'
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          catalog = json.loads(Path("data/catalog.json").read_text(encoding="utf-8"))
+          systems = [a for a in catalog if a.get("category") == "operating-systems"]
+          print("\n### Operating systems in the catalogue")
+          for app in sorted(systems, key=lambda a: -a.get("stars", 0)):
+              media = [f for f in app.get("formats", []) if f.startswith(("iso", "img", "vhd", "qcow", "ova", "wim"))]
+              print(f"* **{app['name']}** - {', '.join(media) or 'no installation media'}")
+          print(f"\n**{len(systems)} operating systems** indexed.")
+          PY
+
+      - name: Commit the updated catalogue
+        if: inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No new operating systems found, nothing to commit."
+          else
+            CHANGED=$(git diff --cached --name-only | wc -l)
+            git commit -m "chore(data): operating system hunt ($(date -u +%F))"
+            # A push with the automatic GITHUB_TOKEN does not start other
+            # workflows.  When a personal token (repository secret GH_PAT) is
+            # available it is used for the push, so that the Pages workflow is
+            # triggered right away.
+            if [ -n "${{ secrets.GH_PAT }}" ]; then
+              git remote set-url origin "https://x-access-token:${{ secrets.GH_PAT }}@github.com/${{ github.repository }}.git"
+            fi
+            git push
+            echo "Committed $CHANGED updated file(s)."
+          fi
