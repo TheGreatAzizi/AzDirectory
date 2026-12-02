@@ -1,0 +1,642 @@
+{
+ "slug": "hedgedoc-hedgedoc",
+ "id": "hedgedoc/hedgedoc",
+ "name": "hedgedoc",
+ "repo_name": "hedgedoc",
+ "owner": "hedgedoc",
+ "description": "HedgeDoc - Ideas grow better together",
+ "homepage": "https://hedgedoc.org",
+ "repo_url": "https://github.com/hedgedoc/hedgedoc",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/67865462?v=4",
+ "icon_url": "https://github.com/hedgedoc.png?size=200",
+ "stars": 7533,
+ "forks": 628,
+ "watchers": 37,
+ "open_issues": 282,
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "codimd",
+  "collaboration",
+  "diagrams",
+  "editor",
+  "hackmd",
+  "hacktoberfest",
+  "hedgedoc",
+  "markdown",
+  "notes",
+  "real-time"
+ ],
+ "tags": [
+  "codimd",
+  "collaboration",
+  "diagrams",
+  "editor",
+  "hackmd",
+  "hacktoberfest",
+  "hedgedoc",
+  "markdown",
+  "notes",
+  "real-time"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2019-03-27T12:14:01Z",
+ "updated_at": "2026-12-02T01:34:30Z",
+ "pushed_at": "2026-12-02T00:21:20Z",
+ "releases_count": 30,
+ "assets_count": 27,
+ "total_downloads": 37878,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "1.12.3",
+  "name": "HedgeDoc 1.12.3",
+  "published_at": "2026-11-27T21:13:42Z",
+  "prerelease": false,
+  "url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3",
+  "assets": [
+   {
+    "name": "hedgedoc-1.12.3.tar.gz",
+    "size": 69758773,
+    "downloads": 100,
+    "url": "https://github.com/hedgedoc/hedgedoc/releases/download/1.12.3/hedgedoc-1.12.3.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-05-11T19:43:31Z",
+ "last_release_at": "2026-11-27T21:13:42Z",
+ "releases": [
+  {
+   "tag": "1.12.3",
+   "name": "HedgeDoc 1.12.3",
+   "published_at": "2026-11-27T21:13:42Z",
+   "created_at": "2026-11-27T21:08:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3",
+   "body": "This release should fix the bugs in the withdrawn releases 1.12.1 and 1.12.2 by repairing the database. Therefore, please inspect the release notes for 1.12.1 and 1.12.2 as well. **Note:** This release changes the local database to enforce uniqueness on the email column for local accounts. In theory your instance should not have duplicate email addresses. However, it might be good to ensure this is true for your database as well and remove duplicate user entries otherwise. The repair migrations - especially for SQLite - are a bit overcautious in order to not destroy any data. In case your database has some weird situation which the repair does not recognize, it might abort and print a message to the log. So, please check your log on the first start of your instance after this update. Also remember to create a backup before updating. ### Security fixes - [GHSA-5q59-fhxv-4r9x](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-5q59-fhxv-4r9x) reports a possible authorization check bypass when validating OAuth2 role or SAML group claims. ### Bugfixes - Fixed the failing migrations of 1.12.1 and 1.12.2 - Fixed registration breaking due to missing default values - Fixed logi…",
+   "assets": [
+    {
+     "name": "hedgedoc-1.12.3.tar.gz",
+     "size": 69758773,
+     "downloads": 100,
+     "url": "https://github.com/hedgedoc/hedgedoc/releases/download/1.12.3/hedgedoc-1.12.3.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.12.2",
+   "name": "[WITHDRAWN] HedgeDoc 1.12.2",
+   "published_at": "2026-11-04T23:48:12Z",
+   "created_at": "2026-11-04T23:28:44Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.2",
+   "body": "> [!CAUTION] > DO NOT UPDATE TO THIS RELEASE, IT MIGHT BREAK YOUR INSTANCE ### Bugfixes - Fixed the profile provider migration failing on PostgreSQL",
+   "assets": [
+    {
+     "name": "hedgedoc-1.12.2.tar.gz",
+     "size": 69744266,
+     "downloads": 233,
+     "url": "https://github.com/hedgedoc/hedgedoc/releases/download/1.12.2/hedgedoc-1.12.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.12.1",
+   "name": "[WITHDRAWN] HedgeDoc 1.12.1",
+   "published_at": "2026-11-04T21:43:27Z",
+   "created_at": "2026-11-04T21:39:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.1",
+   "body": "> [!CAUTION] > Due to some bugs with usage on PostgreSQL, we had to pull back this release. ### Security fixes - [GHSA-2c27-4x43-jrm6](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-2c27-4x43-jrm6) reports a possible impersonation attack when two auth providers provide the same profile id - [GHSA-g5g7-gfr5-f89m](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-g5g7-gfr5-f89m) reports a possible crash of the realtime code via an invalid selection. - [GHSA-7p6g-mhrh-286p](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-7p6g-mhrh-286p) reports the ability to include unescaped iframes in slides view. - [GHSA-cqg6-86p6-77jm](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-cqg6-86p6-77jm) reports a possible timing attack which allows to check whether an email address is registered at the instance. - [GHSA-q9v8-vwgh-x2mc](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-q9v8-vwgh-x2mc) reports missing permissions enforcement for invalid permissions. See [GHSA-93w7-49m2-cqwg](https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-93w7-49m2-cqwg). - [GHSA-jxrf-wfc5-w77h](https://github.com/hedgedoc/hedgedoc/securit…",
+   "assets": [
+    {
+     "name": "hedgedoc-1.12.1.tar.gz",
+     "size": 69746295,
+     "downloads": 48,
+     "url": "https://github.com/hedgedoc/hedgedoc/releases/download/1.12.1/hedgedoc-1.12.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.12.0",
+   "name": "HedgeDoc 1.12.0",
+   "published_at": "2026-08-21T21:46:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.12.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.11.1",
+   "name": "HedgeDoc 1.11.1",
+   "published_at": "2026-07-24T19:46:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.11.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.11.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.11.0",
+   "name": "HedgeDoc 1.11.0",
+   "published_at": "2026-06-18T22:04:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.11.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.11.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.8",
+   "name": "HedgeDoc 1.10.8",
+   "published_at": "2026-04-15T19:41:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.7",
+   "name": "HedgeDoc 1.10.7",
+   "published_at": "2026-02-24T19:30:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.6",
+   "name": "HedgeDoc 1.10.6",
+   "published_at": "2026-02-04T19:33:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.5",
+   "name": "HedgeDoc 1.10.5",
+   "published_at": "2025-12-06T16:51:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.4",
+   "name": "HedgeDoc 1.10.4",
+   "published_at": "2025-12-05T22:44:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.3",
+   "name": "HedgeDoc 1.10.3",
+   "published_at": "2025-04-09T22:30:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.2",
+   "name": "HedgeDoc 1.10.2",
+   "published_at": "2025-02-14T21:29:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.10.1",
+   "name": "HedgeDoc 1.10.1",
+   "published_at": "2025-02-02T22:17:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.0.0-alpha.3",
+   "name": "HedgeDoc 2 Alpha 3",
+   "published_at": "2024-09-18T19:34:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/v2.0.0-alpha.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.10.0",
+   "name": "HedgeDoc 1.10.0",
+   "published_at": "2024-09-02T12:00:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.10.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "v2.0.0-alpha.2",
+   "name": "HedgeDoc 2 Alpha 2",
+   "published_at": "2023-10-25T20:13:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/v2.0.0-alpha.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.0.0-alpha.1",
+   "name": "HedgeDoc 2 Alpha 1",
+   "published_at": "2023-10-08T20:20:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/v2.0.0-alpha.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.9.9",
+   "name": "HedgeDoc 1.9.9",
+   "published_at": "2023-07-30T18:10:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.9.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.8",
+   "name": "HedgeDoc 1.9.8",
+   "published_at": "2023-06-04T19:38:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.7",
+   "name": "HedgeDoc 1.9.7",
+   "published_at": "2023-02-19T21:44:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.6",
+   "name": "HedgeDoc 1.9.6",
+   "published_at": "2022-11-06T22:13:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.5",
+   "name": "HedgeDoc 1.9.5",
+   "published_at": "2022-10-30T21:20:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.4",
+   "name": "HedgeDoc 1.9.4",
+   "published_at": "2022-07-10T20:14:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.4.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.3",
+   "name": "HedgeDoc 1.9.3",
+   "published_at": "2022-04-10T20:24:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.2",
+   "name": "HedgeDoc 1.9.2",
+   "published_at": "2021-12-03T20:13:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.1",
+   "name": "HedgeDoc 1.9.1",
+   "published_at": "2021-12-02T21:24:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.0",
+   "name": "HedgeDoc 1.9.0",
+   "published_at": "2021-09-13T20:29:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.0.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.9.0-rc1",
+   "name": "HedgeDoc 1.9.0 Release Candidate 1",
+   "published_at": "2021-08-29T16:06:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.9.0-rc1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.9.0-rc1.tar.gz"
+   ]
+  },
+  {
+   "tag": "1.8.2",
+   "name": "HedgeDoc 1.8.2",
+   "published_at": "2021-05-11T19:43:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/hedgedoc/hedgedoc/releases/tag/1.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "hedgedoc-1.8.2.tar.gz"
+   ]
+  }
+ ]
+}
