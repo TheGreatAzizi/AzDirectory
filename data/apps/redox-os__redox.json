@@ -1,0 +1,559 @@
+{
+ "slug": "redox-os-redox",
+ "id": "redox-os/redox",
+ "name": "redox",
+ "repo_name": "redox",
+ "owner": "redox-os",
+ "description": "Mirror of https://gitlab.redox-os.org/redox-os/redox",
+ "homepage": "",
+ "repo_url": "https://github.com/redox-os/redox",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/14909902?v=4",
+ "icon_url": "https://github.com/redox-os.png?size=200",
+ "stars": 16772,
+ "forks": 1038,
+ "watchers": 602,
+ "open_issues": 183,
+ "language": "Rust",
+ "license": "MIT",
+ "topics": [
+  "bsd",
+  "freebsd",
+  "gnu",
+  "gnu-hurd",
+  "linux",
+  "microkernel",
+  "minix",
+  "open-source",
+  "openbsd",
+  "operating-system",
+  "plan9",
+  "posix",
+  "redox",
+  "rust",
+  "sel4"
+ ],
+ "tags": [
+  "bsd",
+  "freebsd",
+  "gnu",
+  "gnu-hurd",
+  "linux",
+  "microkernel",
+  "minix",
+  "open-source",
+  "openbsd",
+  "operating-system",
+  "plan9",
+  "posix",
+  "redox",
+  "rust",
+  "rust-os",
+  "sel4"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2015-04-20T17:35:19Z",
+ "updated_at": "2026-12-02T03:22:55Z",
+ "pushed_at": "2026-12-01T20:17:35Z",
+ "releases": [
+  {
+   "tag": "0.9.0",
+   "name": "0.9.0",
+   "published_at": "2025-09-22T02:27:02Z",
+   "created_at": "2024-09-07T16:13:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.9.0",
+   "body": "Release notes including images: https://www.redox-os.org/news/release-0.9.0/",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "0.5.0",
+   "name": "0.5.0",
+   "published_at": "2019-03-24T21:24:45Z",
+   "created_at": "2019-03-24T17:36:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.5.0",
+   "body": "Release Notes: https://www.redox-os.org/news/release-0.5.0/",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "0.3.5",
+   "name": "0.3.5 - New Network Stack",
+   "published_at": "2018-03-21T02:35:22Z",
+   "created_at": "2018-03-21T02:46:20Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.5",
+   "body": "[![ISO Downloads](https://img.shields.io/github/downloads/redox-os/redox/0.3.5/total.svg)](https://github.com/redox-os/redox/releases/download/0.3.5/redox_0.3.5.iso) [![Travis Build Log](https://img.shields.io/travis/redox-os/redox/0.3.5.svg)](https://travis-ci.org/redox-os/redox/builds/356169932) Please discuss this release on our [Discourse Forum](https://discourse.redox-os.org/t/redox-os-release-0-3-5-new-network-stack/820) Notable changes include: - New network stack - More available packages - Improved security - Netsurf web browser - Alpha blended terminal - Terminal ANSI improvements - Rename system call - Kernel ACPI improvements - Graphical kernel debugging during ACPI initialization Known issues: - The calendar application is not rendering due to a regression in OrbTK - Netsurf has no icon, run `netsurf-fb` from the terminal More detail can be found in the following news articles: - [This Week in Redox 31](https://www.redox-os.org/news/this-week-in-redox-31/) - [This Week in Redox 32](https://www.redox-os.org/news/this-week-in-redox-32/) - [This Week in Redox 33](https://www.redox-os.org/news/this-week-in-redox-33/) - [This Week in Redox 34](https://www.redox-os.org/news…",
+   "assets": [
+    {
+     "name": "redox_0.3.5.iso",
+     "size": 51380224,
+     "downloads": 14764,
+     "url": "https://github.com/redox-os/redox/releases/download/0.3.5/redox_0.3.5.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "redox_0.3.5.bin.gz",
+     "size": 46693120,
+     "downloads": 2727,
+     "url": "https://github.com/redox-os/redox/releases/download/0.3.5/redox_0.3.5.bin.gz",
+     "kind": "metadata",
+     "format": "gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUM",
+     "size": 167,
+     "downloads": 433,
+     "url": "https://github.com/redox-os/redox/releases/download/0.3.5/SHA256SUM",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.3.4",
+   "name": "0.3.4 - Filesystem UUID",
+   "published_at": "2017-10-12T13:21:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.4",
+   "assets": [
+    "redox_0.3.4.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.3.3",
+   "name": "0.3.3 - Lower Memory Usage",
+   "published_at": "2017-09-20T03:04:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.3",
+   "assets": [
+    "redox_0.3.3.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.3.2",
+   "name": "0.3.2",
+   "published_at": "2017-09-09T20:43:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.2",
+   "assets": [
+    "redox_0.3.2.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.3.1",
+   "name": "0.3.1 - POSIXLY_CORRECT",
+   "published_at": "2017-08-22T02:28:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.1",
+   "assets": [
+    "redox_0.3.1.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.3.0",
+   "name": "0.3.0 - The Return of the Redox",
+   "published_at": "2017-07-13T14:31:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.3.0",
+   "assets": [
+    "redox_0.3.0.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.2.0",
+   "name": "0.2.0 - 2 Years of Redox",
+   "published_at": "2017-04-23T03:24:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.2.0",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.5",
+   "name": "0.1.5",
+   "published_at": "2017-04-09T19:13:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.5",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.4",
+   "name": "0.1.4",
+   "published_at": "2017-03-24T02:45:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.4",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.3",
+   "name": "0.1.3 - VirtualBox Integration",
+   "published_at": "2017-03-21T04:25:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.3",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.2",
+   "name": "0.1.2 - Fix VirtualBox (Hopefully)",
+   "published_at": "2017-03-17T05:03:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.2",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.1",
+   "name": "0.1.1 - Orbital Feature Rush",
+   "published_at": "2017-02-28T16:42:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.1",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.1.0",
+   "name": "0.1.0 - Visual Refresh",
+   "published_at": "2017-02-24T01:15:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.1.0",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.9",
+   "name": "0.0.9",
+   "published_at": "2017-02-14T02:39:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.9",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.8",
+   "name": "0.0.8",
+   "published_at": "2017-02-08T05:18:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.8",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.7",
+   "name": "0.0.7",
+   "published_at": "2017-02-02T15:58:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.7",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.6",
+   "name": "0.0.6",
+   "published_at": "2017-01-04T22:53:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.6",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.5",
+   "name": "0.0.5",
+   "published_at": "2016-12-14T03:47:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.5",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.4",
+   "name": "0.0.4",
+   "published_at": "2016-12-12T20:21:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.4",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.3",
+   "name": "0.0.3",
+   "published_at": "2016-12-01T04:20:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.3",
+   "assets": [
+    "livedisk.iso"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.0.2",
+   "name": "0.0.2",
+   "published_at": "2016-12-01T01:23:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "0.0.1",
+   "name": "0.0.1",
+   "published_at": "2016-12-01T00:43:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/redox-os/redox/releases/tag/0.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 24,
+ "first_release_at": "2016-12-01T00:43:37Z",
+ "assets_count": 20,
+ "total_downloads": 46014,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "iso"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "iso"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2018-03-21T02:35:22Z",
+ "latest_release": {
+  "tag": "0.3.5",
+  "name": "0.3.5 - New Network Stack",
+  "published_at": "2018-03-21T02:35:22Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "redox_0.3.5.iso",
+    "size": 51380224,
+    "downloads": 14764,
+    "url": "https://github.com/redox-os/redox/releases/download/0.3.5/redox_0.3.5.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "redox_0.3.5.bin.gz",
+    "size": 46693120,
+    "downloads": 2727,
+    "url": "https://github.com/redox-os/redox/releases/download/0.3.5/redox_0.3.5.bin.gz",
+    "kind": "metadata",
+    "format": "gz",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUM",
+    "size": 167,
+    "downloads": 433,
+    "url": "https://github.com/redox-os/redox/releases/download/0.3.5/SHA256SUM",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

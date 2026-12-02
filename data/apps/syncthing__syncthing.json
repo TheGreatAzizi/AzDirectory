@@ -32,658 +32,6 @@
  "created_at": "2013-11-26T09:48:21Z",
  "updated_at": "2026-12-01T13:49:46Z",
  "pushed_at": "2026-12-01T01:17:53Z",
- "releases_count": 30,
- "assets_count": 854,
- "total_downloads": 5922629,
- "platforms": [
-  "windows",
-  "linux",
-  "macos",
-  "bsd",
-  "solaris"
- ],
- "formats": [
-  "deb",
-  "tar.gz",
-  "zip"
- ],
- "arches": [
-  "arm",
-  "arm64",
-  "riscv64",
-  "universal",
-  "x86_64"
- ],
- "platform_formats": {
-  "bsd": [
-   "tar.gz"
-  ],
-  "linux": [
-   "deb",
-   "tar.gz"
-  ],
-  "macos": [
-   "zip"
-  ],
-  "solaris": [
-   "tar.gz"
-  ],
-  "windows": [
-   "zip"
-  ]
- },
- "platform_arches": {
-  "bsd": [
-   "arm",
-   "arm64",
-   "x86_64"
-  ],
-  "linux": [
-   "arm",
-   "arm64",
-   "riscv64",
-   "x86_64"
-  ],
-  "macos": [
-   "arm64",
-   "universal",
-   "x86_64"
-  ],
-  "solaris": [
-   "x86_64"
-  ],
-  "windows": [
-   "arm64",
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "v2.1.7",
-  "name": "v2.1.7",
-  "published_at": "2026-10-21T06:09:14Z",
-  "prerelease": false,
-  "url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7",
-  "assets": [
-   {
-    "name": "compat.json",
-    "size": 112,
-    "downloads": 695,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/compat.json",
-    "kind": "metadata",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "sha1sum.txt.asc",
-    "size": 8797,
-    "downloads": 303,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/sha1sum.txt.asc",
-    "kind": "checksum",
-    "format": "asc",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "sha256sum.txt.asc",
-    "size": 11029,
-    "downloads": 18334,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/sha256sum.txt.asc",
-    "kind": "checksum",
-    "format": "asc",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "syncthing-freebsd-386-v2.1.7.tar.gz",
-    "size": 14815289,
-    "downloads": 423,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-386-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-freebsd-amd64-v2.1.7.tar.gz",
-    "size": 15460437,
-    "downloads": 612,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-amd64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-freebsd-arm-v2.1.7.tar.gz",
-    "size": 14712163,
-    "downloads": 343,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-arm-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-freebsd-arm64-v2.1.7.tar.gz",
-    "size": 14273155,
-    "downloads": 355,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-arm64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-illumos-amd64-v2.1.7.tar.gz",
-    "size": 17268391,
-    "downloads": 387,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-illumos-amd64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "solaris"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-386-v2.1.7.tar.gz",
-    "size": 13497205,
-    "downloads": 1118,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-386-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-amd64-v2.1.7.tar.gz",
-    "size": 14046697,
-    "downloads": 33992,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-amd64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-arm-v2.1.7.tar.gz",
-    "size": 13374338,
-    "downloads": 1784,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-arm64-v2.1.7.tar.gz",
-    "size": 12866755,
-    "downloads": 6607,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-loong64-v2.1.7.tar.gz",
-    "size": 13452399,
-    "downloads": 303,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-loong64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-mips-v2.1.7.tar.gz",
-    "size": 13172361,
-    "downloads": 291,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-mips64-v2.1.7.tar.gz",
-    "size": 13793158,
-    "downloads": 289,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-mips64le-v2.1.7.tar.gz",
-    "size": 13484466,
-    "downloads": 285,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips64le-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-mipsle-v2.1.7.tar.gz",
-    "size": 12977376,
-    "downloads": 309,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mipsle-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-ppc64le-v2.1.7.tar.gz",
-    "size": 13100175,
-    "downloads": 283,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-ppc64le-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-riscv64-v2.1.7.tar.gz",
-    "size": 13328126,
-    "downloads": 355,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-riscv64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "riscv64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-linux-s390x-v2.1.7.tar.gz",
-    "size": 13932347,
-    "downloads": 284,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-s390x-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-macos-amd64-v2.1.7.zip",
-    "size": 14889765,
-    "downloads": 3564,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-amd64-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-macos-arm64-v2.1.7.zip",
-    "size": 13372993,
-    "downloads": 8855,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-arm64-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-macos-universal-v2.1.7.zip",
-    "size": 28225573,
-    "downloads": 3432,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-universal-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "universal"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-netbsd-amd64-v2.1.7.tar.gz",
-    "size": 15378950,
-    "downloads": 314,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-netbsd-amd64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-openbsd-amd64-v2.1.7.tar.gz",
-    "size": 15402753,
-    "downloads": 322,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-openbsd-amd64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-openbsd-arm64-v2.1.7.tar.gz",
-    "size": 14226361,
-    "downloads": 258,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-openbsd-arm64-v2.1.7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-source-v2.1.7.tar.gz",
-    "size": 43763455,
-    "downloads": 2597,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-source-v2.1.7.tar.gz",
-    "kind": "source",
-    "format": "tar.gz",
-    "platforms": [
-     "source"
-    ],
-    "arches": [],
-    "is_binary": false,
-    "notes": [
-     "source archive"
-    ]
-   },
-   {
-    "name": "syncthing-source-v2.1.7.tar.gz.asc",
-    "size": 1391,
-    "downloads": 479,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-source-v2.1.7.tar.gz.asc",
-    "kind": "checksum",
-    "format": "asc",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "syncthing-windows-386-v2.1.7.zip",
-    "size": 13919162,
-    "downloads": 4717,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-386-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-windows-amd64-v2.1.7.zip",
-    "size": 14281765,
-    "downloads": 152611,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing-windows-arm64-v2.1.7.zip",
-    "size": 12924843,
-    "downloads": 3661,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-arm64-v2.1.7.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "syncthing_2.1.7_amd64.deb",
-    "size": 14054904,
-    "downloads": 1440,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "syncthing_2.1.7_arm64.deb",
-    "size": 12901050,
-    "downloads": 487,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_arm64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "syncthing_2.1.7_armel.deb",
-    "size": 13374754,
-    "downloads": 297,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_armel.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "syncthing_2.1.7_armhf.deb",
-    "size": 13374638,
-    "downloads": 309,
-    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_armhf.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2026-03-03T08:50:59Z",
- "last_release_at": "2026-10-21T06:09:14Z",
  "releases": [
   {
    "tag": "v2.1.7",
@@ -2494,19 +1842,6 @@
    "published_at": "2026-10-13T07:31:50Z",
    "prerelease": true,
    "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.2",
-   "platforms": [
-    "bsd",
-    "solaris",
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip",
-    "deb"
-   ],
-   "asset_count": 30,
    "assets": [
     "syncthing-freebsd-386-v2.1.7-rc.2.tar.gz",
     "syncthing-freebsd-amd64-v2.1.7-rc.2.tar.gz",
@@ -2538,14 +1873,7 @@
     "syncthing_2.1.7.rc.2_arm64.deb",
     "syncthing_2.1.7.rc.2_armel.deb",
     "syncthing_2.1.7.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.7-rc.1",
-   "name": "v2.1.7-rc.1",
-   "published_at": "2026-10-08T07:15:17Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2554,11 +1882,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.7-rc.1",
+   "name": "v2.1.7-rc.1",
+   "published_at": "2026-10-08T07:15:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7-rc.1",
    "assets": [
     "syncthing-freebsd-386-v2.1.7-rc.1.tar.gz",
     "syncthing-freebsd-amd64-v2.1.7-rc.1.tar.gz",
@@ -2590,14 +1925,7 @@
     "syncthing_2.1.7.rc.1_arm64.deb",
     "syncthing_2.1.7.rc.1_armel.deb",
     "syncthing_2.1.7.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.6",
-   "name": "v2.1.6",
-   "published_at": "2026-10-06T06:08:27Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2606,11 +1934,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.6",
+   "name": "v2.1.6",
+   "published_at": "2026-10-06T06:08:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6",
    "assets": [
     "syncthing-freebsd-386-v2.1.6.tar.gz",
     "syncthing-freebsd-amd64-v2.1.6.tar.gz",
@@ -2642,14 +1977,7 @@
     "syncthing_2.1.6_arm64.deb",
     "syncthing_2.1.6_armel.deb",
     "syncthing_2.1.6_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.6-rc.4",
-   "name": "v2.1.6-rc.4",
-   "published_at": "2026-09-30T07:55:44Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.4",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2658,11 +1986,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.6-rc.4",
+   "name": "v2.1.6-rc.4",
+   "published_at": "2026-09-30T07:55:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.4",
    "assets": [
     "syncthing-freebsd-386-v2.1.6-rc.4.tar.gz",
     "syncthing-freebsd-amd64-v2.1.6-rc.4.tar.gz",
@@ -2694,14 +2029,7 @@
     "syncthing_2.1.6.rc.4_arm64.deb",
     "syncthing_2.1.6.rc.4_armel.deb",
     "syncthing_2.1.6.rc.4_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.6-rc.3",
-   "name": "v2.1.6-rc.3",
-   "published_at": "2026-09-22T13:13:35Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.3",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2710,11 +2038,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.6-rc.3",
+   "name": "v2.1.6-rc.3",
+   "published_at": "2026-09-22T13:13:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.3",
    "assets": [
     "syncthing-freebsd-386-v2.1.6-rc.3.tar.gz",
     "syncthing-freebsd-amd64-v2.1.6-rc.3.tar.gz",
@@ -2746,14 +2081,7 @@
     "syncthing_2.1.6.rc.3_arm64.deb",
     "syncthing_2.1.6.rc.3_armel.deb",
     "syncthing_2.1.6.rc.3_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.6-rc.1",
-   "name": "v2.1.6-rc.1",
-   "published_at": "2026-09-15T12:18:28Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2762,11 +2090,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.6-rc.1",
+   "name": "v2.1.6-rc.1",
+   "published_at": "2026-09-15T12:18:28Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.6-rc.1",
    "assets": [
     "syncthing-freebsd-386-v2.1.6-rc.1.tar.gz",
     "syncthing-freebsd-amd64-v2.1.6-rc.1.tar.gz",
@@ -2798,14 +2133,7 @@
     "syncthing_2.1.6.rc.1_arm64.deb",
     "syncthing_2.1.6.rc.1_armel.deb",
     "syncthing_2.1.6.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.5",
-   "name": "v2.1.5",
-   "published_at": "2026-09-08T07:35:00Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.5",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2814,11 +2142,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.5",
+   "name": "v2.1.5",
+   "published_at": "2026-09-08T07:35:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.5",
    "assets": [
     "syncthing-freebsd-386-v2.1.5.tar.gz",
     "syncthing-freebsd-amd64-v2.1.5.tar.gz",
@@ -2850,14 +2185,7 @@
     "syncthing_2.1.5_arm64.deb",
     "syncthing_2.1.5_armel.deb",
     "syncthing_2.1.5_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.4-rc.2",
-   "name": "v2.1.4-rc.2",
-   "published_at": "2026-08-24T19:15:28Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.4-rc.2",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2866,11 +2194,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.4-rc.2",
+   "name": "v2.1.4-rc.2",
+   "published_at": "2026-08-24T19:15:28Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.4-rc.2",
    "assets": [
     "syncthing-freebsd-386-v2.1.4-rc.2.tar.gz",
     "syncthing-freebsd-amd64-v2.1.4-rc.2.tar.gz",
@@ -2902,14 +2237,7 @@
     "syncthing_2.1.4.rc.2_arm64.deb",
     "syncthing_2.1.4.rc.2_armel.deb",
     "syncthing_2.1.4.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.4-rc.1",
-   "name": "v2.1.4-rc.1",
-   "published_at": "2026-08-19T10:39:46Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.4-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2918,11 +2246,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.4-rc.1",
+   "name": "v2.1.4-rc.1",
+   "published_at": "2026-08-19T10:39:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.4-rc.1",
    "assets": [
     "syncthing-freebsd-386-v2.1.4-rc.1.tar.gz",
     "syncthing-freebsd-amd64-v2.1.4-rc.1.tar.gz",
@@ -2954,14 +2289,7 @@
     "syncthing_2.1.4.rc.1_arm64.deb",
     "syncthing_2.1.4.rc.1_armel.deb",
     "syncthing_2.1.4.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.3",
-   "name": "v2.1.3",
-   "published_at": "2026-08-05T13:06:38Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -2970,11 +2298,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "v2.1.3",
+   "published_at": "2026-08-05T13:06:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3",
    "assets": [
     "syncthing-freebsd-386-v2.1.3.tar.gz",
     "syncthing-freebsd-amd64-v2.1.3.tar.gz",
@@ -3006,14 +2341,7 @@
     "syncthing_2.1.3_arm64.deb",
     "syncthing_2.1.3_armel.deb",
     "syncthing_2.1.3_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.3-rc.3",
-   "name": "v2.1.3-rc.3",
-   "published_at": "2026-08-03T22:03:26Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.3",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3022,11 +2350,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.3-rc.3",
+   "name": "v2.1.3-rc.3",
+   "published_at": "2026-08-03T22:03:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.3",
    "assets": [
     "syncthing-freebsd-386-v2.1.3-rc.3.tar.gz",
     "syncthing-freebsd-amd64-v2.1.3-rc.3.tar.gz",
@@ -3058,14 +2393,7 @@
     "syncthing_2.1.3.rc.3_arm64.deb",
     "syncthing_2.1.3.rc.3_armel.deb",
     "syncthing_2.1.3.rc.3_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.3-rc.2",
-   "name": "v2.1.3-rc.2",
-   "published_at": "2026-07-28T06:32:24Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.2",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3074,11 +2402,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 30,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.3-rc.2",
+   "name": "v2.1.3-rc.2",
+   "published_at": "2026-07-28T06:32:24Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.2",
    "assets": [
     "syncthing-freebsd-386-v2.1.3-rc.2.tar.gz",
     "syncthing-freebsd-amd64-v2.1.3-rc.2.tar.gz",
@@ -3110,14 +2445,7 @@
     "syncthing_2.1.3.rc.2_arm64.deb",
     "syncthing_2.1.3.rc.2_armel.deb",
     "syncthing_2.1.3.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.3-rc.1",
-   "name": "v2.1.3-rc.1",
-   "published_at": "2026-07-21T05:03:07Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3126,11 +2454,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.3-rc.1",
+   "name": "v2.1.3-rc.1",
+   "published_at": "2026-07-21T05:03:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.3-rc.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.3-rc.1.tar.gz",
     "syncthing-freebsd-arm64-v2.1.3-rc.1.tar.gz",
@@ -3159,14 +2494,7 @@
     "syncthing_2.1.3.rc.1_arm64.deb",
     "syncthing_2.1.3.rc.1_armel.deb",
     "syncthing_2.1.3.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.2",
-   "name": "v2.1.2",
-   "published_at": "2026-07-08T13:43:41Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3175,11 +2503,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2026-07-08T13:43:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.2.tar.gz",
     "syncthing-freebsd-arm64-v2.1.2.tar.gz",
@@ -3208,14 +2543,7 @@
     "syncthing_2.1.2_arm64.deb",
     "syncthing_2.1.2_armel.deb",
     "syncthing_2.1.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.2-rc.4",
-   "name": "v2.1.2-rc.4",
-   "published_at": "2026-06-26T06:04:03Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.4",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3224,11 +2552,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2-rc.4",
+   "name": "v2.1.2-rc.4",
+   "published_at": "2026-06-26T06:04:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.4",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.2-rc.4.tar.gz",
     "syncthing-freebsd-arm64-v2.1.2-rc.4.tar.gz",
@@ -3257,14 +2592,7 @@
     "syncthing_2.1.2.rc.4_arm64.deb",
     "syncthing_2.1.2.rc.4_armel.deb",
     "syncthing_2.1.2.rc.4_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.2-rc.3",
-   "name": "v2.1.2-rc.3",
-   "published_at": "2026-06-23T10:04:39Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.3",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3273,11 +2601,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2-rc.3",
+   "name": "v2.1.2-rc.3",
+   "published_at": "2026-06-23T10:04:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.3",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.2-rc.3.tar.gz",
     "syncthing-freebsd-arm64-v2.1.2-rc.3.tar.gz",
@@ -3306,14 +2641,7 @@
     "syncthing_2.1.2.rc.3_arm64.deb",
     "syncthing_2.1.2.rc.3_armel.deb",
     "syncthing_2.1.2.rc.3_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.2-rc.2",
-   "name": "v2.1.2-rc.2",
-   "published_at": "2026-06-13T06:47:21Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.2",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3322,11 +2650,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2-rc.2",
+   "name": "v2.1.2-rc.2",
+   "published_at": "2026-06-13T06:47:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.2",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.2-rc.2.tar.gz",
     "syncthing-freebsd-arm64-v2.1.2-rc.2.tar.gz",
@@ -3355,14 +2690,7 @@
     "syncthing_2.1.2.rc.2_arm64.deb",
     "syncthing_2.1.2.rc.2_armel.deb",
     "syncthing_2.1.2.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.2-rc.1",
-   "name": "v2.1.2-rc.1",
-   "published_at": "2026-06-12T07:20:25Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3371,11 +2699,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.2-rc.1",
+   "name": "v2.1.2-rc.1",
+   "published_at": "2026-06-12T07:20:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.2-rc.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.2-rc.1.tar.gz",
     "syncthing-freebsd-arm64-v2.1.2-rc.1.tar.gz",
@@ -3404,14 +2739,7 @@
     "syncthing_2.1.2.rc.1_arm64.deb",
     "syncthing_2.1.2.rc.1_armel.deb",
     "syncthing_2.1.2.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.1",
-   "name": "v2.1.1",
-   "published_at": "2026-06-02T11:50:30Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3420,11 +2748,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2026-06-02T11:50:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.1.tar.gz",
     "syncthing-freebsd-arm64-v2.1.1.tar.gz",
@@ -3453,14 +2788,7 @@
     "syncthing_2.1.1_arm64.deb",
     "syncthing_2.1.1_armel.deb",
     "syncthing_2.1.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.1-rc.1",
-   "name": "v2.1.1-rc.1",
-   "published_at": "2026-05-25T13:35:09Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.1-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3469,11 +2797,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.1-rc.1",
+   "name": "v2.1.1-rc.1",
+   "published_at": "2026-05-25T13:35:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.1-rc.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.1-rc.1.tar.gz",
     "syncthing-freebsd-arm64-v2.1.1-rc.1.tar.gz",
@@ -3502,7 +2837,20 @@
     "syncthing_2.1.1.rc.1_arm64.deb",
     "syncthing_2.1.1.rc.1_armel.deb",
     "syncthing_2.1.1.rc.1_armhf.deb"
-   ]
+   ],
+   "platforms": [
+    "bsd",
+    "solaris",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   },
   {
    "tag": "v2.1.0",
@@ -3510,18 +2858,6 @@
    "published_at": "2026-05-12T06:46:04Z",
    "prerelease": false,
    "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.0",
-   "platforms": [
-    "bsd",
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip",
-    "deb"
-   ],
-   "asset_count": 26,
    "assets": [
     "syncthing-freebsd-amd64-v2.1.0.tar.gz",
     "syncthing-freebsd-arm64-v2.1.0.tar.gz",
@@ -3549,7 +2885,19 @@
     "syncthing_2.1.0_arm64.deb",
     "syncthing_2.1.0_armel.deb",
     "syncthing_2.1.0_armhf.deb"
-   ]
+   ],
+   "platforms": [
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   },
   {
    "tag": "v2.1.0-rc.2",
@@ -3557,19 +2905,6 @@
    "published_at": "2026-05-09T11:51:47Z",
    "prerelease": true,
    "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.0-rc.2",
-   "platforms": [
-    "bsd",
-    "solaris",
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip",
-    "deb"
-   ],
-   "asset_count": 27,
    "assets": [
     "syncthing-freebsd-amd64-v2.1.0-rc.2.tar.gz",
     "syncthing-freebsd-arm64-v2.1.0-rc.2.tar.gz",
@@ -3598,14 +2933,7 @@
     "syncthing_2.1.0.rc.2_arm64.deb",
     "syncthing_2.1.0.rc.2_armel.deb",
     "syncthing_2.1.0.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.1.0-rc.1",
-   "name": "v2.1.0-rc.1",
-   "published_at": "2026-04-26T10:46:18Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.0-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3614,11 +2942,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.1.0-rc.1",
+   "name": "v2.1.0-rc.1",
+   "published_at": "2026-04-26T10:46:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.0-rc.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.1.0-rc.1.tar.gz",
     "syncthing-freebsd-arm64-v2.1.0-rc.1.tar.gz",
@@ -3647,14 +2982,7 @@
     "syncthing_2.1.0.rc.1_arm64.deb",
     "syncthing_2.1.0.rc.1_armel.deb",
     "syncthing_2.1.0.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.0.16",
-   "name": "v2.0.16",
-   "published_at": "2026-04-07T14:45:12Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3663,11 +2991,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.16",
+   "name": "v2.0.16",
+   "published_at": "2026-04-07T14:45:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16",
    "assets": [
     "syncthing-freebsd-amd64-v2.0.16.tar.gz",
     "syncthing-freebsd-arm64-v2.0.16.tar.gz",
@@ -3696,14 +3031,7 @@
     "syncthing_2.0.16_arm64.deb",
     "syncthing_2.0.16_armel.deb",
     "syncthing_2.0.16_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.0.16-rc.2",
-   "name": "v2.0.16-rc.2",
-   "published_at": "2026-03-13T14:19:28Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16-rc.2",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3712,11 +3040,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.16-rc.2",
+   "name": "v2.0.16-rc.2",
+   "published_at": "2026-03-13T14:19:28Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16-rc.2",
    "assets": [
     "syncthing-freebsd-amd64-v2.0.16-rc.2.tar.gz",
     "syncthing-freebsd-arm64-v2.0.16-rc.2.tar.gz",
@@ -3745,14 +3080,7 @@
     "syncthing_2.0.16.rc.2_arm64.deb",
     "syncthing_2.0.16.rc.2_armel.deb",
     "syncthing_2.0.16.rc.2_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.0.16-rc.1",
-   "name": "v2.0.16-rc.1",
-   "published_at": "2026-03-03T22:34:38Z",
-   "prerelease": true,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16-rc.1",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3761,11 +3089,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.16-rc.1",
+   "name": "v2.0.16-rc.1",
+   "published_at": "2026-03-03T22:34:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.16-rc.1",
    "assets": [
     "syncthing-freebsd-amd64-v2.0.16-rc.1.tar.gz",
     "syncthing-freebsd-arm64-v2.0.16-rc.1.tar.gz",
@@ -3794,14 +3129,7 @@
     "syncthing_2.0.16.rc.1_arm64.deb",
     "syncthing_2.0.16.rc.1_armel.deb",
     "syncthing_2.0.16.rc.1_armhf.deb"
-   ]
-  },
-  {
-   "tag": "v2.0.15",
-   "name": "v2.0.15",
-   "published_at": "2026-03-03T08:50:59Z",
-   "prerelease": false,
-   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.15",
+   ],
    "platforms": [
     "bsd",
     "solaris",
@@ -3810,11 +3138,18 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "tar.gz",
-    "zip",
-    "deb"
+    "zip"
    ],
-   "asset_count": 27,
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.15",
+   "name": "v2.0.15",
+   "published_at": "2026-03-03T08:50:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/syncthing/syncthing/releases/tag/v2.0.15",
    "assets": [
     "syncthing-freebsd-amd64-v2.0.15.tar.gz",
     "syncthing-freebsd-arm64-v2.0.15.tar.gz",
@@ -3843,7 +3178,672 @@
     "syncthing_2.0.15_arm64.deb",
     "syncthing_2.0.15_armel.deb",
     "syncthing_2.0.15_armhf.deb"
-   ]
+   ],
+   "platforms": [
+    "bsd",
+    "solaris",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-03-03T08:50:59Z",
+ "assets_count": 854,
+ "total_downloads": 5922629,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "bsd",
+  "solaris"
+ ],
+ "formats": [
+  "deb",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "riscv64",
+  "universal",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "bsd": [
+   "tar.gz"
+  ],
+  "linux": [
+   "deb",
+   "tar.gz"
+  ],
+  "macos": [
+   "zip"
+  ],
+  "solaris": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "bsd": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "universal",
+   "x86_64"
+  ],
+  "solaris": [
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-10-21T06:09:14Z",
+ "latest_release": {
+  "tag": "v2.1.7",
+  "name": "v2.1.7",
+  "published_at": "2026-10-21T06:09:14Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "compat.json",
+    "size": 112,
+    "downloads": 695,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/compat.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha1sum.txt.asc",
+    "size": 8797,
+    "downloads": 303,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/sha1sum.txt.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha256sum.txt.asc",
+    "size": 11029,
+    "downloads": 18334,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/sha256sum.txt.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "syncthing-freebsd-386-v2.1.7.tar.gz",
+    "size": 14815289,
+    "downloads": 423,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-386-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-freebsd-amd64-v2.1.7.tar.gz",
+    "size": 15460437,
+    "downloads": 612,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-amd64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-freebsd-arm-v2.1.7.tar.gz",
+    "size": 14712163,
+    "downloads": 343,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-arm-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-freebsd-arm64-v2.1.7.tar.gz",
+    "size": 14273155,
+    "downloads": 355,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-freebsd-arm64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-illumos-amd64-v2.1.7.tar.gz",
+    "size": 17268391,
+    "downloads": 387,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-illumos-amd64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "solaris"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-386-v2.1.7.tar.gz",
+    "size": 13497205,
+    "downloads": 1118,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-386-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-amd64-v2.1.7.tar.gz",
+    "size": 14046697,
+    "downloads": 33992,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-amd64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-arm-v2.1.7.tar.gz",
+    "size": 13374338,
+    "downloads": 1784,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-arm64-v2.1.7.tar.gz",
+    "size": 12866755,
+    "downloads": 6607,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-loong64-v2.1.7.tar.gz",
+    "size": 13452399,
+    "downloads": 303,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-loong64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-mips-v2.1.7.tar.gz",
+    "size": 13172361,
+    "downloads": 291,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-mips64-v2.1.7.tar.gz",
+    "size": 13793158,
+    "downloads": 289,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-mips64le-v2.1.7.tar.gz",
+    "size": 13484466,
+    "downloads": 285,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mips64le-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-mipsle-v2.1.7.tar.gz",
+    "size": 12977376,
+    "downloads": 309,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-mipsle-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-ppc64le-v2.1.7.tar.gz",
+    "size": 13100175,
+    "downloads": 283,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-ppc64le-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-riscv64-v2.1.7.tar.gz",
+    "size": 13328126,
+    "downloads": 355,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-riscv64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-linux-s390x-v2.1.7.tar.gz",
+    "size": 13932347,
+    "downloads": 284,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-s390x-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-macos-amd64-v2.1.7.zip",
+    "size": 14889765,
+    "downloads": 3564,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-amd64-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-macos-arm64-v2.1.7.zip",
+    "size": 13372993,
+    "downloads": 8855,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-arm64-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-macos-universal-v2.1.7.zip",
+    "size": 28225573,
+    "downloads": 3432,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-macos-universal-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-netbsd-amd64-v2.1.7.tar.gz",
+    "size": 15378950,
+    "downloads": 314,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-netbsd-amd64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-openbsd-amd64-v2.1.7.tar.gz",
+    "size": 15402753,
+    "downloads": 322,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-openbsd-amd64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-openbsd-arm64-v2.1.7.tar.gz",
+    "size": 14226361,
+    "downloads": 258,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-openbsd-arm64-v2.1.7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-source-v2.1.7.tar.gz",
+    "size": 43763455,
+    "downloads": 2597,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-source-v2.1.7.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "syncthing-source-v2.1.7.tar.gz.asc",
+    "size": 1391,
+    "downloads": 479,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-source-v2.1.7.tar.gz.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "syncthing-windows-386-v2.1.7.zip",
+    "size": 13919162,
+    "downloads": 4717,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-386-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-windows-amd64-v2.1.7.zip",
+    "size": 14281765,
+    "downloads": 152611,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing-windows-arm64-v2.1.7.zip",
+    "size": 12924843,
+    "downloads": 3661,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-arm64-v2.1.7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "syncthing_2.1.7_amd64.deb",
+    "size": 14054904,
+    "downloads": 1440,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "syncthing_2.1.7_arm64.deb",
+    "size": 12901050,
+    "downloads": 487,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "syncthing_2.1.7_armel.deb",
+    "size": 13374754,
+    "downloads": 297,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_armel.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "syncthing_2.1.7_armhf.deb",
+    "size": 13374638,
+    "downloads": 309,
+    "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing_2.1.7_armhf.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
 }

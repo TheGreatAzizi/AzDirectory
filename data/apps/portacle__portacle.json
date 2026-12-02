@@ -36,139 +36,6 @@
  "created_at": "2016-05-01T13:23:57Z",
  "updated_at": "2026-11-30T00:26:41Z",
  "pushed_at": "2024-07-05T09:26:37Z",
- "releases_count": 26,
- "assets_count": 68,
- "total_downloads": 168111,
- "platforms": [
-  "windows",
-  "macos",
-  "any"
- ],
- "formats": [
-  "dmg",
-  "exe",
-  "tar.xz",
-  "zip"
- ],
- "arches": [
-  "arm",
-  "x86_64"
- ],
- "platform_formats": {
-  "any": [
-   "tar.xz",
-   "zip"
-  ],
-  "macos": [
-   "dmg",
-   "tar.xz",
-   "zip"
-  ],
-  "windows": [
-   "exe",
-   "zip"
-  ]
- },
- "platform_arches": {
-  "any": [
-   "arm"
-  ],
-  "windows": [
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "1.4c",
-  "name": "1.4c",
-  "published_at": "2022-07-27T13:34:01Z",
-  "prerelease": true,
-  "url": "https://github.com/portacle/portacle/releases/tag/1.4c",
-  "assets": [
-   {
-    "name": "lin-portacle.sig",
-    "size": 473,
-    "downloads": 50,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/lin-portacle.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "lin-portacle.tar.xz",
-    "size": 117599884,
-    "downloads": 218,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/lin-portacle.tar.xz",
-    "kind": "archive",
-    "format": "tar.xz",
-    "platforms": [
-     "any"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "mac-portacle.dmg",
-    "size": 101955411,
-    "downloads": 107,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/mac-portacle.dmg",
-    "kind": "installer",
-    "format": "dmg",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "mac-portacle.sig",
-    "size": 488,
-    "downloads": 26,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/mac-portacle.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "win-portacle.exe",
-    "size": 130741061,
-    "downloads": 368,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/win-portacle.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "win-portacle.sig",
-    "size": 488,
-    "downloads": 28,
-    "url": "https://github.com/portacle/portacle/releases/download/1.4c/win-portacle.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2016-05-26T15:45:36Z",
- "last_release_at": "2022-07-27T13:34:01Z",
  "releases": [
   {
    "tag": "1.4c",
@@ -417,22 +284,22 @@
    "published_at": "2019-07-18T12:09:21Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.3b",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "1.3",
@@ -440,22 +307,22 @@
    "published_at": "2019-02-03T21:47:52Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.3",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "1.2c",
@@ -463,16 +330,16 @@
    "published_at": "2018-08-27T18:18:15Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.2c",
+   "assets": [
+    "win-portacle.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "win-portacle.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.2b",
@@ -480,22 +347,22 @@
    "published_at": "2018-07-06T13:20:58Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.2b",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "1.2",
@@ -503,22 +370,22 @@
    "published_at": "2018-05-15T17:49:05Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.2",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "1.1c",
@@ -526,16 +393,16 @@
    "published_at": "2018-05-11T09:48:49Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.1c",
+   "assets": [
+    "lin-portacle.tar.xz"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "tar.xz"
    ],
-   "asset_count": 1,
-   "assets": [
-    "lin-portacle.tar.xz"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.1b",
@@ -543,19 +410,19 @@
    "published_at": "2018-03-20T19:22:10Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.1b",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg"
+   ],
    "platforms": [
     "any",
     "macos"
    ],
    "formats": [
-    "tar.xz",
-    "dmg"
+    "dmg",
+    "tar.xz"
    ],
-   "asset_count": 2,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "1.1",
@@ -563,22 +430,22 @@
    "published_at": "2018-03-06T10:24:54Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.1",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "1.0",
@@ -586,23 +453,23 @@
    "published_at": "2017-09-07T16:06:37Z",
    "prerelease": false,
    "html_url": "https://github.com/portacle/portacle/releases/tag/1.0",
+   "assets": [
+    "lin-armhf-portacle.tar.xz",
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 4,
-   "assets": [
-    "lin-armhf-portacle.tar.xz",
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "0.12",
@@ -610,22 +477,22 @@
    "published_at": "2017-04-13T14:02:38Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.12",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "0.12-rc1",
@@ -633,16 +500,16 @@
    "published_at": "2017-04-11T21:41:53Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.12-rc1",
+   "assets": [
+    "mac-portacle.dmg"
+   ],
    "platforms": [
     "macos"
    ],
    "formats": [
     "dmg"
    ],
-   "asset_count": 1,
-   "assets": [
-    "mac-portacle.dmg"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.11",
@@ -650,22 +517,22 @@
    "published_at": "2017-02-09T20:08:48Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.11",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.dmg",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
     "dmg",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.dmg",
-    "win-portacle.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "0.10.0",
@@ -673,21 +540,21 @@
    "published_at": "2016-12-10T12:56:11Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.10.0",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.tar.xz",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.tar.xz",
-    "win-portacle.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.9.0",
@@ -695,21 +562,21 @@
    "published_at": "2016-10-11T19:25:44Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.9.0",
+   "assets": [
+    "lin-portacle.tar.xz",
+    "mac-portacle.tar.xz",
+    "win-portacle.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle.tar.xz",
-    "mac-portacle.tar.xz",
-    "win-portacle.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.7-2",
@@ -717,21 +584,21 @@
    "published_at": "2016-08-08T17:42:48Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.7-2",
+   "assets": [
+    "lin-portacle-0.0.7-2.tar.xz",
+    "mac-portacle-0.0.7-1-g93ce8d1.tar.xz",
+    "win-portacle-0.0.7-1-g93ce8d1.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-0.0.7-2.tar.xz",
-    "mac-portacle-0.0.7-1-g93ce8d1.tar.xz",
-    "win-portacle-0.0.7-1-g93ce8d1.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.7-1",
@@ -739,21 +606,21 @@
    "published_at": "2016-08-06T19:31:46Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.7-1",
+   "assets": [
+    "lin-portacle-0.0.7-1-15-ge7a6f23.tar.xz",
+    "mac-portacle-0.0.7-1-g93ce8d1.tar.xz",
+    "win-portacle-0.0.7-1-g93ce8d1.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-0.0.7-1-15-ge7a6f23.tar.xz",
-    "mac-portacle-0.0.7-1-g93ce8d1.tar.xz",
-    "win-portacle-0.0.7-1-g93ce8d1.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.7",
@@ -761,21 +628,21 @@
    "published_at": "2016-08-06T14:12:57Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.7",
+   "assets": [
+    "lin-portacle-0.0.7.tar.xz",
+    "mac-portacle-0.0.7.tar.xz",
+    "win-portacle-0.0.7.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-0.0.7.tar.xz",
-    "mac-portacle-0.0.7.tar.xz",
-    "win-portacle-0.0.7.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.6",
@@ -783,21 +650,21 @@
    "published_at": "2016-06-27T09:35:17Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.6",
+   "assets": [
+    "lin-portacle-8df6dab.tar.xz",
+    "mac-portacle-7101ede.tar.xz",
+    "win-portacle-8df6dab.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-8df6dab.tar.xz",
-    "mac-portacle-7101ede.tar.xz",
-    "win-portacle-8df6dab.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.5",
@@ -805,21 +672,21 @@
    "published_at": "2016-06-17T09:58:45Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.5",
+   "assets": [
+    "lin-portacle-b6ae0d6.tar.xz",
+    "mac-portacle-3ec6fc4.tar.xz",
+    "win-portacle-3ec6fc4.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-b6ae0d6.tar.xz",
-    "mac-portacle-3ec6fc4.tar.xz",
-    "win-portacle-3ec6fc4.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.4",
@@ -827,21 +694,21 @@
    "published_at": "2016-06-08T08:43:12Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.4",
+   "assets": [
+    "lin-portacle-3ec6fc4.tar.xz",
+    "mac-portacle-3ec6fc4.tar.xz",
+    "win-portacle-3ec6fc4.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin-portacle-3ec6fc4.tar.xz",
-    "mac-portacle-3ec6fc4.tar.xz",
-    "win-portacle-3ec6fc4.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.3",
@@ -849,21 +716,21 @@
    "published_at": "2016-05-29T12:28:35Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.3",
+   "assets": [
+    "lin64-portacle-0.0.3.tar.xz",
+    "mac64-portacle-0.0.3.tar.xz",
+    "win64-portacle-0.0.3.exe"
+   ],
    "platforms": [
     "any",
     "macos",
     "windows"
    ],
    "formats": [
-    "tar.xz",
-    "exe"
+    "exe",
+    "tar.xz"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin64-portacle-0.0.3.tar.xz",
-    "mac64-portacle-0.0.3.tar.xz",
-    "win64-portacle-0.0.3.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "0.0.2",
@@ -871,6 +738,11 @@
    "published_at": "2016-05-26T19:22:47Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.2",
+   "assets": [
+    "lin64-portacle.zip",
+    "mac64-portacle.zip",
+    "win64-portacle.zip"
+   ],
    "platforms": [
     "any",
     "macos",
@@ -879,12 +751,7 @@
    "formats": [
     "zip"
    ],
-   "asset_count": 3,
-   "assets": [
-    "lin64-portacle.zip",
-    "mac64-portacle.zip",
-    "win64-portacle.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.0.1",
@@ -892,16 +759,149 @@
    "published_at": "2016-05-26T15:45:36Z",
    "prerelease": true,
    "html_url": "https://github.com/portacle/portacle/releases/tag/0.0.1",
+   "assets": [
+    "lin64-portacle.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "lin64-portacle.zip"
-   ]
+   "asset_count": 1
   }
- ]
+ ],
+ "releases_count": 26,
+ "first_release_at": "2016-05-26T15:45:36Z",
+ "assets_count": 68,
+ "total_downloads": 168111,
+ "platforms": [
+  "windows",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "exe",
+  "tar.xz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.xz",
+   "zip"
+  ],
+  "macos": [
+   "dmg",
+   "tar.xz",
+   "zip"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2022-07-27T13:34:01Z",
+ "latest_release": {
+  "tag": "1.4c",
+  "name": "1.4c",
+  "published_at": "2022-07-27T13:34:01Z",
+  "prerelease": true,
+  "url": "",
+  "assets": [
+   {
+    "name": "lin-portacle.sig",
+    "size": 473,
+    "downloads": 50,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/lin-portacle.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "lin-portacle.tar.xz",
+    "size": 117599884,
+    "downloads": 218,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/lin-portacle.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "mac-portacle.dmg",
+    "size": 101955411,
+    "downloads": 107,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/mac-portacle.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "mac-portacle.sig",
+    "size": 488,
+    "downloads": 26,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/mac-portacle.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "win-portacle.exe",
+    "size": 130741061,
+    "downloads": 368,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/win-portacle.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "win-portacle.sig",
+    "size": 488,
+    "downloads": 28,
+    "url": "https://github.com/portacle/portacle/releases/download/1.4c/win-portacle.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
 }

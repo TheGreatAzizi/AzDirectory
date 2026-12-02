@@ -42,463 +42,6 @@
  "created_at": "2017-05-09T21:27:10Z",
  "updated_at": "2026-12-01T11:19:22Z",
  "pushed_at": "2026-11-30T17:42:36Z",
- "releases_count": 30,
- "assets_count": 527,
- "total_downloads": 13946072,
- "platforms": [
-  "windows",
-  "linux",
-  "macos"
- ],
- "formats": [
-  "deb",
-  "tar.gz",
-  "zip"
- ],
- "arches": [
-  "arm",
-  "arm64",
-  "x86",
-  "x86_64"
- ],
- "platform_formats": {
-  "linux": [
-   "deb",
-   "tar.gz"
-  ],
-  "macos": [
-   "tar.gz"
-  ],
-  "windows": [
-   "zip"
-  ]
- },
- "platform_arches": {
-  "linux": [
-   "arm",
-   "arm64",
-   "x86",
-   "x86_64"
-  ],
-  "macos": [
-   "arm64",
-   "x86_64"
-  ],
-  "windows": [
-   "arm64",
-   "x86",
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "v10.5.2",
-  "name": "v10.5.2",
-  "published_at": "2026-11-07T07:23:35Z",
-  "prerelease": false,
-  "url": "https://github.com/sharkdp/fd/releases/tag/v10.5.2",
-  "assets": [
-   {
-    "name": "fd-musl_10.5.2_amd64.deb",
-    "size": 1482492,
-    "downloads": 959,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd-musl_10.5.2_arm64.deb",
-    "size": 1353394,
-    "downloads": 263,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_arm64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd-musl_10.5.2_armhf.deb",
-    "size": 1233836,
-    "downloads": 196,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_armhf.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd-musl_10.5.2_i686.deb",
-    "size": 1281980,
-    "downloads": 166,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_i686.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd-v10.5.2-aarch64-apple-darwin.tar.gz",
-    "size": 1349389,
-    "downloads": 112582,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-apple-darwin.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-aarch64-pc-windows-gnullvm.zip",
-    "size": 1399049,
-    "downloads": 266,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-pc-windows-gnullvm.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-aarch64-pc-windows-msvc.zip",
-    "size": 1388549,
-    "downloads": 2003,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-pc-windows-msvc.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz",
-    "size": 1599113,
-    "downloads": 93124,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz",
-    "size": 1643779,
-    "downloads": 76449,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-arm-unknown-linux-gnueabihf.tar.gz",
-    "size": 1638731,
-    "downloads": 168,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-arm-unknown-linux-gnueabihf.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-arm-unknown-linux-musleabihf.tar.gz",
-    "size": 1479925,
-    "downloads": 186,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-arm-unknown-linux-musleabihf.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-i686-pc-windows-msvc.zip",
-    "size": 1408275,
-    "downloads": 441,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-pc-windows-msvc.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-i686-unknown-linux-gnu.tar.gz",
-    "size": 1808124,
-    "downloads": 173,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-unknown-linux-gnu.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-i686-unknown-linux-musl.tar.gz",
-    "size": 1534195,
-    "downloads": 350,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-unknown-linux-musl.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-x86_64-apple-darwin.tar.gz",
-    "size": 1453160,
-    "downloads": 4441,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-apple-darwin.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-x86_64-pc-windows-gnu.zip",
-    "size": 1503016,
-    "downloads": 752,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-gnu.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-x86_64-pc-windows-msvc.zip",
-    "size": 1564536,
-    "downloads": 156046,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz",
-    "size": 1747445,
-    "downloads": 236987,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz",
-    "size": 1798931,
-    "downloads": 510828,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "fd_10.5.2_amd64.deb",
-    "size": 1437022,
-    "downloads": 1197,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd_10.5.2_arm64.deb",
-    "size": 1306046,
-    "downloads": 371,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_arm64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd_10.5.2_armhf.deb",
-    "size": 1362100,
-    "downloads": 151,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_armhf.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "fd_10.5.2_i686.deb",
-    "size": 1512242,
-    "downloads": 139,
-    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_i686.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2019-02-13T20:08:51Z",
- "last_release_at": "2026-11-07T07:23:35Z",
  "releases": [
   {
    "tag": "v10.5.2",
@@ -1751,17 +1294,6 @@
    "published_at": "2026-03-10T07:33:26Z",
    "prerelease": false,
    "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.4.2",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "fd-musl_10.4.2_amd64.deb",
     "fd-musl_10.4.2_arm64.deb",
@@ -1784,14 +1316,7 @@
     "fd_10.4.2_arm64.deb",
     "fd_10.4.2_armhf.deb",
     "fd_10.4.2_i686.deb"
-   ]
-  },
-  {
-   "tag": "v10.4.1",
-   "name": "v10.4.1",
-   "published_at": "2026-03-08T08:41:02Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.4.1",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -1802,7 +1327,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 21,
+   "asset_count": 3
+  },
+  {
+   "tag": "v10.4.1",
+   "name": "v10.4.1",
+   "published_at": "2026-03-08T08:41:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.4.1",
    "assets": [
     "fd-musl_10.4.1_amd64.deb",
     "fd-musl_10.4.1_arm64.deb",
@@ -1825,25 +1357,7 @@
     "fd_10.4.1_arm64.deb",
     "fd_10.4.1_armhf.deb",
     "fd_10.4.1_i686.deb"
-   ]
-  },
-  {
-   "tag": "v10.4.0",
-   "name": "v10.4.0",
-   "published_at": "2026-03-07T07:04:04Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.4.0",
-   "platforms": [],
-   "formats": [],
-   "asset_count": 0,
-   "assets": []
-  },
-  {
-   "tag": "v10.3.0",
-   "name": "v10.3.0",
-   "published_at": "2025-08-26T08:18:28Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.3.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -1854,7 +1368,25 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 22,
+   "asset_count": 3
+  },
+  {
+   "tag": "v10.4.0",
+   "name": "v10.4.0",
+   "published_at": "2026-03-07T07:04:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.4.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v10.3.0",
+   "name": "v10.3.0",
+   "published_at": "2025-08-26T08:18:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.3.0",
    "assets": [
     "fd-musl_10.3.0_amd64.deb",
     "fd-musl_10.3.0_arm64.deb",
@@ -1878,14 +1410,7 @@
     "fd_10.3.0_arm64.deb",
     "fd_10.3.0_armhf.deb",
     "fd_10.3.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v10.2.0",
-   "name": "v10.2.0",
-   "published_at": "2024-08-23T06:36:39Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.2.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -1896,7 +1421,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 21,
+   "asset_count": 3
+  },
+  {
+   "tag": "v10.2.0",
+   "name": "v10.2.0",
+   "published_at": "2024-08-23T06:36:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.2.0",
    "assets": [
     "fd-musl_10.2.0_amd64.deb",
     "fd-musl_10.2.0_arm64.deb",
@@ -1919,14 +1451,7 @@
     "fd_10.2.0_arm64.deb",
     "fd_10.2.0_armhf.deb",
     "fd_10.2.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v10.1.0",
-   "name": "v10.1.0",
-   "published_at": "2024-05-08T06:41:38Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.1.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -1937,7 +1462,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 21,
+   "asset_count": 3
+  },
+  {
+   "tag": "v10.1.0",
+   "name": "v10.1.0",
+   "published_at": "2024-05-08T06:41:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.1.0",
    "assets": [
     "fd-musl_10.1.0_amd64.deb",
     "fd-musl_10.1.0_arm64.deb",
@@ -1960,7 +1492,18 @@
     "fd_10.1.0_arm64.deb",
     "fd_10.1.0_armhf.deb",
     "fd_10.1.0_i686.deb"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   },
   {
    "tag": "v10.0.0",
@@ -1968,17 +1511,6 @@
    "published_at": "2024-05-06T06:05:42Z",
    "prerelease": false,
    "html_url": "https://github.com/sharkdp/fd/releases/tag/v10.0.0",
-   "platforms": [
-    "linux",
-    "windows",
-    "macos"
-   ],
-   "formats": [
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 20,
    "assets": [
     "fd-musl_10.0.0_amd64.deb",
     "fd-musl_10.0.0_arm64.deb",
@@ -2000,14 +1532,7 @@
     "fd_10.0.0_arm64.deb",
     "fd_10.0.0_armhf.deb",
     "fd_10.0.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v9.0.0",
-   "name": "v9.0.0",
-   "published_at": "2023-12-19T10:31:32Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v9.0.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2018,7 +1543,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 18,
+   "asset_count": 3
+  },
+  {
+   "tag": "v9.0.0",
+   "name": "v9.0.0",
+   "published_at": "2023-12-19T10:31:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v9.0.0",
    "assets": [
     "fd-musl_9.0.0_amd64.deb",
     "fd-musl_9.0.0_armhf.deb",
@@ -2038,14 +1570,7 @@
     "fd_9.0.0_arm64.deb",
     "fd_9.0.0_armhf.deb",
     "fd_9.0.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.7.1",
-   "name": "8.7.1",
-   "published_at": "2023-10-21T04:29:37Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.7.1",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2056,7 +1581,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.7.1",
+   "name": "8.7.1",
+   "published_at": "2023-10-21T04:29:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.7.1",
    "assets": [
     "fd-musl_8.7.1_amd64.deb",
     "fd-musl_8.7.1_i686.deb",
@@ -2075,14 +1607,7 @@
     "fd_8.7.1_arm64.deb",
     "fd_8.7.1_armhf.deb",
     "fd_8.7.1_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.7.0",
-   "name": "v8.7.0",
-   "published_at": "2023-02-24T08:25:03Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.7.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2093,7 +1618,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.7.0",
+   "name": "v8.7.0",
+   "published_at": "2023-02-24T08:25:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.7.0",
    "assets": [
     "fd-musl_8.7.0_amd64.deb",
     "fd-musl_8.7.0_i686.deb",
@@ -2112,14 +1644,7 @@
     "fd_8.7.0_arm64.deb",
     "fd_8.7.0_armhf.deb",
     "fd_8.7.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.6.0",
-   "name": "v8.6.0",
-   "published_at": "2022-12-09T07:02:26Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.6.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2130,7 +1655,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.6.0",
+   "name": "v8.6.0",
+   "published_at": "2022-12-09T07:02:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.6.0",
    "assets": [
     "fd-musl_8.6.0_amd64.deb",
     "fd-musl_8.6.0_i686.deb",
@@ -2149,14 +1681,7 @@
     "fd_8.6.0_arm64.deb",
     "fd_8.6.0_armhf.deb",
     "fd_8.6.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.5.3",
-   "name": "v8.5.3",
-   "published_at": "2022-11-21T19:43:49Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.3",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2167,7 +1692,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.5.3",
+   "name": "v8.5.3",
+   "published_at": "2022-11-21T19:43:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.3",
    "assets": [
     "fd-musl_8.5.3_amd64.deb",
     "fd-musl_8.5.3_i686.deb",
@@ -2186,14 +1718,7 @@
     "fd_8.5.3_arm64.deb",
     "fd_8.5.3_armhf.deb",
     "fd_8.5.3_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.5.2",
-   "name": "v8.5.2",
-   "published_at": "2022-11-03T08:14:38Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.2",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2204,7 +1729,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.5.2",
+   "name": "v8.5.2",
+   "published_at": "2022-11-03T08:14:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.2",
    "assets": [
     "fd-musl_8.5.2_amd64.deb",
     "fd-musl_8.5.2_i686.deb",
@@ -2223,14 +1755,7 @@
     "fd_8.5.2_arm64.deb",
     "fd_8.5.2_armhf.deb",
     "fd_8.5.2_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.5.1",
-   "name": "v8.5.1",
-   "published_at": "2022-11-02T12:48:55Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.1",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2241,7 +1766,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.5.1",
+   "name": "v8.5.1",
+   "published_at": "2022-11-02T12:48:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.1",
    "assets": [
     "fd-musl_8.5.1_amd64.deb",
     "fd-musl_8.5.1_i686.deb",
@@ -2260,14 +1792,7 @@
     "fd_8.5.1_arm64.deb",
     "fd_8.5.1_armhf.deb",
     "fd_8.5.1_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.5.0",
-   "name": "v8.5.0",
-   "published_at": "2022-11-01T20:34:24Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2278,7 +1803,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.5.0",
+   "name": "v8.5.0",
+   "published_at": "2022-11-01T20:34:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.5.0",
    "assets": [
     "fd-musl_8.5.0_amd64.deb",
     "fd-musl_8.5.0_i686.deb",
@@ -2297,14 +1829,7 @@
     "fd_8.5.0_arm64.deb",
     "fd_8.5.0_armhf.deb",
     "fd_8.5.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.4.0",
-   "name": "v8.4.0",
-   "published_at": "2022-05-29T09:29:29Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.4.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2315,7 +1840,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.4.0",
+   "name": "v8.4.0",
+   "published_at": "2022-05-29T09:29:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.4.0",
    "assets": [
     "fd-musl_8.4.0_amd64.deb",
     "fd-musl_8.4.0_i686.deb",
@@ -2334,14 +1866,7 @@
     "fd_8.4.0_arm64.deb",
     "fd_8.4.0_armhf.deb",
     "fd_8.4.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.3.2",
-   "name": "v8.3.2",
-   "published_at": "2022-01-29T15:57:31Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.2",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2352,7 +1877,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.3.2",
+   "name": "v8.3.2",
+   "published_at": "2022-01-29T15:57:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.2",
    "assets": [
     "fd-musl_8.3.2_amd64.deb",
     "fd-musl_8.3.2_i686.deb",
@@ -2371,14 +1903,7 @@
     "fd_8.3.2_arm64.deb",
     "fd_8.3.2_armhf.deb",
     "fd_8.3.2_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.3.1",
-   "name": "v8.3.1",
-   "published_at": "2022-01-06T13:20:59Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.1",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2389,7 +1914,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.3.1",
+   "name": "v8.3.1",
+   "published_at": "2022-01-06T13:20:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.1",
    "assets": [
     "fd-musl_8.3.1_amd64.deb",
     "fd-musl_8.3.1_i686.deb",
@@ -2408,14 +1940,7 @@
     "fd_8.3.1_arm64.deb",
     "fd_8.3.1_armhf.deb",
     "fd_8.3.1_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.3.0",
-   "name": "v8.3.0",
-   "published_at": "2021-11-26T21:21:10Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2426,7 +1951,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.3.0",
+   "name": "v8.3.0",
+   "published_at": "2021-11-26T21:21:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.3.0",
    "assets": [
     "fd-musl_8.3.0_amd64.deb",
     "fd-musl_8.3.0_i686.deb",
@@ -2445,14 +1977,7 @@
     "fd_8.3.0_arm64.deb",
     "fd_8.3.0_armhf.deb",
     "fd_8.3.0_i686.deb"
-   ]
-  },
-  {
-   "tag": "v8.2.1",
-   "name": "v8.2.1",
-   "published_at": "2020-12-07T18:03:59Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.2.1",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2463,7 +1988,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.2.1",
+   "name": "v8.2.1",
+   "published_at": "2020-12-07T18:03:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.2.1",
    "assets": [
     "fd-musl_8.2.1_amd64.deb",
     "fd-musl_8.2.1_armhf.deb",
@@ -2482,7 +2014,18 @@
     "fd_8.2.1_amd64.deb",
     "fd_8.2.1_armhf.deb",
     "fd_8.2.1_i386.deb"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   },
   {
    "tag": "v8.2.0",
@@ -2490,16 +2033,6 @@
    "published_at": "2020-12-06T15:06:30Z",
    "prerelease": false,
    "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.2.0",
-   "platforms": [
-    "linux",
-    "windows",
-    "macos"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 11,
    "assets": [
     "fd-v8.2.0-arm-unknown-linux-gnueabihf.tar.gz",
     "fd-v8.2.0-arm-unknown-linux-musleabihf.tar.gz",
@@ -2512,7 +2045,17 @@
     "fd-v8.2.0-x86_64-pc-windows-msvc.zip",
     "fd-v8.2.0-x86_64-unknown-linux-gnu.tar.gz",
     "fd-v8.2.0-x86_64-unknown-linux-musl.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v8.1.1",
@@ -2520,17 +2063,6 @@
    "published_at": "2020-05-25T13:39:59Z",
    "prerelease": false,
    "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.1.1",
-   "platforms": [
-    "linux",
-    "windows",
-    "macos"
-   ],
-   "formats": [
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 17,
    "assets": [
     "fd-musl_8.1.1_amd64.deb",
     "fd-musl_8.1.1_armhf.deb",
@@ -2549,14 +2081,7 @@
     "fd_8.1.1_amd64.deb",
     "fd_8.1.1_armhf.deb",
     "fd_8.1.1_i386.deb"
-   ]
-  },
-  {
-   "tag": "v8.1.0",
-   "name": "v8.1.0",
-   "published_at": "2020-05-19T16:51:05Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.1.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2567,7 +2092,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.1.0",
+   "name": "v8.1.0",
+   "published_at": "2020-05-19T16:51:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.1.0",
    "assets": [
     "fd-musl_8.1.0_amd64.deb",
     "fd-musl_8.1.0_armhf.deb",
@@ -2586,14 +2118,7 @@
     "fd_8.1.0_amd64.deb",
     "fd_8.1.0_armhf.deb",
     "fd_8.1.0_i386.deb"
-   ]
-  },
-  {
-   "tag": "v8.0.0",
-   "name": "v8.0.0",
-   "published_at": "2020-04-16T08:30:51Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.0.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2604,7 +2129,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v8.0.0",
+   "name": "v8.0.0",
+   "published_at": "2020-04-16T08:30:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v8.0.0",
    "assets": [
     "fd-musl_8.0.0_amd64.deb",
     "fd-musl_8.0.0_armhf.deb",
@@ -2623,14 +2155,7 @@
     "fd_8.0.0_amd64.deb",
     "fd_8.0.0_armhf.deb",
     "fd_8.0.0_i386.deb"
-   ]
-  },
-  {
-   "tag": "v7.5.0",
-   "name": "v7.5.0",
-   "published_at": "2020-03-22T15:38:51Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.5.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2641,7 +2166,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v7.5.0",
+   "name": "v7.5.0",
+   "published_at": "2020-03-22T15:38:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.5.0",
    "assets": [
     "fd-musl_7.5.0_amd64.deb",
     "fd-musl_7.5.0_armhf.deb",
@@ -2660,14 +2192,7 @@
     "fd_7.5.0_amd64.deb",
     "fd_7.5.0_armhf.deb",
     "fd_7.5.0_i386.deb"
-   ]
-  },
-  {
-   "tag": "v7.4.0",
-   "name": "v7.4.0",
-   "published_at": "2019-09-15T17:45:02Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.4.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2678,7 +2203,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 17,
+   "asset_count": 3
+  },
+  {
+   "tag": "v7.4.0",
+   "name": "v7.4.0",
+   "published_at": "2019-09-15T17:45:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.4.0",
    "assets": [
     "fd-musl_7.4.0_amd64.deb",
     "fd-musl_7.4.0_armhf.deb",
@@ -2697,14 +2229,7 @@
     "fd_7.4.0_amd64.deb",
     "fd_7.4.0_armhf.deb",
     "fd_7.4.0_i386.deb"
-   ]
-  },
-  {
-   "tag": "v7.3.0",
-   "name": "v7.3.0",
-   "published_at": "2019-02-13T20:08:51Z",
-   "prerelease": false,
-   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.3.0",
+   ],
    "platforms": [
     "linux",
     "windows",
@@ -2715,7 +2240,14 @@
     "tar.gz",
     "zip"
    ],
-   "asset_count": 15,
+   "asset_count": 3
+  },
+  {
+   "tag": "v7.3.0",
+   "name": "v7.3.0",
+   "published_at": "2019-02-13T20:08:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sharkdp/fd/releases/tag/v7.3.0",
    "assets": [
     "fd-musl_7.3.0_amd64.deb",
     "fd-musl_7.3.0_i386.deb",
@@ -2732,7 +2264,475 @@
     "fd-v7.3.0-x86_64-unknown-linux-musl.tar.gz",
     "fd_7.3.0_amd64.deb",
     "fd_7.3.0_i386.deb"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 3
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2019-02-13T20:08:51Z",
+ "assets_count": 527,
+ "total_downloads": 13946072,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "deb",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb",
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64",
+   "x86",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-07T07:23:35Z",
+ "latest_release": {
+  "tag": "v10.5.2",
+  "name": "v10.5.2",
+  "published_at": "2026-11-07T07:23:35Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "fd-musl_10.5.2_amd64.deb",
+    "size": 1482492,
+    "downloads": 959,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd-musl_10.5.2_arm64.deb",
+    "size": 1353394,
+    "downloads": 263,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd-musl_10.5.2_armhf.deb",
+    "size": 1233836,
+    "downloads": 196,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_armhf.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd-musl_10.5.2_i686.deb",
+    "size": 1281980,
+    "downloads": 166,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-musl_10.5.2_i686.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd-v10.5.2-aarch64-apple-darwin.tar.gz",
+    "size": 1349389,
+    "downloads": 112582,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-apple-darwin.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-aarch64-pc-windows-gnullvm.zip",
+    "size": 1399049,
+    "downloads": 266,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-pc-windows-gnullvm.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-aarch64-pc-windows-msvc.zip",
+    "size": 1388549,
+    "downloads": 2003,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-pc-windows-msvc.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz",
+    "size": 1599113,
+    "downloads": 93124,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz",
+    "size": 1643779,
+    "downloads": 76449,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-aarch64-unknown-linux-musl.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-arm-unknown-linux-gnueabihf.tar.gz",
+    "size": 1638731,
+    "downloads": 168,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-arm-unknown-linux-gnueabihf.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-arm-unknown-linux-musleabihf.tar.gz",
+    "size": 1479925,
+    "downloads": 186,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-arm-unknown-linux-musleabihf.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-i686-pc-windows-msvc.zip",
+    "size": 1408275,
+    "downloads": 441,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-pc-windows-msvc.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-i686-unknown-linux-gnu.tar.gz",
+    "size": 1808124,
+    "downloads": 173,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-unknown-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-i686-unknown-linux-musl.tar.gz",
+    "size": 1534195,
+    "downloads": 350,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-i686-unknown-linux-musl.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-x86_64-apple-darwin.tar.gz",
+    "size": 1453160,
+    "downloads": 4441,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-apple-darwin.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-x86_64-pc-windows-gnu.zip",
+    "size": 1503016,
+    "downloads": 752,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-gnu.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-x86_64-pc-windows-msvc.zip",
+    "size": 1564536,
+    "downloads": 156046,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-pc-windows-msvc.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz",
+    "size": 1747445,
+    "downloads": 236987,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-gnu.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz",
+    "size": 1798931,
+    "downloads": 510828,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "fd_10.5.2_amd64.deb",
+    "size": 1437022,
+    "downloads": 1197,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd_10.5.2_arm64.deb",
+    "size": 1306046,
+    "downloads": 371,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd_10.5.2_armhf.deb",
+    "size": 1362100,
+    "downloads": 151,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_armhf.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "fd_10.5.2_i686.deb",
+    "size": 1512242,
+    "downloads": 139,
+    "url": "https://github.com/sharkdp/fd/releases/download/v10.5.2/fd_10.5.2_i686.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
 }

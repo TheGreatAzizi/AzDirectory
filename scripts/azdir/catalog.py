@@ -15,6 +15,7 @@ from typing import Any, Iterable
 
 from .classify import (
     KIND_ARCHIVE,
+    KIND_DISK_IMAGE,
     KIND_EXECUTABLE,
     KIND_INSTALLER,
     KIND_PACKAGE,
@@ -30,8 +31,12 @@ from .config import (
 )
 from .util import app_slug, clip, repo_slug
 
-#: Kinds that make a release genuinely useful for an end user.
-STRONG_KINDS = {KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE}
+#: Kinds that make a release genuinely useful for an end user.  Bootable
+#: installation media counts too: an OS image is exactly what a visitor of a
+#: release directory is looking for when they want to install something.
+STRONG_KINDS = {
+    KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE, KIND_DISK_IMAGE,
+}
 
 #: Number of releases kept in the full record.
 MAX_RELEASES = 30
@@ -88,8 +93,13 @@ def infer_category(topics: Iterable[str], description: str, seed_category: str |
     return "other"
 
 
-def classify_release(release: dict[str, Any]) -> dict[str, Any]:
-    """Classify every asset of one release."""
+def classify_release(release: dict[str, Any], *, context: str = "") -> dict[str, Any]:
+    """Classify every asset of one release.
+
+    ``context`` is the ``owner/name`` of the repository; it lets bootable
+    installation media inherit the operating system of the project that
+    published them (``metal-amd64.iso`` from ``talos-systems/talos``).
+    """
     assets: list[dict[str, Any]] = []
     for raw in release.get("assets", []) or []:
         info = classify_asset(
@@ -97,6 +107,7 @@ def classify_release(release: dict[str, Any]) -> dict[str, Any]:
             size=int(raw.get("size") or 0),
             downloads=int(raw.get("download_count") or 0),
             url=raw.get("browser_download_url", ""),
+            context=context,
         )
         assets.append(info.to_dict())
     return {
@@ -146,6 +157,7 @@ def build_app_record(
     *,
     seed_category: str | None = None,
     seed_tags: list[str] | None = None,
+    seed_name: str | None = None,
 ) -> dict[str, Any] | None:
     """Build the full catalog record of one application.
 
@@ -158,7 +170,7 @@ def build_app_record(
 
     classified_releases: list[dict[str, Any]] = []
     for release in releases:
-        classified = classify_release(release)
+        classified = classify_release(release, context=full_name)
         classified_releases.append(classified)
 
     # Keep the newest releases only.
@@ -229,7 +241,7 @@ def build_app_record(
     record: dict[str, Any] = {
         "slug": slug,
         "id": full_name,
-        "name": pretty_name(repo.get("name") or full_name.split("/")[-1]),
+        "name": seed_name or pretty_name(repo.get("name") or full_name.split("/")[-1]),
         "repo_name": repo.get("name", ""),
         "owner": owner_login,
         "description": clip(repo.get("description") or "", 400),

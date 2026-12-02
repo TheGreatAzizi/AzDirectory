@@ -670,3 +670,49 @@ repos:
   - repo: ilammy/msys2
     category: developer-tools
   - repo: scoop
+
+  # ------------------------------------------------------- operating systems
+  # Distributions, appliance builds and rescue systems that publish a bootable
+  # installation medium (ISO / disk image) through GitHub Releases.
+  # ``operating-systems`` is a separate category: an OS image is not an
+  # application, and visitors looking for one are looking for the medium.
+  - repo: rancher/os
+    name: RancherOS
+    category: operating-systems
+    tags: [rancheros, container-linux, lightweight-os]
+  - repo: kairos-io/kairos
+    name: Kairos
+    category: operating-systems
+    tags: [kairos, immutable-os, k3s]
+  - repo: siderolabs/talos
+    name: Talos Linux
+    category: operating-systems
+    tags: [talos, kubernetes-os, immutable]
+  - repo: home-assistant/operating-system
+    name: Home Assistant OS
+    category: operating-systems
+    tags: [home-assistant, haos, appliance]
+  - repo: armbian/community
+    name: Armbian
+    category: operating-systems
+    tags: [armbian, single-board-computer, sbc]
+  - repo: CoreELEC/CoreELEC
+    category: operating-systems
+    tags: [coreelec, kodi, media-centre]
+  - repo: glaucuslinux/glaucus
+    category: operating-systems
+    tags: [glaucus, musl, oci-linux]
+  - repo: redox-os/redox
+    category: operating-systems
+    tags: [redox, microkernel, rust-os]
+  - repo: cia-foundation/TempleOS
+    name: TempleOS
+    category: operating-systems
+    tags: [templeos, x86, hobby-os]
+
+  # Already in the catalogue from an earlier scan, but they publish a bootable
+  # medium as well and the repository name alone is not a usable app name.
+  - repo: dahliaOS/releases
+    name: dahliaOS
+    category: operating-systems
+    tags: [dahliaos, fuchsia, mobile-os]

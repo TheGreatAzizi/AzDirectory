@@ -1,0 +1,4160 @@
+{
+ "slug": "kairos-io-kairos",
+ "id": "kairos-io/kairos",
+ "name": "Kairos",
+ "repo_name": "kairos",
+ "owner": "kairos-io",
+ "description": "The immutable Linux meta-distribution for edge Kubernetes.",
+ "homepage": "https://kairos.io",
+ "repo_url": "https://github.com/kairos-io/kairos",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/112549704?v=4",
+ "icon_url": "https://github.com/kairos-io.png?size=200",
+ "stars": 1877,
+ "forks": 165,
+ "watchers": 14,
+ "open_issues": 501,
+ "language": "Go",
+ "license": "Apache-2.0",
+ "topics": [
+  "baremetal",
+  "cloud",
+  "cloud-native",
+  "containers",
+  "edge",
+  "hacktoberfest",
+  "immutable",
+  "k3s",
+  "kubernetes",
+  "libp2p",
+  "linux-distribution",
+  "p2p",
+  "provisioning",
+  "qrcode",
+  "rpi",
+  "vpn",
+  "web3"
+ ],
+ "tags": [
+  "baremetal",
+  "cloud",
+  "cloud-native",
+  "containers",
+  "edge",
+  "hacktoberfest",
+  "immutable",
+  "immutable-os",
+  "k3s",
+  "kairos",
+  "kubernetes",
+  "libp2p",
+  "linux-distribution",
+  "p2p",
+  "provisioning",
+  "qrcode",
+  "rpi",
+  "vpn",
+  "web3"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2021-07-30T16:24:54Z",
+ "updated_at": "2026-11-29T14:09:24Z",
+ "pushed_at": "2026-12-01T14:21:20Z",
+ "releases": [
+  {
+   "tag": "v4.8.0",
+   "name": "v4.8.0",
+   "published_at": "2026-11-30T09:17:15Z",
+   "created_at": "2026-11-27T19:51:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.8.0",
+   "body": "> [!WARNING] > **Action needed before upgrading the kcrypt challenger.** Partition matching is stricter in this release. If you use the challenger (the in-cluster key server that holds `SealedVolume` resources) and any machine was reinstalled or got new partition UUIDs, its stored entry can make the next install fail. See the \"Upgrade notes\" section below for how to check and fix it. Upgrading nodes alone is not affected. Version bump: minor (from v4.7.0) - minor: feat(kairos-init): add a check that says if a system can become a Kairos system (#6228) (2fe1623) - patch: chore(deps): roll up scan-action v7.4.3 and distroless digest (#6231) (e96086f) - patch: test(agent): check upgrade excluded paths reach the image extractor (#6233) (a185482) - patch: docs(examples): fix dead links and the renamed builds folder (#6240) (b24c9e2) - patch: docs(agent): document --use-default-dirs in the installer contract (#6237) (b36d222) - minor: feat(agent): add experimental p2p:// image source (#6226) (57eee60) - minor: feat(agent): add ssh:// image source for install, upgrade and reset (#6223) (97115e3) - minor: feat: check OS image checksums at boot (#6222) (eee77ee) - patch: test(agent): stop t…",
+   "assets": [
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256",
+     "size": 127,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256.sigstore.json",
+     "size": 10099,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso",
+     "size": 320536576,
+     "downloads": 31,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso",
+     "size": 434700288,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10343,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso",
+     "size": 433913856,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10435,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso",
+     "size": 318373888,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256",
+     "size": 127,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256.sigstore.json",
+     "size": 10343,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso",
+     "size": 436994048,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10199,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10151,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso",
+     "size": 421068800,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso",
+     "size": 423297024,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10343,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10243,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso",
+     "size": 420413440,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso.sha256.sigstore.json",
+     "size": 10391,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso.sha256",
+     "size": 149,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso",
+     "size": 547618816,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso.sha256",
+     "size": 148,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso.sha256.sigstore.json",
+     "size": 10195,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso",
+     "size": 549060608,
+     "downloads": 3,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso",
+     "size": 546308096,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso.sha256.sigstore.json",
+     "size": 10243,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso.sha256",
+     "size": 148,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "checksums.txt.sigstore.json",
+     "size": 10191,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/checksums.txt.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "auroraboot_4.8.0_linux_arm64.tar.gz",
+     "size": 24363430,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/auroraboot_4.8.0_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "checksums.txt",
+     "size": 2696,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "auroraboot_4.8.0_linux_amd64.tar.gz",
+     "size": 27214200,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/auroraboot_4.8.0_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-init-v4.8.0-linux-amd64.tar.gz",
+     "size": 119684701,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-init-v4.8.0-linux-arm64.tar.gz",
+     "size": 106959555,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-init-v4.8.0-linux-riscv64.tar.gz",
+     "size": 66750352,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.8.0-linux-amd64-fips.tar.gz",
+     "size": 8366595,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.8.0-linux-amd64.tar.gz",
+     "size": 8418150,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.8.0-linux-arm64-fips.tar.gz",
+     "size": 7481295,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.8.0-linux-arm64.tar.gz",
+     "size": 7530416,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.8.0-linux-riscv64.tar.gz",
+     "size": 7922275,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.8.0-linux-amd64-fips.tar.gz",
+     "size": 13285279,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.8.0-linux-amd64.tar.gz",
+     "size": 13335186,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.8.0-linux-arm64-fips.tar.gz",
+     "size": 11863759,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.8.0-linux-arm64.tar.gz",
+     "size": 11916728,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.8.0-linux-riscv64.tar.gz",
+     "size": 12556026,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.8.0-linux-amd64-fips.tar.gz",
+     "size": 11502009,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.8.0-linux-amd64.tar.gz",
+     "size": 11538408,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.8.0-linux-arm64-fips.tar.gz",
+     "size": 9975836,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.8.0-linux-arm64.tar.gz",
+     "size": 10016116,
+     "downloads": 1,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.8.0-linux-riscv64.tar.gz",
+     "size": 10622123,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.8.0-linux-amd64-fips.tar.gz",
+     "size": 26885242,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.8.0-linux-arm64-fips.tar.gz",
+     "size": 23921112,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.8.0-linux-amd64.tar.gz",
+     "size": 26939140,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.8.0-linux-arm64.tar.gz",
+     "size": 23978461,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.8.0-linux-riscv64.tar.gz",
+     "size": 25225038,
+     "downloads": 0,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "v4.7.0",
+   "name": "v4.7.0",
+   "published_at": "2026-11-23T06:11:50Z",
+   "created_at": "2026-11-20T15:06:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.7.0",
+   "body": "Version bump: minor (from v4.6.0) - patch: fix(kairos-init): fail the build when a stage extension cannot be loaded (#6055) (0d52fc3) - patch: fix(agent): bind OEM and persistent under /host in the upgrade handoff (#6084) (3af250c) - patch: fix(agent): keep a sysext merged on disable --now while another boot state enables it (#6159) (7fad5eb) - patch: fix(schema): name the users lock key lock_passwd (#6059) (7668f50) - patch: fix(state): report encrypted persistent and oem as mounted (#6140) (f6775a9) - patch: fix(agent): name the kairos sub-tool in help text (#6141) (acfafa5) - patch: fix(agent): describe sysext enable and disable boot entry flags correctly (#6137) (bdfafd6) - patch: fix(kairos-init): pick linux-image-generic for Ubuntu releases after 26.04 (#6139) (879ddd8) - patch: chore(deps): roll up pending Renovate digest updates (#6158) (5d900e1) - patch: fix(phonehome): skip disks whose path is not a mount point (#6148) (9fa9b6b) - patch: fix(phonehome): send a command's final status on the session it finishes in (#6144) (944f6da) - patch: fix(kairos-init): fail the build when an OEM cloud-config cannot be written (#6051) (6a836fd) - patch: ci(pr): run the factory base_im…",
+   "assets": [
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10+k0s.1.iso",
+     "size": 546439168,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10+k0s.1.iso.sha256",
+     "size": 149,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10+k0s.1.iso.sha256.sigstore.json",
+     "size": 10195,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.35.10%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso",
+     "size": 319356928,
+     "downloads": 54,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso.sha256.sigstore.json",
+     "size": 10235,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso.sha256",
+     "size": 127,
+     "downloads": 10,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.7.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2+k3s1.iso",
+     "size": 435814400,
+     "downloads": 63,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10243,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 10,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso.sha256.sigstore.json",
+     "size": 10407,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso",
+     "size": 317325312,
+     "downloads": 12,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso.sha256",
+     "size": 127,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.7.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2+k0s.1.iso.sha256",
+     "size": 148,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2+k0s.1.iso",
+     "size": 547880960,
+     "downloads": 16,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2+k0s.1.iso.sha256.sigstore.json",
+     "size": 10247,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.37.2%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10151,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10+k3s1.iso",
+     "size": 432734208,
+     "downloads": 25,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6+k0s.0.iso",
+     "size": 545128448,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6%2Bk0s.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6+k0s.0.iso.sha256.sigstore.json",
+     "size": 10343,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6%2Bk0s.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6+k0s.0.iso.sha256",
+     "size": 148,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k0sv1.36.6%2Bk0s.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 8,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6+k3s1.iso",
+     "size": 433520640,
+     "downloads": 25,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10251,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2+k3s1.iso",
+     "size": 422182912,
+     "downloads": 21,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10387,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10+k3s1.iso",
+     "size": 419299328,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10399,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6+k3s1.iso",
+     "size": 420020224,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10583,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.7.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "auroraboot_4.7.0_linux_amd64.tar.gz",
+     "size": 26848180,
+     "downloads": 11,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/auroraboot_4.7.0_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "checksums.txt",
+     "size": 2696,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-init-v4.7.0-linux-amd64.tar.gz",
+     "size": 118571661,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-init-v4.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "checksums.txt.sigstore.json",
+     "size": 10295,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/checksums.txt.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "auroraboot_4.7.0_linux_arm64.tar.gz",
+     "size": 24042157,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/auroraboot_4.7.0_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-init-v4.7.0-linux-arm64.tar.gz",
+     "size": 105962707,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-init-v4.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-init-v4.7.0-linux-riscv64.tar.gz",
+     "size": 66155514,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-init-v4.7.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.7.0-linux-amd64-fips.tar.gz",
+     "size": 8350422,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-installer-v4.7.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.7.0-linux-amd64.tar.gz",
+     "size": 8401308,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-installer-v4.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.7.0-linux-arm64-fips.tar.gz",
+     "size": 7463357,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-installer-v4.7.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.7.0-linux-arm64.tar.gz",
+     "size": 7517470,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-installer-v4.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-installer-v4.7.0-linux-riscv64.tar.gz",
+     "size": 7905745,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-installer-v4.7.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.7.0-linux-amd64-fips.tar.gz",
+     "size": 12833358,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-v4.7.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.7.0-linux-amd64.tar.gz",
+     "size": 12880280,
+     "downloads": 7,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-v4.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.7.0-linux-arm64-fips.tar.gz",
+     "size": 11458041,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-v4.7.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.7.0-linux-arm64.tar.gz",
+     "size": 11513276,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-v4.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kairos-v4.7.0-linux-riscv64.tar.gz",
+     "size": 12132220,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kairos-v4.7.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.7.0-linux-amd64-fips.tar.gz",
+     "size": 11500314,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kcrypt-challenger-v4.7.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.7.0-linux-amd64.tar.gz",
+     "size": 11538693,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kcrypt-challenger-v4.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.7.0-linux-arm64-fips.tar.gz",
+     "size": 9974895,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kcrypt-challenger-v4.7.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.7.0-linux-riscv64.tar.gz",
+     "size": 10622311,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kcrypt-challenger-v4.7.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kcrypt-challenger-v4.7.0-linux-arm64.tar.gz",
+     "size": 10015547,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/kcrypt-challenger-v4.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.7.0-linux-amd64-fips.tar.gz",
+     "size": 26870379,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/provider-kairos-v4.7.0-linux-amd64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.7.0-linux-amd64.tar.gz",
+     "size": 26917558,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/provider-kairos-v4.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.7.0-linux-arm64-fips.tar.gz",
+     "size": 23909827,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/provider-kairos-v4.7.0-linux-arm64-fips.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.7.0-linux-arm64.tar.gz",
+     "size": 23959468,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/provider-kairos-v4.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "provider-kairos-v4.7.0-linux-riscv64.tar.gz",
+     "size": 25205350,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.7.0/provider-kairos-v4.7.0-linux-riscv64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "v4.6.0",
+   "name": "v4.6.0",
+   "published_at": "2026-11-19T14:19:13Z",
+   "created_at": "2026-11-19T11:41:19Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.6.0",
+   "body": "Version bump: minor (from v4.5.2) - patch: fix(auroraboot): make the chart in the repository deploy an image that exists (#6166) (e907b16) - patch: ci: run, test and release AuroraBoot from the Kairos pipeline (#6157) (d98625b) - patch: fix(immucore): ask whether the extension link exists, not whether it resolves (#5177) (742da10) - patch: fix(agent): say --version is sysext-only on confext install (#6106) (93fda61) - patch: fix(agent): merge an already enabled extension on sysext enable --now (#5850) (fb578c7) - patch: fix(agent): honour --strict-validation on reset (#5232) (2e3af18) - patch: fix(agent): write a UEFI boot entry after a GRUB install (#6150) (84115e3) - patch: revert: drop the squashed AuroraBoot import (#6142) (2193783) - unchecked: feat: import AuroraBoot v0.31.0 into auroraboot/ (#6136) (ccddab4) - patch: fix(auroraboot): pass the root hadolint and shellcheck jobs (eb19439) - patch: fix(ci): drop the GO-2026-5932 OSV ignore that x/crypto v0.59.0 made unused (#1116) (974c6d4) - patch: fix(netboot): omit config_url when no cloud-config is served (#1115) (f49bd5d) - patch: fix(ops): report the cancellation, not the attempt's error, when a download is canceled (#111…",
+   "assets": [
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2+k3s1.iso",
+     "size": 435814400,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10491,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso.sha256",
+     "size": 127,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso",
+     "size": 319356928,
+     "downloads": 6,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso.sha256.sigstore.json",
+     "size": 10483,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.6.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso",
+     "size": 317325312,
+     "downloads": 3,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso.sha256.sigstore.json",
+     "size": 10487,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso.sha256",
+     "size": 127,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.6.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10531,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10+k3s1.iso",
+     "size": 432734208,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10439,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6+k3s1.iso",
+     "size": 433520640,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10+k3s1.iso.sha256",
+     "size": 148,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+     "size": 10535,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10+k3s1.iso",
+     "size": 419299328,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.35.10%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2+k3s1.iso",
+     "size": 422182912,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+     "size": 10435,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6+k3s1.iso",
+     "size": 419954688,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6+k3s1.iso.sha256",
+     "size": 147,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+     "size": 10499,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.6.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6+k0s.0.iso",
+     "size": 545128448,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6%2Bk0s.0.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6+k0s.0.iso.sha256.sigstore.json",
+     "size": 10487,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6%2Bk0s.0.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6+k0s.0.iso.sha256",
+     "size": 148,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.36.6%2Bk0s.0.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2+k0s.1.iso.sha256.sigstore.json",
+     "size": 10487,
+     "downloads": 3,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2+k0s.1.iso",
+     "size": 547880960,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2+k0s.1.iso.sha256",
+     "size": 148,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.37.2%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10+k0s.1.iso",
+     "size": 546439168,
+     "downloads": 2,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10%2Bk0s.1.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10+k0s.1.iso.sha256",
+     "size": 149,
+     "downloads": 5,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10%2Bk0s.1.iso.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10+k0s.1.iso.sha256.sigstore.json",
+     "size": 10631,
+     "downloads": 4,
+     "url": "https://github.com/kairos-io/kairos/releases/download/v4.6.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.6.0-k0sv1.35.10%2Bk0s.1.iso.sha256.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 11
+  },
+  {
+   "tag": "v4.5.2",
+   "name": "v4.5.2",
+   "published_at": "2026-11-16T10:00:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.5.2",
+   "assets": [
+    "kairos-hadron-v0.6.3-core-amd64-generic-v4.5.2.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k3sv1.36.6+k3s1.iso",
+    "kairos-hadron-v0.6.3-core-arm64-generic-v4.5.2.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.2-k3sv1.36.6+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k0sv1.37.2+k0s.1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k3sv1.37.2+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k0sv1.35.10+k0s.0.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.2-k3sv1.35.10+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k0sv1.36.6+k0s.0.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.2-k3sv1.35.10+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.2-k3sv1.37.2+k3s1.iso",
+    "kairos-init-v4.5.2-linux-arm64.tar.gz",
+    "kairos-init-v4.5.2-linux-riscv64.tar.gz",
+    "kairos-init-v4.5.2-linux-amd64.tar.gz",
+    "kairos-installer-v4.5.2-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.5.2-linux-amd64.tar.gz",
+    "kairos-installer-v4.5.2-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.5.2-linux-arm64.tar.gz",
+    "kairos-installer-v4.5.2-linux-riscv64.tar.gz",
+    "kairos-v4.5.2-linux-amd64-fips.tar.gz",
+    "kairos-v4.5.2-linux-amd64.tar.gz",
+    "kairos-v4.5.2-linux-arm64-fips.tar.gz",
+    "kairos-v4.5.2-linux-arm64.tar.gz",
+    "kairos-v4.5.2-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.5.2-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.5.2-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.5.2-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.5.2-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.5.2-linux-arm64.tar.gz",
+    "provider-kairos-v4.5.2-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.5.2-linux-amd64.tar.gz",
+    "provider-kairos-v4.5.2-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.5.2-linux-arm64.tar.gz",
+    "provider-kairos-v4.5.2-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.5.1",
+   "name": "v4.5.1",
+   "published_at": "2026-11-16T06:12:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.5.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.5.0",
+   "name": "v4.5.0",
+   "published_at": "2026-11-11T14:06:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.5.0",
+   "assets": [
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k0sv1.36.6+k0s.0.iso",
+    "kairos-hadron-v0.6.3-core-amd64-generic-v4.5.0.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k3sv1.37.2+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k3sv1.35.10+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k0sv1.35.10+k0s.0.iso",
+    "kairos-hadron-v0.6.3-core-arm64-generic-v4.5.0.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k3sv1.36.6+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.0-k3sv1.35.10+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.5.0-k0sv1.37.2+k0s.1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.0-k3sv1.36.6+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.5.0-k3sv1.37.2+k3s1.iso",
+    "kairos-init-v4.5.0-linux-arm64.tar.gz",
+    "kairos-init-v4.5.0-linux-riscv64.tar.gz",
+    "kairos-init-v4.5.0-linux-amd64.tar.gz",
+    "kairos-installer-v4.5.0-linux-amd64.tar.gz",
+    "kairos-installer-v4.5.0-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.5.0-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.5.0-linux-arm64.tar.gz",
+    "kairos-installer-v4.5.0-linux-riscv64.tar.gz",
+    "kairos-v4.5.0-linux-amd64-fips.tar.gz",
+    "kairos-v4.5.0-linux-amd64.tar.gz",
+    "kairos-v4.5.0-linux-arm64-fips.tar.gz",
+    "kairos-v4.5.0-linux-arm64.tar.gz",
+    "kairos-v4.5.0-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.5.0-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.5.0-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.5.0-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.5.0-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.5.0-linux-riscv64.tar.gz",
+    "provider-kairos-v4.5.0-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.5.0-linux-amd64.tar.gz",
+    "provider-kairos-v4.5.0-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.5.0-linux-arm64.tar.gz",
+    "provider-kairos-v4.5.0-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.4.0",
+   "name": "v4.4.0",
+   "published_at": "2026-10-26T14:27:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.4.0",
+   "assets": [
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.6.3-core-arm64-generic-v4.4.0.iso",
+    "kairos-hadron-v0.6.3-core-amd64-generic-v4.4.0.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.4.0-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.4.0-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k0sv1.35.8+k0s.1.iso",
+    "kairos-hadron-v0.6.3-standard-arm64-generic-v4.4.0-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k0sv1.36.4+k0s.1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.6.3-standard-amd64-generic-v4.4.0-k0sv1.34.11+k0s.1.iso",
+    "kairos-init-v4.4.0-linux-arm64.tar.gz",
+    "kairos-init-v4.4.0-linux-amd64.tar.gz",
+    "kairos-init-v4.4.0-linux-riscv64.tar.gz",
+    "kairos-installer-v4.4.0-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.4.0-linux-amd64.tar.gz",
+    "kairos-installer-v4.4.0-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.4.0-linux-arm64.tar.gz",
+    "kairos-installer-v4.4.0-linux-riscv64.tar.gz",
+    "kairos-v4.4.0-linux-amd64-fips.tar.gz",
+    "kairos-v4.4.0-linux-amd64.tar.gz",
+    "kairos-v4.4.0-linux-arm64-fips.tar.gz",
+    "kairos-v4.4.0-linux-arm64.tar.gz",
+    "kairos-v4.4.0-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.4.0-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.4.0-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.4.0-linux-riscv64.tar.gz",
+    "provider-kairos-v4.4.0-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.4.0-linux-amd64.tar.gz",
+    "provider-kairos-v4.4.0-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.4.0-linux-arm64.tar.gz",
+    "provider-kairos-v4.4.0-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.4.0-rc2",
+   "name": "v4.4.0-rc2",
+   "published_at": "2026-10-22T06:06:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.4.0-rc2",
+   "assets": [
+    "kairos-hadron-v0.5.3-core-amd64-generic-v4.4.0-rc2.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.5.3-core-arm64-generic-v4.4.0-rc2.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc2-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k0sv1.35.8+k0s.1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k0sv1.36.4+k0s.1.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc2-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc2-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc2-k0sv1.34.11+k0s.1.iso",
+    "kairos-init-v4.4.0-rc2-linux-riscv64.tar.gz",
+    "kairos-init-v4.4.0-rc2-linux-arm64.tar.gz",
+    "kairos-init-v4.4.0-rc2-linux-amd64.tar.gz",
+    "kairos-installer-v4.4.0-rc2-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.4.0-rc2-linux-amd64.tar.gz",
+    "kairos-installer-v4.4.0-rc2-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.4.0-rc2-linux-arm64.tar.gz",
+    "kairos-installer-v4.4.0-rc2-linux-riscv64.tar.gz",
+    "kairos-v4.4.0-rc2-linux-amd64-fips.tar.gz",
+    "kairos-v4.4.0-rc2-linux-amd64.tar.gz",
+    "kairos-v4.4.0-rc2-linux-arm64-fips.tar.gz",
+    "kairos-v4.4.0-rc2-linux-arm64.tar.gz",
+    "kairos-v4.4.0-rc2-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc2-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc2-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc2-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc2-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc2-linux-riscv64.tar.gz",
+    "provider-kairos-v4.4.0-rc2-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.4.0-rc2-linux-amd64.tar.gz",
+    "provider-kairos-v4.4.0-rc2-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.4.0-rc2-linux-arm64.tar.gz",
+    "provider-kairos-v4.4.0-rc2-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.4.0-rc1",
+   "name": "v4.4.0-rc1",
+   "published_at": "2026-10-21T10:24:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.4.0-rc1",
+   "assets": [
+    "kairos-hadron-v0.5.3-core-amd64-generic-v4.4.0-rc1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.5.3-core-arm64-generic-v4.4.0-rc1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc1-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k0sv1.36.4+k0s.1.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc1-k3sv1.36.5+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k3sv1.35.9+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-arm64-generic-v4.4.0-rc1-k3sv1.37.1+k3s1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k0sv1.34.11+k0s.1.iso",
+    "kairos-hadron-v0.5.3-standard-amd64-generic-v4.4.0-rc1-k0sv1.35.8+k0s.1.iso",
+    "kairos-init-v4.4.0-rc1-linux-amd64.tar.gz",
+    "kairos-init-v4.4.0-rc1-linux-riscv64.tar.gz",
+    "kairos-init-v4.4.0-rc1-linux-arm64.tar.gz",
+    "kairos-installer-v4.4.0-rc1-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.4.0-rc1-linux-amd64.tar.gz",
+    "kairos-installer-v4.4.0-rc1-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.4.0-rc1-linux-arm64.tar.gz",
+    "kairos-installer-v4.4.0-rc1-linux-riscv64.tar.gz",
+    "kairos-v4.4.0-rc1-linux-amd64-fips.tar.gz",
+    "kairos-v4.4.0-rc1-linux-amd64.tar.gz",
+    "kairos-v4.4.0-rc1-linux-arm64-fips.tar.gz",
+    "kairos-v4.4.0-rc1-linux-arm64.tar.gz",
+    "kairos-v4.4.0-rc1-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc1-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc1-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc1-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc1-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.4.0-rc1-linux-riscv64.tar.gz",
+    "provider-kairos-v4.4.0-rc1-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.4.0-rc1-linux-amd64.tar.gz",
+    "provider-kairos-v4.4.0-rc1-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.4.0-rc1-linux-arm64.tar.gz",
+    "provider-kairos-v4.4.0-rc1-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.3.0",
+   "name": "v4.3.0",
+   "published_at": "2026-09-08T06:48:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k0sv1.35.8+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k0sv1.36.4+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0.iso",
+    "kairos-init-v4.3.0-linux-riscv64.tar.gz",
+    "kairos-init-v4.3.0-linux-amd64.tar.gz",
+    "kairos-init-v4.3.0-linux-arm64.tar.gz",
+    "kairos-installer-v4.3.0-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.3.0-linux-amd64.tar.gz",
+    "kairos-installer-v4.3.0-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.3.0-linux-arm64.tar.gz",
+    "kairos-installer-v4.3.0-linux-riscv64.tar.gz",
+    "kairos-v4.3.0-linux-amd64.tar.gz",
+    "kairos-v4.3.0-linux-amd64-fips.tar.gz",
+    "kairos-v4.3.0-linux-arm64-fips.tar.gz",
+    "kairos-v4.3.0-linux-riscv64.tar.gz",
+    "kairos-v4.3.0-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.3.0-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.3.0-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.3.0-linux-riscv64.tar.gz",
+    "provider-kairos-v4.3.0-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.3.0-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.3.0-linux-amd64.tar.gz",
+    "provider-kairos-v4.3.0-linux-arm64.tar.gz",
+    "provider-kairos-v4.3.0-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.3.0-rc7",
+   "name": "v4.3.0-rc7",
+   "published_at": "2026-09-04T08:40:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc7",
+   "assets": [
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-rc7-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0-rc7.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-rc7-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.3.0-rc7-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0-rc7.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k0sv1.36.4+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k0sv1.35.8+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc7-k3sv1.35.8+k3s1.iso",
+    "kairos-init-v4.3.0-rc7-linux-amd64.tar.gz",
+    "kairos-init-v4.3.0-rc7-linux-riscv64.tar.gz",
+    "kairos-installer-v4.3.0-rc7-linux-amd64-fips.tar.gz",
+    "kairos-init-v4.3.0-rc7-linux-arm64.tar.gz",
+    "kairos-installer-v4.3.0-rc7-linux-amd64.tar.gz",
+    "kairos-installer-v4.3.0-rc7-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.3.0-rc7-linux-riscv64.tar.gz",
+    "kairos-installer-v4.3.0-rc7-linux-arm64.tar.gz",
+    "kairos-v4.3.0-rc7-linux-amd64-fips.tar.gz",
+    "kairos-v4.3.0-rc7-linux-amd64.tar.gz",
+    "kairos-v4.3.0-rc7-linux-arm64-fips.tar.gz",
+    "kairos-v4.3.0-rc7-linux-arm64.tar.gz",
+    "kairos-v4.3.0-rc7-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc7-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc7-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc7-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc7-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc7-linux-riscv64.tar.gz",
+    "provider-kairos-v4.3.0-rc7-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.3.0-rc7-linux-amd64.tar.gz",
+    "provider-kairos-v4.3.0-rc7-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.3.0-rc7-linux-arm64.tar.gz",
+    "provider-kairos-v4.3.0-rc7-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.3.0-rc6",
+   "name": "v4.3.0-rc6",
+   "published_at": "2026-09-04T07:09:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc6",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0-rc6.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0-rc6.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k0sv1.35.8+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k0sv1.36.4+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc6-k3sv1.36.4+k3s1.iso",
+    "kairos-init-v4.3.0-rc6-linux-riscv64.tar.gz",
+    "kairos-init-v4.3.0-rc6-linux-arm64.tar.gz",
+    "kairos-init-v4.3.0-rc6-linux-amd64.tar.gz",
+    "kairos-installer-v4.3.0-rc6-linux-amd64-fips.tar.gz",
+    "kairos-installer-v4.3.0-rc6-linux-amd64.tar.gz",
+    "kairos-installer-v4.3.0-rc6-linux-arm64-fips.tar.gz",
+    "kairos-installer-v4.3.0-rc6-linux-arm64.tar.gz",
+    "kairos-installer-v4.3.0-rc6-linux-riscv64.tar.gz",
+    "kairos-v4.3.0-rc6-linux-amd64-fips.tar.gz",
+    "kairos-v4.3.0-rc6-linux-amd64.tar.gz",
+    "kairos-v4.3.0-rc6-linux-arm64-fips.tar.gz",
+    "kairos-v4.3.0-rc6-linux-arm64.tar.gz",
+    "kairos-v4.3.0-rc6-linux-riscv64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc6-linux-amd64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc6-linux-amd64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc6-linux-arm64-fips.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc6-linux-arm64.tar.gz",
+    "kcrypt-challenger-v4.3.0-rc6-linux-riscv64.tar.gz",
+    "provider-kairos-v4.3.0-rc6-linux-amd64.tar.gz",
+    "provider-kairos-v4.3.0-rc6-linux-amd64-fips.tar.gz",
+    "provider-kairos-v4.3.0-rc6-linux-arm64-fips.tar.gz",
+    "provider-kairos-v4.3.0-rc6-linux-arm64.tar.gz",
+    "provider-kairos-v4.3.0-rc6-linux-riscv64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.3.0-rc5",
+   "name": "v4.3.0-rc5",
+   "published_at": "2026-09-04T06:15:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc5",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0-rc5.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k0sv1.35.8+k0s.0.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0-rc5.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc5-k0sv1.36.4+k0s.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.3.0-rc4",
+   "name": "v4.3.0-rc4",
+   "published_at": "2026-09-03T12:45:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc4",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0-rc4.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0-rc4.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k0sv1.36.4+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc4-k0sv1.35.8+k0s.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.3.0-rc3",
+   "name": "v4.3.0-rc3",
+   "published_at": "2026-09-03T08:30:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc3",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.3.0-rc3.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k3sv1.34.11+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k3sv1.35.8+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k3sv1.36.4+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.3.0-rc3.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k0sv1.34.11+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k0sv1.36.4+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.3.0-rc3-k0sv1.35.8+k0s.0.iso",
+    "kairos-ubuntu-20.04-core-amd64-generic-v4.3.0-rc3.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.3.0-rc2",
+   "name": "v4.3.0-rc2",
+   "published_at": "2026-09-03T07:28:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.3.0-rc1",
+   "name": "v4.3.0-rc1",
+   "published_at": "2026-09-03T06:20:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.3.0-rc1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.2.0",
+   "name": "v4.2.0",
+   "published_at": "2026-08-18T11:27:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.2.0",
+   "assets": [
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.2.0.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k0sv1.36.3+k0s.2.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.2.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k0sv1.35.7+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-k0sv1.34.10+k0s.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.2.0-rc4",
+   "name": "v4.2.0-rc4",
+   "published_at": "2026-08-18T10:44:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.2.0-rc4",
+   "assets": [
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc4-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc4-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.2.0-rc4.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.2.0-rc4.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc4-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k0sv1.34.10+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k0sv1.35.7+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc4-k0sv1.36.3+k0s.2.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.2.0-rc3",
+   "name": "v4.2.0-rc3",
+   "published_at": "2026-08-14T18:04:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.2.0-rc3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.2.0-rc2",
+   "name": "v4.2.0-rc2",
+   "published_at": "2026-08-14T08:00:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.2.0-rc2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v4.2.0-rc1",
+   "name": "v4.2.0-rc1",
+   "published_at": "2026-08-10T12:24:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.2.0-rc1",
+   "assets": [
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc1-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc1-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-amd64-generic-v4.2.0-rc1.iso",
+    "kairos-hadron-v0.5.1-standard-arm64-generic-v4.2.0-rc1-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k3sv1.36.3+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k3sv1.35.7+k3s1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k3sv1.34.10+k3s1.iso",
+    "kairos-hadron-v0.5.1-core-arm64-generic-v4.2.0-rc1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k0sv1.34.10+k0s.0.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k0sv1.36.3+k0s.1.iso",
+    "kairos-hadron-v0.5.1-standard-amd64-generic-v4.2.0-rc1-k0sv1.35.7+k0s.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.2",
+   "name": "v4.1.2",
+   "published_at": "2026-06-17T14:11:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.1.2",
+   "assets": [
+    "kairos-hadron-v0.4.0-core-amd64-generic-v4.1.2.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k0sv1.36.1+k0s.0.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k3sv1.35.5+k3s1.iso",
+    "kairos-hadron-v0.4.0-standard-arm64-generic-v4.1.2-k3sv1.34.8+k3s1.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k3sv1.36.1+k3s1.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k3sv1.34.8+k3s1.iso",
+    "kairos-hadron-v0.4.0-standard-arm64-generic-v4.1.2-k3sv1.35.5+k3s1.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k0sv1.35.5+k0s.0.iso",
+    "kairos-hadron-v0.4.0-standard-arm64-generic-v4.1.2-k3sv1.36.1+k3s1.iso",
+    "kairos-hadron-v0.4.0-core-arm64-generic-v4.1.2.iso",
+    "kairos-hadron-v0.4.0-standard-amd64-generic-v4.1.2-k0sv1.34.8+k0s.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.1",
+   "name": "v4.1.1",
+   "published_at": "2026-06-15T19:24:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.1.1",
+   "assets": [
+    "kairos-hadron-v0.3.0-core-amd64-generic-v4.1.1.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k3sv1.35.5+k3s1.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k3sv1.36.1+k3s1.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k3sv1.34.8+k3s1.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k0sv1.35.4+k0s.0.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k0sv1.34.7+k0s.0.iso",
+    "kairos-hadron-v0.3.0-standard-arm64-generic-v4.1.1-k3sv1.36.1+k3s1.iso",
+    "kairos-hadron-v0.3.0-standard-arm64-generic-v4.1.1-k3sv1.34.8+k3s1.iso",
+    "kairos-hadron-v0.3.0-standard-amd64-generic-v4.1.1-k0sv1.36.1+k0s.0.iso",
+    "kairos-hadron-v0.3.0-standard-arm64-generic-v4.1.1-k3sv1.35.5+k3s1.iso",
+    "kairos-hadron-v0.3.0-core-arm64-generic-v4.1.1.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.0",
+   "name": "v4.1.0",
+   "published_at": "2026-05-15T11:58:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.1.0",
+   "assets": [
+    "kairos-hadron-v0.2.0-core-amd64-generic-v4.1.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k0sv1.34.7+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k3sv1.34.7+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k0sv1.35.4+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k3sv1.35.4+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k0sv1.33.11+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-k3sv1.36.0+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-k3sv1.36.0+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-k3sv1.35.4+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-k3sv1.34.7+k3s1.iso",
+    "kairos-hadron-v0.2.0-core-arm64-generic-v4.1.0.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.1.0-rc1",
+   "name": "v4.1.0-rc1",
+   "published_at": "2026-05-15T06:01:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.1.0-rc1",
+   "assets": [
+    "kairos-hadron-v0.2.0-core-amd64-generic-v4.1.0-rc1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k3sv1.35.4+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k0sv1.35.4+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k3sv1.36.0+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k0sv1.33.11+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k0sv1.34.7+k0s.0.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-rc1-k3sv1.34.7+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-amd64-generic-v4.1.0-rc1-k3sv1.34.7+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-rc1-k3sv1.35.4+k3s1.iso",
+    "kairos-hadron-v0.2.0-standard-arm64-generic-v4.1.0-rc1-k3sv1.36.0+k3s1.iso",
+    "kairos-hadron-v0.2.0-core-arm64-generic-v4.1.0-rc1.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.0.3",
+   "name": "v4.0.3",
+   "published_at": "2026-03-20T14:36:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.0.3",
+   "assets": [
+    "kairos-hadron-v0.0.4-core-amd64-generic-v4.0.3.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-core-arm64-generic-v4.0.3.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.0.3-rc1",
+   "name": "v4.0.3-rc1",
+   "published_at": "2026-03-20T14:05:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.0.3-rc1",
+   "assets": [
+    "kairos-hadron-v0.0.4-core-amd64-generic-v4.0.3-rc1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-rc1-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-rc1-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.3-rc1-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-rc1-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-rc1-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.3-rc1-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-core-arm64-generic-v4.0.3-rc1.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.0.2",
+   "name": "v4.0.2",
+   "published_at": "2026-03-20T08:08:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.0.2",
+   "assets": [
+    "kairos-hadron-v0.0.4-core-amd64-generic-v4.0.2.iso",
+    "kairos-hadron-v0.0.4-core-arm64-generic-v4.0.2.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v4.0.2-rc6",
+   "name": "v4.0.2-rc6",
+   "published_at": "2026-03-18T14:53:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kairos-io/kairos/releases/tag/v4.0.2-rc6",
+   "assets": [
+    "kairos-hadron-v0.0.4-core-amd64-generic-v4.0.2-rc6.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k0sv1.35.2+k0s.0.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k0sv1.34.5+k0s.0.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.2-rc6-k3sv1.34.5+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.2-rc6-k3sv1.35.2+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-arm64-generic-v4.0.2-rc6-k3sv1.33.9+k3s1.iso",
+    "kairos-hadron-v0.0.4-standard-amd64-generic-v4.0.2-rc6-k0sv1.33.9+k0s.0.iso",
+    "kairos-hadron-v0.0.4-core-arm64-generic-v4.0.2-rc6.iso"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-03-18T14:53:00Z",
+ "assets_count": 483,
+ "total_downloads": 9496,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "iso",
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "riscv64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "iso",
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-30T09:17:15Z",
+ "latest_release": {
+  "tag": "v4.8.0",
+  "name": "v4.8.0",
+  "published_at": "2026-11-30T09:17:15Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256",
+    "size": 127,
+    "downloads": 6,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256.sigstore.json",
+    "size": 10099,
+    "downloads": 4,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso",
+    "size": 320536576,
+    "downloads": 31,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso",
+    "size": 434700288,
+    "downloads": 5,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+    "size": 10343,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256",
+    "size": 147,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso",
+    "size": 433913856,
+    "downloads": 7,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+    "size": 10435,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256",
+    "size": 148,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso",
+    "size": 318373888,
+    "downloads": 2,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256",
+    "size": 127,
+    "downloads": 2,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256.sigstore.json",
+    "size": 10343,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-core-arm64-generic-v4.8.0.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso",
+    "size": 436994048,
+    "downloads": 7,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+    "size": 10199,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256",
+    "size": 147,
+    "downloads": 2,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256.sigstore.json",
+    "size": 10151,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso.sha256",
+    "size": 147,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6+k3s1.iso",
+    "size": 421068800,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.36.6%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256",
+    "size": 147,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso",
+    "size": 423297024,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2+k3s1.iso.sha256.sigstore.json",
+    "size": 10343,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.37.2%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256",
+    "size": 148,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso.sha256.sigstore.json",
+    "size": 10243,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10+k3s1.iso",
+    "size": 420413440,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-arm64-generic-v4.8.0-k3sv1.35.10%2Bk3s1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso.sha256.sigstore.json",
+    "size": 10391,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso.sha256",
+    "size": 149,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10+k0s.1.iso",
+    "size": 547618816,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.35.10%2Bk0s.1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso.sha256",
+    "size": 148,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso.sha256.sigstore.json",
+    "size": 10195,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2+k0s.1.iso",
+    "size": 549060608,
+    "downloads": 3,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.37.2%2Bk0s.1.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso",
+    "size": 546308096,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso.sha256.sigstore.json",
+    "size": 10243,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso.sha256.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6+k0s.0.iso.sha256",
+    "size": 148,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-hadron-v0.6.3-standard-amd64-generic-v4.8.0-k0sv1.36.6%2Bk0s.0.iso.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "checksums.txt.sigstore.json",
+    "size": 10191,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/checksums.txt.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "auroraboot_4.8.0_linux_arm64.tar.gz",
+    "size": 24363430,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/auroraboot_4.8.0_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "checksums.txt",
+    "size": 2696,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "auroraboot_4.8.0_linux_amd64.tar.gz",
+    "size": 27214200,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/auroraboot_4.8.0_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-init-v4.8.0-linux-amd64.tar.gz",
+    "size": 119684701,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-init-v4.8.0-linux-arm64.tar.gz",
+    "size": 106959555,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-init-v4.8.0-linux-riscv64.tar.gz",
+    "size": 66750352,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-init-v4.8.0-linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-installer-v4.8.0-linux-amd64-fips.tar.gz",
+    "size": 8366595,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-amd64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-installer-v4.8.0-linux-amd64.tar.gz",
+    "size": 8418150,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-installer-v4.8.0-linux-arm64-fips.tar.gz",
+    "size": 7481295,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-arm64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-installer-v4.8.0-linux-arm64.tar.gz",
+    "size": 7530416,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-installer-v4.8.0-linux-riscv64.tar.gz",
+    "size": 7922275,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-installer-v4.8.0-linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-v4.8.0-linux-amd64-fips.tar.gz",
+    "size": 13285279,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-amd64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-v4.8.0-linux-amd64.tar.gz",
+    "size": 13335186,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-v4.8.0-linux-arm64-fips.tar.gz",
+    "size": 11863759,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-arm64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-v4.8.0-linux-arm64.tar.gz",
+    "size": 11916728,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kairos-v4.8.0-linux-riscv64.tar.gz",
+    "size": 12556026,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kairos-v4.8.0-linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kcrypt-challenger-v4.8.0-linux-amd64-fips.tar.gz",
+    "size": 11502009,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-amd64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kcrypt-challenger-v4.8.0-linux-amd64.tar.gz",
+    "size": 11538408,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kcrypt-challenger-v4.8.0-linux-arm64-fips.tar.gz",
+    "size": 9975836,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-arm64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kcrypt-challenger-v4.8.0-linux-arm64.tar.gz",
+    "size": 10016116,
+    "downloads": 1,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kcrypt-challenger-v4.8.0-linux-riscv64.tar.gz",
+    "size": 10622123,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/kcrypt-challenger-v4.8.0-linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provider-kairos-v4.8.0-linux-amd64-fips.tar.gz",
+    "size": 26885242,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-amd64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provider-kairos-v4.8.0-linux-arm64-fips.tar.gz",
+    "size": 23921112,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-arm64-fips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provider-kairos-v4.8.0-linux-amd64.tar.gz",
+    "size": 26939140,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provider-kairos-v4.8.0-linux-arm64.tar.gz",
+    "size": 23978461,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "provider-kairos-v4.8.0-linux-riscv64.tar.gz",
+    "size": 25225038,
+    "downloads": 0,
+    "url": "https://github.com/kairos-io/kairos/releases/download/v4.8.0/provider-kairos-v4.8.0-linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 {
  "slug": "dahliaos-releases",
  "id": "dahliaOS/releases",
- "name": "releases",
+ "name": "dahliaOS",
  "repo_name": "releases",
  "owner": "dahliaOS",
  "description": "dahliaOS ISO releases",
@@ -37,87 +37,14 @@
   "kernel",
   "linux",
   "linux-desktop",
+  "mobile-os",
   "release"
  ],
- "category": "graphics",
+ "category": "operating-systems",
  "archived": false,
  "created_at": "2020-03-06T05:40:56Z",
  "updated_at": "2026-11-19T06:25:49Z",
  "pushed_at": "2022-08-21T18:33:17Z",
- "releases_count": 16,
- "assets_count": 19,
- "total_downloads": 152204,
- "platforms": [
-  "android",
-  "any"
- ],
- "formats": [
-  "apk",
-  "iso",
-  "zip"
- ],
- "arches": [
-  "x86"
- ],
- "platform_formats": {
-  "android": [
-   "apk"
-  ],
-  "any": [
-   "iso",
-   "zip"
-  ]
- },
- "platform_arches": {
-  "any": [
-   "x86"
-  ]
- },
- "latest_release": {
-  "tag": "220222-x86_64",
-  "name": "dahliaOS Linux 220222",
-  "published_at": "2022-02-23T04:23:25Z",
-  "prerelease": true,
-  "url": "https://github.com/dahliaOS/releases/releases/tag/220222-x86_64",
-  "assets": [
-   {
-    "name": "dahliaOS_220222_efi.zip",
-    "size": 707837488,
-    "downloads": 66270,
-    "url": "https://github.com/dahliaOS/releases/releases/download/220222-x86_64/dahliaOS_220222_efi.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "any"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "dahliaOS_220222_legacy.zip",
-    "size": 457968744,
-    "downloads": 41516,
-    "url": "https://github.com/dahliaOS/releases/releases/download/220222-x86_64/dahliaOS_220222_legacy.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "any"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   }
-  ]
- },
- "first_release_at": "2020-03-06T05:49:00Z",
- "last_release_at": "2022-02-23T04:23:25Z",
  "releases": [
   {
    "tag": "220222-x86_64",
@@ -204,7 +131,7 @@
      "size": 171966464,
      "downloads": 13417,
      "url": "https://github.com/dahliaOS/releases/releases/download/201215-x86_64/dahliaOS-201215-legacy.iso",
-     "kind": "archive",
+     "kind": "disk_image",
      "format": "iso",
      "platforms": [
       "any"
@@ -212,8 +139,7 @@
      "arches": [],
      "is_binary": true,
      "notes": [
-      "platform neutral build",
-      "archive, platform inferred from the file name"
+      "platform neutral build"
      ]
     }
    ],
@@ -258,7 +184,7 @@
      "size": 123731968,
      "downloads": 3696,
      "url": "https://github.com/dahliaOS/releases/releases/download/201004-x86_64/dahliaOS-201004-legacy.iso",
-     "kind": "archive",
+     "kind": "disk_image",
      "format": "iso",
      "platforms": [
       "any"
@@ -266,8 +192,7 @@
      "arches": [],
      "is_binary": true,
      "notes": [
-      "platform neutral build",
-      "archive, platform inferred from the file name"
+      "platform neutral build"
      ]
     }
    ],
@@ -286,16 +211,16 @@
    "published_at": "2020-08-30T00:51:21Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200830-x86_64",
+   "assets": [
+    "dahliaOS-200830.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS-200830.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200804-x86_64",
@@ -303,16 +228,16 @@
    "published_at": "2020-08-05T00:08:15Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200804-x86_64",
+   "assets": [
+    "dahliaOS-200804.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS-200804.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200630.1-x86_64",
@@ -320,16 +245,16 @@
    "published_at": "2020-06-30T17:08:17Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200630.1-x86_64",
+   "assets": [
+    "dahliaOS-200630_2.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS-200630_2.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200614.1-x86_64",
@@ -337,16 +262,16 @@
    "published_at": "2020-06-15T05:27:50Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200614.1-x86_64",
+   "assets": [
+    "dahliaOS-200614r1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS-200614r1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200507.1-x86_64",
@@ -354,16 +279,16 @@
    "published_at": "2020-05-08T00:42:52Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200507.1-x86_64",
+   "assets": [
+    "dahliaOS200507-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200507-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200506.1-x86_64",
@@ -371,16 +296,16 @@
    "published_at": "2020-05-06T22:04:21Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200506.1-x86_64",
+   "assets": [
+    "dahliaOS200506-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200506-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "Pangolin-200413.1",
@@ -388,16 +313,16 @@
    "published_at": "2020-04-12T02:15:16Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/Pangolin-200413.1",
+   "assets": [
+    "pangolin-desktop-200413.1.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "pangolin-desktop-200413.1.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200407.1-x86_64",
@@ -405,16 +330,16 @@
    "published_at": "2020-04-08T03:19:27Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200407.1-x86_64",
+   "assets": [
+    "dahliaOS200407-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200407-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200403.1-x86_64",
@@ -422,16 +347,16 @@
    "published_at": "2020-04-03T20:34:57Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200403.1-x86_64",
+   "assets": [
+    "dahliaOS200403-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200403-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200402.1-x86_64",
@@ -439,16 +364,16 @@
    "published_at": "2020-04-03T00:39:23Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200402.1-x86_64",
+   "assets": [
+    "dahliaOS200402-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200402-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200401.1-x86_64-UEFI",
@@ -456,16 +381,16 @@
    "published_at": "2020-04-02T05:34:41Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200401.1-x86_64-UEFI",
+   "assets": [
+    "dahliaOS200401-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200401-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200306.1-x86",
@@ -473,16 +398,16 @@
    "published_at": "2020-03-07T05:05:06Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200306.1-x86",
+   "assets": [
+    "dahliaOS200306-1.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200306-1.iso"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "200305.1-x86",
@@ -490,16 +415,90 @@
    "published_at": "2020-03-06T05:49:00Z",
    "prerelease": true,
    "html_url": "https://github.com/dahliaOS/releases/releases/tag/200305.1-x86",
+   "assets": [
+    "dahliaOS200305-1_x86.iso"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "iso"
    ],
-   "asset_count": 1,
-   "assets": [
-    "dahliaOS200305-1_x86.iso"
-   ]
+   "asset_count": 1
   }
- ]
+ ],
+ "releases_count": 16,
+ "first_release_at": "2020-03-06T05:49:00Z",
+ "assets_count": 19,
+ "total_downloads": 152204,
+ "platforms": [
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "iso",
+  "zip"
+ ],
+ "arches": [
+  "x86"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "iso",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86"
+  ]
+ },
+ "last_release_at": "2022-02-23T04:23:25Z",
+ "latest_release": {
+  "tag": "220222-x86_64",
+  "name": "dahliaOS Linux 220222",
+  "published_at": "2022-02-23T04:23:25Z",
+  "prerelease": true,
+  "url": "",
+  "assets": [
+   {
+    "name": "dahliaOS_220222_efi.zip",
+    "size": 707837488,
+    "downloads": 66270,
+    "url": "https://github.com/dahliaOS/releases/releases/download/220222-x86_64/dahliaOS_220222_efi.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "dahliaOS_220222_legacy.zip",
+    "size": 457968744,
+    "downloads": 41516,
+    "url": "https://github.com/dahliaOS/releases/releases/download/220222-x86_64/dahliaOS_220222_legacy.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
 }

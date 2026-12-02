@@ -1,0 +1,340 @@
+{
+ "slug": "glaucuslinux-glaucus",
+ "id": "glaucuslinux/glaucus",
+ "name": "glaucus",
+ "repo_name": "glaucus",
+ "owner": "glaucuslinux",
+ "description": "An opinionated Linux® distribution based on musl libc and toybox",
+ "homepage": "https://glaucuslinux.org/",
+ "repo_url": "https://github.com/glaucuslinux/glaucus",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/58847273?v=4",
+ "icon_url": "https://github.com/glaucuslinux.png?size=200",
+ "stars": 353,
+ "forks": 6,
+ "watchers": 17,
+ "open_issues": 2,
+ "language": "",
+ "license": "MPL-2.0",
+ "topics": [
+  "byacc",
+  "libarchive",
+  "libedit",
+  "libressl",
+  "libudev-zero",
+  "libz",
+  "lto",
+  "mdevd",
+  "muon",
+  "musl",
+  "netbsd-curses",
+  "s6",
+  "toybox",
+  "wak",
+  "wayland",
+  "x86-64-v3",
+  "zstd"
+ ],
+ "tags": [
+  "byacc",
+  "glaucus",
+  "libarchive",
+  "libedit",
+  "libressl",
+  "libudev-zero",
+  "libz",
+  "lto",
+  "mdevd",
+  "muon",
+  "musl",
+  "netbsd-curses",
+  "oci-linux",
+  "s6",
+  "toybox",
+  "wak",
+  "wayland",
+  "x86-64-v3",
+  "zstd"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2019-08-31T13:23:01Z",
+ "updated_at": "2026-11-19T06:13:02Z",
+ "pushed_at": "2026-11-27T22:05:56Z",
+ "releases": [
+  {
+   "tag": "20241026",
+   "name": "glaucus-s6-x86-64-v3-20241026",
+   "published_at": "2024-10-26T15:05:26Z",
+   "created_at": "2024-10-12T22:17:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/20241026",
+   "body": "## What's new? - glaucus now runs on real hardware! - This is a stage 3 release (native compilation after cross compilation; previous releases were at stage 2 which meant they were cross-compiled only)! - [`limine`](https://limine-bootloader.org/) is now the default boot loader and manager! - [`neatvi`](https://github.com/aligrudi/neatvi) is now the default text editor! - [`reflex`](https://invisible-island.net/reflex/) is now the default lex implementation! - `faillog`, `last`, `lastb`, `lastlog` and `w` are now all running securely under `musl` libc thanks to `utmps`! - `DT_RELR` support was enabled, and has resulted in further size reduction! - `rad` (glaucus package manager) has been improved with more functionality being fleshed out. - The bootstrap process has been further optimized resulting in a reduction in the number of packages being used. - CachyOS kernel and modules are being used for this release! - Updated cerata ## Included cerata (37 packages) - acl - attr - bzip2 - cerata - execline - expat - fs - kmod - less - libarchive - libcap - libedit - libressl - libudev-zero - linux-cachyos - lz4 - mdevd - musl - neatvi - netbsd-curses - nsss - rad - s6 - s6-boot-scripts…",
+   "assets": [
+    {
+     "name": "glaucus-s6-x86-64-v3-20241026.iso",
+     "size": 241006592,
+     "downloads": 512,
+     "url": "https://github.com/glaucuslinux/glaucus/releases/download/20241026/glaucus-s6-x86-64-v3-20241026.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "iso"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "20240404",
+   "name": "glaucus-s6-x86-64-v3-20240404",
+   "published_at": "2024-04-04T01:18:53Z",
+   "created_at": "2024-03-28T18:25:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/20240404",
+   "body": "## What's new? A summary of changes that took place: - glaucus is not affected by the backdoor found in XZ Utils, as it targeted sshd binaries linked against `libsystemd` and `glibc` - The glaucus ISO has been improved with a dedicated [initramfs](https://github.com/glaucuslinux/initramfs-generator) to support OverlayFS and EROFS using `toybox` and `mdevd` - `nsss` is now the default NSS implementation - `slibtool` is now the default libtool implementation - `utmps` is now the default utmpx implementation (`w` and `last` are now working securely on `musl`) - The bootstrap process has been further optimized resulting in a reduction in the number of packages being used - Arch Linux kernel and modules are being used for this release (CachyOS kernel will be considered for future releases) - Updated cerata ## Included cerata (73 packages) This release contains the following cerata: - acl - attr - autoconf - automake - bash - binutils - byacc - bzip2 - cerata - diffutils - e2fsprogs - execline - expat - file - findutils - flex - gcc - gettext-tiny - grep - help2man - hydroskeleton - iproute2 - iputils - kmod - less - libarchive - libcap - libcap-ng - libedit - libressl - libtool - libud…",
+   "assets": [
+    {
+     "name": "glaucus-s6-x86-64-v3-20240404.img.zst",
+     "size": 240427444,
+     "downloads": 69,
+     "url": "https://github.com/glaucuslinux/glaucus/releases/download/20240404/glaucus-s6-x86-64-v3-20240404.img.zst",
+     "kind": "disk_image",
+     "format": "img.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "glaucus-s6-x86-64-v3-20240404.iso.zst",
+     "size": 263758681,
+     "downloads": 123,
+     "url": "https://github.com/glaucuslinux/glaucus/releases/download/20240404/glaucus-s6-x86-64-v3-20240404.iso.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.zst"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "20231002",
+   "name": "glaucus-s6-x86-64-v3-20231002",
+   "published_at": "2023-10-02T21:58:22Z",
+   "created_at": "2023-09-30T21:19:44Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/20231002",
+   "body": "## What's new? A summary of changes that took place: - A glaucus ISO is finally being released for the first time! This marks a new huge milestone for glaucus after years of hard work and dedication. The ISO supports booting in both BIOS/MBR and UEFI modes, but is still in beta phase and in read-only mode (`overlayfs` for read-write mode and `EROFS` support have been proposed to [`booster`](https://github.com/anatol/booster/issues/232) and will hopefully be provided in the following releases) - glaucus is now self-hosting, being able to bootstrap itself under itself! This is also another huge milestone, and has resulted in a reduction in the number of packages being included in the bootstrap phase, making it faster and more minimal - [`libudev-zero`](https://github.com/illiliti/libudev-zero) is now the default libudev implementation - [`mdevd`](https://skarnet.org/software/mdevd/) is now the default udevd implementation - [`muon`](https://sr.ht/~lattis/muon/) is now the default meson implementation - [`mold`](https://github.com/rui314/mold) is no longer the default linker (see [this](https://github.com/rui314/mold/issues/1036) and [this](https://github.com/rui314/mold/issues/1032)…",
+   "assets": [
+    {
+     "name": "glaucus-s6-x86-64-v3-20231002.img.zst",
+     "size": 218185160,
+     "downloads": 97,
+     "url": "https://github.com/glaucuslinux/glaucus/releases/download/20231002/glaucus-s6-x86-64-v3-20231002.img.zst",
+     "kind": "disk_image",
+     "format": "img.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "glaucus-s6-x86-64-v3-20231002.iso.zst",
+     "size": 219827937,
+     "downloads": 165,
+     "url": "https://github.com/glaucuslinux/glaucus/releases/download/20231002/glaucus-s6-x86-64-v3-20231002.iso.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.zst"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "28042023",
+   "name": "glaucus-s6-x86-64-v3-20230428",
+   "published_at": "2023-04-28T18:20:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/28042023",
+   "assets": [
+    "glaucus-s6-x86-64-v3-20230428.img.zst"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.zst"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "11102022",
+   "name": "glaucus-s6-x86-64-v3-20221011",
+   "published_at": "2022-10-11T13:59:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/11102022",
+   "assets": [
+    "glaucus-s6-x86-64-v3-20221011.img.zst"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.zst"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "30092020",
+   "name": "glaucus-bennettae-finit-x86_64-20200930",
+   "published_at": "2020-09-30T01:23:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/30092020",
+   "assets": [
+    "glaucus-bennettae-finit-x86_64-20200930.img"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "01092019",
+   "name": "glaucus-bennettae-extra-s6-x86_64-20190901",
+   "published_at": "2019-09-01T07:49:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/01092019",
+   "assets": [
+    "glaucus-bennettae-extra-s6-x86_64-20190901.img"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "31082019",
+   "name": "glaucus-bennettae-core-s6-x86-64-20190831",
+   "published_at": "2019-08-31T20:42:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/glaucuslinux/glaucus/releases/tag/31082019",
+   "assets": [
+    "glaucus-bennettae-core-s6-x86-64-20190831.img"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 8,
+ "first_release_at": "2019-08-31T20:42:59Z",
+ "assets_count": 8,
+ "total_downloads": 1682,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "img",
+  "img.zst",
+  "iso"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "img",
+   "img.zst",
+   "iso"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2024-10-26T15:05:26Z",
+ "latest_release": {
+  "tag": "20241026",
+  "name": "glaucus-s6-x86-64-v3-20241026",
+  "published_at": "2024-10-26T15:05:26Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "glaucus-s6-x86-64-v3-20241026.iso",
+    "size": 241006592,
+    "downloads": 512,
+    "url": "https://github.com/glaucuslinux/glaucus/releases/download/20241026/glaucus-s6-x86-64-v3-20241026.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

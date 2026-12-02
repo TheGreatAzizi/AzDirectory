@@ -1,0 +1,2476 @@
+{
+ "slug": "home-assistant-operating-system",
+ "id": "home-assistant/operating-system",
+ "name": "Home Assistant OS",
+ "repo_name": "operating-system",
+ "owner": "home-assistant",
+ "description": ":beginner: Home Assistant Operating System",
+ "homepage": "",
+ "repo_url": "https://github.com/home-assistant/operating-system",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13844975?v=4",
+ "icon_url": "https://github.com/home-assistant.png?size=200",
+ "stars": 7712,
+ "forks": 1347,
+ "watchers": 139,
+ "open_issues": 102,
+ "language": "Python",
+ "license": "Apache-2.0",
+ "topics": [
+  "buildroot",
+  "docker",
+  "hass",
+  "hassio-os",
+  "home-assistant",
+  "iot",
+  "nb",
+  "vvc"
+ ],
+ "tags": [
+  "appliance",
+  "buildroot",
+  "docker",
+  "haos",
+  "hass",
+  "hassio-os",
+  "home-assistant",
+  "iot",
+  "nb",
+  "vvc"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2018-01-02T08:20:18Z",
+ "updated_at": "2026-12-02T04:44:01Z",
+ "pushed_at": "2026-12-01T19:02:29Z",
+ "releases": [
+  {
+   "tag": "18.5",
+   "name": "Home Assistant OS 18.5",
+   "published_at": "2026-11-06T13:45:43Z",
+   "created_at": "2026-11-06T13:44:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.5",
+   "body": "## Changes Home Assistant OS 18.5 is a **Raspberry Pi only** security release that updates the Linux kernel for Raspberry Pi and Home Assistant Yellow to 6.18.59. The update picks up the fix for CVE-2026-98432, a use-after-free in the IPv4 socket options handling of the networking stack. All other boards already received this fix with the kernel update in [18.4](https://github.com/home-assistant/operating-system/releases/tag/18.4). > [!NOTE] > To our knowledge, this vulnerability is not being widely exploited in the wild. Users who expose their Raspberry Pi directly to the internet or run it on untrusted networks are encouraged to update. ## Home Assistant Operating System * Use a single Linux patch directory for all boards again (#5139) @agners ## Raspberry Pi * RaspberryPi: Update kernel to 6.18.59 (#5138, #5156) @agners, @sairon ## Home Assistant Yellow * RaspberryPi: Update kernel to 6.18.59 (#5138, #5156) @agners, @sairon;",
+   "assets": [
+    {
+     "name": "haos_rpi3-64-18.5.img.xz",
+     "size": 320656368,
+     "downloads": 10738,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi3-64-18.5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi3-64-18.5.raucb",
+     "size": 181627160,
+     "downloads": 14041,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi3-64-18.5.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.5.img.xz",
+     "size": 332066384,
+     "downloads": 24589,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi4-64-18.5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.5.raucb",
+     "size": 193444120,
+     "downloads": 113710,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi4-64-18.5.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.5.img.xz",
+     "size": 342243184,
+     "downloads": 16316,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi5-64-18.5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.5.raucb",
+     "size": 202123564,
+     "downloads": 82950,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi5-64-18.5.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.5.img.xz",
+     "size": 331331980,
+     "downloads": 852,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_yellow-18.5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.5.raucb",
+     "size": 191039767,
+     "downloads": 15778,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_yellow-18.5.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "18.5.rc1",
+   "name": "Home Assistant OS 18.5.rc1",
+   "published_at": "2026-11-03T13:30:09Z",
+   "created_at": "2026-11-03T13:27:56Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.5.rc1",
+   "body": "## Changes Home Assistant OS 18.5 is a security release that only updates the Linux kernel for Raspberry Pi and Home Assistant Yellow to 6.18.59. The update picks up the fix for CVE-2026-98432, a use-after-free in the IPv4 socket options handling of the networking stack. All other boards already received this fix with the kernel update in [18.4](https://github.com/home-assistant/operating-system/releases/tag/18.4). > [!NOTE] > To our knowledge, this vulnerability is not being widely exploited in the wild. Users who expose their Raspberry Pi directly to the internet or run it on untrusted networks are encouraged to update. ## Home Assistant Operating System * Use a single Linux patch directory for all boards again (#5139) @agners ## Raspberry Pi * RaspberryPi: Update kernel to 6.18.59 (#5138, #5156) @agners, @sairon ## Home Assistant Yellow * RaspberryPi: Update kernel to 6.18.59 (#5138, #5156) @agners, @sairon;",
+   "assets": [
+    {
+     "name": "haos_generic-aarch64-18.5.rc1.img.xz",
+     "size": 356774932,
+     "downloads": 74,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-aarch64-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.5.rc1.qcow2.xz",
+     "size": 356779652,
+     "downloads": 476,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-aarch64-18.5.rc1.qcow2.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.5.rc1.raucb",
+     "size": 241576228,
+     "downloads": 146,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-aarch64-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.5.rc1.vdi.zip",
+     "size": 399839402,
+     "downloads": 36,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-aarch64-18.5.rc1.vdi.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_generic-aarch64-18.5.rc1.vmdk.zip",
+     "size": 399843586,
+     "downloads": 224,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-aarch64-18.5.rc1.vmdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_generic-x86-64-18.5.rc1.img.xz",
+     "size": 563903048,
+     "downloads": 442,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-x86-64-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-x86-64-18.5.rc1.raucb",
+     "size": 270813476,
+     "downloads": 2331,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_generic-x86-64-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_green-18.5.rc1.img.xz",
+     "size": 344912748,
+     "downloads": 23,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_green-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_green-18.5.rc1.raucb",
+     "size": 206842269,
+     "downloads": 935,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_green-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_khadas-vim3-18.5.rc1.img.xz",
+     "size": 306583864,
+     "downloads": 9,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_khadas-vim3-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_khadas-vim3-18.5.rc1.raucb",
+     "size": 165837218,
+     "downloads": 8,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_khadas-vim3-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c2-18.5.rc1.img.xz",
+     "size": 306876688,
+     "downloads": 9,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-c2-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c2-18.5.rc1.raucb",
+     "size": 166234529,
+     "downloads": 16,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-c2-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c4-18.5.rc1.img.xz",
+     "size": 307014100,
+     "downloads": 12,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-c4-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c4-18.5.rc1.raucb",
+     "size": 166455712,
+     "downloads": 10,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-c4-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1-18.5.rc1.img.xz",
+     "size": 344777292,
+     "downloads": 9,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-m1-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1-18.5.rc1.raucb",
+     "size": 206694817,
+     "downloads": 14,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-m1-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1s-18.5.rc1.img.xz",
+     "size": 344786028,
+     "downloads": 10,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-m1s-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1s-18.5.rc1.raucb",
+     "size": 206698914,
+     "downloads": 15,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-m1s-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-n2-18.5.rc1.img.xz",
+     "size": 307102984,
+     "downloads": 11,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-n2-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-n2-18.5.rc1.raucb",
+     "size": 166484385,
+     "downloads": 125,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_odroid-n2-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.5.rc1.ova",
+     "size": 604692480,
+     "downloads": 70,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.ova",
+     "kind": "disk_image",
+     "format": "ova",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.5.rc1.qcow2.xz",
+     "size": 533814104,
+     "downloads": 1288,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.qcow2.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.5.rc1.raucb",
+     "size": 235034904,
+     "downloads": 4076,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.5.rc1.vdi.zip",
+     "size": 589400949,
+     "downloads": 92,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.vdi.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_ova-18.5.rc1.vhdx.zip",
+     "size": 589644900,
+     "downloads": 34,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.vhdx.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_ova-18.5.rc1.vmdk.zip",
+     "size": 589439490,
+     "downloads": 35,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_ova-18.5.rc1.vmdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_rpi3-64-18.5.rc1.img.xz",
+     "size": 320661768,
+     "downloads": 24,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi3-64-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi3-64-18.5.rc1.raucb",
+     "size": 181631260,
+     "downloads": 45,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi3-64-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.5.rc1.img.xz",
+     "size": 332065944,
+     "downloads": 24,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi4-64-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.5.rc1.raucb",
+     "size": 193444124,
+     "downloads": 899,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi4-64-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.5.rc1.img.xz",
+     "size": 342242580,
+     "downloads": 15,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi5-64-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.5.rc1.raucb",
+     "size": 202123566,
+     "downloads": 826,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_rpi5-64-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.5.rc1.img.xz",
+     "size": 331334272,
+     "downloads": 11,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_yellow-18.5.rc1.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.5.rc1.raucb",
+     "size": 191035675,
+     "downloads": 188,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/haos_yellow-18.5.rc1.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 3374,
+     "downloads": 13,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.sigstore.json",
+     "size": 10779,
+     "downloads": 10,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.5.rc1/SHA256SUMS.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 19
+  },
+  {
+   "tag": "18.4",
+   "name": "Home Assistant OS 18.4",
+   "published_at": "2026-10-27T12:42:15Z",
+   "created_at": "2026-10-27T12:41:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.4",
+   "body": "## Changes Home Assistant OS 18.4 is a bugfix and security release, mainly addressing kernel regressions found in [18.3](https://github.com/home-assistant/operating-system/releases/tag/18.3). It fixes VLAN networking on Realtek adapters and RTL8761B (0bda:a728) Bluetooth adapters, which stopped working with kernel 6.18.45. Several boot and USB storage issues are fixed as well. The Linux kernel is updated to 6.18.58, and Docker, containerd, Go and Buildroot are updated with security fixes. The Buildroot update also brings a new CA certificate bundle that removes trust in the eMudhra root certificates used to sign the compromised intermediate certificates. All users are encouraged to upgrade. ## Noteworthy changes ### Signed release images Release downloads now include `SHA256SUMS` and its signature bundle, `SHA256SUMS.sigstore.json`. You can use these with Cosign to check that an image came from Home Assistant and has not been modified. ## Home Assistant Operating System * Bump Buildroot to 2025.02.19 (#5110) @sairon * Update Go to v1.27.3 (#5111) @sairon * Update tempio to v2026.07.0 (#5067) [@renovate[bot]](https://github.com/apps/renovate) * Update to Docker v29.8.2, containerd…",
+   "assets": [
+    {
+     "name": "haos_generic-aarch64-18.4.img.xz",
+     "size": 343421420,
+     "downloads": 2769,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-aarch64-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.4.qcow2.xz",
+     "size": 343413556,
+     "downloads": 10720,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-aarch64-18.4.qcow2.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.4.raucb",
+     "size": 241572129,
+     "downloads": 13884,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-aarch64-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-aarch64-18.4.vdi.zip",
+     "size": 386555668,
+     "downloads": 10373,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-aarch64-18.4.vdi.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_generic-aarch64-18.4.vmdk.zip",
+     "size": 386564329,
+     "downloads": 927,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-aarch64-18.4.vmdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_generic-x86-64-18.4.img.xz",
+     "size": 538830908,
+     "downloads": 104362,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-x86-64-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_generic-x86-64-18.4.raucb",
+     "size": 270813471,
+     "downloads": 144874,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_generic-x86-64-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_green-18.4.img.xz",
+     "size": 331564644,
+     "downloads": 1066,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_green-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_green-18.4.raucb",
+     "size": 206846360,
+     "downloads": 105311,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_green-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_khadas-vim3-18.4.img.xz",
+     "size": 293325796,
+     "downloads": 80,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_khadas-vim3-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_khadas-vim3-18.4.raucb",
+     "size": 165837214,
+     "downloads": 155,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_khadas-vim3-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c2-18.4.img.xz",
+     "size": 293617312,
+     "downloads": 129,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-c2-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c2-18.4.raucb",
+     "size": 166238619,
+     "downloads": 348,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-c2-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c4-18.4.img.xz",
+     "size": 293762420,
+     "downloads": 159,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-c4-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-c4-18.4.raucb",
+     "size": 166459804,
+     "downloads": 633,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-c4-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1-18.4.img.xz",
+     "size": 331422300,
+     "downloads": 125,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-m1-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1-18.4.raucb",
+     "size": 206690718,
+     "downloads": 717,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-m1-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1s-18.4.img.xz",
+     "size": 331435520,
+     "downloads": 289,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-m1s-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-m1s-18.4.raucb",
+     "size": 206703006,
+     "downloads": 1098,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-m1s-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-n2-18.4.img.xz",
+     "size": 293751180,
+     "downloads": 534,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-n2-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_odroid-n2-18.4.raucb",
+     "size": 166492573,
+     "downloads": 7718,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_odroid-n2-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.4.ova",
+     "size": 575272960,
+     "downloads": 13987,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.ova",
+     "kind": "disk_image",
+     "format": "ova",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.4.qcow2.xz",
+     "size": 508539728,
+     "downloads": 96087,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.qcow2.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.4.raucb",
+     "size": 235034899,
+     "downloads": 277731,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_ova-18.4.vdi.zip",
+     "size": 560370635,
+     "downloads": 62667,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.vdi.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_ova-18.4.vhdx.zip",
+     "size": 560616192,
+     "downloads": 17003,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.vhdx.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_ova-18.4.vmdk.zip",
+     "size": 560388845,
+     "downloads": 13879,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_ova-18.4.vmdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "haos_rpi3-64-18.4.img.xz",
+     "size": 306911304,
+     "downloads": 5376,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi3-64-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi3-64-18.4.raucb",
+     "size": 181201176,
+     "downloads": 11131,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi3-64-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.4.img.xz",
+     "size": 318286368,
+     "downloads": 13126,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi4-64-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi4-64-18.4.raucb",
+     "size": 193018137,
+     "downloads": 92399,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi4-64-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.4.img.xz",
+     "size": 328339908,
+     "downloads": 8622,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi5-64-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_rpi5-64-18.4.raucb",
+     "size": 201541932,
+     "downloads": 68497,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_rpi5-64-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.4.img.xz",
+     "size": 317571360,
+     "downloads": 290,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_yellow-18.4.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "haos_yellow-18.4.raucb",
+     "size": 190601495,
+     "downloads": 13672,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/haos_yellow-18.4.raucb",
+     "kind": "metadata",
+     "format": "raucb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 3234,
+     "downloads": 5356,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.sigstore.json",
+     "size": 10803,
+     "downloads": 1013,
+     "url": "https://github.com/home-assistant/operating-system/releases/download/18.4/SHA256SUMS.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 19
+  },
+  {
+   "tag": "18.4.rc2",
+   "name": "Home Assistant OS 18.4.rc2",
+   "published_at": "2026-10-23T21:15:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.4.rc2",
+   "assets": [
+    "haos_generic-aarch64-18.4.rc2.img.xz",
+    "haos_generic-aarch64-18.4.rc2.vdi.zip",
+    "haos_generic-aarch64-18.4.rc2.vmdk.zip",
+    "haos_generic-x86-64-18.4.rc2.img.xz",
+    "haos_green-18.4.rc2.img.xz",
+    "haos_khadas-vim3-18.4.rc2.img.xz",
+    "haos_odroid-c2-18.4.rc2.img.xz",
+    "haos_odroid-c4-18.4.rc2.img.xz",
+    "haos_odroid-m1-18.4.rc2.img.xz",
+    "haos_odroid-m1s-18.4.rc2.img.xz",
+    "haos_odroid-n2-18.4.rc2.img.xz",
+    "haos_ova-18.4.rc2.ova",
+    "haos_ova-18.4.rc2.vdi.zip",
+    "haos_ova-18.4.rc2.vhdx.zip",
+    "haos_ova-18.4.rc2.vmdk.zip",
+    "haos_rpi3-64-18.4.rc2.img.xz",
+    "haos_rpi4-64-18.4.rc2.img.xz",
+    "haos_rpi5-64-18.4.rc2.img.xz",
+    "haos_yellow-18.4.rc2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.4.rc1",
+   "name": "Home Assistant OS 18.4.rc1",
+   "published_at": "2026-10-20T11:17:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.4.rc1",
+   "assets": [
+    "haos_generic-aarch64-18.4.rc1.img.xz",
+    "haos_generic-aarch64-18.4.rc1.vdi.zip",
+    "haos_generic-aarch64-18.4.rc1.vmdk.zip",
+    "haos_generic-x86-64-18.4.rc1.img.xz",
+    "haos_green-18.4.rc1.img.xz",
+    "haos_khadas-vim3-18.4.rc1.img.xz",
+    "haos_odroid-c2-18.4.rc1.img.xz",
+    "haos_odroid-c4-18.4.rc1.img.xz",
+    "haos_odroid-m1-18.4.rc1.img.xz",
+    "haos_odroid-m1s-18.4.rc1.img.xz",
+    "haos_odroid-n2-18.4.rc1.img.xz",
+    "haos_ova-18.4.rc1.ova",
+    "haos_ova-18.4.rc1.vdi.zip",
+    "haos_ova-18.4.rc1.vhdx.zip",
+    "haos_ova-18.4.rc1.vmdk.zip",
+    "haos_rpi3-64-18.4.rc1.img.xz",
+    "haos_rpi4-64-18.4.rc1.img.xz",
+    "haos_rpi5-64-18.4.rc1.img.xz",
+    "haos_yellow-18.4.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.3",
+   "name": "Home Assistant OS 18.3",
+   "published_at": "2026-09-17T15:52:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.3",
+   "assets": [
+    "haos_generic-aarch64-18.3.img.xz",
+    "haos_generic-aarch64-18.3.vdi.zip",
+    "haos_generic-aarch64-18.3.vmdk.zip",
+    "haos_generic-x86-64-18.3.img.xz",
+    "haos_green-18.3.img.xz",
+    "haos_khadas-vim3-18.3.img.xz",
+    "haos_odroid-c2-18.3.img.xz",
+    "haos_odroid-c4-18.3.img.xz",
+    "haos_odroid-m1-18.3.img.xz",
+    "haos_odroid-m1s-18.3.img.xz",
+    "haos_odroid-n2-18.3.img.xz",
+    "haos_ova-18.3.ova",
+    "haos_ova-18.3.vdi.zip",
+    "haos_ova-18.3.vhdx.zip",
+    "haos_ova-18.3.vmdk.zip",
+    "haos_rpi3-64-18.3.img.xz",
+    "haos_rpi4-64-18.3.img.xz",
+    "haos_rpi5-64-18.3.img.xz",
+    "haos_yellow-18.3.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.3.rc2",
+   "name": "Home Assistant OS 18.3.rc2",
+   "published_at": "2026-09-16T13:15:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.3.rc2",
+   "assets": [
+    "haos_generic-aarch64-18.3.rc2.img.xz",
+    "haos_generic-aarch64-18.3.rc2.vdi.zip",
+    "haos_generic-aarch64-18.3.rc2.vmdk.zip",
+    "haos_generic-x86-64-18.3.rc2.img.xz",
+    "haos_green-18.3.rc2.img.xz",
+    "haos_khadas-vim3-18.3.rc2.img.xz",
+    "haos_odroid-c2-18.3.rc2.img.xz",
+    "haos_odroid-c4-18.3.rc2.img.xz",
+    "haos_odroid-m1-18.3.rc2.img.xz",
+    "haos_odroid-m1s-18.3.rc2.img.xz",
+    "haos_odroid-n2-18.3.rc2.img.xz",
+    "haos_ova-18.3.rc2.ova",
+    "haos_ova-18.3.rc2.vdi.zip",
+    "haos_ova-18.3.rc2.vhdx.zip",
+    "haos_ova-18.3.rc2.vmdk.zip",
+    "haos_rpi3-64-18.3.rc2.img.xz",
+    "haos_rpi4-64-18.3.rc2.img.xz",
+    "haos_rpi5-64-18.3.rc2.img.xz",
+    "haos_yellow-18.3.rc2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.3.rc1",
+   "name": "Home Assistant OS 18.3.rc1",
+   "published_at": "2026-09-09T17:09:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.3.rc1",
+   "assets": [
+    "haos_generic-aarch64-18.3.rc1.img.xz",
+    "haos_generic-aarch64-18.3.rc1.vdi.zip",
+    "haos_generic-aarch64-18.3.rc1.vmdk.zip",
+    "haos_generic-x86-64-18.3.rc1.img.xz",
+    "haos_green-18.3.rc1.img.xz",
+    "haos_khadas-vim3-18.3.rc1.img.xz",
+    "haos_odroid-c2-18.3.rc1.img.xz",
+    "haos_odroid-c4-18.3.rc1.img.xz",
+    "haos_odroid-m1-18.3.rc1.img.xz",
+    "haos_odroid-m1s-18.3.rc1.img.xz",
+    "haos_odroid-n2-18.3.rc1.img.xz",
+    "haos_ova-18.3.rc1.ova",
+    "haos_ova-18.3.rc1.vdi.zip",
+    "haos_ova-18.3.rc1.vhdx.zip",
+    "haos_ova-18.3.rc1.vmdk.zip",
+    "haos_rpi3-64-18.3.rc1.img.xz",
+    "haos_rpi4-64-18.3.rc1.img.xz",
+    "haos_rpi5-64-18.3.rc1.img.xz",
+    "haos_yellow-18.3.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.2",
+   "name": "Home Assistant OS 18.2",
+   "published_at": "2026-07-30T10:51:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.2",
+   "assets": [
+    "haos_generic-aarch64-18.2.img.xz",
+    "haos_generic-aarch64-18.2.vdi.zip",
+    "haos_generic-aarch64-18.2.vmdk.zip",
+    "haos_generic-x86-64-18.2.img.xz",
+    "haos_green-18.2.img.xz",
+    "haos_khadas-vim3-18.2.img.xz",
+    "haos_odroid-c2-18.2.img.xz",
+    "haos_odroid-c4-18.2.img.xz",
+    "haos_odroid-m1-18.2.img.xz",
+    "haos_odroid-m1s-18.2.img.xz",
+    "haos_odroid-n2-18.2.img.xz",
+    "haos_ova-18.2.ova",
+    "haos_ova-18.2.vdi.zip",
+    "haos_ova-18.2.vhdx.zip",
+    "haos_ova-18.2.vmdk.zip",
+    "haos_rpi3-64-18.2.img.xz",
+    "haos_rpi4-64-18.2.img.xz",
+    "haos_rpi5-64-18.2.img.xz",
+    "haos_yellow-18.2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.2.rc1",
+   "name": "Home Assistant OS 18.2.rc1",
+   "published_at": "2026-07-27T13:53:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.2.rc1",
+   "assets": [
+    "haos_generic-aarch64-18.2.rc1.img.xz",
+    "haos_generic-aarch64-18.2.rc1.vdi.zip",
+    "haos_generic-aarch64-18.2.rc1.vmdk.zip",
+    "haos_generic-x86-64-18.2.rc1.img.xz",
+    "haos_green-18.2.rc1.img.xz",
+    "haos_khadas-vim3-18.2.rc1.img.xz",
+    "haos_odroid-c2-18.2.rc1.img.xz",
+    "haos_odroid-c4-18.2.rc1.img.xz",
+    "haos_odroid-m1-18.2.rc1.img.xz",
+    "haos_odroid-m1s-18.2.rc1.img.xz",
+    "haos_odroid-n2-18.2.rc1.img.xz",
+    "haos_ova-18.2.rc1.ova",
+    "haos_ova-18.2.rc1.vdi.zip",
+    "haos_ova-18.2.rc1.vhdx.zip",
+    "haos_ova-18.2.rc1.vmdk.zip",
+    "haos_rpi3-64-18.2.rc1.img.xz",
+    "haos_rpi4-64-18.2.rc1.img.xz",
+    "haos_rpi5-64-18.2.rc1.img.xz",
+    "haos_yellow-18.2.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.1",
+   "name": "Home Assistant OS 18.1",
+   "published_at": "2026-07-01T06:33:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.1",
+   "assets": [
+    "haos_generic-aarch64-18.1.img.xz",
+    "haos_generic-aarch64-18.1.vdi.zip",
+    "haos_generic-aarch64-18.1.vmdk.zip",
+    "haos_generic-x86-64-18.1.img.xz",
+    "haos_green-18.1.img.xz",
+    "haos_khadas-vim3-18.1.img.xz",
+    "haos_odroid-c2-18.1.img.xz",
+    "haos_odroid-c4-18.1.img.xz",
+    "haos_odroid-m1-18.1.img.xz",
+    "haos_odroid-m1s-18.1.img.xz",
+    "haos_odroid-n2-18.1.img.xz",
+    "haos_ova-18.1.ova",
+    "haos_ova-18.1.vdi.zip",
+    "haos_ova-18.1.vhdx.zip",
+    "haos_ova-18.1.vmdk.zip",
+    "haos_rpi3-64-18.1.img.xz",
+    "haos_rpi4-64-18.1.img.xz",
+    "haos_rpi5-64-18.1.img.xz",
+    "haos_yellow-18.1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.1.rc1",
+   "name": "Home Assistant OS 18.1.rc1",
+   "published_at": "2026-06-29T21:30:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.1.rc1",
+   "assets": [
+    "haos_generic-aarch64-18.1.rc1.img.xz",
+    "haos_generic-aarch64-18.1.rc1.vdi.zip",
+    "haos_generic-aarch64-18.1.rc1.vmdk.zip",
+    "haos_generic-x86-64-18.1.rc1.img.xz",
+    "haos_green-18.1.rc1.img.xz",
+    "haos_khadas-vim3-18.1.rc1.img.xz",
+    "haos_odroid-c2-18.1.rc1.img.xz",
+    "haos_odroid-c4-18.1.rc1.img.xz",
+    "haos_odroid-m1-18.1.rc1.img.xz",
+    "haos_odroid-m1s-18.1.rc1.img.xz",
+    "haos_odroid-n2-18.1.rc1.img.xz",
+    "haos_ova-18.1.rc1.ova",
+    "haos_ova-18.1.rc1.vdi.zip",
+    "haos_ova-18.1.rc1.vhdx.zip",
+    "haos_ova-18.1.rc1.vmdk.zip",
+    "haos_rpi3-64-18.1.rc1.img.xz",
+    "haos_rpi4-64-18.1.rc1.img.xz",
+    "haos_rpi5-64-18.1.rc1.img.xz",
+    "haos_yellow-18.1.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.0",
+   "name": "Home Assistant OS 18.0",
+   "published_at": "2026-06-18T14:03:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.0",
+   "assets": [
+    "haos_generic-aarch64-18.0.img.xz",
+    "haos_generic-aarch64-18.0.vdi.zip",
+    "haos_generic-aarch64-18.0.vmdk.zip",
+    "haos_generic-x86-64-18.0.img.xz",
+    "haos_green-18.0.img.xz",
+    "haos_khadas-vim3-18.0.img.xz",
+    "haos_odroid-c2-18.0.img.xz",
+    "haos_odroid-c4-18.0.img.xz",
+    "haos_odroid-m1-18.0.img.xz",
+    "haos_odroid-m1s-18.0.img.xz",
+    "haos_odroid-n2-18.0.img.xz",
+    "haos_ova-18.0.ova",
+    "haos_ova-18.0.vdi.zip",
+    "haos_ova-18.0.vhdx.zip",
+    "haos_ova-18.0.vmdk.zip",
+    "haos_rpi3-64-18.0.img.xz",
+    "haos_rpi4-64-18.0.img.xz",
+    "haos_rpi5-64-18.0.img.xz",
+    "haos_yellow-18.0.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "18.0.rc1",
+   "name": "Home Assistant OS 18.0.rc1",
+   "published_at": "2026-06-12T15:04:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/18.0.rc1",
+   "assets": [
+    "haos_generic-aarch64-18.0.rc1.img.xz",
+    "haos_generic-aarch64-18.0.rc1.vdi.zip",
+    "haos_generic-aarch64-18.0.rc1.vmdk.zip",
+    "haos_generic-x86-64-18.0.rc1.img.xz",
+    "haos_green-18.0.rc1.img.xz",
+    "haos_khadas-vim3-18.0.rc1.img.xz",
+    "haos_odroid-c2-18.0.rc1.img.xz",
+    "haos_odroid-c4-18.0.rc1.img.xz",
+    "haos_odroid-m1-18.0.rc1.img.xz",
+    "haos_odroid-m1s-18.0.rc1.img.xz",
+    "haos_odroid-n2-18.0.rc1.img.xz",
+    "haos_ova-18.0.rc1.ova",
+    "haos_ova-18.0.rc1.vdi.zip",
+    "haos_ova-18.0.rc1.vhdx.zip",
+    "haos_ova-18.0.rc1.vmdk.zip",
+    "haos_rpi3-64-18.0.rc1.img.xz",
+    "haos_rpi4-64-18.0.rc1.img.xz",
+    "haos_rpi5-64-18.0.rc1.img.xz",
+    "haos_yellow-18.0.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.3",
+   "name": "Home Assistant OS 17.3",
+   "published_at": "2026-05-06T06:48:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.3",
+   "assets": [
+    "haos_generic-aarch64-17.3.img.xz",
+    "haos_generic-aarch64-17.3.vdi.zip",
+    "haos_generic-aarch64-17.3.vmdk.zip",
+    "haos_generic-x86-64-17.3.img.xz",
+    "haos_green-17.3.img.xz",
+    "haos_khadas-vim3-17.3.img.xz",
+    "haos_odroid-c2-17.3.img.xz",
+    "haos_odroid-c4-17.3.img.xz",
+    "haos_odroid-m1-17.3.img.xz",
+    "haos_odroid-m1s-17.3.img.xz",
+    "haos_odroid-n2-17.3.img.xz",
+    "haos_ova-17.3.ova",
+    "haos_ova-17.3.vdi.zip",
+    "haos_ova-17.3.vhdx.zip",
+    "haos_ova-17.3.vmdk.zip",
+    "haos_rpi3-64-17.3.img.xz",
+    "haos_rpi4-64-17.3.img.xz",
+    "haos_rpi5-64-17.3.img.xz",
+    "haos_yellow-17.3.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.3.rc1",
+   "name": "Home Assistant OS 17.3.rc1",
+   "published_at": "2026-05-04T18:40:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.3.rc1",
+   "assets": [
+    "haos_generic-aarch64-17.3.rc1.img.xz",
+    "haos_generic-aarch64-17.3.rc1.vdi.zip",
+    "haos_generic-aarch64-17.3.rc1.vmdk.zip",
+    "haos_generic-x86-64-17.3.rc1.img.xz",
+    "haos_green-17.3.rc1.img.xz",
+    "haos_khadas-vim3-17.3.rc1.img.xz",
+    "haos_odroid-c2-17.3.rc1.img.xz",
+    "haos_odroid-c4-17.3.rc1.img.xz",
+    "haos_odroid-m1-17.3.rc1.img.xz",
+    "haos_odroid-m1s-17.3.rc1.img.xz",
+    "haos_odroid-n2-17.3.rc1.img.xz",
+    "haos_ova-17.3.rc1.ova",
+    "haos_ova-17.3.rc1.vdi.zip",
+    "haos_ova-17.3.rc1.vhdx.zip",
+    "haos_ova-17.3.rc1.vmdk.zip",
+    "haos_rpi3-64-17.3.rc1.img.xz",
+    "haos_rpi4-64-17.3.rc1.img.xz",
+    "haos_rpi5-64-17.3.rc1.img.xz",
+    "haos_yellow-17.3.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.2",
+   "name": "Home Assistant OS 17.2",
+   "published_at": "2026-04-07T09:01:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.2",
+   "assets": [
+    "haos_generic-aarch64-17.2.img.xz",
+    "haos_generic-aarch64-17.2.vdi.zip",
+    "haos_generic-aarch64-17.2.vmdk.zip",
+    "haos_generic-x86-64-17.2.img.xz",
+    "haos_green-17.2.img.xz",
+    "haos_khadas-vim3-17.2.img.xz",
+    "haos_odroid-c2-17.2.img.xz",
+    "haos_odroid-c4-17.2.img.xz",
+    "haos_odroid-m1-17.2.img.xz",
+    "haos_odroid-m1s-17.2.img.xz",
+    "haos_odroid-n2-17.2.img.xz",
+    "haos_ova-17.2.ova",
+    "haos_ova-17.2.vdi.zip",
+    "haos_ova-17.2.vhdx.zip",
+    "haos_ova-17.2.vmdk.zip",
+    "haos_rpi3-64-17.2.img.xz",
+    "haos_rpi4-64-17.2.img.xz",
+    "haos_rpi5-64-17.2.img.xz",
+    "haos_yellow-17.2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.2.rc2",
+   "name": "Home Assistant OS 17.2.rc2",
+   "published_at": "2026-03-31T07:30:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.2.rc2",
+   "assets": [
+    "haos_generic-aarch64-17.2.rc2.img.xz",
+    "haos_generic-aarch64-17.2.rc2.vdi.zip",
+    "haos_generic-aarch64-17.2.rc2.vmdk.zip",
+    "haos_generic-x86-64-17.2.rc2.img.xz",
+    "haos_green-17.2.rc2.img.xz",
+    "haos_khadas-vim3-17.2.rc2.img.xz",
+    "haos_odroid-c2-17.2.rc2.img.xz",
+    "haos_odroid-c4-17.2.rc2.img.xz",
+    "haos_odroid-m1-17.2.rc2.img.xz",
+    "haos_odroid-m1s-17.2.rc2.img.xz",
+    "haos_odroid-n2-17.2.rc2.img.xz",
+    "haos_ova-17.2.rc2.ova",
+    "haos_ova-17.2.rc2.vdi.zip",
+    "haos_ova-17.2.rc2.vhdx.zip",
+    "haos_ova-17.2.rc2.vmdk.zip",
+    "haos_rpi3-64-17.2.rc2.img.xz",
+    "haos_rpi4-64-17.2.rc2.img.xz",
+    "haos_rpi5-64-17.2.rc2.img.xz",
+    "haos_yellow-17.2.rc2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.2.rc1",
+   "name": "Home Assistant OS 17.2.rc1",
+   "published_at": "2026-03-24T17:50:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.2.rc1",
+   "assets": [
+    "haos_generic-aarch64-17.2.rc1.img.xz",
+    "haos_generic-aarch64-17.2.rc1.vdi.zip",
+    "haos_generic-aarch64-17.2.rc1.vmdk.zip",
+    "haos_generic-x86-64-17.2.rc1.img.xz",
+    "haos_green-17.2.rc1.img.xz",
+    "haos_khadas-vim3-17.2.rc1.img.xz",
+    "haos_odroid-c2-17.2.rc1.img.xz",
+    "haos_odroid-c4-17.2.rc1.img.xz",
+    "haos_odroid-m1-17.2.rc1.img.xz",
+    "haos_odroid-m1s-17.2.rc1.img.xz",
+    "haos_odroid-n2-17.2.rc1.img.xz",
+    "haos_ova-17.2.rc1.ova",
+    "haos_ova-17.2.rc1.vdi.zip",
+    "haos_ova-17.2.rc1.vhdx.zip",
+    "haos_ova-17.2.rc1.vmdk.zip",
+    "haos_rpi3-64-17.2.rc1.img.xz",
+    "haos_rpi4-64-17.2.rc1.img.xz",
+    "haos_rpi5-64-17.2.rc1.img.xz",
+    "haos_yellow-17.2.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.1",
+   "name": "Home Assistant OS 17.1",
+   "published_at": "2026-02-12T14:09:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.1",
+   "assets": [
+    "haos_generic-aarch64-17.1.img.xz",
+    "haos_generic-aarch64-17.1.vdi.zip",
+    "haos_generic-aarch64-17.1.vmdk.zip",
+    "haos_generic-x86-64-17.1.img.xz",
+    "haos_green-17.1.img.xz",
+    "haos_khadas-vim3-17.1.img.xz",
+    "haos_odroid-c2-17.1.img.xz",
+    "haos_odroid-c4-17.1.img.xz",
+    "haos_odroid-m1-17.1.img.xz",
+    "haos_odroid-m1s-17.1.img.xz",
+    "haos_odroid-n2-17.1.img.xz",
+    "haos_ova-17.1.ova",
+    "haos_ova-17.1.vdi.zip",
+    "haos_ova-17.1.vhdx.zip",
+    "haos_ova-17.1.vmdk.zip",
+    "haos_rpi3-64-17.1.img.xz",
+    "haos_rpi4-64-17.1.img.xz",
+    "haos_rpi5-64-17.1.img.xz",
+    "haos_yellow-17.1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.1.rc1",
+   "name": "Home Assistant OS 17.1.rc1",
+   "published_at": "2026-01-30T13:05:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.1.rc1",
+   "assets": [
+    "haos_generic-aarch64-17.1.rc1.img.xz",
+    "haos_generic-aarch64-17.1.rc1.vdi.zip",
+    "haos_generic-aarch64-17.1.rc1.vmdk.zip",
+    "haos_generic-x86-64-17.1.rc1.img.xz",
+    "haos_green-17.1.rc1.img.xz",
+    "haos_khadas-vim3-17.1.rc1.img.xz",
+    "haos_odroid-c2-17.1.rc1.img.xz",
+    "haos_odroid-c4-17.1.rc1.img.xz",
+    "haos_odroid-m1-17.1.rc1.img.xz",
+    "haos_odroid-m1s-17.1.rc1.img.xz",
+    "haos_odroid-n2-17.1.rc1.img.xz",
+    "haos_ova-17.1.rc1.ova",
+    "haos_ova-17.1.rc1.vdi.zip",
+    "haos_ova-17.1.rc1.vhdx.zip",
+    "haos_ova-17.1.rc1.vmdk.zip",
+    "haos_rpi3-64-17.1.rc1.img.xz",
+    "haos_rpi4-64-17.1.rc1.img.xz",
+    "haos_rpi5-64-17.1.rc1.img.xz",
+    "haos_yellow-17.1.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.0",
+   "name": "Home Assistant OS 17.0",
+   "published_at": "2026-01-19T11:11:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.0",
+   "assets": [
+    "haos_generic-aarch64-17.0.img.xz",
+    "haos_generic-aarch64-17.0.vdi.zip",
+    "haos_generic-aarch64-17.0.vmdk.zip",
+    "haos_generic-x86-64-17.0.img.xz",
+    "haos_green-17.0.img.xz",
+    "haos_khadas-vim3-17.0.img.xz",
+    "haos_odroid-c2-17.0.img.xz",
+    "haos_odroid-c4-17.0.img.xz",
+    "haos_odroid-m1-17.0.img.xz",
+    "haos_odroid-m1s-17.0.img.xz",
+    "haos_odroid-n2-17.0.img.xz",
+    "haos_ova-17.0.ova",
+    "haos_ova-17.0.vdi.zip",
+    "haos_ova-17.0.vhdx.zip",
+    "haos_ova-17.0.vmdk.zip",
+    "haos_rpi3-64-17.0.img.xz",
+    "haos_rpi4-64-17.0.img.xz",
+    "haos_rpi5-64-17.0.img.xz",
+    "haos_yellow-17.0.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.0.rc2",
+   "name": "Home Assistant OS 17.0.rc2",
+   "published_at": "2026-01-08T12:23:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.0.rc2",
+   "assets": [
+    "haos_generic-aarch64-17.0.rc2.img.xz",
+    "haos_generic-aarch64-17.0.rc2.vdi.zip",
+    "haos_generic-aarch64-17.0.rc2.vmdk.zip",
+    "haos_generic-x86-64-17.0.rc2.img.xz",
+    "haos_green-17.0.rc2.img.xz",
+    "haos_khadas-vim3-17.0.rc2.img.xz",
+    "haos_odroid-c2-17.0.rc2.img.xz",
+    "haos_odroid-c4-17.0.rc2.img.xz",
+    "haos_odroid-m1-17.0.rc2.img.xz",
+    "haos_odroid-m1s-17.0.rc2.img.xz",
+    "haos_odroid-n2-17.0.rc2.img.xz",
+    "haos_ova-17.0.rc2.ova",
+    "haos_ova-17.0.rc2.vdi.zip",
+    "haos_ova-17.0.rc2.vhdx.zip",
+    "haos_ova-17.0.rc2.vmdk.zip",
+    "haos_rpi3-64-17.0.rc2.img.xz",
+    "haos_rpi4-64-17.0.rc2.img.xz",
+    "haos_rpi5-64-17.0.rc2.img.xz",
+    "haos_yellow-17.0.rc2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "17.0.rc1",
+   "name": "Home Assistant OS 17.0.rc1",
+   "published_at": "2025-12-09T12:49:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/17.0.rc1",
+   "assets": [
+    "haos_generic-aarch64-17.0.rc1.img.xz",
+    "haos_generic-aarch64-17.0.rc1.vdi.zip",
+    "haos_generic-aarch64-17.0.rc1.vmdk.zip",
+    "haos_generic-x86-64-17.0.rc1.img.xz",
+    "haos_green-17.0.rc1.img.xz",
+    "haos_khadas-vim3-17.0.rc1.img.xz",
+    "haos_odroid-c2-17.0.rc1.img.xz",
+    "haos_odroid-c4-17.0.rc1.img.xz",
+    "haos_odroid-m1-17.0.rc1.img.xz",
+    "haos_odroid-m1s-17.0.rc1.img.xz",
+    "haos_odroid-n2-17.0.rc1.img.xz",
+    "haos_ova-17.0.rc1.ova",
+    "haos_ova-17.0.rc1.vdi.zip",
+    "haos_ova-17.0.rc1.vhdx.zip",
+    "haos_ova-17.0.rc1.vmdk.zip",
+    "haos_rpi3-64-17.0.rc1.img.xz",
+    "haos_rpi4-64-17.0.rc1.img.xz",
+    "haos_rpi5-64-17.0.rc1.img.xz",
+    "haos_yellow-17.0.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.3",
+   "name": "Home Assistant OS 16.3",
+   "published_at": "2025-11-04T12:28:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.3",
+   "assets": [
+    "haos_generic-aarch64-16.3.img.xz",
+    "haos_generic-aarch64-16.3.vdi.zip",
+    "haos_generic-aarch64-16.3.vmdk.zip",
+    "haos_generic-x86-64-16.3.img.xz",
+    "haos_green-16.3.img.xz",
+    "haos_khadas-vim3-16.3.img.xz",
+    "haos_odroid-c2-16.3.img.xz",
+    "haos_odroid-c4-16.3.img.xz",
+    "haos_odroid-m1-16.3.img.xz",
+    "haos_odroid-m1s-16.3.img.xz",
+    "haos_odroid-n2-16.3.img.xz",
+    "haos_odroid-xu4-16.3.img.xz",
+    "haos_ova-16.3.ova",
+    "haos_ova-16.3.vdi.zip",
+    "haos_ova-16.3.vhdx.zip",
+    "haos_ova-16.3.vmdk.zip",
+    "haos_rpi2-16.3.img.xz",
+    "haos_rpi3-16.3.img.xz",
+    "haos_rpi3-64-16.3.img.xz",
+    "haos_rpi4-16.3.img.xz",
+    "haos_rpi4-64-16.3.img.xz",
+    "haos_rpi5-64-16.3.img.xz",
+    "haos_tinker-16.3.img.xz",
+    "haos_yellow-16.3.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.3.rc1",
+   "name": "Home Assistant OS 16.3.rc1",
+   "published_at": "2025-10-14T16:21:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.3.rc1",
+   "assets": [
+    "haos_generic-aarch64-16.3.rc1.img.xz",
+    "haos_generic-aarch64-16.3.rc1.vdi.zip",
+    "haos_generic-aarch64-16.3.rc1.vmdk.zip",
+    "haos_generic-x86-64-16.3.rc1.img.xz",
+    "haos_green-16.3.rc1.img.xz",
+    "haos_khadas-vim3-16.3.rc1.img.xz",
+    "haos_odroid-c2-16.3.rc1.img.xz",
+    "haos_odroid-c4-16.3.rc1.img.xz",
+    "haos_odroid-m1-16.3.rc1.img.xz",
+    "haos_odroid-m1s-16.3.rc1.img.xz",
+    "haos_odroid-n2-16.3.rc1.img.xz",
+    "haos_odroid-xu4-16.3.rc1.img.xz",
+    "haos_ova-16.3.rc1.ova",
+    "haos_ova-16.3.rc1.vdi.zip",
+    "haos_ova-16.3.rc1.vhdx.zip",
+    "haos_ova-16.3.rc1.vmdk.zip",
+    "haos_rpi2-16.3.rc1.img.xz",
+    "haos_rpi3-16.3.rc1.img.xz",
+    "haos_rpi3-64-16.3.rc1.img.xz",
+    "haos_rpi4-16.3.rc1.img.xz",
+    "haos_rpi4-64-16.3.rc1.img.xz",
+    "haos_rpi5-64-16.3.rc1.img.xz",
+    "haos_tinker-16.3.rc1.img.xz",
+    "haos_yellow-16.3.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.2",
+   "name": "Home Assistant OS 16.2",
+   "published_at": "2025-09-08T14:03:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.2",
+   "assets": [
+    "haos_generic-aarch64-16.2.img.xz",
+    "haos_generic-aarch64-16.2.vdi.zip",
+    "haos_generic-aarch64-16.2.vmdk.zip",
+    "haos_generic-x86-64-16.2.img.xz",
+    "haos_green-16.2.img.xz",
+    "haos_khadas-vim3-16.2.img.xz",
+    "haos_odroid-c2-16.2.img.xz",
+    "haos_odroid-c4-16.2.img.xz",
+    "haos_odroid-m1-16.2.img.xz",
+    "haos_odroid-m1s-16.2.img.xz",
+    "haos_odroid-n2-16.2.img.xz",
+    "haos_odroid-xu4-16.2.img.xz",
+    "haos_ova-16.2.ova",
+    "haos_ova-16.2.vdi.zip",
+    "haos_ova-16.2.vhdx.zip",
+    "haos_ova-16.2.vmdk.zip",
+    "haos_rpi2-16.2.img.xz",
+    "haos_rpi3-16.2.img.xz",
+    "haos_rpi3-64-16.2.img.xz",
+    "haos_rpi4-16.2.img.xz",
+    "haos_rpi4-64-16.2.img.xz",
+    "haos_rpi5-64-16.2.img.xz",
+    "haos_tinker-16.2.img.xz",
+    "haos_yellow-16.2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.2.rc2",
+   "name": "Home Assistant OS 16.2.rc2",
+   "published_at": "2025-09-01T16:21:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.2.rc2",
+   "assets": [
+    "haos_generic-aarch64-16.2.rc2.img.xz",
+    "haos_generic-aarch64-16.2.rc2.vdi.zip",
+    "haos_generic-aarch64-16.2.rc2.vmdk.zip",
+    "haos_generic-x86-64-16.2.rc2.img.xz",
+    "haos_green-16.2.rc2.img.xz",
+    "haos_khadas-vim3-16.2.rc2.img.xz",
+    "haos_odroid-c2-16.2.rc2.img.xz",
+    "haos_odroid-c4-16.2.rc2.img.xz",
+    "haos_odroid-m1-16.2.rc2.img.xz",
+    "haos_odroid-m1s-16.2.rc2.img.xz",
+    "haos_odroid-n2-16.2.rc2.img.xz",
+    "haos_odroid-xu4-16.2.rc2.img.xz",
+    "haos_ova-16.2.rc2.ova",
+    "haos_ova-16.2.rc2.vdi.zip",
+    "haos_ova-16.2.rc2.vhdx.zip",
+    "haos_ova-16.2.rc2.vmdk.zip",
+    "haos_rpi2-16.2.rc2.img.xz",
+    "haos_rpi3-16.2.rc2.img.xz",
+    "haos_rpi3-64-16.2.rc2.img.xz",
+    "haos_rpi4-16.2.rc2.img.xz",
+    "haos_rpi4-64-16.2.rc2.img.xz",
+    "haos_rpi5-64-16.2.rc2.img.xz",
+    "haos_tinker-16.2.rc2.img.xz",
+    "haos_yellow-16.2.rc2.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.2.rc1",
+   "name": "Home Assistant OS 16.2.rc1",
+   "published_at": "2025-08-28T14:27:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.2.rc1",
+   "assets": [
+    "haos_generic-aarch64-16.2.rc1.img.xz",
+    "haos_generic-aarch64-16.2.rc1.vdi.zip",
+    "haos_generic-aarch64-16.2.rc1.vmdk.zip",
+    "haos_generic-x86-64-16.2.rc1.img.xz",
+    "haos_green-16.2.rc1.img.xz",
+    "haos_khadas-vim3-16.2.rc1.img.xz",
+    "haos_odroid-c2-16.2.rc1.img.xz",
+    "haos_odroid-c4-16.2.rc1.img.xz",
+    "haos_odroid-m1-16.2.rc1.img.xz",
+    "haos_odroid-m1s-16.2.rc1.img.xz",
+    "haos_odroid-n2-16.2.rc1.img.xz",
+    "haos_odroid-xu4-16.2.rc1.img.xz",
+    "haos_ova-16.2.rc1.ova",
+    "haos_ova-16.2.rc1.vdi.zip",
+    "haos_ova-16.2.rc1.vhdx.zip",
+    "haos_ova-16.2.rc1.vmdk.zip",
+    "haos_rpi2-16.2.rc1.img.xz",
+    "haos_rpi3-16.2.rc1.img.xz",
+    "haos_rpi3-64-16.2.rc1.img.xz",
+    "haos_rpi4-16.2.rc1.img.xz",
+    "haos_rpi4-64-16.2.rc1.img.xz",
+    "haos_rpi5-64-16.2.rc1.img.xz",
+    "haos_tinker-16.2.rc1.img.xz",
+    "haos_yellow-16.2.rc1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "16.1",
+   "name": "Home Assistant OS 16.1",
+   "published_at": "2025-08-13T07:58:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/home-assistant/operating-system/releases/tag/16.1",
+   "assets": [
+    "haos_generic-aarch64-16.1.img.xz",
+    "haos_generic-aarch64-16.1.vdi.zip",
+    "haos_generic-aarch64-16.1.vmdk.zip",
+    "haos_generic-x86-64-16.1.img.xz",
+    "haos_green-16.1.img.xz",
+    "haos_khadas-vim3-16.1.img.xz",
+    "haos_odroid-c2-16.1.img.xz",
+    "haos_odroid-c4-16.1.img.xz",
+    "haos_odroid-m1-16.1.img.xz",
+    "haos_odroid-m1s-16.1.img.xz",
+    "haos_odroid-n2-16.1.img.xz",
+    "haos_odroid-xu4-16.1.img.xz",
+    "haos_ova-16.1.ova",
+    "haos_ova-16.1.vdi.zip",
+    "haos_ova-16.1.vhdx.zip",
+    "haos_ova-16.1.vmdk.zip",
+    "haos_rpi2-16.1.img.xz",
+    "haos_rpi3-16.1.img.xz",
+    "haos_rpi3-64-16.1.img.xz",
+    "haos_rpi4-16.1.img.xz",
+    "haos_rpi4-64-16.1.img.xz",
+    "haos_rpi5-64-16.1.img.xz",
+    "haos_tinker-16.1.img.xz",
+    "haos_yellow-16.1.img.xz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz",
+    "ova",
+    "zip"
+   ],
+   "asset_count": 3
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2025-08-13T07:58:10Z",
+ "assets_count": 585,
+ "total_downloads": 3147961,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "img.xz",
+  "ova",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "img.xz",
+   "ova",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-06T13:45:43Z",
+ "latest_release": {
+  "tag": "18.5",
+  "name": "Home Assistant OS 18.5",
+  "published_at": "2026-11-06T13:45:43Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "haos_rpi3-64-18.5.img.xz",
+    "size": 320656368,
+    "downloads": 10738,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi3-64-18.5.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "haos_rpi3-64-18.5.raucb",
+    "size": 181627160,
+    "downloads": 14041,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi3-64-18.5.raucb",
+    "kind": "metadata",
+    "format": "raucb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "haos_rpi4-64-18.5.img.xz",
+    "size": 332066384,
+    "downloads": 24589,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi4-64-18.5.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "haos_rpi4-64-18.5.raucb",
+    "size": 193444120,
+    "downloads": 113710,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi4-64-18.5.raucb",
+    "kind": "metadata",
+    "format": "raucb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "haos_rpi5-64-18.5.img.xz",
+    "size": 342243184,
+    "downloads": 16316,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi5-64-18.5.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "haos_rpi5-64-18.5.raucb",
+    "size": 202123564,
+    "downloads": 82950,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_rpi5-64-18.5.raucb",
+    "kind": "metadata",
+    "format": "raucb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "haos_yellow-18.5.img.xz",
+    "size": 331331980,
+    "downloads": 852,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_yellow-18.5.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "haos_yellow-18.5.raucb",
+    "size": 191039767,
+    "downloads": 15778,
+    "url": "https://github.com/home-assistant/operating-system/releases/download/18.5/haos_yellow-18.5.raucb",
+    "kind": "metadata",
+    "format": "raucb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

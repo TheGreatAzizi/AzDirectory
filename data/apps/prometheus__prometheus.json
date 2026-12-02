@@ -38,720 +38,6 @@
  "created_at": "2012-11-24T11:14:12Z",
  "updated_at": "2026-12-01T14:04:02Z",
  "pushed_at": "2026-12-01T14:07:45Z",
- "releases_count": 30,
- "assets_count": 1069,
- "total_downloads": 5475482,
- "platforms": [
-  "windows",
-  "linux",
-  "macos",
-  "bsd",
-  "solaris",
-  "any"
- ],
- "formats": [
-  "tar.gz",
-  "zip"
- ],
- "arches": [
-  "arm",
-  "arm64",
-  "riscv64",
-  "x86_64"
- ],
- "platform_formats": {
-  "any": [
-   "tar.gz"
-  ],
-  "bsd": [
-   "tar.gz"
-  ],
-  "linux": [
-   "tar.gz"
-  ],
-  "macos": [
-   "tar.gz"
-  ],
-  "solaris": [
-   "tar.gz"
-  ],
-  "windows": [
-   "tar.gz",
-   "zip"
-  ]
- },
- "platform_arches": {
-  "any": [
-   "x86_64"
-  ],
-  "bsd": [
-   "arm",
-   "arm64",
-   "x86_64"
-  ],
-  "linux": [
-   "arm",
-   "arm64",
-   "riscv64",
-   "x86_64"
-  ],
-  "macos": [
-   "arm64",
-   "x86_64"
-  ],
-  "solaris": [
-   "x86_64"
-  ],
-  "windows": [
-   "arm64",
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "v3.16.0",
-  "name": "3.16.0 / 2026-11-04",
-  "published_at": "2026-11-05T16:06:52Z",
-  "prerelease": false,
-  "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-  "assets": [
-   {
-    "name": "prometheus-3.16.0.aix-ppc64.tar.gz",
-    "size": 107324020,
-    "downloads": 113,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.aix-ppc64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "solaris"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.darwin-amd64.tar.gz",
-    "size": 118923504,
-    "downloads": 3722,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.darwin-arm64.tar.gz",
-    "size": 111599006,
-    "downloads": 13652,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.dragonfly-amd64.tar.gz",
-    "size": 113320892,
-    "downloads": 69,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.dragonfly-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "any"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.freebsd-386.tar.gz",
-    "size": 107399058,
-    "downloads": 64,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-386.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.freebsd-amd64.tar.gz",
-    "size": 113363162,
-    "downloads": 78,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.freebsd-arm64.tar.gz",
-    "size": 103465954,
-    "downloads": 67,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.freebsd-armv6.tar.gz",
-    "size": 105904938,
-    "downloads": 54,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-armv6.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.freebsd-armv7.tar.gz",
-    "size": 105839273,
-    "downloads": 56,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-armv7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.illumos-amd64.tar.gz",
-    "size": 113319526,
-    "downloads": 80,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.illumos-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "solaris"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-386.tar.gz",
-    "size": 107875775,
-    "downloads": 111,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-386.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-amd64.tar.gz",
-    "size": 113671675,
-    "downloads": 312267,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-arm64.tar.gz",
-    "size": 103819916,
-    "downloads": 26202,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-armv5.tar.gz",
-    "size": 106231955,
-    "downloads": 57,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv5.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-armv6.tar.gz",
-    "size": 106251899,
-    "downloads": 66,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv6.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-armv7.tar.gz",
-    "size": 106185353,
-    "downloads": 176,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-mips.tar.gz",
-    "size": 103629770,
-    "downloads": 62,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-mips64.tar.gz",
-    "size": 101418802,
-    "downloads": 56,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-mips64le.tar.gz",
-    "size": 99463648,
-    "downloads": 65,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips64le.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-mipsle.tar.gz",
-    "size": 102027637,
-    "downloads": 63,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mipsle.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-ppc64.tar.gz",
-    "size": 106658527,
-    "downloads": 56,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-ppc64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-ppc64le.tar.gz",
-    "size": 104966119,
-    "downloads": 58,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-ppc64le.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-riscv64.tar.gz",
-    "size": 108773569,
-    "downloads": 63,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-riscv64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "riscv64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.linux-s390x.tar.gz",
-    "size": 112153413,
-    "downloads": 271,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-s390x.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.netbsd-386.tar.gz",
-    "size": 107344218,
-    "downloads": 58,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-386.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.netbsd-amd64.tar.gz",
-    "size": 113299735,
-    "downloads": 67,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.netbsd-arm64.tar.gz",
-    "size": 103416605,
-    "downloads": 53,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.netbsd-armv6.tar.gz",
-    "size": 105847454,
-    "downloads": 48,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-armv6.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.netbsd-armv7.tar.gz",
-    "size": 105770195,
-    "downloads": 51,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-armv7.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-386.tar.gz",
-    "size": 110503596,
-    "downloads": 115,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-386.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-386.zip",
-    "size": 112584448,
-    "downloads": 294,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-386.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-amd64.tar.gz",
-    "size": 114535117,
-    "downloads": 2230,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-amd64.zip",
-    "size": 116719126,
-    "downloads": 10242,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-arm64.tar.gz",
-    "size": 103900911,
-    "downloads": 1792,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-3.16.0.windows-arm64.zip",
-    "size": 106126864,
-    "downloads": 193,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-arm64.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "prometheus-web-ui-3.16.0.tar.gz",
-    "size": 3380430,
-    "downloads": 3486,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-web-ui-3.16.0.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "any"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "sha256sums.txt",
-    "size": 3725,
-    "downloads": 54345,
-    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/sha256sums.txt",
-    "kind": "metadata",
-    "format": "txt",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2026-02-20T00:59:30Z",
- "last_release_at": "2026-11-05T16:06:52Z",
  "releases": [
   {
    "tag": "v3.16.0",
@@ -823,14 +109,13 @@
      "kind": "archive",
      "format": "tar.gz",
      "platforms": [
-      "any"
+      "bsd"
      ],
      "arches": [
       "x86_64"
      ],
      "is_binary": true,
      "notes": [
-      "platform neutral build",
       "archive, platform inferred from the file name"
      ]
     },
@@ -1482,14 +767,13 @@
      "kind": "archive",
      "format": "tar.gz",
      "platforms": [
-      "any"
+      "bsd"
      ],
      "arches": [
       "x86_64"
      ],
      "is_binary": true,
      "notes": [
-      "platform neutral build",
       "archive, platform inferred from the file name"
      ]
     },
@@ -2141,14 +1425,13 @@
      "kind": "archive",
      "format": "tar.gz",
      "platforms": [
-      "any"
+      "bsd"
      ],
      "arches": [
       "x86_64"
      ],
      "is_binary": true,
      "notes": [
-      "platform neutral build",
       "archive, platform inferred from the file name"
      ]
     },
@@ -2736,19 +2019,6 @@
    "published_at": "2026-10-21T16:15:57Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.1",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.15.1.aix-ppc64.tar.gz",
     "prometheus-3.15.1.darwin-amd64.tar.gz",
@@ -2786,7 +2056,20 @@
     "prometheus-3.15.1.windows-arm64.tar.gz",
     "prometheus-3.15.1.windows-arm64.zip",
     "prometheus-web-ui-3.15.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.5",
@@ -2794,19 +2077,6 @@
    "published_at": "2026-10-21T12:06:36Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.5",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.5.aix-ppc64.tar.gz",
     "prometheus-3.13.5.darwin-amd64.tar.gz",
@@ -2844,7 +2114,20 @@
     "prometheus-3.13.5.windows-arm64.tar.gz",
     "prometheus-3.13.5.windows-arm64.zip",
     "prometheus-web-ui-3.13.5.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.4",
@@ -2852,19 +2135,6 @@
    "published_at": "2026-10-02T14:46:21Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.4",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.4.aix-ppc64.tar.gz",
     "prometheus-3.13.4.darwin-amd64.tar.gz",
@@ -2902,7 +2172,20 @@
     "prometheus-3.13.4.windows-arm64.tar.gz",
     "prometheus-3.13.4.windows-arm64.zip",
     "prometheus-web-ui-3.13.4.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.15.0",
@@ -2910,19 +2193,6 @@
    "published_at": "2026-09-25T08:56:22Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.15.0.aix-ppc64.tar.gz",
     "prometheus-3.15.0.darwin-amd64.tar.gz",
@@ -2960,7 +2230,20 @@
     "prometheus-3.15.0.windows-arm64.tar.gz",
     "prometheus-3.15.0.windows-arm64.zip",
     "prometheus-web-ui-3.15.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.15.0-rc.1",
@@ -2968,19 +2251,6 @@
    "published_at": "2026-09-22T10:07:36Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.0-rc.1",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.15.0-rc.1.aix-ppc64.tar.gz",
     "prometheus-3.15.0-rc.1.darwin-amd64.tar.gz",
@@ -3018,7 +2288,20 @@
     "prometheus-3.15.0-rc.1.windows-arm64.tar.gz",
     "prometheus-3.15.0-rc.1.windows-arm64.zip",
     "prometheus-web-ui-3.15.0-rc.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.15.0-rc.0",
@@ -3026,19 +2309,6 @@
    "published_at": "2026-09-14T19:17:49Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.15.0-rc.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.15.0-rc.0.aix-ppc64.tar.gz",
     "prometheus-3.15.0-rc.0.darwin-amd64.tar.gz",
@@ -3076,7 +2346,20 @@
     "prometheus-3.15.0-rc.0.windows-arm64.tar.gz",
     "prometheus-3.15.0-rc.0.windows-arm64.zip",
     "prometheus-web-ui-3.15.0-rc.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.3",
@@ -3084,19 +2367,6 @@
    "published_at": "2026-09-07T14:18:03Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.3",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.3.aix-ppc64.tar.gz",
     "prometheus-3.13.3.darwin-amd64.tar.gz",
@@ -3134,7 +2404,20 @@
     "prometheus-3.13.3.windows-arm64.tar.gz",
     "prometheus-3.13.3.windows-arm64.zip",
     "prometheus-web-ui-3.13.3.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.14.0",
@@ -3142,19 +2425,6 @@
    "published_at": "2026-08-18T08:49:40Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.14.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.14.0.aix-ppc64.tar.gz",
     "prometheus-3.14.0.darwin-amd64.tar.gz",
@@ -3192,7 +2462,20 @@
     "prometheus-3.14.0.windows-arm64.tar.gz",
     "prometheus-3.14.0.windows-arm64.zip",
     "prometheus-web-ui-3.14.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.14.0-rc.0",
@@ -3200,19 +2483,6 @@
    "published_at": "2026-08-11T11:05:32Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.14.0-rc.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.14.0-rc.0.aix-ppc64.tar.gz",
     "prometheus-3.14.0-rc.0.darwin-amd64.tar.gz",
@@ -3250,7 +2520,20 @@
     "prometheus-3.14.0-rc.0.windows-arm64.tar.gz",
     "prometheus-3.14.0-rc.0.windows-arm64.zip",
     "prometheus-web-ui-3.14.0-rc.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.2",
@@ -3258,19 +2541,6 @@
    "published_at": "2026-07-30T13:25:26Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.2",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.2.aix-ppc64.tar.gz",
     "prometheus-3.13.2.darwin-amd64.tar.gz",
@@ -3308,7 +2578,20 @@
     "prometheus-3.13.2.windows-arm64.tar.gz",
     "prometheus-3.13.2.windows-arm64.zip",
     "prometheus-web-ui-3.13.2.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.1",
@@ -3316,19 +2599,6 @@
    "published_at": "2026-07-10T10:34:15Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.1",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.1.aix-ppc64.tar.gz",
     "prometheus-3.13.1.darwin-amd64.tar.gz",
@@ -3366,7 +2636,20 @@
     "prometheus-3.13.1.windows-arm64.tar.gz",
     "prometheus-3.13.1.windows-arm64.zip",
     "prometheus-web-ui-3.13.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.5.5",
@@ -3374,19 +2657,6 @@
    "published_at": "2026-07-09T08:41:56Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.5.5",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.5.5.darwin-amd64.tar.gz",
     "prometheus-3.5.5.darwin-arm64.tar.gz",
@@ -3423,7 +2693,20 @@
     "prometheus-3.5.5.windows-arm64.tar.gz",
     "prometheus-3.5.5.windows-arm64.zip",
     "prometheus-web-ui-3.5.5.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.0-rc.0",
@@ -3431,19 +2714,6 @@
    "published_at": "2026-07-09T08:16:34Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.0-rc.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.0-rc.0.aix-ppc64.tar.gz",
     "prometheus-3.13.0-rc.0.darwin-amd64.tar.gz",
@@ -3481,7 +2751,20 @@
     "prometheus-3.13.0-rc.0.windows-arm64.tar.gz",
     "prometheus-3.13.0-rc.0.windows-arm64.zip",
     "prometheus-web-ui-3.13.0-rc.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.0",
@@ -3489,19 +2772,6 @@
    "published_at": "2026-07-01T14:09:29Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.0.aix-ppc64.tar.gz",
     "prometheus-3.13.0.darwin-amd64.tar.gz",
@@ -3539,7 +2809,20 @@
     "prometheus-3.13.0.windows-arm64.tar.gz",
     "prometheus-3.13.0.windows-arm64.zip",
     "prometheus-web-ui-3.13.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.13.0-rc.1",
@@ -3547,19 +2830,6 @@
    "published_at": "2026-06-22T16:45:27Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.13.0-rc.1",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.13.0-rc.1.aix-ppc64.tar.gz",
     "prometheus-3.13.0-rc.1.darwin-amd64.tar.gz",
@@ -3597,7 +2867,20 @@
     "prometheus-3.13.0-rc.1.windows-arm64.tar.gz",
     "prometheus-3.13.0-rc.1.windows-arm64.zip",
     "prometheus-web-ui-3.13.0-rc.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.5.4",
@@ -3605,19 +2888,6 @@
    "published_at": "2026-06-17T15:14:04Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.5.4",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.5.4.darwin-amd64.tar.gz",
     "prometheus-3.5.4.darwin-arm64.tar.gz",
@@ -3654,7 +2924,20 @@
     "prometheus-3.5.4.windows-arm64.tar.gz",
     "prometheus-3.5.4.windows-arm64.zip",
     "prometheus-web-ui-3.5.4.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.12.0",
@@ -3662,19 +2945,6 @@
    "published_at": "2026-05-28T17:40:13Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.12.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.12.0.aix-ppc64.tar.gz",
     "prometheus-3.12.0.darwin-amd64.tar.gz",
@@ -3712,7 +2982,20 @@
     "prometheus-3.12.0.windows-arm64.tar.gz",
     "prometheus-3.12.0.windows-arm64.zip",
     "prometheus-web-ui-3.12.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.12.0-rc.0",
@@ -3720,19 +3003,6 @@
    "published_at": "2026-05-19T10:46:20Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.12.0-rc.0",
-   "platforms": [
-    "solaris",
-    "macos",
-    "any",
-    "bsd",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 36,
    "assets": [
     "prometheus-3.12.0-rc.0.aix-ppc64.tar.gz",
     "prometheus-3.12.0-rc.0.darwin-amd64.tar.gz",
@@ -3770,7 +3040,20 @@
     "prometheus-3.12.0-rc.0.windows-arm64.tar.gz",
     "prometheus-3.12.0-rc.0.windows-arm64.zip",
     "prometheus-web-ui-3.12.0-rc.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "solaris",
+    "macos",
+    "bsd",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.11.3",
@@ -3778,19 +3061,6 @@
    "published_at": "2026-04-27T15:56:23Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.11.3",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.11.3.darwin-amd64.tar.gz",
     "prometheus-3.11.3.darwin-arm64.tar.gz",
@@ -3827,7 +3097,20 @@
     "prometheus-3.11.3.windows-arm64.tar.gz",
     "prometheus-3.11.3.windows-arm64.zip",
     "prometheus-web-ui-3.11.3.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.5.3",
@@ -3835,19 +3118,6 @@
    "published_at": "2026-04-27T14:55:57Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.5.3",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.5.3.darwin-amd64.tar.gz",
     "prometheus-3.5.3.darwin-arm64.tar.gz",
@@ -3884,7 +3154,20 @@
     "prometheus-3.5.3.windows-arm64.tar.gz",
     "prometheus-3.5.3.windows-arm64.zip",
     "prometheus-web-ui-3.5.3.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.11.2",
@@ -3892,19 +3175,6 @@
    "published_at": "2026-04-13T15:17:52Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.11.2",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.11.2.darwin-amd64.tar.gz",
     "prometheus-3.11.2.darwin-arm64.tar.gz",
@@ -3941,7 +3211,20 @@
     "prometheus-3.11.2.windows-arm64.tar.gz",
     "prometheus-3.11.2.windows-arm64.zip",
     "prometheus-web-ui-3.11.2.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.5.2",
@@ -3949,19 +3232,6 @@
    "published_at": "2026-04-13T15:17:26Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.5.2",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.5.2.darwin-amd64.tar.gz",
     "prometheus-3.5.2.darwin-arm64.tar.gz",
@@ -3998,7 +3268,20 @@
     "prometheus-3.5.2.windows-arm64.tar.gz",
     "prometheus-3.5.2.windows-arm64.zip",
     "prometheus-web-ui-3.5.2.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.11.1",
@@ -4006,19 +3289,6 @@
    "published_at": "2026-04-07T15:53:04Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.11.1",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.11.1.darwin-amd64.tar.gz",
     "prometheus-3.11.1.darwin-arm64.tar.gz",
@@ -4055,7 +3325,20 @@
     "prometheus-3.11.1.windows-arm64.tar.gz",
     "prometheus-3.11.1.windows-arm64.zip",
     "prometheus-web-ui-3.11.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.11.0",
@@ -4063,19 +3346,6 @@
    "published_at": "2026-04-02T12:07:15Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.11.0",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.11.0.darwin-amd64.tar.gz",
     "prometheus-3.11.0.darwin-arm64.tar.gz",
@@ -4112,7 +3382,20 @@
     "prometheus-3.11.0.windows-arm64.tar.gz",
     "prometheus-3.11.0.windows-arm64.zip",
     "prometheus-web-ui-3.11.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.11.0-rc.0",
@@ -4120,19 +3403,6 @@
    "published_at": "2026-03-30T10:14:19Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.11.0-rc.0",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.11.0-rc.0.darwin-amd64.tar.gz",
     "prometheus-3.11.0-rc.0.darwin-arm64.tar.gz",
@@ -4169,7 +3439,20 @@
     "prometheus-3.11.0-rc.0.windows-arm64.tar.gz",
     "prometheus-3.11.0-rc.0.windows-arm64.zip",
     "prometheus-web-ui-3.11.0-rc.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.10.0",
@@ -4177,19 +3460,6 @@
    "published_at": "2026-02-26T01:19:51Z",
    "prerelease": false,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.10.0",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.10.0.darwin-amd64.tar.gz",
     "prometheus-3.10.0.darwin-arm64.tar.gz",
@@ -4226,7 +3496,20 @@
     "prometheus-3.10.0.windows-arm64.tar.gz",
     "prometheus-3.10.0.windows-arm64.zip",
     "prometheus-web-ui-3.10.0.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   },
   {
    "tag": "v3.10.0-rc.1",
@@ -4234,19 +3517,6 @@
    "published_at": "2026-02-20T00:59:30Z",
    "prerelease": true,
    "html_url": "https://github.com/prometheus/prometheus/releases/tag/v3.10.0-rc.1",
-   "platforms": [
-    "macos",
-    "any",
-    "bsd",
-    "solaris",
-    "linux",
-    "windows"
-   ],
-   "formats": [
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 35,
    "assets": [
     "prometheus-3.10.0-rc.1.darwin-amd64.tar.gz",
     "prometheus-3.10.0-rc.1.darwin-arm64.tar.gz",
@@ -4283,7 +3553,730 @@
     "prometheus-3.10.0-rc.1.windows-arm64.tar.gz",
     "prometheus-3.10.0-rc.1.windows-arm64.zip",
     "prometheus-web-ui-3.10.0-rc.1.tar.gz"
-   ]
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "solaris",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-02-20T00:59:30Z",
+ "assets_count": 1069,
+ "total_downloads": 5475482,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "bsd",
+  "solaris",
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "riscv64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "bsd": [
+   "tar.gz"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "solaris": [
+   "tar.gz"
+  ],
+  "windows": [
+   "tar.gz",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "bsd": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "solaris": [
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-05T16:06:52Z",
+ "latest_release": {
+  "tag": "v3.16.0",
+  "name": "3.16.0 / 2026-11-04",
+  "published_at": "2026-11-05T16:06:52Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "prometheus-3.16.0.aix-ppc64.tar.gz",
+    "size": 107324020,
+    "downloads": 113,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.aix-ppc64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "solaris"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.darwin-amd64.tar.gz",
+    "size": 118923504,
+    "downloads": 3722,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.darwin-arm64.tar.gz",
+    "size": 111599006,
+    "downloads": 13652,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.darwin-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.dragonfly-amd64.tar.gz",
+    "size": 113320892,
+    "downloads": 69,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.dragonfly-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.freebsd-386.tar.gz",
+    "size": 107399058,
+    "downloads": 64,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-386.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.freebsd-amd64.tar.gz",
+    "size": 113363162,
+    "downloads": 78,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.freebsd-arm64.tar.gz",
+    "size": 103465954,
+    "downloads": 67,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.freebsd-armv6.tar.gz",
+    "size": 105904938,
+    "downloads": 54,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-armv6.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.freebsd-armv7.tar.gz",
+    "size": 105839273,
+    "downloads": 56,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.freebsd-armv7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.illumos-amd64.tar.gz",
+    "size": 113319526,
+    "downloads": 80,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.illumos-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "solaris"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-386.tar.gz",
+    "size": 107875775,
+    "downloads": 111,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-386.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-amd64.tar.gz",
+    "size": 113671675,
+    "downloads": 312267,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-arm64.tar.gz",
+    "size": 103819916,
+    "downloads": 26202,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-armv5.tar.gz",
+    "size": 106231955,
+    "downloads": 57,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv5.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-armv6.tar.gz",
+    "size": 106251899,
+    "downloads": 66,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv6.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-armv7.tar.gz",
+    "size": 106185353,
+    "downloads": 176,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-armv7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-mips.tar.gz",
+    "size": 103629770,
+    "downloads": 62,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-mips64.tar.gz",
+    "size": 101418802,
+    "downloads": 56,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-mips64le.tar.gz",
+    "size": 99463648,
+    "downloads": 65,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mips64le.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-mipsle.tar.gz",
+    "size": 102027637,
+    "downloads": 63,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-mipsle.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-ppc64.tar.gz",
+    "size": 106658527,
+    "downloads": 56,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-ppc64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-ppc64le.tar.gz",
+    "size": 104966119,
+    "downloads": 58,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-ppc64le.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-riscv64.tar.gz",
+    "size": 108773569,
+    "downloads": 63,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.linux-s390x.tar.gz",
+    "size": 112153413,
+    "downloads": 271,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.linux-s390x.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.netbsd-386.tar.gz",
+    "size": 107344218,
+    "downloads": 58,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-386.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.netbsd-amd64.tar.gz",
+    "size": 113299735,
+    "downloads": 67,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.netbsd-arm64.tar.gz",
+    "size": 103416605,
+    "downloads": 53,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.netbsd-armv6.tar.gz",
+    "size": 105847454,
+    "downloads": 48,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-armv6.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.netbsd-armv7.tar.gz",
+    "size": 105770195,
+    "downloads": 51,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.netbsd-armv7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-386.tar.gz",
+    "size": 110503596,
+    "downloads": 115,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-386.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-386.zip",
+    "size": 112584448,
+    "downloads": 294,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-amd64.tar.gz",
+    "size": 114535117,
+    "downloads": 2230,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-amd64.zip",
+    "size": 116719126,
+    "downloads": 10242,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-arm64.tar.gz",
+    "size": 103900911,
+    "downloads": 1792,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-3.16.0.windows-arm64.zip",
+    "size": 106126864,
+    "downloads": 193,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-3.16.0.windows-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "prometheus-web-ui-3.16.0.tar.gz",
+    "size": 3380430,
+    "downloads": 3486,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/prometheus-web-ui-3.16.0.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "sha256sums.txt",
+    "size": 3725,
+    "downloads": 54345,
+    "url": "https://github.com/prometheus/prometheus/releases/download/v3.16.0/sha256sums.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
 }

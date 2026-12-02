@@ -62,565 +62,6 @@
  "created_at": "2020-09-28T15:36:08Z",
  "updated_at": "2026-12-01T14:00:34Z",
  "pushed_at": "2026-11-30T10:40:56Z",
- "releases_count": 30,
- "assets_count": 690,
- "total_downloads": 75714484,
- "platforms": [
-  "windows",
-  "linux",
-  "macos",
-  "android",
-  "any"
- ],
- "formats": [
-  "apk",
-  "appimage",
-  "deb",
-  "dmg",
-  "exe",
-  "flatpak",
-  "msi",
-  "rpm",
-  "tar.gz",
-  "tar.zst"
- ],
- "arches": [
-  "arm",
-  "arm64",
-  "universal",
-  "x86",
-  "x86_64"
- ],
- "platform_formats": {
-  "android": [
-   "apk"
-  ],
-  "any": [
-   "tar.gz",
-   "tar.zst"
-  ],
-  "linux": [
-   "appimage",
-   "deb",
-   "flatpak",
-   "rpm"
-  ],
-  "macos": [
-   "dmg"
-  ],
-  "windows": [
-   "exe",
-   "msi"
-  ]
- },
- "platform_arches": {
-  "android": [
-   "arm",
-   "arm64",
-   "universal",
-   "x86_64"
-  ],
-  "any": [
-   "x86_64"
-  ],
-  "linux": [
-   "arm",
-   "arm64",
-   "x86_64"
-  ],
-  "macos": [
-   "arm64",
-   "x86_64"
-  ],
-  "windows": [
-   "arm64",
-   "x86",
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "1.5.3",
-  "name": "1.5.3",
-  "published_at": "2026-11-09T09:43:52Z",
-  "prerelease": false,
-  "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.3",
-  "assets": [
-   {
-    "name": "rustdesk-1.5.3-0-x86_64.pkg.tar.zst",
-    "size": 27227502,
-    "downloads": 52180,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0-x86_64.pkg.tar.zst",
-    "kind": "archive",
-    "format": "tar.zst",
-    "platforms": [
-     "any"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "rustdesk-1.5.3-0.aarch64-suse.rpm",
-    "size": 33551321,
-    "downloads": 2482,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.aarch64-suse.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-0.aarch64.rpm",
-    "size": 33551269,
-    "downloads": 1957,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.aarch64.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-0.x86_64-suse.rpm",
-    "size": 34373365,
-    "downloads": 2909,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.x86_64-suse.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-0.x86_64.rpm",
-    "size": 34373327,
-    "downloads": 13650,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.x86_64.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64-signed.apk",
-    "size": 29282490,
-    "downloads": 154421,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64-signed.apk",
-    "kind": "package",
-    "format": "apk",
-    "platforms": [
-     "android"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.AppImage",
-    "size": 85486088,
-    "downloads": 2786,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.AppImage",
-    "kind": "executable",
-    "format": "appimage",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.deb",
-    "size": 23625528,
-    "downloads": 26475,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.dmg",
-    "size": 31464911,
-    "downloads": 404609,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.dmg",
-    "kind": "installer",
-    "format": "dmg",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.exe",
-    "size": 24277360,
-    "downloads": 30669,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.flatpak",
-    "size": 23493120,
-    "downloads": 4149,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.flatpak",
-    "kind": "package",
-    "format": "flatpak",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-aarch64.msi",
-    "size": 24862720,
-    "downloads": 13558,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.msi",
-    "kind": "installer",
-    "format": "msi",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-armv7-sciter.deb",
-    "size": 15249564,
-    "downloads": 10346,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-armv7-sciter.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-armv7-signed.apk",
-    "size": 27697346,
-    "downloads": 27163,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-armv7-signed.apk",
-    "kind": "package",
-    "format": "apk",
-    "platforms": [
-     "android"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-universal-signed.apk",
-    "size": 78979838,
-    "downloads": 170587,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-universal-signed.apk",
-    "kind": "package",
-    "format": "apk",
-    "platforms": [
-     "android"
-    ],
-    "arches": [
-     "universal"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-unsigned.tar.gz",
-    "size": 268611576,
-    "downloads": 1805,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-unsigned.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "any"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "platform neutral build",
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "rustdesk-1.5.3-x86-sciter.exe",
-    "size": 13658480,
-    "downloads": 96906,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86-sciter.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64-sciter.deb",
-    "size": 18361156,
-    "downloads": 5041,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-sciter.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64-sciter.flatpak",
-    "size": 18231904,
-    "downloads": 650,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-sciter.flatpak",
-    "kind": "package",
-    "format": "flatpak",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64-signed.apk",
-    "size": 28795054,
-    "downloads": 4020,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-signed.apk",
-    "kind": "package",
-    "format": "apk",
-    "platforms": [
-     "android"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.AppImage",
-    "size": 88492536,
-    "downloads": 13052,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.AppImage",
-    "kind": "executable",
-    "format": "appimage",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.deb",
-    "size": 25345980,
-    "downloads": 197078,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.dmg",
-    "size": 37715587,
-    "downloads": 145838,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.dmg",
-    "kind": "installer",
-    "format": "dmg",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.exe",
-    "size": 26233712,
-    "downloads": 1808467,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.flatpak",
-    "size": 25187184,
-    "downloads": 20172,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.flatpak",
-    "kind": "package",
-    "format": "flatpak",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-1.5.3-x86_64.msi",
-    "size": 26734592,
-    "downloads": 788409,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.msi",
-    "kind": "installer",
-    "format": "msi",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-unattended-wayland-1.5.3-x86_64.deb",
-    "size": 25599048,
-    "downloads": 11211,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-unattended-wayland-1.5.3-x86_64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-update.json",
-    "size": 2173,
-    "downloads": 306883,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-update.json",
-    "kind": "metadata",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "rustdesk-update.json.sig",
-    "size": 174,
-    "downloads": 275743,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-update.json.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "rustdesk.sbom.json",
-    "size": 1864346,
-    "downloads": 700,
-    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk.sbom.json",
-    "kind": "checksum",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2024-04-07T08:12:13Z",
- "last_release_at": "2026-11-09T09:43:52Z",
  "releases": [
   {
    "tag": "1.5.3",
@@ -2116,26 +1557,6 @@
    "published_at": "2026-07-10T05:02:29Z",
    "prerelease": true,
    "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/nightly",
-   "platforms": [
-    "any",
-    "linux",
-    "android",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "tar.zst",
-    "rpm",
-    "apk",
-    "appimage",
-    "deb",
-    "dmg",
-    "exe",
-    "flatpak",
-    "msi",
-    "tar.gz"
-   ],
-   "asset_count": 26,
    "assets": [
     "rustdesk-1.5.3-0-x86_64.pkg.tar.zst",
     "rustdesk-1.5.3-0.aarch64-suse.rpm",
@@ -2163,14 +1584,7 @@
     "rustdesk-1.5.3-x86_64.exe",
     "rustdesk-1.5.3-x86_64.flatpak",
     "rustdesk-1.5.3-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.9",
-   "name": "1.4.9",
-   "published_at": "2026-07-06T10:02:30Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.9",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2179,8 +1593,6 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
@@ -2188,9 +1600,18 @@
     "exe",
     "flatpak",
     "msi",
-    "tar.gz"
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 26,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.9",
+   "name": "1.4.9",
+   "published_at": "2026-07-06T10:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.9",
    "assets": [
     "rustdesk-1.4.9-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.9-0.aarch64-suse.rpm",
@@ -2218,14 +1639,7 @@
     "rustdesk-1.4.9-x86_64.exe",
     "rustdesk-1.4.9-x86_64.flatpak",
     "rustdesk-1.4.9-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.8",
-   "name": "1.4.8",
-   "published_at": "2026-06-21T09:12:23Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.8",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2234,8 +1648,6 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
@@ -2243,9 +1655,18 @@
     "exe",
     "flatpak",
     "msi",
-    "tar.gz"
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 26,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.8",
+   "name": "1.4.8",
+   "published_at": "2026-06-21T09:12:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.8",
    "assets": [
     "rustdesk-1.4.8-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.8-0.aarch64-suse.rpm",
@@ -2273,14 +1694,7 @@
     "rustdesk-1.4.8-x86_64.exe",
     "rustdesk-1.4.8-x86_64.flatpak",
     "rustdesk-1.4.8-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.7",
-   "name": "1.4.7",
-   "published_at": "2026-06-02T15:36:22Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.7",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2289,18 +1703,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.7",
+   "name": "1.4.7",
+   "published_at": "2026-06-02T15:36:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.7",
    "assets": [
     "rustdesk-1.4.7-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.7-0.aarch64-suse.rpm",
@@ -2326,14 +1747,7 @@
     "rustdesk-1.4.7-x86_64.exe",
     "rustdesk-1.4.7-x86_64.flatpak",
     "rustdesk-1.4.7-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.6",
-   "name": "1.4.6",
-   "published_at": "2026-03-05T05:05:30Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.6",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2342,18 +1756,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.6",
+   "name": "1.4.6",
+   "published_at": "2026-03-05T05:05:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.6",
    "assets": [
     "rustdesk-1.4.6-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.6-0.aarch64-suse.rpm",
@@ -2379,14 +1800,7 @@
     "rustdesk-1.4.6-x86_64.exe",
     "rustdesk-1.4.6-x86_64.flatpak",
     "rustdesk-1.4.6-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.5",
-   "name": "1.4.5",
-   "published_at": "2026-01-09T02:28:28Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.5",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2395,18 +1809,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.5",
+   "name": "1.4.5",
+   "published_at": "2026-01-09T02:28:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.5",
    "assets": [
     "rustdesk-1.4.5-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.5-0.aarch64-suse.rpm",
@@ -2432,14 +1853,7 @@
     "rustdesk-1.4.5-x86_64.exe",
     "rustdesk-1.4.5-x86_64.flatpak",
     "rustdesk-1.4.5-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.4",
-   "name": "1.4.4",
-   "published_at": "2025-11-19T03:52:18Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.4",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2448,18 +1862,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.4",
+   "name": "1.4.4",
+   "published_at": "2025-11-19T03:52:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.4",
    "assets": [
     "rustdesk-1.4.4-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.4-0.aarch64-suse.rpm",
@@ -2485,14 +1906,7 @@
     "rustdesk-1.4.4-x86_64.exe",
     "rustdesk-1.4.4-x86_64.flatpak",
     "rustdesk-1.4.4-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.3",
-   "name": "1.4.3",
-   "published_at": "2025-10-17T16:45:52Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.3",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2501,18 +1915,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.3",
+   "name": "1.4.3",
+   "published_at": "2025-10-17T16:45:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.3",
    "assets": [
     "rustdesk-1.4.3-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.3-0.aarch64-suse.rpm",
@@ -2538,14 +1959,7 @@
     "rustdesk-1.4.3-x86_64.exe",
     "rustdesk-1.4.3-x86_64.flatpak",
     "rustdesk-1.4.3-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.2",
-   "name": "1.4.2",
-   "published_at": "2025-09-15T06:32:50Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.2",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2554,18 +1968,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.2",
+   "name": "1.4.2",
+   "published_at": "2025-09-15T06:32:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.2",
    "assets": [
     "rustdesk-1.4.2-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.2-0.aarch64-suse.rpm",
@@ -2591,14 +2012,7 @@
     "rustdesk-1.4.2-x86_64.exe",
     "rustdesk-1.4.2-x86_64.flatpak",
     "rustdesk-1.4.2-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.1",
-   "name": "1.4.1",
-   "published_at": "2025-07-29T03:54:32Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.1",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2607,18 +2021,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.1",
+   "name": "1.4.1",
+   "published_at": "2025-07-29T03:54:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.1",
    "assets": [
     "rustdesk-1.4.1-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.1-0.aarch64-suse.rpm",
@@ -2644,14 +2065,7 @@
     "rustdesk-1.4.1-x86_64.exe",
     "rustdesk-1.4.1-x86_64.flatpak",
     "rustdesk-1.4.1-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.4.0",
-   "name": "1.4.0",
-   "published_at": "2025-05-11T13:06:26Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.0",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2660,18 +2074,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.4.0",
+   "name": "1.4.0",
+   "published_at": "2025-05-11T13:06:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.4.0",
    "assets": [
     "rustdesk-1.4.0-0-x86_64.pkg.tar.zst",
     "rustdesk-1.4.0-0.aarch64-suse.rpm",
@@ -2697,14 +2118,7 @@
     "rustdesk-1.4.0-x86_64.exe",
     "rustdesk-1.4.0-x86_64.flatpak",
     "rustdesk-1.4.0-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.9",
-   "name": "1.3.9",
-   "published_at": "2025-03-31T05:56:12Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.9",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2713,18 +2127,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.9",
+   "name": "1.3.9",
+   "published_at": "2025-03-31T05:56:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.9",
    "assets": [
     "rustdesk-1.3.9-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.9-0.aarch64-suse.rpm",
@@ -2750,14 +2171,7 @@
     "rustdesk-1.3.9-x86_64.exe",
     "rustdesk-1.3.9-x86_64.flatpak",
     "rustdesk-1.3.9-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.8",
-   "name": "1.3.8",
-   "published_at": "2025-02-22T11:56:32Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.8",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2766,18 +2180,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.8",
+   "name": "1.3.8",
+   "published_at": "2025-02-22T11:56:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.8",
    "assets": [
     "rustdesk-1.3.8-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.8-0.aarch64-suse.rpm",
@@ -2803,14 +2224,7 @@
     "rustdesk-1.3.8-x86_64.exe",
     "rustdesk-1.3.8-x86_64.flatpak",
     "rustdesk-1.3.8-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.7",
-   "name": "1.3.7",
-   "published_at": "2025-01-20T16:30:20Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.7",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2819,18 +2233,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.7",
+   "name": "1.3.7",
+   "published_at": "2025-01-20T16:30:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.7",
    "assets": [
     "rustdesk-1.3.7-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.7-0.aarch64-suse.rpm",
@@ -2856,14 +2277,7 @@
     "rustdesk-1.3.7-x86_64.exe",
     "rustdesk-1.3.7-x86_64.flatpak",
     "rustdesk-1.3.7-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.6",
-   "name": "1.3.6",
-   "published_at": "2024-12-22T02:23:54Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.6",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2872,18 +2286,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.6",
+   "name": "1.3.6",
+   "published_at": "2024-12-22T02:23:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.6",
    "assets": [
     "rustdesk-1.3.6-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.6-0.aarch64-suse.rpm",
@@ -2909,14 +2330,7 @@
     "rustdesk-1.3.6-x86_64.exe",
     "rustdesk-1.3.6-x86_64.flatpak",
     "rustdesk-1.3.6-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.5",
-   "name": "1.3.5",
-   "published_at": "2024-12-05T10:41:04Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.5",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2925,18 +2339,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.5",
+   "name": "1.3.5",
+   "published_at": "2024-12-05T10:41:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.5",
    "assets": [
     "rustdesk-1.3.5-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.5-0.aarch64-suse.rpm",
@@ -2962,14 +2383,7 @@
     "rustdesk-1.3.5-x86_64.exe",
     "rustdesk-1.3.5-x86_64.flatpak",
     "rustdesk-1.3.5-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.4",
-   "name": "1.3.4",
-   "published_at": "2024-12-04T09:23:35Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.4",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -2978,18 +2392,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.4",
+   "name": "1.3.4",
+   "published_at": "2024-12-04T09:23:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.4",
    "assets": [
     "rustdesk-1.3.4-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.4-0.aarch64-suse.rpm",
@@ -3015,14 +2436,7 @@
     "rustdesk-1.3.4-x86_64.exe",
     "rustdesk-1.3.4-x86_64.flatpak",
     "rustdesk-1.3.4-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.3",
-   "name": "1.3.3",
-   "published_at": "2024-11-26T13:08:35Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.3",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3031,18 +2445,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.3",
+   "name": "1.3.3",
+   "published_at": "2024-11-26T13:08:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.3",
    "assets": [
     "rustdesk-1.3.3-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.3-0.aarch64-suse.rpm",
@@ -3068,14 +2489,7 @@
     "rustdesk-1.3.3-x86_64.exe",
     "rustdesk-1.3.3-x86_64.flatpak",
     "rustdesk-1.3.3-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.2",
-   "name": "1.3.2",
-   "published_at": "2024-10-29T02:21:58Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.2",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3084,18 +2498,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.2",
+   "name": "1.3.2",
+   "published_at": "2024-10-29T02:21:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.2",
    "assets": [
     "rustdesk-1.3.2-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.2-0.aarch64-suse.rpm",
@@ -3121,14 +2542,7 @@
     "rustdesk-1.3.2-x86_64.exe",
     "rustdesk-1.3.2-x86_64.flatpak",
     "rustdesk-1.3.2-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.1",
-   "name": "1.3.1",
-   "published_at": "2024-09-20T13:50:01Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.1",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3137,18 +2551,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.1",
+   "name": "1.3.1",
+   "published_at": "2024-09-20T13:50:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.1",
    "assets": [
     "rustdesk-1.3.1-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.1-0.aarch64-suse.rpm",
@@ -3174,14 +2595,7 @@
     "rustdesk-1.3.1-x86_64.exe",
     "rustdesk-1.3.1-x86_64.flatpak",
     "rustdesk-1.3.1-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.3.0",
-   "name": "1.3.0",
-   "published_at": "2024-08-19T11:07:31Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.0",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3190,18 +2604,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 24,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.3.0",
+   "name": "1.3.0",
+   "published_at": "2024-08-19T11:07:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.3.0",
    "assets": [
     "rustdesk-1.3.0-0-x86_64.pkg.tar.zst",
     "rustdesk-1.3.0-0.aarch64-suse.rpm",
@@ -3227,14 +2648,7 @@
     "rustdesk-1.3.0-x86_64.exe",
     "rustdesk-1.3.0-x86_64.flatpak",
     "rustdesk-1.3.0-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.2.7",
-   "name": "1.2.7",
-   "published_at": "2024-07-23T04:02:05Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.7",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3243,18 +2657,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 22,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.2.7",
+   "name": "1.2.7",
+   "published_at": "2024-07-23T04:02:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.7",
    "assets": [
     "rustdesk-1.2.7-0-x86_64.pkg.tar.zst",
     "rustdesk-1.2.7-0.aarch64-suse.rpm",
@@ -3278,25 +2699,7 @@
     "rustdesk-1.2.7-x86_64.exe",
     "rustdesk-1.2.7-x86_64.flatpak",
     "rustdesk-1.2.7-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "fdroid-version",
-   "name": "fdroid-version",
-   "published_at": "2024-07-03T06:34:16Z",
-   "prerelease": true,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/fdroid-version",
-   "platforms": [],
-   "formats": [],
-   "asset_count": 0,
-   "assets": []
-  },
-  {
-   "tag": "1.2.6",
-   "name": "1.2.6",
-   "published_at": "2024-06-23T03:59:11Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.6",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3305,18 +2708,36 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 20,
+   "asset_count": 10
+  },
+  {
+   "tag": "fdroid-version",
+   "name": "fdroid-version",
+   "published_at": "2024-07-03T06:34:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/fdroid-version",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.2.6",
+   "name": "1.2.6",
+   "published_at": "2024-06-23T03:59:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.6",
    "assets": [
     "rustdesk-1.2.6-0-x86_64.pkg.tar.zst",
     "rustdesk-1.2.6-0.aarch64-suse.rpm",
@@ -3338,14 +2759,7 @@
     "rustdesk-1.2.6-x86_64.exe",
     "rustdesk-1.2.6-x86_64.flatpak",
     "rustdesk-1.2.6-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.2.5",
-   "name": "1.2.5",
-   "published_at": "2024-06-03T05:28:34Z",
-   "prerelease": true,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.5",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3354,18 +2768,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 20,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.2.5",
+   "name": "1.2.5",
+   "published_at": "2024-06-03T05:28:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.5",
    "assets": [
     "rustdesk-1.2.5-0-x86_64.pkg.tar.zst",
     "rustdesk-1.2.5-0.aarch64-suse.rpm",
@@ -3387,14 +2808,7 @@
     "rustdesk-1.2.5-x86_64.exe",
     "rustdesk-1.2.5-x86_64.flatpak",
     "rustdesk-1.2.5-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.2.4",
-   "name": "1.2.4",
-   "published_at": "2024-05-11T08:22:06Z",
-   "prerelease": true,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.4",
+   ],
    "platforms": [
     "any",
     "linux",
@@ -3403,18 +2817,25 @@
     "windows"
    ],
    "formats": [
-    "tar.zst",
-    "rpm",
     "apk",
     "appimage",
     "deb",
     "dmg",
-    "flatpak",
-    "tar.gz",
     "exe",
-    "msi"
+    "flatpak",
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 20,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.2.4",
+   "name": "1.2.4",
+   "published_at": "2024-05-11T08:22:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.4",
    "assets": [
     "rustdesk-1.2.4-0-x86_64.pkg.tar.zst",
     "rustdesk-1.2.4-0.aarch64-suse.rpm",
@@ -3436,20 +2857,13 @@
     "rustdesk-1.2.4-x86_64.exe",
     "rustdesk-1.2.4-x86_64.flatpak",
     "rustdesk-1.2.4-x86_64.msi"
-   ]
-  },
-  {
-   "tag": "1.2.3-2",
-   "name": "1.2.3-2",
-   "published_at": "2024-04-07T08:12:13Z",
-   "prerelease": false,
-   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.3-2",
+   ],
    "platforms": [
-    "android",
+    "any",
     "linux",
+    "android",
     "macos",
-    "windows",
-    "any"
+    "windows"
    ],
    "formats": [
     "apk",
@@ -3458,10 +2872,19 @@
     "dmg",
     "exe",
     "flatpak",
-    "tar.zst",
-    "rpm"
+    "msi",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
    ],
-   "asset_count": 17,
+   "asset_count": 10
+  },
+  {
+   "tag": "1.2.3-2",
+   "name": "1.2.3-2",
+   "published_at": "2024-04-07T08:12:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rustdesk/rustdesk/releases/tag/1.2.3-2",
    "assets": [
     "rustdesk-1.2.3-2-aarch64-signed.apk",
     "rustdesk-1.2.3-2-aarch64.AppImage",
@@ -3480,7 +2903,584 @@
     "rustdesk-1.2.3-2.aarch64.rpm",
     "rustdesk-1.2.3-2.x86_64-suse.rpm",
     "rustdesk-1.2.3-2.x86_64.rpm"
-   ]
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "flatpak",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 8
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2024-04-07T08:12:13Z",
+ "assets_count": 690,
+ "total_downloads": 75714484,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "flatpak",
+  "msi",
+  "rpm",
+  "tar.gz",
+  "tar.zst"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "universal",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.gz",
+   "tar.zst"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "flatpak",
+   "rpm"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe",
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm",
+   "arm64",
+   "universal",
+   "x86_64"
+  ],
+  "any": [
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-09T09:43:52Z",
+ "latest_release": {
+  "tag": "1.5.3",
+  "name": "1.5.3",
+  "published_at": "2026-11-09T09:43:52Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "rustdesk-1.5.3-0-x86_64.pkg.tar.zst",
+    "size": 27227502,
+    "downloads": 52180,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rustdesk-1.5.3-0.aarch64-suse.rpm",
+    "size": 33551321,
+    "downloads": 2482,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.aarch64-suse.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-0.aarch64.rpm",
+    "size": 33551269,
+    "downloads": 1957,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-0.x86_64-suse.rpm",
+    "size": 34373365,
+    "downloads": 2909,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.x86_64-suse.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-0.x86_64.rpm",
+    "size": 34373327,
+    "downloads": 13650,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-0.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64-signed.apk",
+    "size": 29282490,
+    "downloads": 154421,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64-signed.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.AppImage",
+    "size": 85486088,
+    "downloads": 2786,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.deb",
+    "size": 23625528,
+    "downloads": 26475,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.dmg",
+    "size": 31464911,
+    "downloads": 404609,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.exe",
+    "size": 24277360,
+    "downloads": 30669,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.flatpak",
+    "size": 23493120,
+    "downloads": 4149,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-aarch64.msi",
+    "size": 24862720,
+    "downloads": 13558,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-aarch64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-armv7-sciter.deb",
+    "size": 15249564,
+    "downloads": 10346,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-armv7-sciter.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-armv7-signed.apk",
+    "size": 27697346,
+    "downloads": 27163,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-armv7-signed.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-universal-signed.apk",
+    "size": 78979838,
+    "downloads": 170587,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-universal-signed.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-unsigned.tar.gz",
+    "size": 268611576,
+    "downloads": 1805,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-unsigned.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rustdesk-1.5.3-x86-sciter.exe",
+    "size": 13658480,
+    "downloads": 96906,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86-sciter.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64-sciter.deb",
+    "size": 18361156,
+    "downloads": 5041,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-sciter.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64-sciter.flatpak",
+    "size": 18231904,
+    "downloads": 650,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-sciter.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64-signed.apk",
+    "size": 28795054,
+    "downloads": 4020,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64-signed.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.AppImage",
+    "size": 88492536,
+    "downloads": 13052,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.deb",
+    "size": 25345980,
+    "downloads": 197078,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.dmg",
+    "size": 37715587,
+    "downloads": 145838,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.exe",
+    "size": 26233712,
+    "downloads": 1808467,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.flatpak",
+    "size": 25187184,
+    "downloads": 20172,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-1.5.3-x86_64.msi",
+    "size": 26734592,
+    "downloads": 788409,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-unattended-wayland-1.5.3-x86_64.deb",
+    "size": 25599048,
+    "downloads": 11211,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-unattended-wayland-1.5.3-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-update.json",
+    "size": 2173,
+    "downloads": 306883,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-update.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rustdesk-update.json.sig",
+    "size": 174,
+    "downloads": 275743,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-update.json.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rustdesk.sbom.json",
+    "size": 1864346,
+    "downloads": 700,
+    "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk.sbom.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
 }

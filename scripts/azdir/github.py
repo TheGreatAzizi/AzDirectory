@@ -191,16 +191,38 @@ class GitHubClient:
         """Fetch repository metadata."""
         return self.request(f"repos/{full_name}", ttl=ttl)
 
-    def list_releases(self, full_name: str, *, max_pages: int = 3, per_page: int = 100, ttl: int | None = None) -> list[dict[str, Any]]:
-        """Fetch the (non-draft) releases of a repository."""
-        releases: list[dict[str, Any]] = []
-        for page in range(1, max_pages + 1):
+    def _release_page(
+        self, full_name: str, page: int, per_page: int, ttl: int | None,
+    ) -> list[dict[str, Any]] | None:
+        """One page of releases, retried with smaller pages when a page is too big.
+
+        A repository such as ``kairos-io/kairos`` publishes dozens of releases,
+        each with a long body and dozens of assets; a ``per_page=100`` response
+        can then be larger than a single read can survive.  Falling back to a
+        smaller page keeps the repository catalogued instead of failing it.
+        """
+        try:
             batch = self.request(
                 f"repos/{full_name}/releases",
                 {"per_page": per_page, "page": page},
                 ttl=ttl,
             )
-            if not isinstance(batch, list) or not batch:
+        except RateLimitError:
+            raise
+        except GitHubError as exc:
+            if getattr(exc, "status", None) == 404:
+                raise
+            if per_page <= 30:
+                raise
+            return self._release_page(full_name, page, 30, ttl)
+        return batch if isinstance(batch, list) else None
+
+    def list_releases(self, full_name: str, *, max_pages: int = 3, per_page: int = 100, ttl: int | None = None) -> list[dict[str, Any]]:
+        """Fetch the (non-draft) releases of a repository."""
+        releases: list[dict[str, Any]] = []
+        for page in range(1, max_pages + 1):
+            batch = self._release_page(full_name, page, per_page, ttl)
+            if not batch:
                 break
             releases.extend(item for item in batch if not item.get("draft"))
             if len(batch) < per_page:

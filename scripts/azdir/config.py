@@ -67,6 +67,7 @@ CATEGORY_DEFINITIONS: dict[str, str] = {
     "office": "Office & Documents",
     "audio": "Audio",
     "video": "Video",
+    "operating-systems": "Operating Systems & Images",
     "other": "Other",
 }
 
@@ -182,10 +183,28 @@ TOPIC_CATEGORY_MAP = {
     "video": "video",
     "streaming": "video",
     "movie": "video",
+    "operating-system": "operating-systems",
+    "operating-systems": "operating-systems",
+    "distro": "operating-systems",
+    "distribution": "operating-systems",
+    "linux-distribution": "operating-systems",
+    "iso": "operating-systems",
+    "iso-image": "operating-systems",
+    "livecd": "operating-systems",
+    "live-usb": "operating-systems",
+    "rescue-disk": "operating-systems",
 }
 
 #: Keywords looked for in a repository description, used as a fallback.
 DESCRIPTION_CATEGORY_KEYWORDS: list[tuple[str, str]] = [
+    ("operating system", "operating-systems"),
+    ("linux distribution", "operating-systems"),
+    ("linux distro", "operating-systems"),
+    ("bootable", "operating-systems"),
+    ("installation media", "operating-systems"),
+    ("installer image", "operating-systems"),
+    ("live image", "operating-systems"),
+    ("disk image", "operating-systems"),
     ("game engine", "games"),
     ("game", "games"),
     ("rpg", "games"),

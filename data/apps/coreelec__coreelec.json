@@ -1,0 +1,1665 @@
+{
+ "slug": "coreelec-coreelec",
+ "id": "CoreELEC/CoreELEC",
+ "name": "CoreELEC",
+ "repo_name": "CoreELEC",
+ "owner": "CoreELEC",
+ "description": "A lightweight OS for KODI",
+ "homepage": "https://coreelec.org",
+ "repo_url": "https://github.com/CoreELEC/CoreELEC",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/34715595?v=4",
+ "icon_url": "https://github.com/CoreELEC.png?size=200",
+ "stars": 1967,
+ "forks": 1018,
+ "watchers": 99,
+ "open_issues": 1,
+ "language": "Makefile",
+ "license": "",
+ "topics": [],
+ "tags": [
+  "coreelec",
+  "kodi",
+  "media-centre"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2018-04-02T05:55:49Z",
+ "updated_at": "2026-12-01T13:46:48Z",
+ "pushed_at": "2026-12-01T20:56:11Z",
+ "releases": [
+  {
+   "tag": "22.0-Piers_rc2",
+   "name": "CoreELEC 22.0-Piers_rc2",
+   "published_at": "2026-11-10T19:53:20Z",
+   "created_at": "2026-11-10T15:00:25Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_rc2",
+   "body": "CoreELEC 22.0-Piers_rc2 is now available. It is based on Kodi Piers v22.0 RC 2. - Updated Kodi, common_drivers, linux, CoreELEC-settings and amvdec-tee to newer upstream revisions - Kodi: reimplement SDR to HDR and HDR to SDR conversion and add Dolby Vision/HDR tone mapping by the Dolby Vision VS10 engine - Kodi: faster and lighter HDR thumbnail generation with lower memory use - Kodi: fix Amlogic MVC (3D) artefacts and wait for parameter sets in Annex B HEVC streams - Kodi: skip refresh rate multiples for Dolby Vision output - Kodi: fewer CEC queries to amplifiers without volume control - CEC: new option to select the CEC framework, plus fixes for physical address reporting and collided transmits - Boot logo: reserve the logo at the u-boot logo address on S905X3, S922X/A311D and A311D2, outside of CMA - HDMI: apply hot plug changes seen during suspend on resume - DRM: add HDR10 controls and do not limit 8-bit HDR output - Ugoos AM9 and Fire TV 3rd gen Cube: switch USB 5V rails off on power-off and suspend - Khadas VIM4: fix the memory map above 4 GB - Fire TV 2nd gen Cube: add SDIO UHS-I SDR104 support - DVB: fixes for the TBS 5520SE USB tuner and the Si2183 demodulator, which no…",
+   "assets": [
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Alta.img.gz",
+     "size": 380843140,
+     "downloads": 159,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Alta.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Generic.img.gz",
+     "size": 384814071,
+     "downloads": 1161,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Generic.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM1S.img.gz",
+     "size": 386903896,
+     "downloads": 19,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM1S.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM4.img.gz",
+     "size": 387258022,
+     "downloads": 15,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C4.img.gz",
+     "size": 380850969,
+     "downloads": 22,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C5.img.gz",
+     "size": 382483374,
+     "downloads": 39,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C5.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_N2.img.gz",
+     "size": 380874576,
+     "downloads": 70,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_N2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero.img.gz",
+     "size": 380903867,
+     "downloads": 7,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero2.img.gz",
+     "size": 380912215,
+     "downloads": 8,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Solitude.img.gz",
+     "size": 380852919,
+     "downloads": 8,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Solitude.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2.tar",
+     "size": 447457280,
+     "downloads": 647,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2.tar",
+     "kind": "archive",
+     "format": "tar",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 11
+  },
+  {
+   "tag": "22.0-Piers_rc1",
+   "name": "CoreELEC 22.0-Piers_rc1",
+   "published_at": "2026-10-03T21:26:48Z",
+   "created_at": "2026-10-01T20:43:14Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_rc1",
+   "body": "CoreELEC 22.0-Piers_rc1 is now available. It is based on Kodi Piers v22.0 RC 1. - Updated Kodi, common_drivers, linux, media_modules-aml, CoreELEC-settings and openvfd-driver to newer upstream revisions - Amlogic-ce: build cfg80211 and mac80211 as modules instead of built-in - Amlogic-ce: extend the reboot-to-FireOS condition to the Fire TV 3rd gen Cube - Amlogic-ce: remove unneeded kernel configs - mt76: updated, with the mt7921 HE capability disabled on 2.4 GHz and 5 GHz - mt76: install regional power tables from the driver sources - Updated Amlogic Wi-Fi and Bluetooth drivers and firmware (w1-aml, w2-aml, rtkbt-firmware-aml) - aml_bt.service: don't rfkill-block Bluetooth, for proper shutdown handling - tee-loader: add support for Android 9 NO_TEE - firecube.toolbox: updated to v2.1 - firecube_lightbar: addon updated - linux: use the system rsync and drop the openssl dependency **Full Changelog**: https://github.com/CoreELEC/CoreELEC/compare/22.0-Piers_beta2...22.0-Piers_rc1",
+   "assets": [
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Alta.img.gz",
+     "size": 376395878,
+     "downloads": 231,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Alta.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Generic.img.gz",
+     "size": 380363824,
+     "downloads": 1685,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Generic.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Khadas_VIM1S.img.gz",
+     "size": 382451765,
+     "downloads": 39,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Khadas_VIM1S.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Khadas_VIM4.img.gz",
+     "size": 382817296,
+     "downloads": 47,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Khadas_VIM4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_C4.img.gz",
+     "size": 376392146,
+     "downloads": 34,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_C4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_C5.img.gz",
+     "size": 378024421,
+     "downloads": 39,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_C5.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_N2.img.gz",
+     "size": 376429889,
+     "downloads": 133,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Odroid_N2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Radxa_Zero.img.gz",
+     "size": 376464532,
+     "downloads": 16,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Radxa_Zero.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Radxa_Zero2.img.gz",
+     "size": 376464754,
+     "downloads": 18,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Radxa_Zero2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Solitude.img.gz",
+     "size": 376405692,
+     "downloads": 27,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1-Solitude.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1.tar",
+     "size": 441231360,
+     "downloads": 593,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc1/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc1.tar",
+     "kind": "archive",
+     "format": "tar",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 11
+  },
+  {
+   "tag": "22.0-Piers_beta2",
+   "name": "CoreELEC 22.0-Piers_beta2",
+   "published_at": "2026-09-07T13:40:53Z",
+   "created_at": "2026-09-06T17:06:47Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_beta2",
+   "body": "CoreELEC 22.0-Piers_beta2 is now available. It is based on Kodi Piers v22.0 Beta 2. CoreELEC 22 remains the active development branch, building on CoreELEC 21. Devices using Amlogic SoC S905X (GXL) or older are not supported by CoreELEC 22.0-Piers. - Updated to Kodi Piers v22.0 Beta 2 - Add TEE support for SoC S905X5L - Add 3D Frame Packaging support for newer devices using HDMI 2.1 - Add support for more remote buttons in Kodi (PR28497) - Fix multiple CEC adapter handling in Kodi (PR28657) - Fix keyboard layout sorting in Kodi (PR28529) - mactool: renamed from ethmactool, now supports setting the Bluetooth MAC address - update-ce: add 'nightly' parameter to update directly to the latest nightly build - tvheadend: build the new Vue-based web GUI - New addon: sidedata, for parsing per-frame video metadata - systemd: add Gmyle/Hama remote to the local keyboard hwdb - Numerous package updates across the stack (curl, libarchive, minisatip, podman, mariadb-connector-c, util-linux, nftables, wireplumber, and more) **Full Changelog**: https://github.com/CoreELEC/CoreELEC/compare/22.0-Piers_beta1...22.0-Piers_beta2",
+   "assets": [
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Alta.img.gz",
+     "size": 374827125,
+     "downloads": 115,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Alta.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Generic.img.gz",
+     "size": 378794685,
+     "downloads": 1064,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Generic.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Khadas_VIM1S.img.gz",
+     "size": 380883263,
+     "downloads": 33,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Khadas_VIM1S.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Khadas_VIM4.img.gz",
+     "size": 381242662,
+     "downloads": 14,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Khadas_VIM4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_C4.img.gz",
+     "size": 374823553,
+     "downloads": 21,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_C4.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_C5.img.gz",
+     "size": 376455879,
+     "downloads": 40,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_C5.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_N2.img.gz",
+     "size": 374862531,
+     "downloads": 89,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Odroid_N2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Radxa_Zero.img.gz",
+     "size": 374880752,
+     "downloads": 11,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Radxa_Zero.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Radxa_Zero2.img.gz",
+     "size": 374895873,
+     "downloads": 22,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Radxa_Zero2.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Solitude.img.gz",
+     "size": 374836921,
+     "downloads": 24,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2-Solitude.img.gz",
+     "kind": "disk_image",
+     "format": "img.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2.tar",
+     "size": 439326720,
+     "downloads": 492,
+     "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_beta2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta2.tar",
+     "kind": "archive",
+     "format": "tar",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 11
+  },
+  {
+   "tag": "22.0-Piers_beta1",
+   "name": "22.0-Piers_beta1",
+   "published_at": "2026-06-23T10:22:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_beta1",
+   "assets": [
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Alta.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Generic.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Odroid_C5.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1-Solitude.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_beta1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "22.0-Piers_alpha3",
+   "name": "22.0-Piers_alpha3",
+   "published_at": "2026-03-12T19:13:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_alpha3",
+   "assets": [
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Alta.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Generic.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Odroid_C5.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3-Solitude.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha3.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "22.0-Piers_alpha2",
+   "name": "22.0-Piers_alpha2",
+   "published_at": "2025-11-10T15:05:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_alpha2",
+   "assets": [
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Alta.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Generic.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Odroid_C5.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2-Solitude.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha2.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.3-Omega",
+   "name": "21.3-Omega",
+   "published_at": "2025-11-04T20:11:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.3-Omega",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.3-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.3-Omega-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.3-Omega-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.3-Omega.tar",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.3-Omega.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "22.0-Piers_alpha1",
+   "name": "22.0-Piers_alpha1",
+   "published_at": "2025-09-01T07:49:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/22.0-Piers_alpha1",
+   "assets": [
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Alta.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Generic.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Odroid_C5.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1-Solitude.img.gz",
+    "CoreELEC-Amlogic-no.aarch64-22.0-Piers_alpha1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.2-Omega",
+   "name": "21.2-Omega",
+   "published_at": "2025-01-19T18:36:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.2-Omega",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.2-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.2-Omega-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.2-Omega-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.2-Omega.tar",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.2-Omega.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.1.1-Omega",
+   "name": "21.1.1-Omega",
+   "published_at": "2024-08-26T18:20:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.1.1-Omega",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.1.1-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1.1-Omega-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1.1-Omega-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1.1-Omega.tar",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1.1-Omega.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.1-Omega",
+   "name": "21.1-Omega",
+   "published_at": "2024-08-22T10:01:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.1-Omega",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.1-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1-Omega-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1-Omega-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.1-Omega.tar",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.1-Omega.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega",
+   "name": "21.0-Omega",
+   "published_at": "2024-04-09T11:25:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_rc2",
+   "name": "21.0-Omega_rc2",
+   "published_at": "2024-03-20T19:16:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_rc2",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc2-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc2-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc2-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc2.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc2.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_rc1",
+   "name": "21.0-Omega_rc1",
+   "published_at": "2024-03-13T19:50:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_rc1",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc1-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc1-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc1-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_rc1.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_rc1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.5-Nexus",
+   "name": "20.5-Nexus",
+   "published_at": "2024-03-05T12:49:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.5-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-20.5-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.5-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.5-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.5-Nexus.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-20.5-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-20.5-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.5-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_beta3",
+   "name": "21.0-Omega_beta3",
+   "published_at": "2024-02-20T13:01:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_beta3",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta3-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta3-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta3-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta3.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta3-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta3.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta3.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.4-Nexus",
+   "name": "20.4-Nexus",
+   "published_at": "2024-02-19T16:39:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.4-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-20.4-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.4-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.4-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.4-Nexus.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-20.4-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-20.4-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.4-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.3-Nexus",
+   "name": "20.3-Nexus",
+   "published_at": "2024-01-12T21:36:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.3-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-20.3-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.3-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.3-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-20.3-Nexus.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-20.3-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-20.3-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.3-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_beta2",
+   "name": "21.0-Omega_beta2",
+   "published_at": "2023-12-12T19:03:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_beta2",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta2-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta2-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta2-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta2.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta2.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta2.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_beta1",
+   "name": "21.0-Omega_beta1",
+   "published_at": "2023-10-21T20:36:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_beta1",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta1-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta1-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta1-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_beta1.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_beta1.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_beta1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_alpha3",
+   "name": "21.0-Omega_alpha3",
+   "published_at": "2023-09-12T10:51:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_alpha3",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha3-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha3-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha3-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha3.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha3-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha3.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha3.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.2-Nexus",
+   "name": "20.2-Nexus",
+   "published_at": "2023-07-01T07:54:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.2-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.arm-20.2-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.2-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.2-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.2-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.2-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_alpha2",
+   "name": "21.0-Omega_alpha2",
+   "published_at": "2023-06-29T18:04:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_alpha2",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha2-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha2-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha2-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha2.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha2.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha2.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "21.0-Omega_alpha1",
+   "name": "21.0-Omega_alpha1",
+   "published_at": "2023-05-01T06:50:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/21.0-Omega_alpha1",
+   "assets": [
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha1-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha1-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha1-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.aarch64-21.0-Omega_alpha1.tar",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng-dv.arm-21.0-Omega_alpha1.tar",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-21.0-Omega_alpha1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.1-Nexus",
+   "name": "20.1-Nexus",
+   "published_at": "2023-03-16T19:01:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.1-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.arm-20.1-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.1-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.1-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.1-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.1-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.0-Nexus",
+   "name": "20.0-Nexus",
+   "published_at": "2023-01-17T21:53:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.0-Nexus",
+   "assets": [
+    "CoreELEC-Amlogic-ne.arm-20.0-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.0-Nexus-Khadas_VIM1S.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.0-Nexus-Khadas_VIM4.img.gz",
+    "CoreELEC-Amlogic-ne.arm-20.0-Nexus.tar",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "19.5-Matrix",
+   "name": "19.5-Matrix Final",
+   "published_at": "2022-12-26T20:08:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/19.5-Matrix",
+   "assets": [
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.0-Nexus_rc2",
+   "name": "20.0-Nexus_rc2",
+   "published_at": "2022-12-21T15:14:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.0-Nexus_rc2",
+   "assets": [
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc2.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20.0-Nexus_rc1",
+   "name": "20.0-Nexus_rc1",
+   "published_at": "2022-12-16T14:20:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/20.0-Nexus_rc1",
+   "assets": [
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Odroid_N2L.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-20.0-Nexus_rc1.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "19.5-Matrix_rc3",
+   "name": "19.5-Matrix_rc3",
+   "published_at": "2022-12-04T18:41:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CoreELEC/CoreELEC/releases/tag/19.5-Matrix_rc3",
+   "assets": [
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Generic.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-LaFrite.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-LePotato.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Odroid_C4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Odroid_HC4.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Odroid_N2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Radxa_Zero.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3-Radxa_Zero2.img.gz",
+    "CoreELEC-Amlogic-ng.arm-19.5-Matrix_rc3.tar"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.gz",
+    "tar"
+   ],
+   "asset_count": 2
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2022-12-04T18:41:27Z",
+ "assets_count": 399,
+ "total_downloads": 607433,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "img.gz",
+  "tar"
+ ],
+ "arches": [
+  "arm",
+  "arm64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "img.gz",
+   "tar"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64"
+  ]
+ },
+ "last_release_at": "2026-11-10T19:53:20Z",
+ "latest_release": {
+  "tag": "22.0-Piers_rc2",
+  "name": "CoreELEC 22.0-Piers_rc2",
+  "published_at": "2026-11-10T19:53:20Z",
+  "prerelease": true,
+  "url": "",
+  "assets": [
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Alta.img.gz",
+    "size": 380843140,
+    "downloads": 159,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Alta.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Generic.img.gz",
+    "size": 384814071,
+    "downloads": 1161,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Generic.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM1S.img.gz",
+    "size": 386903896,
+    "downloads": 19,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM1S.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM4.img.gz",
+    "size": 387258022,
+    "downloads": 15,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Khadas_VIM4.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C4.img.gz",
+    "size": 380850969,
+    "downloads": 22,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C4.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C5.img.gz",
+    "size": 382483374,
+    "downloads": 39,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_C5.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_N2.img.gz",
+    "size": 380874576,
+    "downloads": 70,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Odroid_N2.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero.img.gz",
+    "size": 380903867,
+    "downloads": 7,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero2.img.gz",
+    "size": 380912215,
+    "downloads": 8,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Radxa_Zero2.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Solitude.img.gz",
+    "size": 380852919,
+    "downloads": 8,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2-Solitude.img.gz",
+    "kind": "disk_image",
+    "format": "img.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2.tar",
+    "size": 447457280,
+    "downloads": 647,
+    "url": "https://github.com/CoreELEC/CoreELEC/releases/download/22.0-Piers_rc2/CoreELEC-Amlogic-no.aarch64-22.0-Piers_rc2.tar",
+    "kind": "archive",
+    "format": "tar",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

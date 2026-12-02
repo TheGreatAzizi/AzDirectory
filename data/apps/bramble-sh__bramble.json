@@ -44,100 +44,6 @@
  "created_at": "2026-06-01T02:30:43Z",
  "updated_at": "2026-12-01T13:00:48Z",
  "pushed_at": "2026-12-01T05:51:59Z",
- "releases_count": 30,
- "assets_count": 80,
- "total_downloads": 5354,
- "platforms": [
-  "windows",
-  "linux",
-  "macos",
-  "android",
-  "any"
- ],
- "formats": [
-  "apk",
-  "appimage",
-  "deb",
-  "dmg",
-  "exe",
-  "rpm",
-  "tar.gz",
-  "zip"
- ],
- "arches": [
-  "arm64",
-  "universal",
-  "x86_64"
- ],
- "platform_formats": {
-  "android": [
-   "apk"
-  ],
-  "any": [
-   "tar.gz",
-   "zip"
-  ],
-  "linux": [
-   "appimage",
-   "deb",
-   "rpm"
-  ],
-  "macos": [
-   "dmg"
-  ],
-  "windows": [
-   "exe"
-  ]
- },
- "platform_arches": {
-  "linux": [
-   "arm64",
-   "x86_64"
-  ],
-  "macos": [
-   "universal"
-  ],
-  "windows": [
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "0.36.0-android",
-  "name": "Android 0.36.0",
-  "published_at": "2026-11-29T21:09:58Z",
-  "prerelease": false,
-  "url": "https://github.com/bramble-sh/bramble/releases/tag/0.36.0-android",
-  "assets": [
-   {
-    "name": "bramble_android_0.36.0.apk",
-    "size": 12314826,
-    "downloads": 236,
-    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/bramble_android_0.36.0.apk",
-    "kind": "package",
-    "format": "apk",
-    "platforms": [
-     "android"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "SHA256SUMS",
-    "size": 93,
-    "downloads": 3,
-    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/SHA256SUMS",
-    "kind": "metadata",
-    "format": "unknown",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2026-11-09T02:17:58Z",
- "last_release_at": "2026-11-29T21:09:58Z",
  "releases": [
   {
    "tag": "0.36.0-android",
@@ -298,21 +204,6 @@
    "published_at": "2026-11-28T14:24:43Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.23.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg",
-    "exe"
-   ],
-   "asset_count": 9,
    "assets": [
     "Bramble-0.23.0-1.aarch64.rpm",
     "Bramble-0.23.0-1.x86_64.rpm",
@@ -323,7 +214,22 @@
     "Bramble_0.23.0_arm64.deb",
     "Bramble_0.23.0_universal.dmg",
     "Bramble_0.23.0_x64-setup.exe"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 6
   },
   {
    "tag": "0.35.0-android",
@@ -331,16 +237,16 @@
    "published_at": "2026-11-28T05:30:31Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.35.0-android",
+   "assets": [
+    "bramble_android_0.35.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.35.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.41.0-firefox",
@@ -348,16 +254,16 @@
    "published_at": "2026-11-28T05:20:16Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.41.0-firefox",
+   "assets": [
+    "bramble_firefox_1.41.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.41.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.44.0-chromium",
@@ -365,16 +271,16 @@
    "published_at": "2026-11-28T05:16:54Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.44.0-chromium",
+   "assets": [
+    "bramble_chromium_1.44.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.44.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.22.0-desktop",
@@ -382,19 +288,6 @@
    "published_at": "2026-11-24T05:36:37Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.22.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.22.0-1.aarch64.rpm",
     "Bramble-0.22.0-1.x86_64.rpm",
@@ -404,7 +297,20 @@
     "Bramble_0.22.0_amd64.deb",
     "Bramble_0.22.0_arm64.deb",
     "Bramble_0.22.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.34.0-android",
@@ -412,16 +318,16 @@
    "published_at": "2026-11-24T05:16:25Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.34.0-android",
+   "assets": [
+    "bramble_android_0.34.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.34.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.40.0-firefox",
@@ -429,16 +335,16 @@
    "published_at": "2026-11-24T05:08:40Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.40.0-firefox",
+   "assets": [
+    "bramble_firefox_1.40.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.40.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.43.0-chromium",
@@ -446,16 +352,16 @@
    "published_at": "2026-11-24T05:07:42Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.43.0-chromium",
+   "assets": [
+    "bramble_chromium_1.43.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.43.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.21.0-desktop",
@@ -463,19 +369,6 @@
    "published_at": "2026-11-21T18:39:09Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.21.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.21.0-1.aarch64.rpm",
     "Bramble-0.21.0-1.x86_64.rpm",
@@ -485,7 +378,20 @@
     "Bramble_0.21.0_amd64.deb",
     "Bramble_0.21.0_arm64.deb",
     "Bramble_0.21.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.33.0-android",
@@ -493,16 +399,16 @@
    "published_at": "2026-11-21T18:23:59Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.33.0-android",
+   "assets": [
+    "bramble_android_0.33.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.33.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.39.0-firefox",
@@ -510,16 +416,16 @@
    "published_at": "2026-11-21T18:11:52Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.39.0-firefox",
+   "assets": [
+    "bramble_firefox_1.39.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.39.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.42.0-chromium",
@@ -527,16 +433,16 @@
    "published_at": "2026-11-21T18:11:06Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.42.0-chromium",
+   "assets": [
+    "bramble_chromium_1.42.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.42.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.20.0-desktop",
@@ -544,19 +450,6 @@
    "published_at": "2026-11-20T02:50:35Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.20.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.20.0-1.aarch64.rpm",
     "Bramble-0.20.0-1.x86_64.rpm",
@@ -566,7 +459,20 @@
     "Bramble_0.20.0_amd64.deb",
     "Bramble_0.20.0_arm64.deb",
     "Bramble_0.20.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.32.0-android",
@@ -574,16 +480,16 @@
    "published_at": "2026-11-20T02:37:41Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.32.0-android",
+   "assets": [
+    "bramble_android_0.32.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.32.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.38.0-firefox",
@@ -591,16 +497,16 @@
    "published_at": "2026-11-20T02:25:26Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.38.0-firefox",
+   "assets": [
+    "bramble_firefox_1.38.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.38.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.41.0-chromium",
@@ -608,16 +514,16 @@
    "published_at": "2026-11-20T02:23:19Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.41.0-chromium",
+   "assets": [
+    "bramble_chromium_1.41.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.41.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.19.0-desktop",
@@ -625,19 +531,6 @@
    "published_at": "2026-11-15T00:46:57Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.19.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.19.0-1.aarch64.rpm",
     "Bramble-0.19.0-1.x86_64.rpm",
@@ -647,7 +540,20 @@
     "Bramble_0.19.0_amd64.deb",
     "Bramble_0.19.0_arm64.deb",
     "Bramble_0.19.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.31.0-android",
@@ -655,16 +561,16 @@
    "published_at": "2026-11-15T00:41:55Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.31.0-android",
+   "assets": [
+    "bramble_android_0.31.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.31.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.37.0-firefox",
@@ -672,16 +578,16 @@
    "published_at": "2026-11-15T00:21:46Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.37.0-firefox",
+   "assets": [
+    "bramble_firefox_1.37.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.37.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.40.0-chromium",
@@ -689,16 +595,16 @@
    "published_at": "2026-11-15T00:19:51Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.40.0-chromium",
+   "assets": [
+    "bramble_chromium_1.40.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.40.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.18.0-desktop",
@@ -706,19 +612,6 @@
    "published_at": "2026-11-13T03:05:50Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.18.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.18.0-1.aarch64.rpm",
     "Bramble-0.18.0-1.x86_64.rpm",
@@ -728,7 +621,20 @@
     "Bramble_0.18.0_amd64.deb",
     "Bramble_0.18.0_arm64.deb",
     "Bramble_0.18.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.30.0-android",
@@ -736,16 +642,16 @@
    "published_at": "2026-11-13T03:03:34Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.30.0-android",
+   "assets": [
+    "bramble_android_0.30.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.30.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.36.0-firefox",
@@ -753,16 +659,16 @@
    "published_at": "2026-11-13T02:51:16Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.36.0-firefox",
+   "assets": [
+    "bramble_firefox_1.36.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.36.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.39.0-chromium",
@@ -770,16 +676,16 @@
    "published_at": "2026-11-13T02:47:12Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.39.0-chromium",
+   "assets": [
+    "bramble_chromium_1.39.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_chromium_1.39.0.zip"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "0.17.0-desktop",
@@ -787,19 +693,6 @@
    "published_at": "2026-11-09T02:39:13Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.17.0-desktop",
-   "platforms": [
-    "linux",
-    "any",
-    "macos"
-   ],
-   "formats": [
-    "rpm",
-    "tar.gz",
-    "appimage",
-    "deb",
-    "dmg"
-   ],
-   "asset_count": 8,
    "assets": [
     "Bramble-0.17.0-1.aarch64.rpm",
     "Bramble-0.17.0-1.x86_64.rpm",
@@ -809,7 +702,20 @@
     "Bramble_0.17.0_amd64.deb",
     "Bramble_0.17.0_arm64.deb",
     "Bramble_0.17.0_universal.dmg"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 5
   },
   {
    "tag": "0.29.0-android",
@@ -817,16 +723,16 @@
    "published_at": "2026-11-09T02:30:24Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/0.29.0-android",
+   "assets": [
+    "bramble_android_0.29.0.apk"
+   ],
    "platforms": [
     "android"
    ],
    "formats": [
     "apk"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_android_0.29.0.apk"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "1.35.0-firefox",
@@ -834,16 +740,110 @@
    "published_at": "2026-11-09T02:17:58Z",
    "prerelease": false,
    "html_url": "https://github.com/bramble-sh/bramble/releases/tag/1.35.0-firefox",
+   "assets": [
+    "bramble_firefox_1.35.0.zip"
+   ],
    "platforms": [
     "any"
    ],
    "formats": [
     "zip"
    ],
-   "asset_count": 1,
-   "assets": [
-    "bramble_firefox_1.35.0.zip"
-   ]
+   "asset_count": 1
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-11-09T02:17:58Z",
+ "assets_count": 80,
+ "total_downloads": 5354,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "universal",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.gz",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "universal"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-29T21:09:58Z",
+ "latest_release": {
+  "tag": "0.36.0-android",
+  "name": "Android 0.36.0",
+  "published_at": "2026-11-29T21:09:58Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "bramble_android_0.36.0.apk",
+    "size": 12314826,
+    "downloads": 236,
+    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/bramble_android_0.36.0.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 93,
+    "downloads": 3,
+    "url": "https://github.com/bramble-sh/bramble/releases/download/0.36.0-android/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
 }

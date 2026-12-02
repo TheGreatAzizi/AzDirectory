@@ -42,166 +42,6 @@
  "created_at": "2021-05-25T12:08:52Z",
  "updated_at": "2026-12-01T15:18:27Z",
  "pushed_at": "2026-11-30T17:24:01Z",
- "releases_count": 20,
- "assets_count": 43,
- "total_downloads": 169035,
- "platforms": [
-  "windows",
-  "linux",
-  "macos"
- ],
- "formats": [
-  "appimage",
-  "deb",
-  "dmg",
-  "exe",
-  "flatpak",
-  "pkg",
-  "zip"
- ],
- "arches": [
-  "arm64",
-  "x86_64"
- ],
- "platform_formats": {
-  "linux": [
-   "appimage",
-   "deb",
-   "flatpak"
-  ],
-  "macos": [
-   "dmg",
-   "pkg"
-  ],
-  "windows": [
-   "exe",
-   "zip"
-  ]
- },
- "platform_arches": {
-  "linux": [
-   "x86_64"
-  ],
-  "macos": [
-   "arm64"
-  ],
-  "windows": [
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "v2.3.0",
-  "name": "v2.3.0 | Sigma File Manager",
-  "published_at": "2026-11-25T17:10:24Z",
-  "prerelease": false,
-  "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.3.0",
-  "assets": [
-   {
-    "name": "Sigma-File-Manager-2.3.0-linux-binary",
-    "size": 62113432,
-    "downloads": 41,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux-binary",
-    "kind": "metadata",
-    "format": "0-linux-binary",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-linux.AppImage",
-    "size": 97683960,
-    "downloads": 218,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.AppImage",
-    "kind": "executable",
-    "format": "appimage",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-linux.chromium-x86_64.AppImage",
-    "size": 162405218,
-    "downloads": 68,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.chromium-x86_64.AppImage",
-    "kind": "executable",
-    "format": "appimage",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-linux.deb",
-    "size": 24714572,
-    "downloads": 182,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-linux.flatpak",
-    "size": 17902488,
-    "downloads": 90,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.flatpak",
-    "kind": "package",
-    "format": "flatpak",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-windows-portable.zip",
-    "size": 21391185,
-    "downloads": 540,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-portable.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "Sigma-File-Manager-2.3.0-windows-setup.exe",
-    "size": 17247792,
-    "downloads": 1946,
-    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-setup.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   }
-  ]
- },
- "first_release_at": "2021-05-25T12:12:01Z",
- "last_release_at": "2026-11-25T17:10:24Z",
  "releases": [
   {
    "tag": "v2.3.0",
@@ -475,6 +315,12 @@
    "published_at": "2026-05-24T20:31:29Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.1.0",
+   "assets": [
+    "Sigma-File-Manager-2.1.0-linux.AppImage",
+    "Sigma-File-Manager-2.1.0-linux.deb",
+    "Sigma-File-Manager-2.1.0-linux.flatpak",
+    "Sigma-File-Manager-2.1.0-windows-setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -482,16 +328,10 @@
    "formats": [
     "appimage",
     "deb",
-    "flatpak",
-    "exe"
+    "exe",
+    "flatpak"
    ],
-   "asset_count": 4,
-   "assets": [
-    "Sigma-File-Manager-2.1.0-linux.AppImage",
-    "Sigma-File-Manager-2.1.0-linux.deb",
-    "Sigma-File-Manager-2.1.0-linux.flatpak",
-    "Sigma-File-Manager-2.1.0-windows-setup.exe"
-   ]
+   "asset_count": 4
   },
   {
    "tag": "v2.0.0-beta.3",
@@ -499,6 +339,10 @@
    "published_at": "2026-04-15T15:25:37Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-beta.3",
+   "assets": [
+    "Sigma-File-Manager-2.0.0-beta.3-linux.AppImage",
+    "Sigma-File-Manager-2.0.0-beta.3-windows-setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -507,11 +351,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma-File-Manager-2.0.0-beta.3-linux.AppImage",
-    "Sigma-File-Manager-2.0.0-beta.3-windows-setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v2.0.0-beta.2",
@@ -519,6 +359,10 @@
    "published_at": "2026-02-26T12:08:42Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-beta.2",
+   "assets": [
+    "Sigma-File-Manager-2.0.0-beta.2-linux.AppImage",
+    "Sigma-File-Manager-2.0.0-beta.2-windows-setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -527,11 +371,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma-File-Manager-2.0.0-beta.2-linux.AppImage",
-    "Sigma-File-Manager-2.0.0-beta.2-windows-setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v2.0.0-beta.1",
@@ -539,6 +379,10 @@
    "published_at": "2026-02-17T09:46:19Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-beta.1",
+   "assets": [
+    "Sigma.File.Manager_2.0.0-beta.1_amd64.AppImage",
+    "Sigma.File.Manager_2.0.0-beta.1_x64-setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -547,11 +391,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma.File.Manager_2.0.0-beta.1_amd64.AppImage",
-    "Sigma.File.Manager_2.0.0-beta.1_x64-setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v2.0.0-alpha.6",
@@ -559,16 +399,16 @@
    "published_at": "2026-01-29T17:57:46Z",
    "prerelease": true,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-alpha.6",
+   "assets": [
+    "Sigma.File.Manager_2.0.0-alpha.6_x64-setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma.File.Manager_2.0.0-alpha.6_x64-setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v2.0.0-alpha.5",
@@ -576,16 +416,16 @@
    "published_at": "2026-01-11T14:15:17Z",
    "prerelease": true,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-alpha.5",
+   "assets": [
+    "Sigma.File.Manager_2.0.0-alpha.5_x64-setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma.File.Manager_2.0.0-alpha.5_x64-setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v2.0.0-alpha.4",
@@ -593,16 +433,16 @@
    "published_at": "2026-01-10T11:23:05Z",
    "prerelease": true,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-alpha.4",
+   "assets": [
+    "Sigma.File.Manager_2.0.0-alpha.4_x64-setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma.File.Manager_2.0.0-alpha.4_x64-setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v2.0.0-alpha.3",
@@ -610,17 +450,17 @@
    "published_at": "2025-12-28T10:00:33Z",
    "prerelease": true,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-alpha.3",
+   "assets": [
+    "Sigma.File.Manager.v2_2.0.0-alpha.3_x64-portable.exe",
+    "Sigma.File.Manager.v2_2.0.0-alpha.3_x64-setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma.File.Manager.v2_2.0.0-alpha.3_x64-portable.exe",
-    "Sigma.File.Manager.v2_2.0.0-alpha.3_x64-setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v2.0.0-alpha.1",
@@ -628,22 +468,22 @@
    "published_at": "2024-01-17T14:27:04Z",
    "prerelease": true,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v2.0.0-alpha.1",
+   "assets": [
+    "Sigma.File.Manager.v2_2.0.0-alpha.1_aarch64.dmg",
+    "Sigma.File.Manager.v2_2.0.0-alpha.1_amd64.AppImage",
+    "Sigma.File.Manager.v2_2.0.0-alpha.1_x64-setup.exe"
+   ],
    "platforms": [
     "macos",
     "linux",
     "windows"
    ],
    "formats": [
-    "dmg",
     "appimage",
+    "dmg",
     "exe"
    ],
-   "asset_count": 3,
-   "assets": [
-    "Sigma.File.Manager.v2_2.0.0-alpha.1_aarch64.dmg",
-    "Sigma.File.Manager.v2_2.0.0-alpha.1_amd64.AppImage",
-    "Sigma.File.Manager.v2_2.0.0-alpha.1_x64-setup.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "v1.7.0",
@@ -651,6 +491,10 @@
    "published_at": "2023-06-11T18:55:27Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.7.0",
+   "assets": [
+    "Sigma-File-Manager-1.7.0-Linux-Debian.AppImage",
+    "Sigma-File-Manager-1.7.0-Windows-Setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -659,11 +503,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma-File-Manager-1.7.0-Linux-Debian.AppImage",
-    "Sigma-File-Manager-1.7.0-Windows-Setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v1.6.0",
@@ -671,6 +511,10 @@
    "published_at": "2023-02-17T20:31:43Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.6.0",
+   "assets": [
+    "Sigma-File-Manager-1.6.0-Linux-Debian.AppImage",
+    "Sigma-File-Manager-1.6.0-Windows-Setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -679,11 +523,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma-File-Manager-1.6.0-Linux-Debian.AppImage",
-    "Sigma-File-Manager-1.6.0-Windows-Setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v1.5.0",
@@ -691,16 +531,16 @@
    "published_at": "2022-08-10T17:30:59Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.5.0",
+   "assets": [
+    "Sigma-File-Manager-1.5.0-Windows-Setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma-File-Manager-1.5.0-Windows-Setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v1.4.0",
@@ -708,16 +548,16 @@
    "published_at": "2021-09-04T17:17:45Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.4.0",
+   "assets": [
+    "Sigma-File-Manager-1.4.0-Windows-Setup.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma-File-Manager-1.4.0-Windows-Setup.exe"
-   ]
+   "asset_count": 1
   },
   {
    "tag": "v1.3.0",
@@ -725,6 +565,10 @@
    "published_at": "2021-08-14T17:03:27Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.3.0",
+   "assets": [
+    "Sigma-File-Manager-1.3.0-Linux-Debian.AppImage",
+    "Sigma-File-Manager-1.3.0-Windows-Setup.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -733,11 +577,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma-File-Manager-1.3.0-Linux-Debian.AppImage",
-    "Sigma-File-Manager-1.3.0-Windows-Setup.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v1.2.0",
@@ -745,6 +585,11 @@
    "published_at": "2021-06-23T17:34:39Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.2.0",
+   "assets": [
+    "Sigma.file.manager.1.2.0.Linux.AppImage",
+    "Sigma.file.manager.1.2.0.MacOS.pkg",
+    "Sigma.file.manager.1.2.0.Windows.exe"
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -752,15 +597,10 @@
    ],
    "formats": [
     "appimage",
-    "pkg",
-    "exe"
+    "exe",
+    "pkg"
    ],
-   "asset_count": 3,
-   "assets": [
-    "Sigma.file.manager.1.2.0.Linux.AppImage",
-    "Sigma.file.manager.1.2.0.MacOS.pkg",
-    "Sigma.file.manager.1.2.0.Windows.exe"
-   ]
+   "asset_count": 3
   },
   {
    "tag": "v1.1.0",
@@ -768,6 +608,10 @@
    "published_at": "2021-05-27T18:18:35Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.1.0",
+   "assets": [
+    "Sigma.file.manager-1.1.0.Linux.AppImage",
+    "Sigma.file.manager.Setup.1.1.0.Windows.exe"
+   ],
    "platforms": [
     "linux",
     "windows"
@@ -776,11 +620,7 @@
     "appimage",
     "exe"
    ],
-   "asset_count": 2,
-   "assets": [
-    "Sigma.file.manager-1.1.0.Linux.AppImage",
-    "Sigma.file.manager.Setup.1.1.0.Windows.exe"
-   ]
+   "asset_count": 2
   },
   {
    "tag": "v1.0.0",
@@ -788,16 +628,176 @@
    "published_at": "2021-05-25T12:12:01Z",
    "prerelease": false,
    "html_url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/tag/v1.0.0",
+   "assets": [
+    "Sigma.file.manager.v1.0.0.Windows.exe"
+   ],
    "platforms": [
     "windows"
    ],
    "formats": [
     "exe"
    ],
-   "asset_count": 1,
-   "assets": [
-    "Sigma.file.manager.v1.0.0.Windows.exe"
-   ]
+   "asset_count": 1
   }
- ]
+ ],
+ "releases_count": 20,
+ "first_release_at": "2021-05-25T12:12:01Z",
+ "assets_count": 43,
+ "total_downloads": 169035,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "flatpak",
+  "pkg",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb",
+   "flatpak"
+  ],
+  "macos": [
+   "dmg",
+   "pkg"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-25T17:10:24Z",
+ "latest_release": {
+  "tag": "v2.3.0",
+  "name": "v2.3.0 | Sigma File Manager",
+  "published_at": "2026-11-25T17:10:24Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "Sigma-File-Manager-2.3.0-linux-binary",
+    "size": 62113432,
+    "downloads": 41,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux-binary",
+    "kind": "metadata",
+    "format": "0-linux-binary",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-linux.AppImage",
+    "size": 97683960,
+    "downloads": 218,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-linux.chromium-x86_64.AppImage",
+    "size": 162405218,
+    "downloads": 68,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.chromium-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-linux.deb",
+    "size": 24714572,
+    "downloads": 182,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-linux.flatpak",
+    "size": 17902488,
+    "downloads": 90,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-linux.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-windows-portable.zip",
+    "size": 21391185,
+    "downloads": 540,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Sigma-File-Manager-2.3.0-windows-setup.exe",
+    "size": 17247792,
+    "downloads": 1946,
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
 }

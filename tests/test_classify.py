@@ -12,9 +12,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from azdir.classify import (  # noqa: E402
     ARCH_ARM64,
+    ARCH_X86,
     ARCH_X86_64,
     KIND_ARCHIVE,
     KIND_CHECKSUM,
+    KIND_DISK_IMAGE,
     KIND_EXECUTABLE,
     KIND_INSTALLER,
     KIND_PACKAGE,
@@ -26,6 +28,7 @@ from azdir.classify import (  # noqa: E402
     classify_asset,
     detect_arches,
     detect_platforms,
+    format_label,
 )
 
 CASES: list[tuple[str, str, str, str]] = [
@@ -60,7 +63,47 @@ CASES: list[tuple[str, str, str, str]] = [
     ("vllm-0.34.0+cpu-cp38-abi3-manylinux_2_39_x86_64.whl", LINUX, KIND_PACKAGE, ARCH_X86_64),
     ("vllm-0.34.0+cpu-cp38-abi3-macosx_11_0_arm64.whl", MACOS, KIND_PACKAGE, ARCH_ARM64),
     ("numpy-2.0-py3-none-any.whl", ANY, KIND_PACKAGE, ""),
+    # operating system installation media (ISO / disk images)
+    ("ubuntu-24.04.1-desktop-amd64.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("kali-linux-2025.1-installer-amd64.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("elementary-os-8.0-stable.20241218rc.iso", LINUX, "disk_image", ""),
+    ("Debian-13.0.0-amd64-netinst.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("glaucus-s6-x86-64-v3-20241026.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("Win11_24H2_English_x64.iso", WINDOWS, "disk_image", ARCH_X86_64),
+    ("reactos-bootcd-0.4.16-x86.iso", WINDOWS, "disk_image", ARCH_X86),
+    ("haos_ova-18.4.ova", LINUX, "disk_image", ""),
+    ("Armbian_community_26.2.1_Nanopictoo2_trixie_current_6.12_minimal.img.xz", LINUX, "disk_image", ""),
+    ("CoreELEC-Amlogic-ng.aarch64-22.0-Piers_rc2-Alta.img.gz", LINUX, "disk_image", ARCH_ARM64),
+    ("rancheros-v1.5.8-amd64.vhd", LINUX, "disk_image", ARCH_X86_64),
+    ("kairos-hadron-v0.6.3-core-amd64-generic-v4.8.0.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("redox_0.3.5.iso", ANY, "disk_image", ""),
+    ("box.img", ANY, "disk_image", ""),
+    ("ubuntu-24.04.1-desktop-amd64.iso.sha256", "", KIND_CHECKSUM, ""),
 ]
+
+
+def test_os_image_inherits_the_repository_operating_system() -> None:
+    """An OS image whose name carries no OS token inherits the publishing repo's."""
+    # Talos publishes ``metal-amd64.iso`` - the "talos" only appears in the
+    # repository name, but the image is still a Linux installer.
+    info = classify_asset("metal-amd64.iso", context="talos-systems/talos")
+    assert info.kind == "disk_image"
+    assert info.platforms == [LINUX]
+    assert info.platforms != [ANY]
+    assert "operating system taken from the publishing repository" in info.notes
+    # Without the context the honest answer is "platform neutral".
+    assert classify_asset("metal-amd64.iso").platforms == [ANY]
+
+    # A normal application is never re-labelled from the repository name.
+    assert classify_asset("mytool.zip", context="linux-scripts/mytool").platforms == [ANY]
+
+
+def test_disk_image_kind_is_installation_media() -> None:
+    """Bootable images are a first class asset kind in the catalogue."""
+    assert "ISO" in format_label("iso")
+    assert format_label("img.xz").startswith("Disk image")
+    assert "QCOW2" in format_label("qcow2")
+    assert classify_asset("ubuntu-24.04.1-desktop-amd64.iso").is_binary is True
 
 
 def test_cases() -> None:
@@ -112,4 +155,6 @@ if __name__ == "__main__":
     test_x86_64_is_not_x86()
     test_arm64_is_not_arm()
     test_checksums_are_not_software()
+    test_os_image_inherits_the_repository_operating_system()
+    test_disk_image_kind_is_installation_media()
     print("ok - all classifier tests passed")

@@ -10,6 +10,9 @@ browsable, searchable catalogue. Every release file is classified by
 > Not an AppImage list. Windows `.exe` / `.msi` / `.msix`, Linux `AppImage` /
 > `.deb` / `.rpm` / `.snap` / Flatpak, macOS `.dmg` / `.pkg`, Android `.apk`,
 > iOS `.ipa`, Java `.jar`, WebAssembly and plain archives are all indexed.
+> Distributions are too: Ubuntu, Kali, Armbian, CoreELEC, Kairos, Talos and
+> the rest are filed under the operating systems they install, by way of the
+> `.iso` / `.img` images they publish.
 
 * **Website:** <https://thegreatazizi.github.io/AzDirectory/>
 * **Repository:** <https://github.com/TheGreatAzizi/AzDirectory>
@@ -23,8 +26,10 @@ browsable, searchable catalogue. Every release file is classified by
 |---|---|
 | **Operating systems** | Windows, Linux, macOS, Android, iOS, BSD, Java, WebAssembly, portable builds without an OS marker |
 | **Formats** | EXE, MSI, MSIX, APPX, AppImage, DEB, RPM, Snap, Flatpak, DMG, PKG, APK, IPA, JAR, WASM, Python wheels, ZIP, tar.gz, 7z and more |
+| **Installation media** | Bootable OS images: `.iso`, `.img` (plain, gzip, xz, bzip2, zstd), `.vhd`, `.vhdx`, `.vmdk`, `.vdi`, `.qcow2`, `.ova`, `.ovf` and `.wim` |
 | **Architectures** | x86_64, ARM64, x86, ARM, RISC-V, universal, any |
 | **Language** | English |
+| **OS images** | Distributions, appliance builds and rescue systems, catalogued under their own *Operating Systems & Images* category |
 | **Release feed** | The newest release of every project, with an Atom feed and a JSON endpoint |
 | **Discovery** | Full-text search, a `Ctrl+K` command palette, filters for OS, format, category, architecture, language and licence, plus CSV export |
 | **Freshness** | The database is checked automatically every Thursday and Friday by GitHub Actions |

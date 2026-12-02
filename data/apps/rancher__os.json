@@ -1,0 +1,1930 @@
+{
+ "slug": "rancher-os",
+ "id": "rancher/os",
+ "name": "RancherOS",
+ "repo_name": "os",
+ "owner": "rancher",
+ "description": "Tiny Linux distro that runs the entire OS as Docker containers",
+ "homepage": "https://rancher.com/docs/os/v1.x/en/",
+ "repo_url": "https://github.com/rancher/os",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/9343010?v=4",
+ "icon_url": "https://github.com/rancher.png?size=200",
+ "stars": 6441,
+ "forks": 649,
+ "watchers": 24,
+ "open_issues": 457,
+ "language": "Go",
+ "license": "Apache-2.0",
+ "topics": [],
+ "tags": [
+  "container-linux",
+  "lightweight-os",
+  "rancheros"
+ ],
+ "category": "operating-systems",
+ "archived": true,
+ "created_at": "2015-01-05T03:37:16Z",
+ "updated_at": "2026-11-28T06:21:43Z",
+ "pushed_at": "2024-06-07T16:53:40Z",
+ "releases": [
+  {
+   "tag": "v1.5.8",
+   "name": "v1.5.8",
+   "published_at": "2021-02-05T19:21:23Z",
+   "created_at": "2021-02-03T05:17:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.8",
+   "body": "# Release v1.5.8 ## Versions * **_Docker docker-19.03.15 by default_** ## Major Security Fixes since v1.5.7 * [CVE-2021-21285](https://nvd.nist.gov/vuln/detail/CVE-2021-21285) Prevent an invalid image from crashing docker daemon * [CVE-2021-21284](https://nvd.nist.gov/vuln/detail/CVE-2021-21284) Lock down file permissions to prevent remapped root from accessing docker state",
+   "assets": [
+    {
+     "name": "initrd",
+     "size": 126163883,
+     "downloads": 1013,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/initrd",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.ipxe",
+     "size": 416,
+     "downloads": 363,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros.ipxe",
+     "kind": "metadata",
+     "format": "ipxe",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.iso",
+     "size": 147849216,
+     "downloads": 12478,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rootfs.tar.gz",
+     "size": 101687417,
+     "downloads": 392,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rootfs.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "vmlinuz",
+     "size": 5560096,
+     "downloads": 523,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/vmlinuz",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.iso",
+     "size": 164626432,
+     "downloads": 8770,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.vmdk",
+     "size": 155058176,
+     "downloads": 2007,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware.vmdk",
+     "kind": "disk_image",
+     "format": "vmdk",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware-autoformat.iso",
+     "size": 164626432,
+     "downloads": 266095,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware-autoformat.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-proxmoxve.iso",
+     "size": 162529280,
+     "downloads": 3658,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-proxmoxve.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-proxmoxve-autoformat.iso",
+     "size": 162529280,
+     "downloads": 1884,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-proxmoxve-autoformat.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-hyperv.iso",
+     "size": 164626432,
+     "downloads": 3136,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-hyperv.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-4glte.iso",
+     "size": 170917888,
+     "downloads": 3347,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-4glte.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-gce.tar.gz",
+     "size": 142529849,
+     "downloads": 265,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-gce.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rancheros-aliyun.vhd",
+     "size": 182519296,
+     "downloads": 886,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-aliyun.vhd",
+     "kind": "disk_image",
+     "format": "vhd",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-cloudstack.img",
+     "size": 133771264,
+     "downloads": 325,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-cloudstack.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-digitalocean.img",
+     "size": 133758976,
+     "downloads": 901,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-digitalocean.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-exoscale.img",
+     "size": 133758976,
+     "downloads": 176,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-exoscale.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-openstack.img",
+     "size": 133721600,
+     "downloads": 1275,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-openstack.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-pingan.qcow2",
+     "size": 165150720,
+     "downloads": 711,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-pingan.qcow2",
+     "kind": "disk_image",
+     "format": "qcow2",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk"
+   ],
+   "asset_count": 16
+  },
+  {
+   "tag": "v1.5.8-rc1",
+   "name": "v1.5.8-rc1",
+   "published_at": "2021-02-03T05:18:23Z",
+   "created_at": "2021-02-03T05:17:04Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.8-rc1",
+   "body": "",
+   "assets": [
+    {
+     "name": "initrd",
+     "size": 126162516,
+     "downloads": 31,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/initrd",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.ipxe",
+     "size": 420,
+     "downloads": 32,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros.ipxe",
+     "kind": "metadata",
+     "format": "ipxe",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.iso",
+     "size": 147849216,
+     "downloads": 205,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rootfs.tar.gz",
+     "size": 101685179,
+     "downloads": 27,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rootfs.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "vmlinuz",
+     "size": 5560096,
+     "downloads": 26,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/vmlinuz",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.iso",
+     "size": 164626432,
+     "downloads": 110,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros-vmware.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.vmdk",
+     "size": 155123712,
+     "downloads": 51,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros-vmware.vmdk",
+     "kind": "disk_image",
+     "format": "vmdk",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware-autoformat.iso",
+     "size": 164626432,
+     "downloads": 37,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros-vmware-autoformat.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-hyperv.iso",
+     "size": 164626432,
+     "downloads": 39,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.8-rc1/rancheros-hyperv.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "vmdk"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.5.7",
+   "name": "v1.5.7",
+   "published_at": "2020-12-17T18:56:03Z",
+   "created_at": "2020-12-17T18:51:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.7",
+   "body": "# Release v1.5.7 ## Versions * **_Docker docker-19.03.14 by default_** ## Major Bug Fixes since v1.5.6 * Address CVE in containerd: https://nvd.nist.gov/vuln/detail/CVE-2020-15257",
+   "assets": [
+    {
+     "name": "initrd",
+     "size": 126164323,
+     "downloads": 87,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/initrd",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.ipxe",
+     "size": 416,
+     "downloads": 86,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros.ipxe",
+     "kind": "metadata",
+     "format": "ipxe",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros.iso",
+     "size": 147849216,
+     "downloads": 1308,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rootfs.tar.gz",
+     "size": 101688843,
+     "downloads": 63,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rootfs.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "vmlinuz",
+     "size": 5560096,
+     "downloads": 90,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/vmlinuz",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.iso",
+     "size": 163577856,
+     "downloads": 1085,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-vmware.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware.vmdk",
+     "size": 155320320,
+     "downloads": 195,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-vmware.vmdk",
+     "kind": "disk_image",
+     "format": "vmdk",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-vmware-autoformat.iso",
+     "size": 163577856,
+     "downloads": 440,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-vmware-autoformat.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-proxmoxve.iso",
+     "size": 161480704,
+     "downloads": 365,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-proxmoxve.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-proxmoxve-autoformat.iso",
+     "size": 161480704,
+     "downloads": 242,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-proxmoxve-autoformat.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-hyperv.iso",
+     "size": 163577856,
+     "downloads": 168,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-hyperv.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-4glte.iso",
+     "size": 169869312,
+     "downloads": 78,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-4glte.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-gce.tar.gz",
+     "size": 142530201,
+     "downloads": 38,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-gce.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "rancheros-aliyun.vhd",
+     "size": 184616960,
+     "downloads": 72,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-aliyun.vhd",
+     "kind": "disk_image",
+     "format": "vhd",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-cloudstack.img",
+     "size": 133824512,
+     "downloads": 42,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-cloudstack.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-digitalocean.img",
+     "size": 133758976,
+     "downloads": 44,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-digitalocean.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-exoscale.img",
+     "size": 133758976,
+     "downloads": 34,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-exoscale.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "rancheros-openstack.img",
+     "size": 133758976,
+     "downloads": 178,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/rancheros-openstack.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "checksums.txt",
+     "size": 2782,
+     "downloads": 154,
+     "url": "https://github.com/rancher/os/releases/download/v1.5.7/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk"
+   ],
+   "asset_count": 15
+  },
+  {
+   "tag": "v1.5.7-rc1",
+   "name": "v1.5.7-rc1",
+   "published_at": "2020-12-15T21:34:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.7-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-hyperv.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "vmdk"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.5.6",
+   "name": "v1.5.6",
+   "published_at": "2020-06-03T19:01:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.6",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-gce.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-digitalocean.img",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-cloudstack.img",
+    "rancheros-exoscale.img",
+    "rancheros-aliyun.vhd",
+    "rancheros-openstack.img",
+    "rancheros-4glte.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.5.6-rc1",
+   "name": "v1.5.6-rc1",
+   "published_at": "2020-06-01T20:43:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.6-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "vmdk"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.5.5",
+   "name": "v1.5.5",
+   "published_at": "2019-12-30T09:13:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.5",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2",
+    "rancheros-exoscale.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.5-rc2",
+   "name": "v1.5.5-rc2",
+   "published_at": "2019-12-26T12:58:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.5-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-4glte.iso",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.5-rc1",
+   "name": "v1.5.5-rc1",
+   "published_at": "2019-12-20T02:46:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.5-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz",
+    "vmdk"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.5.4",
+   "name": "v1.5.4",
+   "published_at": "2019-08-22T07:44:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.4",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.4-rc2",
+   "name": "v1.5.4-rc2",
+   "published_at": "2019-08-18T03:20:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.4-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.4-rc1",
+   "name": "v1.5.4-rc1",
+   "published_at": "2019-08-13T07:05:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.4-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.3",
+   "name": "v1.5.3",
+   "published_at": "2019-07-11T06:38:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.3",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.3-rc1",
+   "name": "v1.5.3-rc1",
+   "published_at": "2019-07-01T09:51:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.3-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.qcow2",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "qcow2",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.5.2",
+   "name": "v1.5.2",
+   "published_at": "2019-05-31T04:02:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.5.2-rc2",
+   "name": "v1.5.2-rc2",
+   "published_at": "2019-05-28T09:17:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.2-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-pingan.img",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.5.2-rc1",
+   "name": "v1.5.2-rc1",
+   "published_at": "2019-05-17T04:04:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.2-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-hyperv.iso",
+    "rancheros-4glte.iso",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-pingan.img",
+    "rancheros-proxmoxve-autoformat.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.4.3",
+   "name": "v1.4.3",
+   "published_at": "2019-02-11T19:06:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.3",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-raspberry-pi64.zip",
+    "rootfs_arm64.tar.gz",
+    "rancheros-vmware.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.5.1",
+   "name": "v1.5.1",
+   "published_at": "2019-02-11T16:57:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-4glte.iso",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-gce.tar.gz",
+    "rancheros-hyperv.iso",
+    "rancheros-openstack.img",
+    "rancheros-proxmoxve-autoformat.iso",
+    "rancheros-proxmoxve.iso",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-vmware-autoformat.iso",
+    "rancheros-vmware.iso",
+    "rancheros-vmware.vmdk"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "vmdk",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.4.3-rc1",
+   "name": "v1.4.3-rc1",
+   "published_at": "2019-02-11T16:04:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.3-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.5.1-rc2",
+   "name": "v1.5.1-rc2",
+   "published_at": "2019-02-11T14:17:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.1-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.5.1-rc1",
+   "name": "v1.5.1-rc1",
+   "published_at": "2019-02-06T02:20:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.1-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "v1.5.0",
+   "published_at": "2018-12-29T07:51:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.0",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.5.0-rc2",
+   "name": "v1.5.0-rc2",
+   "published_at": "2018-12-13T06:08:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.0-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.5.0-rc1",
+   "name": "v1.5.0-rc1",
+   "published_at": "2018-11-15T09:30:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.5.0-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rootfs.tar.gz",
+    "rancheros-raspberry-pi64.zip",
+    "rootfs_arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v1.4.2",
+   "name": "v1.4.2",
+   "published_at": "2018-10-18T09:32:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rootfs_arm64.tar.gz",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-vmware.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.4.2-rc1",
+   "name": "v1.4.2-rc1",
+   "published_at": "2018-10-10T07:11:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.2-rc1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-vmware.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rootfs_arm64.tar.gz",
+    "rancheros-raspberry-pi64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.4.1",
+   "name": "v1.4.1",
+   "published_at": "2018-09-19T05:14:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.1",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img",
+    "rootfs_arm64.tar.gz",
+    "rancheros-raspberry-pi64.zip",
+    "rancheros-vmware.iso"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.4.1-rc3",
+   "name": "v1.4.1-rc3",
+   "published_at": "2018-09-16T13:37:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.1-rc3",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-raspberry-pi64.zip",
+    "rootfs_arm64.tar.gz",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.4.1-rc2",
+   "name": "v1.4.1-rc2",
+   "published_at": "2018-08-22T14:11:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rancher/os/releases/tag/v1.4.1-rc2",
+   "assets": [
+    "rancheros.iso",
+    "rootfs.tar.gz",
+    "rancheros-openstack.img",
+    "rancheros-digitalocean.img",
+    "rancheros-vmware.iso",
+    "rancheros-gce.tar.gz",
+    "rancheros-aliyun.vhd",
+    "rancheros-cloudstack.img"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "img",
+    "iso",
+    "tar.gz",
+    "vhd"
+   ],
+   "asset_count": 4
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2018-08-22T14:11:21Z",
+ "assets_count": 329,
+ "total_downloads": 570084,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "img",
+  "iso",
+  "qcow2",
+  "tar.gz",
+  "vhd",
+  "vmdk",
+  "zip"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "img",
+   "iso",
+   "qcow2",
+   "tar.gz",
+   "vhd",
+   "vmdk",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64"
+  ]
+ },
+ "last_release_at": "2021-02-05T19:21:23Z",
+ "latest_release": {
+  "tag": "v1.5.8",
+  "name": "v1.5.8",
+  "published_at": "2021-02-05T19:21:23Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "initrd",
+    "size": 126163883,
+    "downloads": 1013,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/initrd",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rancheros.ipxe",
+    "size": 416,
+    "downloads": 363,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros.ipxe",
+    "kind": "metadata",
+    "format": "ipxe",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rancheros.iso",
+    "size": 147849216,
+    "downloads": 12478,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rootfs.tar.gz",
+    "size": 101687417,
+    "downloads": 392,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rootfs.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "vmlinuz",
+    "size": 5560096,
+    "downloads": 523,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/vmlinuz",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rancheros-vmware.iso",
+    "size": 164626432,
+    "downloads": 8770,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-vmware.vmdk",
+    "size": 155058176,
+    "downloads": 2007,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware.vmdk",
+    "kind": "disk_image",
+    "format": "vmdk",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-vmware-autoformat.iso",
+    "size": 164626432,
+    "downloads": 266095,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-vmware-autoformat.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-proxmoxve.iso",
+    "size": 162529280,
+    "downloads": 3658,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-proxmoxve.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-proxmoxve-autoformat.iso",
+    "size": 162529280,
+    "downloads": 1884,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-proxmoxve-autoformat.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-hyperv.iso",
+    "size": 164626432,
+    "downloads": 3136,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-hyperv.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-4glte.iso",
+    "size": 170917888,
+    "downloads": 3347,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-4glte.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-gce.tar.gz",
+    "size": 142529849,
+    "downloads": 265,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-gce.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "rancheros-aliyun.vhd",
+    "size": 182519296,
+    "downloads": 886,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-aliyun.vhd",
+    "kind": "disk_image",
+    "format": "vhd",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-cloudstack.img",
+    "size": 133771264,
+    "downloads": 325,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-cloudstack.img",
+    "kind": "disk_image",
+    "format": "img",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-digitalocean.img",
+    "size": 133758976,
+    "downloads": 901,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-digitalocean.img",
+    "kind": "disk_image",
+    "format": "img",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-exoscale.img",
+    "size": 133758976,
+    "downloads": 176,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-exoscale.img",
+    "kind": "disk_image",
+    "format": "img",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-openstack.img",
+    "size": 133721600,
+    "downloads": 1275,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-openstack.img",
+    "kind": "disk_image",
+    "format": "img",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "rancheros-pingan.qcow2",
+    "size": 165150720,
+    "downloads": 711,
+    "url": "https://github.com/rancher/os/releases/download/v1.5.8/rancheros-pingan.qcow2",
+    "kind": "disk_image",
+    "format": "qcow2",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

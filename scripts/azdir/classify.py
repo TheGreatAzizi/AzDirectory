@@ -80,6 +80,9 @@ KIND_SCRIPT = "script"
 KIND_SOURCE = "source"
 KIND_CHECKSUM = "checksum"
 KIND_METADATA = "metadata"
+#: A bootable installation medium: an OS image you write to a USB stick or
+#: attach to a virtual machine (``.iso``, ``.img``, ``.vhd``, ``.ova`` ...).
+KIND_DISK_IMAGE = "disk_image"
 
 KIND_LABELS = {
     KIND_EXECUTABLE: "Executable",
@@ -90,10 +93,13 @@ KIND_LABELS = {
     KIND_SOURCE: "Source code",
     KIND_CHECKSUM: "Checksum / signature",
     KIND_METADATA: "Metadata",
+    KIND_DISK_IMAGE: "Installation media",
 }
 
 #: Kinds that represent something a user can install or run.
-RUNNABLE_KINDS = {KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE}
+RUNNABLE_KINDS = {
+    KIND_EXECUTABLE, KIND_INSTALLER, KIND_PACKAGE, KIND_SCRIPT, KIND_ARCHIVE, KIND_DISK_IMAGE,
+}
 
 # --------------------------------------------------------------------------- #
 # Extensions
@@ -150,6 +156,25 @@ EXTENSION_RULES: dict[str, tuple[str | None, str]] = {
     "gem": (None, KIND_PACKAGE),
     "crate": (None, KIND_ARCHIVE),
     "rpm": (LINUX, KIND_PACKAGE),
+    # -- installation media (OS images, bootable USB / VM disks) ------------
+    # ``.iso`` is almost always a bootable operating system image, but the
+    # operating system comes from the file name tokens, never the extension
+    # alone: ``ubuntu-24.04-desktop-amd64.iso`` is Linux while
+    # ``Win11_23H2_x64.iso`` is Windows, and ``some-tool.iso`` stays neutral.
+    "iso": (None, KIND_DISK_IMAGE),
+    "img": (None, KIND_DISK_IMAGE),
+    "img.gz": (None, KIND_DISK_IMAGE),
+    "img.xz": (None, KIND_DISK_IMAGE),
+    "img.bz2": (None, KIND_DISK_IMAGE),
+    "img.zst": (None, KIND_DISK_IMAGE),
+    "vhd": (None, KIND_DISK_IMAGE),
+    "vhdx": (None, KIND_DISK_IMAGE),
+    "vmdk": (None, KIND_DISK_IMAGE),
+    "vdi": (None, KIND_DISK_IMAGE),
+    "qcow2": (None, KIND_DISK_IMAGE),
+    "ova": (None, KIND_DISK_IMAGE),
+    "ovf": (None, KIND_DISK_IMAGE),
+    "wim": (WINDOWS, KIND_DISK_IMAGE),
     # -- platform neutral archives -----------------------------------------
     "zip": (None, KIND_ARCHIVE),
     "7z": (None, KIND_ARCHIVE),
@@ -161,7 +186,6 @@ EXTENSION_RULES: dict[str, tuple[str | None, str]] = {
     "tar.bz2": (None, KIND_ARCHIVE),
     "tar.zst": (None, KIND_ARCHIVE),
     "tar.z": (None, KIND_ARCHIVE),
-    "iso": (None, KIND_ARCHIVE),
     # -- misc ---------------------------------------------------------------
     "sh": (LINUX, KIND_SCRIPT),
     "bin": (None, KIND_ARCHIVE),
@@ -219,7 +243,8 @@ PLATFORM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         WINDOWS,
         re.compile(
             r"(?<![a-z0-9])(windows|win32|win64|win-x64|win_64|win-64|win10|win11|w64|mingw|mingw64|msvc|"
-            r"cygwin|nt-x64|nt-x86|windows_x64|windows-x64|windows_amd64)(?![a-z0-9])",
+            r"cygwin|nt-x64|nt-x86|windows_x64|windows-x64|windows_amd64|winpe|windows[-\s]?pe|"
+            r"servecpe|winre|hiren|reactos)(?![a-z0-9])",
             re.IGNORECASE,
         ),
     ),
@@ -239,20 +264,33 @@ PLATFORM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         MACOS,
         re.compile(r"(?<![a-z0-9])mac(?![a-z0-9])", re.IGNORECASE),
     ),
+    # Linux and its distributions / derivatives.  This is what makes an OS
+    # image such as ``elementary-os-8.0-stable.20241218rc.iso`` land on the
+    # Linux page instead of "Any / portable".
     (
         LINUX,
         re.compile(
             r"(?<![a-z0-9])(linux|gnu-linux|linux-gnu|linux-musl|musl|alpine|ubuntu|debian|fedora|"
-            r"openwrt|nixos|arch-linux|archlinux|manjaro|raspbian|suse|opensuse|gentoo|kali|"
+            r"openwrt|nixos|arch-linux|archlinux|manjaro|raspbian|raspberry[-\s]?pi|raspi|suse|opensuse|"
+            r"gentoo|kali|mint|mx-linux|mxlinux|elementary|zorin|deepin|solus|pop[-\s]?os|nitrux|"
+            r"endeavour|garuda|artix|void|devuan|antix|kubuntu|lubuntu|xubuntu|armbian|dietpi|glaucus|"
+            r"peropesis|rancheros|bazzite|bluefin|"
+            r"haos|coreelec|libreelec|batocera|lakka|retropie|recalbox|volumio|daphile|flatcar|"
+            r"container[-\s]?linux|k3os|talos|kairos|rancher|vyos|openmediavault|steamos|fedora[-\s]?iot|"
+            r"yocto|pm-os|postmarket[-\s]?os|webos|tizen|sailfish(?!-os)|apertis|maemo|"
             r"linuxarm|linuxarmhf|linuxarm64|linuxx86|linuxx64|linux-arm|linux-x64)(?![a-z0-9])",
             re.IGNORECASE,
         ),
     ),
     (ANDROID, re.compile(r"(?<![a-z0-9])(android|android-arm64|android-x86_64|termux)(?![a-z0-9])", re.IGNORECASE)),
     (IOS, re.compile(r"(?<![a-z0-9])(ios|iphone|ipad)(?![a-z0-9])", re.IGNORECASE)),
-    (BSD, re.compile(r"(?<![a-z0-9])(freebsd|openbsd|netbsd|dragonflybsd|bsd)(?![a-z0-9])", re.IGNORECASE)),
+    (BSD, re.compile(
+        r"(?<![a-z0-9])(freebsd|openbsd|netbsd|dragonflybsd|dragonfly|bsd|ghostbsd|hardenedbsd|"
+        r"nomadbsd|hello[-\s]?system|truenas|freenas|xigmannas|opnsense|pfsense|ipfire|"
+        r"truecore|pico?bsd)(?![a-z0-9])",
+        re.IGNORECASE)),
     (JAVA, re.compile(r"(?<![a-z0-9])(java|jre|jdk)(?![a-z0-9])", re.IGNORECASE)),
-    (SOLARIS, re.compile(r"(?<![a-z0-9])(solaris|illumos|aix|haiku)(?![a-z0-9])", re.IGNORECASE)),
+    (SOLARIS, re.compile(r"(?<![a-z0-9])(solaris|illumos|aix|haiku|openindiana|openstorage|nexenta)(?![a-z0-9])", re.IGNORECASE)),
     (WEB, re.compile(r"(?<![a-z0-9])(wasm|webassembly|web-wasm)(?![a-z0-9])", re.IGNORECASE)),
 ]
 
@@ -377,9 +415,19 @@ class AssetInfo:
 
 
 def split_extension(file_name: str) -> str:
-    """Return the lower-case extension of a file name (handles ``tar.gz``)."""
+    """Return the lower-case extension of a file name.
+
+    Handles compound extensions (``tar.gz``, ``tar.zst``) *and* compressed
+    disk images (``.img.xz``), which is how operating-system images are
+    normally published: ``home-assistant/haos_rpi4-12.2.img.xz`` reports
+    ``img.xz``, not ``xz``, so it is not thrown away as "deflated metadata".
+    """
     name = file_name.lower()
-    for compound in ("tar.gz", "tar.xz", "tar.bz2", "tar.zst", "tar.z"):
+    compounds = [
+        "tar.gz", "tar.xz", "tar.bz2", "tar.zst", "tar.z",
+        "img.gz", "img.xz", "img.bz2", "img.zst",
+    ]
+    for compound in compounds:
         if name.endswith("." + compound):
             return compound
     if "." not in name:
@@ -510,8 +558,24 @@ def is_checksum(file_name: str, extension: str) -> bool:
     return bool(re.fullmatch(r"(?i)(sha256|sha512|md5|checksums?|sums?)(\.(txt|sum|asc|sig))?", file_name.strip()))
 
 
-def classify_asset(file_name: str, *, size: int = 0, downloads: int = 0, url: str = "") -> AssetInfo:
-    """Classify one release asset by file name."""
+def classify_asset(
+    file_name: str,
+    *,
+    size: int = 0,
+    downloads: int = 0,
+    url: str = "",
+    context: str = "",
+) -> AssetInfo:
+    """Classify one release asset by file name.
+
+    ``context`` is optional extra text (usually the ``owner/name`` of the
+    publishing repository).  It is only consulted for **installation media**:
+    a bootable image called ``metal-amd64.iso`` is published by a repository
+    whose name says "talos", and an operating system image inherits the
+    operating system of the project that builds it.  Nothing else uses the
+    context, so ordinary applications are still classified from the file
+    name alone.
+    """
     extension = split_extension(file_name)
     info = AssetInfo(name=file_name, size=size, downloads=downloads, url=url)
 
@@ -559,6 +623,21 @@ def classify_asset(file_name: str, *, size: int = 0, downloads: int = 0, url: st
         for arch in wheel_arches:
             if arch not in info.arches:
                 info.arches.append(arch)
+
+    # A bootable image whose own name carries no operating system token
+    # (``metal-amd64.iso``, ``haos_ova-18.4.ova``) belongs to the operating
+    # system the publishing repository builds.  This only applies to
+    # installation media - a normal application is never re-labelled from the
+    # repository name.
+    if (
+        info.kind == KIND_DISK_IMAGE
+        and not info.platforms
+        and context
+    ):
+        inherited = detect_platforms(context)
+        if inherited:
+            info.platforms = inherited
+            info.notes.append("operating system taken from the publishing repository")
 
     # A binary without any platform information is a portable build (a ZIP
     # that works everywhere) - it is kept, but it is not counted as Windows,
@@ -620,6 +699,20 @@ def format_label(file_format: str) -> str:
         "jar": "JAR",
         "wasm": "WASM",
         "zip": "ZIP",
+        "iso": "ISO image",
+        "img": "Disk image",
+        "img.gz": "Disk image (gzip)",
+        "img.xz": "Disk image (xz)",
+        "img.bz2": "Disk image (bzip2)",
+        "img.zst": "Disk image (zstd)",
+        "vhd": "VHD disk image",
+        "vhdx": "VHDX disk image",
+        "vmdk": "VMDK disk image",
+        "vdi": "VDI disk image",
+        "qcow2": "QCOW2 disk image",
+        "ova": "OVA appliance",
+        "ovf": "OVF appliance",
+        "wim": "Windows Imaging Format (WIM)",
         "7z": "7z",
         "rar": "RAR",
         "tar": "TAR",

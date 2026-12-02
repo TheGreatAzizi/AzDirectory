@@ -312,6 +312,7 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
             releases,
             seed_category=seed_info.get("category"),
             seed_tags=seed_info.get("tags"),
+            seed_name=seed_info.get("name"),
         )
 
         known_repos[repo] = {

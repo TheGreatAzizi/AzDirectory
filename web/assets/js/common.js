@@ -82,7 +82,11 @@
       rpm: "RPM", snap: "Snap", flatpak: "Flatpak", dmg: "DMG", pkg: "PKG", apk: "APK",
       ipa: "IPA", jar: "JAR", wasm: "WASM", tar: "TAR", "tar.gz": "tar.gz", "tar.xz": "tar.xz",
       "tar.bz2": "tar.bz2", "tar.zst": "tar.zst", zip: "ZIP", "7z": "7z", rar: "RAR",
-      tgz: "tgz", txz: "txz", sh: "Shell", bat: "BAT", cmd: "CMD", ps1: "PowerShell"
+      tgz: "tgz", txz: "txz", sh: "Shell", bat: "BAT", cmd: "CMD", ps1: "PowerShell",
+      iso: "ISO image", img: "Disk image", "img.gz": "Disk image (gzip)",
+      "img.xz": "Disk image (xz)", "img.bz2": "Disk image (bzip2)",
+      "img.zst": "Disk image (zstd)", vhd: "VHD", vhdx: "VHDX", vmdk: "VMDK",
+      vdi: "VDI", qcow2: "QCOW2", ova: "OVA", ovf: "OVF", wim: "WIM"
     };
     return special[format] || String(format || "").toUpperCase();
   }

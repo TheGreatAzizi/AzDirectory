@@ -52,7 +52,7 @@ PLATFORM_ORDER = ["windows", "linux", "macos", "android", "ios", "bsd", "java", 
 
 PLATFORM_BLURB = {
     "windows": "Everything that ships as an .exe, .msi, .msix or .appx installer.",
-    "linux": "AppImages, DEB, RPM, Snap and Flatpak packages for Linux.",
+    "linux": "AppImages, DEB, RPM, Snap and Flatpak packages, plus bootable Linux distribution images.",
     "macos": "DMG images, PKG installers and macOS universal binaries.",
     "android": "APK and Android App Bundle packages.",
     "ios": "IPA packages for iPhone and iPad.",
@@ -80,6 +80,20 @@ FORMAT_BLURB = {
     "ipa": "iOS application packages.",
     "tar.gz": "Compressed archives, the most common way to ship Linux binaries.",
     "zip": "ZIP archives, often used for portable Windows builds.",
+    "iso": "Bootable operating system images. Write one to a USB stick with Balena Etcher or Rufus, or attach it to a virtual machine.",
+    "img": "Raw disk images for single board computers and virtual machines.",
+    "img.gz": "Gzip compressed disk images, the usual format for single board computer and media-centre images.",
+    "img.xz": "xz compressed disk images - Armbian, DietPi and similar projects publish them this way.",
+    "img.bz2": "bzip2 compressed disk images.",
+    "img.zst": "zstd compressed disk images.",
+    "vhd": "Hyper-V virtual disk images.",
+    "vhdx": "Hyper-V virtual disk images (the newer VHDX format).",
+    "vmdk": "VMware virtual disk images.",
+    "vdi": "VirtualBox disk images.",
+    "qcow2": "QEMU / KVM copy-on-write disk images.",
+    "ova": "Open Virtualization Appliance archives: import them into VirtualBox, VMware or Proxmox.",
+    "ovf": "Open Virtualization Format appliance descriptions.",
+    "wim": "Windows Imaging Format files, used to capture and deploy Windows installations.",
 }
 
 #: Inline star mark used on cards and application pages.  A drawn mark keeps
@@ -128,6 +142,21 @@ FORMAT_GROUP = {
     "jar": "java",
     "war": "java",
     "wasm": "web",
+    # Bootable installation media belong on the platform pages of the OS they
+    # install (plus the neutral "any" page for images that ship no OS name).
+    "iso": "any",
+    "img": "any",
+    "img.gz": "any",
+    "img.xz": "any",
+    "img.bz2": "any",
+    "img.zst": "any",
+    "vhd": "any",
+    "vhdx": "any",
+    "vmdk": "any",
+    "vdi": "any",
+    "qcow2": "any",
+    "ova": "any",
+    "wim": "windows",
 }
 
 

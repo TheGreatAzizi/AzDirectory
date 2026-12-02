@@ -1,0 +1,4194 @@
+{
+ "slug": "siderolabs-talos",
+ "id": "siderolabs/talos",
+ "name": "Talos Linux",
+ "repo_name": "talos",
+ "owner": "siderolabs",
+ "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+ "homepage": "https://siderolabs.com/talos-linux",
+ "repo_url": "https://github.com/siderolabs/talos",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13804887?v=4",
+ "icon_url": "https://github.com/siderolabs.png?size=200",
+ "stars": 11622,
+ "forks": 958,
+ "watchers": 87,
+ "open_issues": 308,
+ "language": "Go",
+ "license": "MPL-2.0",
+ "topics": [
+  "cloud-native",
+  "containerd",
+  "go",
+  "grpc",
+  "kubernetes",
+  "kubernetes-distribution",
+  "linux",
+  "linux-distribution",
+  "musl"
+ ],
+ "tags": [
+  "cloud-native",
+  "containerd",
+  "go",
+  "grpc",
+  "immutable",
+  "kubernetes",
+  "kubernetes-distribution",
+  "kubernetes-os",
+  "linux",
+  "linux-distribution",
+  "musl",
+  "talos"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2017-11-03T23:19:12Z",
+ "updated_at": "2026-12-02T09:16:40Z",
+ "pushed_at": "2026-12-02T08:55:30Z",
+ "releases": [
+  {
+   "tag": "v1.15.0-beta.1",
+   "name": "v1.15.0-beta.1",
+   "published_at": "2026-11-26T17:29:27Z",
+   "created_at": "2026-11-26T16:51:01Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.15.0-beta.1",
+   "body": "## [Talos 1.15.0-beta.1](https://github.com/siderolabs/talos/releases/tag/v1.15.0-beta.1) (2026-11-26) Welcome to the v1.15.0-beta.1 release of Talos! *This is a pre-release of Talos* Please try out the release binaries and report any issues at https://github.com/siderolabs/talos/issues. ### Allow filtering incoming packets by the destination IP and link A new `NetworkLinkIngressConfig` allows filtering incoming packets by link and the destination IP. If `destinationAddresses` is left empty, it defaults to the node addresses, plus the broadcast, multicast and IPv6 link-local addresses. ```yaml apiVersion: v1alpha1 kind: NetworkLinkIngressConfig name: enp0s2.35 destinationAddresses: - 1.2.3.4/32 ``` `NetworkLinkIngressConfig` should not be used in the following scenarios: 1. When using the Cilium CNI with the `kube-proxy` replacement 2. With pod-to-pod network direct routing (without a tunnel like VXLAN) 3. MetalLB (L2 or BGP), Cilium LB IPAM and kube-vip service mode all deliver packets whose destination is the LB IP so they won't work ### BGP Graceful Restart Helper `BGPInstanceConfig` neighbors now accept a `gracefulRestart` block that enables BGP graceful restart (RFC 4724) in…",
+   "assets": [
+    {
+     "name": "cloud-images.json",
+     "size": 5937,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/cloud-images.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz",
+     "size": 93735763,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-amd64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz.bundle",
+     "size": 10117,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-amd64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz",
+     "size": 83927409,
+     "downloads": 2,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-arm64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz.bundle",
+     "size": 10117,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-arm64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi",
+     "size": 114651648,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi.bundle",
+     "size": 10297,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.iso",
+     "size": 357904384,
+     "downloads": 169,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-amd64.iso.bundle",
+     "size": 10450,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst",
+     "size": 227281327,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst.bundle",
+     "size": 10160,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi",
+     "size": 104859136,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi.bundle",
+     "size": 10348,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.iso",
+     "size": 223653888,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-arm64.iso.bundle",
+     "size": 10203,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst",
+     "size": 104254653,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst.bundle",
+     "size": 10305,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt",
+     "size": 2298,
+     "downloads": 849,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt.bundle",
+     "size": 10395,
+     "downloads": 765,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha256sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt",
+     "size": 3962,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha512sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt.bundle",
+     "size": 10438,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha512sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json",
+     "size": 801125,
+     "downloads": 2,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json.bundle",
+     "size": 10305,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json",
+     "size": 801099,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json.bundle",
+     "size": 10199,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json",
+     "size": 799465,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json.bundle",
+     "size": 10117,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json",
+     "size": 799439,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json.bundle",
+     "size": 10399,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz",
+     "size": 7519132,
+     "downloads": 403,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "size": 10493,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz",
+     "size": 6753028,
+     "downloads": 2,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "size": 10105,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64",
+     "size": 128196400,
+     "downloads": 4,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64.bundle",
+     "size": 10199,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64",
+     "size": 120689442,
+     "downloads": 44,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64.bundle",
+     "size": 10152,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64",
+     "size": 122126506,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64.bundle",
+     "size": 10258,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64",
+     "size": 113901738,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64.bundle",
+     "size": 10493,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64",
+     "size": 155988128,
+     "downloads": 1728,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64.bundle",
+     "size": 10262,
+     "downloads": 4,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64",
+     "size": 145096864,
+     "downloads": 25,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64.bundle",
+     "size": 10250,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7",
+     "size": 118227104,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-armv7",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7.bundle",
+     "size": 10297,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-armv7.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64",
+     "size": 137822368,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-riscv64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64.bundle",
+     "size": 10434,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-riscv64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe",
+     "size": 125062144,
+     "downloads": 10,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe.bundle",
+     "size": 10203,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-amd64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe",
+     "size": 115214336,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe.bundle",
+     "size": 10258,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-arm64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64",
+     "size": 20115968,
+     "downloads": 4,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64.bundle",
+     "size": 10305,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64",
+     "size": 20152832,
+     "downloads": 2,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64.bundle",
+     "size": 10254,
+     "downloads": 1,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.13.13",
+   "name": "v1.13.13",
+   "published_at": "2026-11-26T10:47:36Z",
+   "created_at": "2026-11-26T10:19:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.13",
+   "body": "## [Talos 1.13.13](https://github.com/siderolabs/talos/releases/tag/v1.13.13) (2026-11-26) Welcome to the v1.13.13 release of Talos! Please try out the release binaries and report any issues at https://github.com/siderolabs/talos/issues. ### Component Updates Linux: 6.18.65 Talos is built with Go 1.26.11 ### Contributors * Andrey Smirnov * Kyle Tse * Mateusz Urbanek * Raphaël DUCOM ### Changes <details><summary>9 commits</summary> <p> * siderolabs/talos@461066ef7 release(v1.13.13): prepare release * siderolabs/talos@dccab3e3b chore: bump dis-vulncheck * siderolabs/talos@f7f5000dc fix: don't panic machined on bogus cpufreq sysfs reads * siderolabs/talos@0fe910e0c fix: mask the SideroLink join token * siderolabs/talos@72464838d fix: open the files of pkg/xfs roots with O_CLOEXEC * siderolabs/talos@efa19941d fix: race with platform accessing metadata volumes * siderolabs/talos@3b25e8a66 fix: pull images over HTTP/1.1 * siderolabs/talos@002234805 fix: preserve project quotas on temporary growfs mounts * siderolabs/talos@22ff26325 feat: update Linux to 6.18.65 </p> </details> ### Changes from siderolabs/pkgs <details><summary>3 commits</summary> <p> * siderolabs/pkgs@6558de8 fix: backp…",
+   "assets": [
+    {
+     "name": "cloud-images.json",
+     "size": 5721,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/cloud-images.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz",
+     "size": 85970533,
+     "downloads": 18,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/initramfs-amd64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz.bundle",
+     "size": 10032,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/initramfs-amd64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz",
+     "size": 78552118,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/initramfs-arm64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz.bundle",
+     "size": 9981,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/initramfs-arm64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi",
+     "size": 107314176,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi.bundle",
+     "size": 9926,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.iso",
+     "size": 335884288,
+     "downloads": 57,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-amd64.iso.bundle",
+     "size": 9981,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst",
+     "size": 212983316,
+     "downloads": 10,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst.bundle",
+     "size": 9828,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-amd64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi",
+     "size": 99535872,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi.bundle",
+     "size": 10079,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.iso",
+     "size": 212119552,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-arm64.iso.bundle",
+     "size": 10079,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst",
+     "size": 98929754,
+     "downloads": 4,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst.bundle",
+     "size": 10079,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/metal-arm64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt",
+     "size": 2298,
+     "downloads": 1069,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt.bundle",
+     "size": 9973,
+     "downloads": 59,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/sha256sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt",
+     "size": 3962,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/sha512sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt.bundle",
+     "size": 10028,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/sha512sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json",
+     "size": 604281,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json.bundle",
+     "size": 10118,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json",
+     "size": 605840,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json.bundle",
+     "size": 10028,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json",
+     "size": 602691,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-container-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json.bundle",
+     "size": 9934,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-container-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json",
+     "size": 604250,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-container-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json.bundle",
+     "size": 10173,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talos-container-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz",
+     "size": 5809886,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-cni-bundle-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "size": 9985,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz",
+     "size": 5241021,
+     "downloads": 4,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-cni-bundle-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "size": 10028,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64",
+     "size": 103430352,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-darwin-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64.bundle",
+     "size": 9985,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-darwin-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64",
+     "size": 97298498,
+     "downloads": 40,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-darwin-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64.bundle",
+     "size": 9938,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-darwin-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64",
+     "size": 97542316,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-freebsd-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64.bundle",
+     "size": 10075,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-freebsd-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64",
+     "size": 90898604,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-freebsd-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64.bundle",
+     "size": 10028,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-freebsd-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64",
+     "size": 101851298,
+     "downloads": 352,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64.bundle",
+     "size": 10032,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64",
+     "size": 94961826,
+     "downloads": 13,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64.bundle",
+     "size": 10024,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7",
+     "size": 95355042,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-armv7",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7.bundle",
+     "size": 10028,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-armv7.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64",
+     "size": 91816098,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-riscv64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64.bundle",
+     "size": 9973,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-linux-riscv64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe",
+     "size": 99967488,
+     "downloads": 32,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-windows-amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe.bundle",
+     "size": 10028,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-windows-amd64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe",
+     "size": 92060672,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-windows-arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe.bundle",
+     "size": 10126,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/talosctl-windows-arm64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64",
+     "size": 20599296,
+     "downloads": 18,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/vmlinuz-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64.bundle",
+     "size": 10114,
+     "downloads": 5,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/vmlinuz-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64",
+     "size": 20238848,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/vmlinuz-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64.bundle",
+     "size": 10173,
+     "downloads": 3,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.13.13/vmlinuz-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.14.7",
+   "name": "v1.14.7",
+   "published_at": "2026-11-24T11:59:52Z",
+   "created_at": "2026-11-24T11:24:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.7",
+   "body": "## [Talos 1.14.7](https://github.com/siderolabs/talos/releases/tag/v1.14.7) (2026-11-24) Welcome to the v1.14.7 release of Talos! Please try out the release binaries and report any issues at https://github.com/siderolabs/talos/issues. ### Component Updates Linux: 6.18.65 etcd: 3.7.4 Flannel CNI: 0.28.11 Talos is built with Go 1.26.11. ### Contributors * Andrey Smirnov * Fred Heinecke * GitBluub * Noel Georgi ### Changes <details><summary>5 commits</summary> <p> * [`55021d7c2`](https://github.com/siderolabs/talos/commit/55021d7c274f6bc207bf18efa2a684a31a35cd9f) release(v1.14.7): prepare release * [`ad14bbb0d`](https://github.com/siderolabs/talos/commit/ad14bbb0d258c40e50dd59131e030e19fa52318f) feat: update Flannel to 0.28.11 * [`4fdb745d4`](https://github.com/siderolabs/talos/commit/4fdb745d4c77ad6bfaf22b6e53d1a08cfdeca245) feat: update etcd to 3.7.4 * [`82a8ef3ed`](https://github.com/siderolabs/talos/commit/82a8ef3edcacbe2bc16bf00a184fe6572fdc7b73) fix: serve logind D-Bus broker clients independently * [`68d5c6332`](https://github.com/siderolabs/talos/commit/68d5c6332cca14da090cf07c9ef4e4489e44c661) feat: update Linux 6.18.65 </p> </details> ### Changes from siderolabs/pkgs <detai…",
+   "assets": [
+    {
+     "name": "cloud-images.json",
+     "size": 5685,
+     "downloads": 112,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/cloud-images.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz",
+     "size": 96953485,
+     "downloads": 276,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/initramfs-amd64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-amd64.xz.bundle",
+     "size": 10149,
+     "downloads": 43,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/initramfs-amd64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz",
+     "size": 87286541,
+     "downloads": 49,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/initramfs-arm64.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "initramfs-arm64.xz.bundle",
+     "size": 10149,
+     "downloads": 36,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/initramfs-arm64.xz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi",
+     "size": 117111296,
+     "downloads": 48,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64-uki.efi.bundle",
+     "size": 10145,
+     "downloads": 36,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.iso",
+     "size": 365244416,
+     "downloads": 746,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-amd64.iso.bundle",
+     "size": 10043,
+     "downloads": 47,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst",
+     "size": 232525383,
+     "downloads": 111,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-amd64.raw.zst.bundle",
+     "size": 10184,
+     "downloads": 14,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-amd64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi",
+     "size": 107271680,
+     "downloads": 11,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64-uki.efi",
+     "kind": "metadata",
+     "format": "efi",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64-uki.efi.bundle",
+     "size": 10098,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64-uki.efi.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.iso",
+     "size": 227848192,
+     "downloads": 192,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "operating system taken from the publishing repository"
+     ]
+    },
+    {
+     "name": "metal-arm64.iso.bundle",
+     "size": 10098,
+     "downloads": 11,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64.iso.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst",
+     "size": 106662236,
+     "downloads": 19,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64.raw.zst",
+     "kind": "metadata",
+     "format": "zst",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metal-arm64.raw.zst.bundle",
+     "size": 10145,
+     "downloads": 9,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/metal-arm64.raw.zst.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt",
+     "size": 2298,
+     "downloads": 16561,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha256sum.txt.bundle",
+     "size": 10196,
+     "downloads": 8607,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/sha256sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt",
+     "size": 3962,
+     "downloads": 61,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/sha512sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "sha512sum.txt.bundle",
+     "size": 10266,
+     "downloads": 13,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/sha512sum.txt.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json",
+     "size": 710756,
+     "downloads": 192,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-amd64.spdx.json.bundle",
+     "size": 10137,
+     "downloads": 22,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json",
+     "size": 710731,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-arm64.spdx.json.bundle",
+     "size": 10192,
+     "downloads": 7,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json",
+     "size": 709270,
+     "downloads": 9,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-container-amd64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-amd64.spdx.json.bundle",
+     "size": 10000,
+     "downloads": 11,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-container-amd64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json",
+     "size": 709245,
+     "downloads": 6,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-container-arm64.spdx.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talos-container-arm64.spdx.json.bundle",
+     "size": 10243,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talos-container-arm64.spdx.json.bundle",
+     "kind": "checksum",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz",
+     "size": 5809883,
+     "downloads": 573,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-cni-bundle-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "size": 10004,
+     "downloads": 11,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-cni-bundle-amd64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz",
+     "size": 5241021,
+     "downloads": 10,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-cni-bundle-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "size": 9906,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-cni-bundle-arm64.tar.gz.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64",
+     "size": 120999168,
+     "downloads": 641,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-darwin-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-amd64.bundle",
+     "size": 10098,
+     "downloads": 10,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-darwin-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64",
+     "size": 114294562,
+     "downloads": 3397,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-darwin-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-darwin-arm64.bundle",
+     "size": 10090,
+     "downloads": 17,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-darwin-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64",
+     "size": 115155116,
+     "downloads": 39,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-freebsd-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-amd64.bundle",
+     "size": 10094,
+     "downloads": 9,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-freebsd-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64",
+     "size": 107806892,
+     "downloads": 35,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-freebsd-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-freebsd-arm64.bundle",
+     "size": 10051,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-freebsd-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64",
+     "size": 119079074,
+     "downloads": 26077,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-amd64.bundle",
+     "size": 10243,
+     "downloads": 141,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64",
+     "size": 111542434,
+     "downloads": 2096,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-arm64.bundle",
+     "size": 10145,
+     "downloads": 21,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7",
+     "size": 111214754,
+     "downloads": 15,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-armv7",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-armv7.bundle",
+     "size": 10055,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-armv7.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64",
+     "size": 107544738,
+     "downloads": 12,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-riscv64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-linux-riscv64.bundle",
+     "size": 10098,
+     "downloads": 9,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-linux-riscv64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe",
+     "size": 118073344,
+     "downloads": 1058,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-amd64.exe.bundle",
+     "size": 10188,
+     "downloads": 19,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-amd64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe",
+     "size": 109084160,
+     "downloads": 103,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-arm64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "talosctl-windows-arm64.exe.bundle",
+     "size": 10094,
+     "downloads": 10,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/talosctl-windows-arm64.exe.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64",
+     "size": 19358208,
+     "downloads": 236,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/vmlinuz-amd64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-amd64.bundle",
+     "size": 10098,
+     "downloads": 16,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/vmlinuz-amd64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64",
+     "size": 19206656,
+     "downloads": 25,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/vmlinuz-arm64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vmlinuz-arm64.bundle",
+     "size": 10188,
+     "downloads": 8,
+     "url": "https://github.com/siderolabs/talos/releases/download/v1.14.7/vmlinuz-arm64.bundle",
+     "kind": "metadata",
+     "format": "bundle",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.14.6",
+   "name": "v1.14.6",
+   "published_at": "2026-11-11T19:51:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.6",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.15.0-beta.0",
+   "name": "v1.15.0-beta.0",
+   "published_at": "2026-11-10T18:01:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.15.0-beta.0",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.15.0-alpha.2",
+   "name": "v1.15.0-alpha.2",
+   "published_at": "2026-10-27T15:45:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.15.0-alpha.2",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.5",
+   "name": "v1.14.5",
+   "published_at": "2026-10-26T15:31:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.5",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.12",
+   "name": "v1.13.12",
+   "published_at": "2026-10-21T19:35:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.12",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.4",
+   "name": "v1.14.4",
+   "published_at": "2026-10-16T15:25:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.4",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.3",
+   "name": "v1.14.3",
+   "published_at": "2026-10-15T21:57:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.3",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.15.0-alpha.1",
+   "name": "v1.15.0-alpha.1",
+   "published_at": "2026-10-13T08:39:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.15.0-alpha.1",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.11",
+   "name": "v1.13.11",
+   "published_at": "2026-10-01T17:54:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.11",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.2",
+   "name": "v1.14.2",
+   "published_at": "2026-09-29T20:44:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.2",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.1",
+   "name": "v1.14.1",
+   "published_at": "2026-09-15T16:41:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.1",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.15.0-alpha.0",
+   "name": "v1.15.0-alpha.0",
+   "published_at": "2026-09-08T13:04:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.15.0-alpha.0",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.12.12",
+   "name": "v1.12.12",
+   "published_at": "2026-09-04T15:50:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.12.12",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.10",
+   "name": "v1.13.10",
+   "published_at": "2026-09-03T19:04:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.10",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0",
+   "name": "v1.14.0",
+   "published_at": "2026-09-03T07:26:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0-rc.2",
+   "name": "v1.14.0-rc.2",
+   "published_at": "2026-08-25T08:57:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0-rc.2",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.9",
+   "name": "v1.13.9",
+   "published_at": "2026-08-19T08:03:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.9",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0-rc.1",
+   "name": "v1.14.0-rc.1",
+   "published_at": "2026-08-14T21:15:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0-rc.1",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.12.11",
+   "name": "v1.12.11",
+   "published_at": "2026-08-05T13:55:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.12.11",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.8",
+   "name": "v1.13.8",
+   "published_at": "2026-08-04T14:51:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.8",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0-beta.1",
+   "name": "v1.14.0-beta.1",
+   "published_at": "2026-07-31T13:20:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0-beta.1",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0-beta.0",
+   "name": "v1.14.0-beta.0",
+   "published_at": "2026-07-23T17:15:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0-beta.0",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.7",
+   "name": "v1.13.7",
+   "published_at": "2026-07-21T12:49:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.7",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.12.10",
+   "name": "v1.12.10",
+   "published_at": "2026-07-17T10:46:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.12.10",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.6",
+   "name": "v1.13.6",
+   "published_at": "2026-07-09T07:55:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.6",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.14.0-alpha.2",
+   "name": "v1.14.0-alpha.2",
+   "published_at": "2026-06-26T08:58:47Z",
+   "prerelease": true,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.14.0-alpha.2",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.13.5",
+   "name": "v1.13.5",
+   "published_at": "2026-06-22T17:07:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/siderolabs/talos/releases/tag/v1.13.5",
+   "assets": [
+    "metal-amd64.iso",
+    "metal-arm64.iso",
+    "talosctl-cni-bundle-amd64.tar.gz",
+    "talosctl-cni-bundle-arm64.tar.gz",
+    "talosctl-windows-amd64.exe",
+    "talosctl-windows-arm64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "iso",
+    "tar.gz"
+   ],
+   "asset_count": 3
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-06-22T17:07:56Z",
+ "assets_count": 180,
+ "total_downloads": 75741,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "iso",
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "iso"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-26T17:29:27Z",
+ "latest_release": {
+  "tag": "v1.15.0-beta.1",
+  "name": "v1.15.0-beta.1",
+  "published_at": "2026-11-26T17:29:27Z",
+  "prerelease": true,
+  "url": "",
+  "assets": [
+   {
+    "name": "cloud-images.json",
+    "size": 5937,
+    "downloads": 5,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/cloud-images.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "initramfs-amd64.xz",
+    "size": 93735763,
+    "downloads": 3,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-amd64.xz",
+    "kind": "metadata",
+    "format": "xz",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "initramfs-amd64.xz.bundle",
+    "size": 10117,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-amd64.xz.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "initramfs-arm64.xz",
+    "size": 83927409,
+    "downloads": 2,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-arm64.xz",
+    "kind": "metadata",
+    "format": "xz",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "initramfs-arm64.xz.bundle",
+    "size": 10117,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/initramfs-arm64.xz.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-amd64-uki.efi",
+    "size": 114651648,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64-uki.efi",
+    "kind": "metadata",
+    "format": "efi",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-amd64-uki.efi.bundle",
+    "size": 10297,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64-uki.efi.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-amd64.iso",
+    "size": 357904384,
+    "downloads": 169,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "operating system taken from the publishing repository"
+    ]
+   },
+   {
+    "name": "metal-amd64.iso.bundle",
+    "size": 10450,
+    "downloads": 3,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.iso.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-amd64.raw.zst",
+    "size": 227281327,
+    "downloads": 6,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.raw.zst",
+    "kind": "metadata",
+    "format": "zst",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-amd64.raw.zst.bundle",
+    "size": 10160,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-amd64.raw.zst.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-arm64-uki.efi",
+    "size": 104859136,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64-uki.efi",
+    "kind": "metadata",
+    "format": "efi",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-arm64-uki.efi.bundle",
+    "size": 10348,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64-uki.efi.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-arm64.iso",
+    "size": 223653888,
+    "downloads": 7,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "operating system taken from the publishing repository"
+    ]
+   },
+   {
+    "name": "metal-arm64.iso.bundle",
+    "size": 10203,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.iso.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-arm64.raw.zst",
+    "size": 104254653,
+    "downloads": 3,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.raw.zst",
+    "kind": "metadata",
+    "format": "zst",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "metal-arm64.raw.zst.bundle",
+    "size": 10305,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/metal-arm64.raw.zst.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha256sum.txt",
+    "size": 2298,
+    "downloads": 849,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha256sum.txt.bundle",
+    "size": 10395,
+    "downloads": 765,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha256sum.txt.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha512sum.txt",
+    "size": 3962,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha512sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "sha512sum.txt.bundle",
+    "size": 10438,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/sha512sum.txt.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-amd64.spdx.json",
+    "size": 801125,
+    "downloads": 2,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-amd64.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-amd64.spdx.json.bundle",
+    "size": 10305,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-amd64.spdx.json.bundle",
+    "kind": "checksum",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-arm64.spdx.json",
+    "size": 801099,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-arm64.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-arm64.spdx.json.bundle",
+    "size": 10199,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-arm64.spdx.json.bundle",
+    "kind": "checksum",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-container-amd64.spdx.json",
+    "size": 799465,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-amd64.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-container-amd64.spdx.json.bundle",
+    "size": 10117,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-amd64.spdx.json.bundle",
+    "kind": "checksum",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-container-arm64.spdx.json",
+    "size": 799439,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-arm64.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talos-container-arm64.spdx.json.bundle",
+    "size": 10399,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talos-container-arm64.spdx.json.bundle",
+    "kind": "checksum",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-cni-bundle-amd64.tar.gz",
+    "size": 7519132,
+    "downloads": 403,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "talosctl-cni-bundle-amd64.tar.gz.bundle",
+    "size": 10493,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-amd64.tar.gz.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-cni-bundle-arm64.tar.gz",
+    "size": 6753028,
+    "downloads": 2,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "talosctl-cni-bundle-arm64.tar.gz.bundle",
+    "size": 10105,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-cni-bundle-arm64.tar.gz.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-darwin-amd64",
+    "size": 128196400,
+    "downloads": 4,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-darwin-amd64.bundle",
+    "size": 10199,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-amd64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-darwin-arm64",
+    "size": 120689442,
+    "downloads": 44,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-darwin-arm64.bundle",
+    "size": 10152,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-darwin-arm64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-freebsd-amd64",
+    "size": 122126506,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-freebsd-amd64.bundle",
+    "size": 10258,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-amd64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-freebsd-arm64",
+    "size": 113901738,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-freebsd-arm64.bundle",
+    "size": 10493,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-freebsd-arm64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-amd64",
+    "size": 155988128,
+    "downloads": 1728,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-amd64.bundle",
+    "size": 10262,
+    "downloads": 4,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-amd64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-arm64",
+    "size": 145096864,
+    "downloads": 25,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-arm64.bundle",
+    "size": 10250,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-arm64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-armv7",
+    "size": 118227104,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-armv7",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-armv7.bundle",
+    "size": 10297,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-armv7.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-riscv64",
+    "size": 137822368,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-riscv64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-linux-riscv64.bundle",
+    "size": 10434,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-linux-riscv64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-windows-amd64.exe",
+    "size": 125062144,
+    "downloads": 10,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-amd64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "talosctl-windows-amd64.exe.bundle",
+    "size": 10203,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-amd64.exe.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "talosctl-windows-arm64.exe",
+    "size": 115214336,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-arm64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "talosctl-windows-arm64.exe.bundle",
+    "size": 10258,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/talosctl-windows-arm64.exe.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "vmlinuz-amd64",
+    "size": 20115968,
+    "downloads": 4,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-amd64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "vmlinuz-amd64.bundle",
+    "size": 10305,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-amd64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "vmlinuz-arm64",
+    "size": 20152832,
+    "downloads": 2,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-arm64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "vmlinuz-arm64.bundle",
+    "size": 10254,
+    "downloads": 1,
+    "url": "https://github.com/siderolabs/talos/releases/download/v1.15.0-beta.1/vmlinuz-arm64.bundle",
+    "kind": "metadata",
+    "format": "bundle",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

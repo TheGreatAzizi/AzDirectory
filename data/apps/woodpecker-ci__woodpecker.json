@@ -38,719 +38,6 @@
  "created_at": "2019-04-03T18:06:38Z",
  "updated_at": "2026-12-01T10:53:44Z",
  "pushed_at": "2026-12-01T07:29:24Z",
- "releases_count": 30,
- "assets_count": 759,
- "total_downloads": 169270,
- "platforms": [
-  "windows",
-  "linux",
-  "macos",
-  "bsd"
- ],
- "formats": [
-  "deb",
-  "rpm",
-  "tar.gz",
-  "zip"
- ],
- "arches": [
-  "arm",
-  "arm64",
-  "riscv64",
-  "x86_64"
- ],
- "platform_formats": {
-  "bsd": [
-   "tar.gz"
-  ],
-  "linux": [
-   "deb",
-   "rpm",
-   "tar.gz"
-  ],
-  "macos": [
-   "tar.gz"
-  ],
-  "windows": [
-   "zip"
-  ]
- },
- "platform_arches": {
-  "bsd": [
-   "arm64",
-   "x86_64"
-  ],
-  "linux": [
-   "arm",
-   "arm64",
-   "riscv64",
-   "x86_64"
-  ],
-  "macos": [
-   "arm64",
-   "x86_64"
-  ],
-  "windows": [
-   "x86_64"
-  ]
- },
- "latest_release": {
-  "tag": "v3.21.0",
-  "name": "3.21.0",
-  "published_at": "2026-11-25T12:54:23Z",
-  "prerelease": false,
-  "url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.21.0",
-  "assets": [
-   {
-    "name": "agent.spdx.json",
-    "size": 96366,
-    "downloads": 9,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/agent.spdx.json",
-    "kind": "checksum",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "checksums.txt",
-    "size": 3698,
-    "downloads": 262,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/checksums.txt",
-    "kind": "checksum",
-    "format": "txt",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "cli.spdx.json",
-    "size": 148688,
-    "downloads": 7,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/cli.spdx.json",
-    "kind": "checksum",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "server.spdx.json",
-    "size": 315185,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/server.spdx.json",
-    "kind": "checksum",
-    "format": "json",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-agent-3.21.0-1.x86_64.rpm",
-    "size": 17549269,
-    "downloads": 23,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent-3.21.0-1.x86_64.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-agent_3.21.0_amd64.deb",
-    "size": 17278918,
-    "downloads": 101,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_3.21.0_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-agent_darwin_amd64.tar.gz",
-    "size": 16847235,
-    "downloads": 19,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_darwin_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_darwin_arm64.tar.gz",
-    "size": 15328509,
-    "downloads": 61,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_darwin_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_freebsd_amd64.tar.gz",
-    "size": 16364451,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_freebsd_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_freebsd_arm64.tar.gz",
-    "size": 14396611,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_freebsd_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_linux_amd64.tar.gz",
-    "size": 16399211,
-    "downloads": 159,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_linux_arm.tar.gz",
-    "size": 15310321,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_arm.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_linux_arm64.tar.gz",
-    "size": 14426484,
-    "downloads": 36,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_linux_riscv64.tar.gz",
-    "size": 15327729,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_riscv64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "riscv64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_openbsd_amd64.tar.gz",
-    "size": 16362835,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_openbsd_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_openbsd_arm64.tar.gz",
-    "size": 14395806,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_openbsd_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-agent_windows_amd64.zip",
-    "size": 16895264,
-    "downloads": 44,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_windows_amd64.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli-3.21.0-1.x86_64.rpm",
-    "size": 22786490,
-    "downloads": 39,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli-3.21.0-1.x86_64.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-cli_3.21.0_amd64.deb",
-    "size": 22499258,
-    "downloads": 46,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_3.21.0_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-cli_darwin_amd64.tar.gz",
-    "size": 21736267,
-    "downloads": 17,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_darwin_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_darwin_arm64.tar.gz",
-    "size": 19767252,
-    "downloads": 99,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_darwin_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "macos"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_freebsd_amd64.tar.gz",
-    "size": 21201678,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_freebsd_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_freebsd_arm64.tar.gz",
-    "size": 18672628,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_freebsd_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_linux_amd64.tar.gz",
-    "size": 21387681,
-    "downloads": 728,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_linux_arm.tar.gz",
-    "size": 20037770,
-    "downloads": 8,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_arm.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_linux_arm64.tar.gz",
-    "size": 18844129,
-    "downloads": 47,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_linux_riscv64.tar.gz",
-    "size": 20047166,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_riscv64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "riscv64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_openbsd_amd64.tar.gz",
-    "size": 21273758,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_openbsd_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_openbsd_arm64.tar.gz",
-    "size": 18736287,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_openbsd_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-cli_windows_amd64.zip",
-    "size": 21762515,
-    "downloads": 46,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_windows_amd64.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-server-3.21.0-1.x86_64.rpm",
-    "size": 21743098,
-    "downloads": 22,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server-3.21.0-1.x86_64.rpm",
-    "kind": "package",
-    "format": "rpm",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-server_3.21.0_amd64.deb",
-    "size": 21535958,
-    "downloads": 43,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_3.21.0_amd64.deb",
-    "kind": "package",
-    "format": "deb",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "woodpecker-server_freebsd_amd64.tar.gz",
-    "size": 20496504,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_freebsd_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "bsd"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-server_linux_amd64.tar.gz",
-    "size": 20698070,
-    "downloads": 128,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_amd64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-server_linux_arm64.tar.gz",
-    "size": 18869781,
-    "downloads": 22,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_arm64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "arm64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-server_linux_riscv64.tar.gz",
-    "size": 19632279,
-    "downloads": 6,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_riscv64.tar.gz",
-    "kind": "archive",
-    "format": "tar.gz",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "riscv64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-server_windows_amd64.zip",
-    "size": 20376895,
-    "downloads": 14,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_windows_amd64.zip",
-    "kind": "archive",
-    "format": "zip",
-    "platforms": [
-     "windows"
-    ],
-    "arches": [
-     "x86_64"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "woodpecker-src.tar.gz",
-    "size": 41602495,
-    "downloads": 43,
-    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-src.tar.gz",
-    "kind": "source",
-    "format": "tar.gz",
-    "platforms": [
-     "source"
-    ],
-    "arches": [],
-    "is_binary": false,
-    "notes": [
-     "source archive"
-    ]
-   }
-  ]
- },
- "first_release_at": "2025-02-13T14:32:57Z",
- "last_release_at": "2026-11-25T12:54:23Z",
  "releases": [
   {
    "tag": "v3.21.0",
@@ -2699,19 +1986,6 @@
    "published_at": "2026-10-07T18:04:00Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.19.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "bsd",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 33,
    "assets": [
     "woodpecker-agent-3.19.0-1.x86_64.rpm",
     "woodpecker-agent_3.19.0_amd64.deb",
@@ -2746,14 +2020,7 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
-  },
-  {
-   "tag": "v3.18.1",
-   "name": "3.18.1",
-   "published_at": "2026-09-08T23:35:40Z",
-   "prerelease": false,
-   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.18.1",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -2761,12 +2028,19 @@
     "windows"
    ],
    "formats": [
-    "rpm",
     "deb",
+    "rpm",
     "tar.gz",
     "zip"
    ],
-   "asset_count": 33,
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.18.1",
+   "name": "3.18.1",
+   "published_at": "2026-09-08T23:35:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.18.1",
    "assets": [
     "woodpecker-agent-3.18.1-1.x86_64.rpm",
     "woodpecker-agent_3.18.1_amd64.deb",
@@ -2801,14 +2075,7 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
-  },
-  {
-   "tag": "v3.18.0",
-   "name": "3.18.0",
-   "published_at": "2026-08-24T09:38:02Z",
-   "prerelease": false,
-   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.18.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -2816,12 +2083,19 @@
     "windows"
    ],
    "formats": [
-    "rpm",
     "deb",
+    "rpm",
     "tar.gz",
     "zip"
    ],
-   "asset_count": 33,
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.18.0",
+   "name": "3.18.0",
+   "published_at": "2026-08-24T09:38:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.18.0",
    "assets": [
     "woodpecker-agent-3.18.0-1.x86_64.rpm",
     "woodpecker-agent_3.18.0_amd64.deb",
@@ -2856,14 +2130,7 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
-  },
-  {
-   "tag": "v3.17.0",
-   "name": "3.17.0",
-   "published_at": "2026-07-31T14:08:56Z",
-   "prerelease": false,
-   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.17.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -2871,12 +2138,19 @@
     "windows"
    ],
    "formats": [
-    "rpm",
     "deb",
+    "rpm",
     "tar.gz",
     "zip"
    ],
-   "asset_count": 33,
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.17.0",
+   "name": "3.17.0",
+   "published_at": "2026-07-31T14:08:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.17.0",
    "assets": [
     "woodpecker-agent-3.17.0-1.x86_64.rpm",
     "woodpecker-agent_3.17.0_amd64.deb",
@@ -2911,14 +2185,7 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
-  },
-  {
-   "tag": "v3.16.0",
-   "name": "3.16.0",
-   "published_at": "2026-06-27T11:45:43Z",
-   "prerelease": false,
-   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.16.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -2926,12 +2193,19 @@
     "windows"
    ],
    "formats": [
-    "rpm",
     "deb",
+    "rpm",
     "tar.gz",
     "zip"
    ],
-   "asset_count": 33,
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.16.0",
+   "name": "3.16.0",
+   "published_at": "2026-06-27T11:45:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.16.0",
    "assets": [
     "woodpecker-agent-3.16.0-1.x86_64.rpm",
     "woodpecker-agent_3.16.0_amd64.deb",
@@ -2966,14 +2240,7 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
-  },
-  {
-   "tag": "v3.15.0",
-   "name": "3.15.0",
-   "published_at": "2026-05-28T10:40:37Z",
-   "prerelease": false,
-   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.15.0",
+   ],
    "platforms": [
     "linux",
     "macos",
@@ -2981,12 +2248,19 @@
     "windows"
    ],
    "formats": [
-    "rpm",
     "deb",
+    "rpm",
     "tar.gz",
     "zip"
    ],
-   "asset_count": 33,
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.15.0",
+   "name": "3.15.0",
+   "published_at": "2026-05-28T10:40:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.15.0",
    "assets": [
     "woodpecker-agent-3.15.0-1.x86_64.rpm",
     "woodpecker-agent_3.15.0_amd64.deb",
@@ -3021,7 +2295,20 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "bsd",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.14.1",
@@ -3029,18 +2316,6 @@
    "published_at": "2026-05-12T11:09:19Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.14.1",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.14.1-1.x86_64.rpm",
     "woodpecker-agent_3.14.1_amd64.deb",
@@ -3066,7 +2341,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.14.0",
@@ -3074,18 +2361,6 @@
    "published_at": "2026-05-01T09:28:41Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.14.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.14.0-1.x86_64.rpm",
     "woodpecker-agent_3.14.0_amd64.deb",
@@ -3111,7 +2386,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.14.0-rc.2",
@@ -3119,18 +2406,6 @@
    "published_at": "2026-04-27T12:52:05Z",
    "prerelease": true,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.14.0-rc.2",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.14.0.rc.2-1.x86_64.rpm",
     "woodpecker-agent_3.14.0.rc.2_amd64.deb",
@@ -3156,7 +2431,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.14.0-rc.1",
@@ -3164,18 +2451,6 @@
    "published_at": "2026-04-15T10:18:01Z",
    "prerelease": true,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.14.0-rc.1",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.14.0.rc.1-1.x86_64.rpm",
     "woodpecker-agent_3.14.0.rc.1_amd64.deb",
@@ -3201,7 +2476,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.14.0-rc.0",
@@ -3209,18 +2496,6 @@
    "published_at": "2026-04-01T13:00:08Z",
    "prerelease": true,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.14.0-rc.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.14.0.rc.0-1.x86_64.rpm",
     "woodpecker-agent_3.14.0.rc.0_amd64.deb",
@@ -3246,7 +2521,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.13.0",
@@ -3254,18 +2541,6 @@
    "published_at": "2026-01-14T12:26:17Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.13.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.13.0.x86_64.rpm",
     "woodpecker-agent_3.13.0_amd64.deb",
@@ -3291,7 +2566,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.12.0",
@@ -3299,18 +2586,6 @@
    "published_at": "2025-11-18T17:26:23Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.12.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 24,
    "assets": [
     "woodpecker-agent-3.12.0.x86_64.rpm",
     "woodpecker-agent_3.12.0_amd64.deb",
@@ -3336,7 +2611,19 @@
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_linux_riscv64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.11.0",
@@ -3344,18 +2631,6 @@
    "published_at": "2025-10-19T16:18:16Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.11.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.11.0.x86_64.rpm",
     "woodpecker-agent_3.11.0_amd64.deb",
@@ -3378,7 +2653,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.11.0-rc.0",
@@ -3386,18 +2673,6 @@
    "published_at": "2025-10-02T06:17:53Z",
    "prerelease": true,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.11.0-rc.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.11.0.rc.0.x86_64.rpm",
     "woodpecker-agent_3.11.0.rc.0_amd64.deb",
@@ -3420,7 +2695,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.10.0",
@@ -3428,18 +2715,6 @@
    "published_at": "2025-09-28T20:18:08Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.10.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.10.0.x86_64.rpm",
     "woodpecker-agent_3.10.0_amd64.deb",
@@ -3462,7 +2737,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.9.0",
@@ -3470,18 +2757,6 @@
    "published_at": "2025-08-20T20:54:28Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.9.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.9.0.x86_64.rpm",
     "woodpecker-agent_3.9.0_amd64.deb",
@@ -3504,7 +2779,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.8.0",
@@ -3512,18 +2799,6 @@
    "published_at": "2025-07-05T07:43:20Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.8.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.8.0.x86_64.rpm",
     "woodpecker-agent_3.8.0_amd64.deb",
@@ -3546,7 +2821,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.7.0",
@@ -3554,18 +2841,6 @@
    "published_at": "2025-06-06T16:53:32Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.7.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.7.0.x86_64.rpm",
     "woodpecker-agent_3.7.0_amd64.deb",
@@ -3588,7 +2863,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.6.0",
@@ -3596,18 +2883,6 @@
    "published_at": "2025-05-07T11:48:39Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.6.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.6.0.x86_64.rpm",
     "woodpecker-agent_3.6.0_amd64.deb",
@@ -3630,7 +2905,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.5.2",
@@ -3638,18 +2925,6 @@
    "published_at": "2025-04-15T20:13:31Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.5.2",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.5.2.x86_64.rpm",
     "woodpecker-agent_3.5.2_amd64.deb",
@@ -3672,7 +2947,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.5.1",
@@ -3680,18 +2967,6 @@
    "published_at": "2025-04-04T09:24:22Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.5.1",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.5.1.x86_64.rpm",
     "woodpecker-agent_3.5.1_amd64.deb",
@@ -3714,7 +2989,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.5.0",
@@ -3722,18 +3009,6 @@
    "published_at": "2025-04-02T18:51:18Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.5.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.5.0.x86_64.rpm",
     "woodpecker-agent_3.5.0_amd64.deb",
@@ -3756,7 +3031,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.4.0",
@@ -3764,18 +3051,6 @@
    "published_at": "2025-03-17T19:14:54Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.4.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.4.0.x86_64.rpm",
     "woodpecker-agent_3.4.0_amd64.deb",
@@ -3798,7 +3073,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.3.0",
@@ -3806,18 +3093,6 @@
    "published_at": "2025-03-04T15:50:39Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.3.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.3.0.x86_64.rpm",
     "woodpecker-agent_3.3.0_amd64.deb",
@@ -3840,7 +3115,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.2.0",
@@ -3848,18 +3135,6 @@
    "published_at": "2025-02-26T21:09:18Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.2.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.2.0.x86_64.rpm",
     "woodpecker-agent_3.2.0_amd64.deb",
@@ -3882,7 +3157,19 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   },
   {
    "tag": "v3.1.0",
@@ -3890,18 +3177,6 @@
    "published_at": "2025-02-13T14:32:57Z",
    "prerelease": false,
    "html_url": "https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.1.0",
-   "platforms": [
-    "linux",
-    "macos",
-    "windows"
-   ],
-   "formats": [
-    "rpm",
-    "deb",
-    "tar.gz",
-    "zip"
-   ],
-   "asset_count": 21,
    "assets": [
     "woodpecker-agent-3.1.0.x86_64.rpm",
     "woodpecker-agent_3.1.0_amd64.deb",
@@ -3924,7 +3199,732 @@
     "woodpecker-server_linux_amd64.tar.gz",
     "woodpecker-server_linux_arm64.tar.gz",
     "woodpecker-server_windows_amd64.zip"
-   ]
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
   }
- ]
+ ],
+ "releases_count": 30,
+ "first_release_at": "2025-02-13T14:32:57Z",
+ "assets_count": 759,
+ "total_downloads": 169270,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "bsd"
+ ],
+ "formats": [
+  "deb",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "riscv64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "bsd": [
+   "tar.gz"
+  ],
+  "linux": [
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "bsd": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-25T12:54:23Z",
+ "latest_release": {
+  "tag": "v3.21.0",
+  "name": "3.21.0",
+  "published_at": "2026-11-25T12:54:23Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "agent.spdx.json",
+    "size": 96366,
+    "downloads": 9,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/agent.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "checksums.txt",
+    "size": 3698,
+    "downloads": 262,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "cli.spdx.json",
+    "size": 148688,
+    "downloads": 7,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/cli.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "server.spdx.json",
+    "size": 315185,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/server.spdx.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-agent-3.21.0-1.x86_64.rpm",
+    "size": 17549269,
+    "downloads": 23,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent-3.21.0-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-agent_3.21.0_amd64.deb",
+    "size": 17278918,
+    "downloads": 101,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_3.21.0_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-agent_darwin_amd64.tar.gz",
+    "size": 16847235,
+    "downloads": 19,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_darwin_arm64.tar.gz",
+    "size": 15328509,
+    "downloads": 61,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_freebsd_amd64.tar.gz",
+    "size": 16364451,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_freebsd_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_freebsd_arm64.tar.gz",
+    "size": 14396611,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_freebsd_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_linux_amd64.tar.gz",
+    "size": 16399211,
+    "downloads": 159,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_linux_arm.tar.gz",
+    "size": 15310321,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_arm.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_linux_arm64.tar.gz",
+    "size": 14426484,
+    "downloads": 36,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_linux_riscv64.tar.gz",
+    "size": 15327729,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_linux_riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_openbsd_amd64.tar.gz",
+    "size": 16362835,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_openbsd_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_openbsd_arm64.tar.gz",
+    "size": 14395806,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_openbsd_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-agent_windows_amd64.zip",
+    "size": 16895264,
+    "downloads": 44,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-agent_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli-3.21.0-1.x86_64.rpm",
+    "size": 22786490,
+    "downloads": 39,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli-3.21.0-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-cli_3.21.0_amd64.deb",
+    "size": 22499258,
+    "downloads": 46,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_3.21.0_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-cli_darwin_amd64.tar.gz",
+    "size": 21736267,
+    "downloads": 17,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_darwin_arm64.tar.gz",
+    "size": 19767252,
+    "downloads": 99,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_freebsd_amd64.tar.gz",
+    "size": 21201678,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_freebsd_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_freebsd_arm64.tar.gz",
+    "size": 18672628,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_freebsd_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_linux_amd64.tar.gz",
+    "size": 21387681,
+    "downloads": 728,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_linux_arm.tar.gz",
+    "size": 20037770,
+    "downloads": 8,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_arm.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_linux_arm64.tar.gz",
+    "size": 18844129,
+    "downloads": 47,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_linux_riscv64.tar.gz",
+    "size": 20047166,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_linux_riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_openbsd_amd64.tar.gz",
+    "size": 21273758,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_openbsd_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_openbsd_arm64.tar.gz",
+    "size": 18736287,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_openbsd_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-cli_windows_amd64.zip",
+    "size": 21762515,
+    "downloads": 46,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-cli_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-server-3.21.0-1.x86_64.rpm",
+    "size": 21743098,
+    "downloads": 22,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server-3.21.0-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-server_3.21.0_amd64.deb",
+    "size": 21535958,
+    "downloads": 43,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_3.21.0_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "woodpecker-server_freebsd_amd64.tar.gz",
+    "size": 20496504,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_freebsd_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-server_linux_amd64.tar.gz",
+    "size": 20698070,
+    "downloads": 128,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-server_linux_arm64.tar.gz",
+    "size": 18869781,
+    "downloads": 22,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-server_linux_riscv64.tar.gz",
+    "size": 19632279,
+    "downloads": 6,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_linux_riscv64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-server_windows_amd64.zip",
+    "size": 20376895,
+    "downloads": 14,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-server_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "woodpecker-src.tar.gz",
+    "size": 41602495,
+    "downloads": 43,
+    "url": "https://github.com/woodpecker-ci/woodpecker/releases/download/v3.21.0/woodpecker-src.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   }
+  ]
+ }
 }
