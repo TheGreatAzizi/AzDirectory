@@ -628,7 +628,7 @@ def render_app_page(
       </div>
     </div>
     <div class="app-hero-actions">
-      <a class="btn btn-primary" href="{esc(latest.get('url', repo_url))}" rel="noopener" target="_blank">Latest release</a>
+      <a class="btn btn-primary" href="{esc(latest.get('url') or repo_url)}" rel="noopener" target="_blank">Latest release</a>
       <a class="btn" href="{esc(repo_url)}" rel="noopener" target="_blank">Repository</a>
       {f'<a class="btn btn-ghost" href="{esc(homepage)}" rel="noopener" target="_blank">Website</a>' if homepage else ''}
     </div>

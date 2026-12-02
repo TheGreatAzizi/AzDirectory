@@ -210,7 +210,10 @@ def reclassify_record(record: dict[str, Any], original: dict[str, Any] | None = 
             "name": latest.get("name", ""),
             "published_at": latest.get("published_at"),
             "prerelease": latest.get("prerelease", False),
-            "url": latest.get("url", ""),
+            # Releases store the tag URL as ``html_url``; ``latest_release``
+            # used to publish its own ``url``.  Fall back through both so the
+            # "Latest release" button on the app page never ends up empty.
+            "url": latest.get("url") or latest.get("html_url") or record.get("repo_url", ""),
             "assets": latest.get("assets", []),
         }
     return record
