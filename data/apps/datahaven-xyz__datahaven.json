@@ -1,0 +1,677 @@
+{
+ "slug": "datahaven-xyz-datahaven",
+ "id": "datahaven-xyz/datahaven",
+ "name": "datahaven",
+ "repo_name": "datahaven",
+ "owner": "datahaven-xyz",
+ "description": "An EVM compatible Substrate chain, powered by StorageHub and secured by EigenLayer",
+ "homepage": "https://datahaven.xyz/",
+ "repo_url": "https://github.com/datahaven-xyz/datahaven",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/207200851?v=4",
+ "icon_url": "https://github.com/datahaven-xyz.png?size=200",
+ "stars": 7860,
+ "forks": 143,
+ "watchers": 27,
+ "open_issues": 1,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "ai-agents",
+  "blockchain",
+  "decentralized",
+  "eigenlayer",
+  "eigenlayer-avs",
+  "ethereum",
+  "privacy",
+  "storage"
+ ],
+ "tags": [
+  "ai-agents",
+  "blockchain",
+  "decentralized",
+  "eigenlayer",
+  "eigenlayer-avs",
+  "ethereum",
+  "privacy",
+  "storage"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2025-03-06T14:35:59Z",
+ "updated_at": "2026-12-01T14:00:24Z",
+ "pushed_at": "2026-04-17T12:27:11Z",
+ "releases_count": 30,
+ "assets_count": 22,
+ "total_downloads": 102,
+ "platforms": [
+  "web"
+ ],
+ "formats": [
+  "wasm"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "web": [
+   "wasm"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "RT1400",
+  "name": "Runtime RT1400",
+  "published_at": "2026-03-12T10:36:10Z",
+  "prerelease": false,
+  "url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1400",
+  "assets": [
+   {
+    "name": "stagenet-runtime-1400.srtool-digest.json",
+    "size": 8683,
+    "downloads": 9,
+    "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/stagenet-runtime-1400.srtool-digest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "stagenet-runtime-1400.wasm",
+    "size": 1917848,
+    "downloads": 11,
+    "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/stagenet-runtime-1400.wasm",
+    "kind": "executable",
+    "format": "wasm",
+    "platforms": [
+     "web"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "testnet-runtime-1400.srtool-digest.json",
+    "size": 8666,
+    "downloads": 10,
+    "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/testnet-runtime-1400.srtool-digest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "testnet-runtime-1400.wasm",
+    "size": 1919003,
+    "downloads": 8,
+    "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/testnet-runtime-1400.wasm",
+    "kind": "executable",
+    "format": "wasm",
+    "platforms": [
+     "web"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-12-03T19:56:46Z",
+ "last_release_at": "2026-03-12T10:36:10Z",
+ "releases": [
+  {
+   "tag": "RT1400",
+   "name": "Runtime RT1400",
+   "published_at": "2026-03-12T10:36:10Z",
+   "created_at": "2026-03-04T13:31:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1400",
+   "body": "### DataHaven RT1400 runtime release - Stagenet & Testnet environments only This runtime release brings incremental improvements in the validator rewards & slashing core mechanics. ## Runtimes ### Stagenet ``` ✨ spec_version : 1400 🏋 size : 1917848 #️⃣ sha256 : 0x1a324022069b7499b8d0a080173de8de11a0632aec8d87dd1b8470b0f73417fd #️⃣ blake2-256 : 0xb8914f35f930d291acdec60740bc5435d1f76d17ba570f0919960517174bd7ca 🗳️ proposal (authorizeUpgrade) : 0xb251415411e58200420d6a23337f29aef9f8b4d0f14623012dda992f8d67ec78 ``` ### Testnet ``` ✨ spec_version : 1400 🏋 size : 1919003 #️⃣ sha256 : 0x2da7b8a98099d2186459a587d7e73b4e81c7f0d14fe906dd3b76ccef48fb77cf #️⃣ blake2-256 : 0xc852e7a3673598acf70ad5ae4821f96c9db689978a62719819b73647ce609862 🗳️ proposal (authorizeUpgrade) : 0xdbe89a3c2bd0a4e16076034b1a4d6d722575b4f368572aa48cc744612eadf19d ``` ## Build information WASM runtime built using `rustc 1.88.0 (6b00bc388 2025-06-23)` ## Changes * fix: 🩹 use post-treasury-split amount in AVS rewards message (#459) * feat: 🏁 pallet grandpa benchmarking (#442) * feat(slashes): ✨ typed offence kinds, Perbill-to-WAD conversion, historical filtering, and liveness E2E test (#447) ## Dependency changes DataHaven…",
+   "assets": [
+    {
+     "name": "stagenet-runtime-1400.srtool-digest.json",
+     "size": 8683,
+     "downloads": 9,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/stagenet-runtime-1400.srtool-digest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "stagenet-runtime-1400.wasm",
+     "size": 1917848,
+     "downloads": 11,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/stagenet-runtime-1400.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "testnet-runtime-1400.srtool-digest.json",
+     "size": 8666,
+     "downloads": 10,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/testnet-runtime-1400.srtool-digest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "testnet-runtime-1400.wasm",
+     "size": 1919003,
+     "downloads": 8,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1400/testnet-runtime-1400.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.26.0",
+   "name": "DataHaven v0.26.0",
+   "published_at": "2026-03-12T10:28:36Z",
+   "created_at": "2026-03-04T13:31:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.26.0",
+   "body": "### DataHaven v0.26.0 release - Stagenet & Testnet environments only The main highlight of this client release is the upgrade to the [StorageHub v0.4.3 release](https://github.com/Moonsong-Labs/storage-hub/releases/tag/v0.4.3). ## DataHaven Changes * fix: :bug: wire `trusted_msps` only when the provider is a BSP by @TDemeco in https://github.com/datahaven-xyz/datahaven/pull/458 * build: ⬆️ upgrade to StorageHub v0.4.3 by @TDemeco in https://github.com/datahaven-xyz/datahaven/pull/468 ## StorageHub Changes StorageHub v0.4.3 is a focused **bug-fix release** that resolves a **repeated fingerprint upload issue** affecting MSPs. When an MSP already stored a file and received a second upload request for a different file key sharing the same fingerprint, the deduplication logic incorrectly rejected the upload because no new chunks were inserted (resulting in `chunks_count` of 0). The fix makes the file fingerprint the authoritative indicator of file completeness in file storage, relegating chunk count to progress tracking only. An integration test covering the scenario has been added. See the full release notes at [StorageHub v0.4.3 release](https://github.com/Moonsong-Labs/storage-hub/r…",
+   "assets": [
+    {
+     "name": "datahaven-node",
+     "size": 106965832,
+     "downloads": 248,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/v0.26.0/datahaven-node",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "datahaven-node-skylake",
+     "size": 107491904,
+     "downloads": 245,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/v0.26.0/datahaven-node-skylake",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "datahaven-node-znver3",
+     "size": 107674304,
+     "downloads": 246,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/v0.26.0/datahaven-node-znver3",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "RT1300",
+   "name": "Runtime RT1300",
+   "published_at": "2026-02-26T09:23:42Z",
+   "created_at": "2026-02-25T13:44:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1300",
+   "body": "### DataHaven RT1300 runtime release - Stagenet & Testnet environments only This runtime release brings incremental improvements for the integration with EigenLayer, specifically regarding the validator set update flow. ## Runtimes ### Stagenet ``` ✨ spec_version : 1300 🏋 size : 1915005 #️⃣ sha256 : 0xde0ee076c0a0e899f946749d771cb22a72801dc284b95391f7128155876885e6 #️⃣ blake2-256 : 0x5d2b0482495cfd3e6d6863937725871d20795d66fc82f96b2cd915a72f362e5d 🗳️ proposal (authorizeUpgrade) : 0x9c65594321ab3c06656ff288a3ab556802b8da686119306bbf18c96663a68bd6 ``` ### Testnet ``` ✨ spec_version : 1300 🏋 size : 1916466 #️⃣ sha256 : 0xf40a591ef99cbba728bff7d15a07106d6a695408dd8498f42f4f93bac1968cb9 #️⃣ blake2-256 : 0x0ac61e7482c316f7345aab456fce2d2473ff713ec46cdecbbd333b2034d9b929 🗳️ proposal (authorizeUpgrade) : 0x200f2f8c3ff2b24859ddc8a32ed503df580dd9cd61c008c60a917ef2e7ee03b4 ``` ## Build information WASM runtime built using `rustc 1.88.0 (6b00bc388 2025-06-23)` ## Changes * feat: automated validator set submission with era targeting by @ahmadkaouk in https://github.com/datahaven-xyz/datahaven/pull/433 ## Dependency changes DataHaven: https://github.com/datahaven-xyz/datahaven/compare/RT1200...…",
+   "assets": [
+    {
+     "name": "stagenet-runtime-1300.srtool-digest.json",
+     "size": 8683,
+     "downloads": 6,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1300/stagenet-runtime-1300.srtool-digest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "stagenet-runtime-1300.wasm",
+     "size": 1915005,
+     "downloads": 5,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1300/stagenet-runtime-1300.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "testnet-runtime-1300.srtool-digest.json",
+     "size": 8666,
+     "downloads": 5,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1300/testnet-runtime-1300.srtool-digest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "testnet-runtime-1300.wasm",
+     "size": 1916466,
+     "downloads": 5,
+     "url": "https://github.com/datahaven-xyz/datahaven/releases/download/RT1300/testnet-runtime-1300.wasm",
+     "kind": "executable",
+     "format": "wasm",
+     "platforms": [
+      "web"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.25.0",
+   "name": "DataHaven v0.25.0",
+   "published_at": "2026-02-25T12:44:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.25.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.24.0",
+   "name": "DataHaven v0.24.0",
+   "published_at": "2026-02-16T11:02:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.24.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT1200",
+   "name": "Runtime RT1200",
+   "published_at": "2026-02-10T12:04:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1200",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-1200.wasm",
+    "testnet-runtime-1200.wasm"
+   ]
+  },
+  {
+   "tag": "v0.23.0",
+   "name": "DataHaven v0.23.0",
+   "published_at": "2026-02-10T10:48:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.23.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.22.0",
+   "name": "DataHaven v0.22.0",
+   "published_at": "2026-02-03T22:05:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.22.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT1100",
+   "name": "Runtime RT1100",
+   "published_at": "2026-02-02T18:15:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1100",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-1100.wasm",
+    "testnet-runtime-1100.wasm"
+   ]
+  },
+  {
+   "tag": "v0.21.0",
+   "name": "DataHaven v0.21.0",
+   "published_at": "2026-02-02T12:04:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.21.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT1000",
+   "name": "Runtime RT1000",
+   "published_at": "2026-01-23T20:12:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT1000",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-1000.wasm",
+    "testnet-runtime-1000.wasm"
+   ]
+  },
+  {
+   "tag": "v0.20.0",
+   "name": "DataHaven v0.20.0",
+   "published_at": "2026-01-23T20:02:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.20.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.13.1",
+   "name": "DataHaven v0.13.1",
+   "published_at": "2026-01-23T19:55:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.13.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.11.2",
+   "name": "DataHaven v0.11.2",
+   "published_at": "2026-01-23T19:49:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.11.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT840",
+   "name": "Runtime RT840",
+   "published_at": "2026-01-20T10:29:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT840",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-840.wasm",
+    "testnet-runtime-840.wasm"
+   ]
+  },
+  {
+   "tag": "v0.13.0",
+   "name": "DataHaven v0.13.0",
+   "published_at": "2026-01-14T15:58:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.13.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT910",
+   "name": "Runtime RT910",
+   "published_at": "2026-01-14T15:49:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT910",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-910.wasm",
+    "testnet-runtime-910.wasm"
+   ]
+  },
+  {
+   "tag": "v0.11.1",
+   "name": "DataHaven v0.11.1",
+   "published_at": "2026-01-13T14:19:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.11.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.12.0",
+   "name": "DataHaven v0.12.0",
+   "published_at": "2026-01-09T10:17:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.12.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.11.0",
+   "name": "DataHaven v0.11.0",
+   "published_at": "2026-01-04T16:31:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.11.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "DataHaven v0.10.0",
+   "published_at": "2025-12-30T12:08:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.10.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT900",
+   "name": "Runtime RT900",
+   "published_at": "2025-12-16T21:18:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT900",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-900.wasm",
+    "testnet-runtime-900.wasm"
+   ]
+  },
+  {
+   "tag": "RT830",
+   "name": "Runtime RT830",
+   "published_at": "2025-12-16T21:07:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT830",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-830.wasm",
+    "testnet-runtime-830.wasm"
+   ]
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "DataHaven v0.9.0",
+   "published_at": "2025-12-16T20:59:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.9.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT820",
+   "name": "Runtime RT820",
+   "published_at": "2025-12-09T15:30:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT820",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-820.wasm",
+    "testnet-runtime-820.wasm"
+   ]
+  },
+  {
+   "tag": "v0.8.4",
+   "name": "DataHaven v0.8.4",
+   "published_at": "2025-12-09T13:23:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.8.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "DataHaven v0.8.3",
+   "published_at": "2025-12-08T13:54:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.8.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "RT810",
+   "name": "Runtime RT810",
+   "published_at": "2025-12-04T21:38:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/RT810",
+   "platforms": [
+    "web"
+   ],
+   "formats": [
+    "wasm"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "stagenet-runtime-810.wasm",
+    "testnet-runtime-810.wasm"
+   ]
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "DataHaven v0.8.2",
+   "published_at": "2025-12-04T20:54:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.8.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "DataHaven v0.8.1",
+   "published_at": "2025-12-03T19:56:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/datahaven-xyz/datahaven/releases/tag/v0.8.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

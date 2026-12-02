@@ -1,0 +1,670 @@
+{
+ "slug": "memstechtips-winhance",
+ "id": "memstechtips/Winhance",
+ "name": "Winhance",
+ "repo_name": "Winhance",
+ "owner": "memstechtips",
+ "description": "Application designed to optimize, customize and enhance your Windows experience.",
+ "homepage": "",
+ "repo_url": "https://github.com/memstechtips/Winhance",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/172593213?v=4",
+ "icon_url": "https://github.com/memstechtips.png?size=200",
+ "stars": 15290,
+ "forks": 712,
+ "watchers": 90,
+ "open_issues": 8,
+ "language": "C#",
+ "license": "",
+ "topics": [
+  "autounattend",
+  "bloatware",
+  "bloatware-removal",
+  "cleanup",
+  "debloat",
+  "debloater",
+  "optimization",
+  "optimize",
+  "powershell",
+  "privacy",
+  "registry-tweaks",
+  "tweaks",
+  "windows",
+  "windows-10",
+  "windows-10-debloat",
+  "windows-10-optimization",
+  "windows-11",
+  "windows-11-debloat",
+  "windows-11-optimization",
+  "winui3"
+ ],
+ "tags": [
+  "autounattend",
+  "bloatware",
+  "bloatware-removal",
+  "cleanup",
+  "debloat",
+  "debloater",
+  "optimization",
+  "optimize",
+  "powershell",
+  "privacy",
+  "registry-tweaks",
+  "tweaks",
+  "windows",
+  "windows-10",
+  "windows-10-debloat",
+  "windows-10-optimization",
+  "windows-11",
+  "windows-11-debloat",
+  "windows-11-optimization",
+  "winui3"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2025-01-13T13:20:05Z",
+ "updated_at": "2026-12-02T16:54:58Z",
+ "pushed_at": "2026-12-02T10:15:21Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 2339705,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe",
+  "ps1"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "exe",
+   "ps1"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v26.11.27",
+  "name": "Winhance Release 28 v26.11.27",
+  "published_at": "2026-11-27T15:42:57Z",
+  "prerelease": false,
+  "url": "https://github.com/memstechtips/Winhance/releases/tag/v26.11.27",
+  "assets": [
+   {
+    "name": "Winhance.Installer.exe",
+    "size": 87175272,
+    "downloads": 43135,
+    "url": "https://github.com/memstechtips/Winhance/releases/download/v26.11.27/Winhance.Installer.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-02-17T20:53:57Z",
+ "last_release_at": "2026-11-27T15:42:57Z",
+ "releases": [
+  {
+   "tag": "v26.11.27",
+   "name": "Winhance Release 28 v26.11.27",
+   "published_at": "2026-11-27T15:42:57Z",
+   "created_at": "2026-11-27T15:36:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.11.27",
+   "body": "## What's new in Winhance Release 28 Build a bootable Windows USB, switch between settings profiles from the tray, and search the WinGet catalog without leaving Winhance. This release also rebuilds how Winhance reads, applies, and backs up your settings, so you can see when a value is custom instead of having it shown as the wrong option. ### Windows installation media (WIMUtil) - Build a bootable USB or save an ISO without installing `oscdimg`. Choose which Windows editions to keep and preselect the setup language. Choose WIM for a quicker build or ESD for a smaller image. The USB writer uses two partitions. USB flash drives are shown by default; listing USB hard drives is opt-in. - Service the Windows image offline, add the latest regular cumulative Windows update available for the media (excluding optional previews), and remove Edge from the image. WIMUtil shows time and disk-space estimates and tells you if a change has to run during Setup instead. Thanks @mfadlp1956 ([#446](https://github.com/memstechtips/Winhance/issues/446)), @sevsman ([#429](https://github.com/memstechtips/Winhance/issues/429)), @vasudev-gm ([#747](https://github.com/memstechtips/Winhance/issues/747)), and…",
+   "assets": [
+    {
+     "name": "Winhance.Installer.exe",
+     "size": 87175272,
+     "downloads": 43135,
+     "url": "https://github.com/memstechtips/Winhance/releases/download/v26.11.27/Winhance.Installer.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v26.06.12",
+   "name": "Winhance Release 27 v26.06.12",
+   "published_at": "2026-06-12T14:11:06Z",
+   "created_at": "2026-06-12T13:56:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.06.12",
+   "body": "## Changes in v26.06.12 ### Features - **Builder Mode** — build a Winhance config file or autounattend.xml without changing anything on the PC you're sitting at. Flip the new mode switcher to Builder, set everything the way you want it, and save the result as a Winhance config or an autounattend file ready for deployment on other machines. - **Sponsors & Supporters page** — the exit donation dialog is gone. In its place, an in-app page (heart icon or the More menu) recognizes the businesses and individual supporters who keep Winhance free. It works offline and is fully localized. - **Change History** — Winhance now keeps a receipt of everything it does. ChangeHistory.txt records every setting change (before and after values) and every app install or removal, with clear headers for config imports and bulk actions. Open it from the More menu. - **Hebrew language support** — Winhance is now available in 29 languages. - New Explorer customizations: desktop icon visibility toggles, This PC folder visibility, an icon cache size setting, and automatic thumbnail cache cleanup. - New \"All apps view\" setting for the redesigned Windows 11 Start menu, and the Windows 11 system tray icons sett…",
+   "assets": [
+    {
+     "name": "Winhance.Installer.exe",
+     "size": 64490888,
+     "downloads": 904962,
+     "url": "https://github.com/memstechtips/Winhance/releases/download/v26.06.12/Winhance.Installer.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v26.05.27-beta",
+   "name": "Winhance Release-Preview v26.05.27-beta",
+   "published_at": "2026-05-27T14:53:17Z",
+   "created_at": "2026-05-27T14:50:55Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.05.27-beta",
+   "body": "Beta build testing a workaround for the `CETCOMPAT` issue causing silent launch crashes on some Windows installs - see #648 and #356 for context. ## 📥 Installation Install directly from this release or run the code below in PowerShell (Admin): ```powershell irm \"https://raw.githubusercontent.com/memstechtips/Winhance/dev/Winhance-Beta.ps1\" | iex ```",
+   "assets": [
+    {
+     "name": "Winhance.Installer.Beta.exe",
+     "size": 64147440,
+     "downloads": 1890,
+     "url": "https://github.com/memstechtips/Winhance/releases/download/v26.05.27-beta/Winhance.Installer.Beta.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v26.05.22",
+   "name": "Winhance Release #26 v26.05.22",
+   "published_at": "2026-05-22T13:00:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.05.22",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.04.21",
+   "name": "Winhance Release #25 v26.04.21",
+   "published_at": "2026-04-21T12:02:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.04.21",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.04.17",
+   "name": "Winhance Release #24 v26.04.17",
+   "published_at": "2026-04-17T14:57:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.04.17",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.03.12",
+   "name": "Winhance Release #23 v26.03.12",
+   "published_at": "2026-03-12T12:35:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.03.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.03.11",
+   "name": "Winhance Release #22 v26.03.11",
+   "published_at": "2026-03-11T19:57:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.03.11",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.03.06",
+   "name": "Winhance Release #21 v26.03.06",
+   "published_at": "2026-03-06T15:19:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.03.06",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.02.20",
+   "name": "Winhance Release #20 v26.02.20",
+   "published_at": "2026-02-20T15:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.02.20",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.02.18",
+   "name": "Winhance Release #19 v26.02.18",
+   "published_at": "2026-02-18T16:24:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.02.18",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.02.17",
+   "name": "Winhance Release #18 v26.02.17",
+   "published_at": "2026-02-17T12:18:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.02.17",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.02.16-beta",
+   "name": "Winhance Release-Preview v26.02.16-beta",
+   "published_at": "2026-02-16T15:43:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.02.16-beta",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.Beta.exe"
+   ]
+  },
+  {
+   "tag": "v26.02.13",
+   "name": "Winhance Release #17 v26.02.13",
+   "published_at": "2026-02-13T16:37:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.02.13",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.01.26",
+   "name": "Winhance Release #16 v26.01.26",
+   "published_at": "2026-01-26T15:40:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.01.26",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.01.19",
+   "name": "Winhance Release #15 v26.01.19",
+   "published_at": "2026-01-19T16:13:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.01.19",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v26.01.12",
+   "name": "Winhance Release #14 v26.01.12",
+   "published_at": "2026-01-12T13:09:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v26.01.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.12.12",
+   "name": "Winhance Release #13 v25.12.12",
+   "published_at": "2025-12-12T14:10:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.12.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.12.05",
+   "name": "Winhance Release #12 v25.12.05",
+   "published_at": "2025-12-05T16:30:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.12.05",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.11.18",
+   "name": "Winhance Release #11 v25.11.18",
+   "published_at": "2025-11-18T12:30:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.11.18",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.11.12",
+   "name": "Winhance Release #10 v25.11.12",
+   "published_at": "2025-11-12T12:50:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.11.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.11.07",
+   "name": "Winhance Release #9 v25.11.07",
+   "published_at": "2025-11-07T14:25:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.11.07",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.11.03",
+   "name": "Winhance Release #8 v25.11.03",
+   "published_at": "2025-11-03T19:33:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.11.03",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.05.xx-beta1",
+   "name": "Winhance v25.05.xx Dev/Beta Testing Release #1",
+   "published_at": "2025-05-28T11:52:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.05.xx-beta1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.05.28",
+   "name": "Winhance Release #7 v25.05.28",
+   "published_at": "2025-05-28T09:36:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.05.28",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.xx.xx-beta1",
+   "name": "Winhance v25.xx.xx Dev/Beta Testing Release #1",
+   "published_at": "2025-05-27T11:41:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.xx.xx-beta1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.05.22",
+   "name": "Winhance Release #6 - v25.05.22",
+   "published_at": "2025-05-22T13:22:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.05.22",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.05.05",
+   "name": "Winhance Release #5 - v25.05.05",
+   "published_at": "2025-05-05T14:03:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.05.05",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.04.27",
+   "name": "Winhance Release #4 - v25.04.27",
+   "published_at": "2025-04-27T16:04:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.04.27",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.Installer.exe"
+   ]
+  },
+  {
+   "tag": "v25.02.17",
+   "name": "🚀 Winhance Release #3 - v25.02.17",
+   "published_at": "2025-02-17T20:53:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/memstechtips/Winhance/releases/tag/v25.02.17",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "ps1"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Winhance.ps1"
+   ]
+  }
+ ]
+}
