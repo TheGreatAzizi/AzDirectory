@@ -1,0 +1,422 @@
+{
+ "slug": "calebfenton-simplify",
+ "id": "CalebFenton/simplify",
+ "name": "simplify",
+ "repo_name": "simplify",
+ "owner": "CalebFenton",
+ "description": "Android virtual machine and deobfuscator",
+ "homepage": "",
+ "repo_url": "https://github.com/CalebFenton/simplify",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1356658?v=4",
+ "icon_url": "https://github.com/CalebFenton.png?size=200",
+ "stars": 4685,
+ "forks": 458,
+ "watchers": 122,
+ "open_issues": 33,
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "topics": [
+  "android",
+  "android-malware",
+  "dalvik",
+  "deobfuscation",
+  "deobfuscator",
+  "emulator",
+  "java",
+  "malware",
+  "malware-analysis",
+  "malware-analyzer",
+  "malware-research",
+  "optimization",
+  "reverse-engineer-apk",
+  "reverse-engineering",
+  "virtual-machine"
+ ],
+ "tags": [
+  "android",
+  "android-malware",
+  "dalvik",
+  "deobfuscation",
+  "deobfuscator",
+  "emulator",
+  "java",
+  "malware",
+  "malware-analysis",
+  "malware-analyzer",
+  "malware-research",
+  "optimization",
+  "reverse-engineer-apk",
+  "reverse-engineering",
+  "virtual-machine"
+ ],
+ "category": "science",
+ "archived": false,
+ "created_at": "2014-01-16T05:14:02Z",
+ "updated_at": "2026-11-27T11:39:05Z",
+ "pushed_at": "2026-11-08T17:56:42Z",
+ "releases_count": 10,
+ "assets_count": 21,
+ "total_downloads": 30510,
+ "platforms": [
+  "java"
+ ],
+ "formats": [
+  "jar"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "java": [
+   "jar"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.0.0",
+  "name": "v2.0.0 - Kotlin rewrite",
+  "published_at": "2026-11-08T17:33:39Z",
+  "prerelease": false,
+  "url": "https://github.com/CalebFenton/simplify/releases/tag/v2.0.0",
+  "assets": [
+   {
+    "name": "sdbg-2.0.0.jar",
+    "size": 118744088,
+    "downloads": 123,
+    "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/sdbg-2.0.0.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplify-2.0.0.jar",
+    "size": 116767750,
+    "downloads": 264,
+    "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/simplify-2.0.0.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "smalivm-2.0.0.jar",
+    "size": 115603072,
+    "downloads": 51,
+    "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/smalivm-2.0.0.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2015-09-28T03:33:33Z",
+ "last_release_at": "2026-11-08T17:33:39Z",
+ "releases": [
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0 - Kotlin rewrite",
+   "published_at": "2026-11-08T17:33:39Z",
+   "created_at": "2026-11-08T17:23:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v2.0.0",
+   "body": "Simplify 2.0 is a rewrite of all three tools in Kotlin: the virtual machine (smalivm), the deobfuscator (simplify) and the debugger (sdbg). The command line works the same way, but the analysis, its limits and the smalivm API are new, so results differ from 1.x. ## Highlights - **Android 16 framework.** smalivm executes the framework Smali captured from the API 36 (Android 16) boot classpath. The API 25 corpus from 1.x is no longer packaged. - **Every path, with unknown inputs.** smalivm explores every path of a method and keeps every possible register and class value. A branch on an unknown value takes both arms. - **Rewrites need a complete analysis.** Simplify rewrites a method only when its analysis finished. A method that hits a limit is reported as skipped and left unchanged, instead of being rewritten from partial evidence. - **Host calls are authorized and checked.** A framework method runs on the host JVM only when the reflection policy (`safe_classes.cfg`, `safe_methods.cfg`, `unsafe_methods.cfg`) allows it. Its effect on guest state is measured by comparing the objects it can reach before and after the call; a call whose effect is unknown is kept. - **Reflection.** `Met…",
+   "assets": [
+    {
+     "name": "sdbg-2.0.0.jar",
+     "size": 118744088,
+     "downloads": 123,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/sdbg-2.0.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplify-2.0.0.jar",
+     "size": 116767750,
+     "downloads": 264,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/simplify-2.0.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "smalivm-2.0.0.jar",
+     "size": 115603072,
+     "downloads": 51,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v2.0.0/smalivm-2.0.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "v1.3.0 - Now with Smali Debugger (sdbg)",
+   "published_at": "2020-03-30T01:14:51Z",
+   "created_at": "2020-03-29T16:31:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.3.0",
+   "body": "This version has a few fixes but mostly the new new [Smali Debugger tool](https://twitter.com/caleb_fenton/status/1225719868990935040) which allows you to step through smalivm executions line by line, set breakpoints, etc. It was an experiment to see if smalivm could easily be used as a library (it's easier _now_) and to play with Kotlin. Check it out and let me know what you think. Version bump to 1.3.x because of some changes to the API. Here's the change log. - Many small improvements to make smalivm a better library for more than just simplify - Fix correctness bugs around invoking methods and maintaining correct state - Updated dependencies",
+   "assets": [
+    {
+     "name": "sdbg-0.1.0.jar",
+     "size": 78016761,
+     "downloads": 4686,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v1.3.0/sdbg-0.1.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplify-1.3.0.jar",
+     "size": 74910025,
+     "downloads": 9978,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v1.3.0/simplify-1.3.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "smalivm-1.3.0.jar",
+     "size": 64504036,
+     "downloads": 4082,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v1.3.0/smalivm-1.3.0.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.2.1",
+   "name": "v1.2.1",
+   "published_at": "2019-01-24T16:21:04Z",
+   "created_at": "2019-01-24T01:44:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.2.1",
+   "body": "It's been a while since the last release, and there have been quite a few changes. So, here's a release! * Better console output by showing progress / remaining classes * Better error handling (improved stability) * Improved Enum and Array handling * Updated dependencies * Cleaned up the API for smalivm * Modernized ObfuscatedApp's encryption obfuscation so it's a more realistic test * Added `Object.getClass` emulation and peephole optimization * Lots of little bug fixes",
+   "assets": [
+    {
+     "name": "simplify-1.2.1.jar",
+     "size": 74397039,
+     "downloads": 2689,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v1.2.1/simplify-1.2.1.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "smalivm-1.2.1.jar",
+     "size": 73535473,
+     "downloads": 1369,
+     "url": "https://github.com/CalebFenton/simplify/releases/download/v1.2.1/smalivm-1.2.1.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "v1.2.0",
+   "published_at": "2017-07-30T00:57:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.2.0",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-1.2.0.jar",
+    "smalivm-1.2.0.jar"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2016-08-06T02:15:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.1.0",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-1.1.0.jar",
+    "smalivm-1.1.0.jar"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "published_at": "2016-02-23T04:39:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.0.0",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-1.0.0.jar",
+    "smalivm-1.0.0.jar"
+   ]
+  },
+  {
+   "tag": "v1.0.0-M1",
+   "name": "v1.0.0 Milestone 1",
+   "published_at": "2016-02-15T19:33:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v1.0.0-M1",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-1.0.0-M1.jar",
+    "smalivm-1.0.0-M1.jar"
+   ]
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "v0.9.1",
+   "published_at": "2015-12-18T04:29:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v0.9.1",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-0.9.1.jar",
+    "smalivm-0.9.1.jar"
+   ]
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0",
+   "published_at": "2015-10-18T16:03:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v0.9.0",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "simplify-0.9.0.jar",
+    "smalivm-0.9.0.jar"
+   ]
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0",
+   "published_at": "2015-09-28T03:33:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/CalebFenton/simplify/releases/tag/v0.8.0",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "simplify-0.8.0.jar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "slug": "mandiant-capa",
+ "id": "mandiant/capa",
+ "name": "capa",
+ "repo_name": "capa",
+ "owner": "mandiant",
+ "description": "The FLARE team's open-source tool to identify capabilities in executable files.",
+ "homepage": "https://mandiant.github.io/capa/",
+ "repo_url": "https://github.com/mandiant/capa",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/331209?v=4",
+ "icon_url": "https://github.com/mandiant.png?size=200",
+ "stars": 6380,
+ "forks": 772,
+ "watchers": 88,
+ "open_issues": 332,
+ "language": "Python",
+ "license": "Apache-2.0",
+ "topics": [
+  "binary-analysis",
+  "gsoc-2026",
+  "malware-analysis",
+  "reverse-engineering",
+  "threat-intelligence"
+ ],
+ "tags": [
+  "binary-analysis",
+  "gsoc-2026",
+  "malware-analysis",
+  "reverse-engineering",
+  "threat-intelligence"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-06-16T21:24:57Z",
+ "updated_at": "2026-12-02T17:53:05Z",
+ "pushed_at": "2026-12-02T11:36:58Z",
+ "releases_count": 30,
+ "assets_count": 114,
+ "total_downloads": 517499,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "zip"
+  ],
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64"
+  ],
+  "macos": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v10.0.0",
+  "name": "v10.0.0",
+  "published_at": "2026-10-16T14:03:38Z",
+  "prerelease": false,
+  "url": "https://github.com/mandiant/capa/releases/tag/v10.0.0",
+  "assets": [
+   {
+    "name": "capa-v10.0.0-linux-arm64.zip",
+    "size": 45791357,
+    "downloads": 839,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capa-v10.0.0-linux-py313.zip",
+    "size": 61218829,
+    "downloads": 623,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux-py313.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capa-v10.0.0-linux.zip",
+    "size": 47594454,
+    "downloads": 6346,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capa-v10.0.0-macos-arm64.zip",
+    "size": 35952584,
+    "downloads": 596,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-macos-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capa-v10.0.0-macos.zip",
+    "size": 37210818,
+    "downloads": 326,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-macos.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capa-v10.0.0-windows.zip",
+    "size": 36108928,
+    "downloads": 9264,
+    "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-windows.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-09-15T03:40:23Z",
+ "last_release_at": "2026-10-16T14:03:38Z",
+ "releases": [
+  {
+   "tag": "v10.0.0",
+   "name": "v10.0.0",
+   "published_at": "2026-10-16T14:03:38Z",
+   "created_at": "2026-10-16T13:58:38Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v10.0.0",
+   "body": "This release fixes a security issue in how capa loads vivisect workspaces, a large batch of bug fixes, a new `--reproducible` flag for freeze, dependency updates, and 12 new rules. We'd like to thank the following contributors: Ange Albertini (@corkamig), @aryanyk, Luca Schrott (@1337Name), @eversinc33, Matt Williams (@mwilliams31), Rizky Mirzaviandy Priambodo (@Xavrir), Sukesh Kumar (@SkxOverKill), lakshit verma (@vee1e), @w3lld1, and others! ### Security Crafted `.viv` files could execute code when capa analyzed a sample: either the sample itself named `*.viv`, or a `<sample>.viv` next to it. capa now always parses samples as PE or ELF and only loads an existing `<sample>.viv` when `CAPA_LOAD_VIV_WORKSPACE=1` is set. Only enable this for `.viv` files you trust. Affected: v9.4.0 and earlier. ### New Features - freeze: add `--reproducible` flag that zeros dynamic header metadata ### Breaking Changes - Remove redundant `os_` parameter from `capa.loader.collect_metadata()`. External scripts calling this function must be updated to remove this argument. OS metadata now relies solely on the extractor yielding it via `extract_global_features()`. @mike-hunhoff #3076 - Existing `<sample>…",
+   "assets": [
+    {
+     "name": "capa-v10.0.0-linux-arm64.zip",
+     "size": 45791357,
+     "downloads": 839,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v10.0.0-linux-py313.zip",
+     "size": 61218829,
+     "downloads": 623,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux-py313.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v10.0.0-linux.zip",
+     "size": 47594454,
+     "downloads": 6346,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v10.0.0-macos-arm64.zip",
+     "size": 35952584,
+     "downloads": 596,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-macos-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v10.0.0-macos.zip",
+     "size": 37210818,
+     "downloads": 326,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v10.0.0-windows.zip",
+     "size": 36108928,
+     "downloads": 9264,
+     "url": "https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v9.4.0",
+   "name": "v9.4.0",
+   "published_at": "2026-04-01T09:30:11Z",
+   "created_at": "2026-04-01T09:28:48Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.4.0",
+   "body": "This release includes Ghidra PyGhidra support, performance improvements, dependency updates, and 26 new rules. We'd like to thank the following contributors: @devs6186, Daniel Adeboye (@adeboyedn), Aditya Pandey (@EclipseAditya), aryanyk, Ben Knutson (@blenbot), @cosmoworker, kamran ul haq (@kami922), @Maijin, @res2500, and others! ### New Features - ghidra: support PyGhidra @mike-hunhoff #2788 - vmray: extract number features from whitelisted void_ptr parameters (hKey, hKeyRoot) @adeboyedn #2835 ### Breaking Changes ### New Rules (26) - nursery/run-as-nodejs-native-module mehunhoff@google.com - nursery/inject-shellcode-using-thread-pool-work-insertion-with-tp_io still@teamt5.org - nursery/inject-shellcode-using-thread-pool-work-insertion-with-tp_timer still@teamt5.org - nursery/inject-shellcode-using-thread-pool-work-insertion-with-tp_work still@teamt5.org - data-manipulation/encryption/hc-256/encrypt-data-using-hc-256 wballenthin@hex-rays.com - anti-analysis/anti-llm/terminate-anthropic-session-via-magic-strings wballenthin@hex-rays.com - nursery/access-aws-credentials maximemorin@google.com - nursery/access-cloudflare-credentials maximemorin@google.com - nursery/access-docker-c…",
+   "assets": [
+    {
+     "name": "capa-v9.4.0-linux-arm64.zip",
+     "size": 45751028,
+     "downloads": 20368,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-linux-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.4.0-linux-py312.zip",
+     "size": 58920961,
+     "downloads": 1568,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-linux-py312.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.4.0-linux.zip",
+     "size": 47477971,
+     "downloads": 20364,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.4.0-macos-arm64.zip",
+     "size": 35926668,
+     "downloads": 1443,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-macos-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.4.0-macos.zip",
+     "size": 37169147,
+     "downloads": 1031,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.4.0-windows.zip",
+     "size": 35994071,
+     "downloads": 33851,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.4.0/capa-v9.4.0-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v9.3.1",
+   "name": "v9.3.1",
+   "published_at": "2025-11-20T17:02:26Z",
+   "created_at": "2025-11-20T15:37:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.3.1",
+   "body": "## v9.3.1 This patch release fixes a missing import for the capa explorer plugin for IDA Pro. ### Bug Fixes - add missing ida-netnode dependency to project.toml @mike-hunhoff #2765 ### Development - ci: bump binja min version @mike-hunhoff #2763 ### Raw diffs - [capa v9.3.0...master](https://github.com/mandiant/capa/compare/v9.3.0...master) - [capa-rules v9.3.0...master](https://github.com/mandiant/capa-rules/compare/v9.3.0...master)",
+   "assets": [
+    {
+     "name": "capa-v9.3.1-linux-arm64.zip",
+     "size": 45170069,
+     "downloads": 1084,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-linux-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.3.1-linux-py312.zip",
+     "size": 58103005,
+     "downloads": 783,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-linux-py312.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.3.1-linux.zip",
+     "size": 46762820,
+     "downloads": 14087,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-linux.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.3.1-macos-arm64.zip",
+     "size": 35362956,
+     "downloads": 316,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-macos-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.3.1-macos.zip",
+     "size": 36458561,
+     "downloads": 235,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capa-v9.3.1-windows.zip",
+     "size": 35968364,
+     "downloads": 4541,
+     "url": "https://github.com/mandiant/capa/releases/download/v9.3.1/capa-v9.3.1-windows.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v9.3.0",
+   "name": "v9.3.0",
+   "published_at": "2025-11-12T16:31:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.3.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "capa-v9.3.0-linux-arm64.zip",
+    "capa-v9.3.0-linux-py312.zip",
+    "capa-v9.3.0-linux.zip",
+    "capa-v9.3.0-macos-arm64.zip",
+    "capa-v9.3.0-macos.zip",
+    "capa-v9.3.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v9.2.1",
+   "name": "v9.2.1",
+   "published_at": "2025-06-06T20:55:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.2.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v9.2.1-linux-py312.zip",
+    "capa-v9.2.1-linux.zip",
+    "capa-v9.2.1-macos.zip",
+    "capa-v9.2.1-windows.zip"
+   ]
+  },
+  {
+   "tag": "v9.2.0",
+   "name": "v9.2.0",
+   "published_at": "2025-06-05T16:42:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.2.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v9.2.0-linux-py312.zip",
+    "capa-v9.2.0-linux.zip",
+    "capa-v9.2.0-macos.zip",
+    "capa-v9.2.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v9.1.0",
+   "name": "v9.1.0",
+   "published_at": "2025-03-04T21:53:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v9.1.0-linux-py312.zip",
+    "capa-v9.1.0-linux.zip",
+    "capa-v9.1.0-macos.zip",
+    "capa-v9.1.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v9.0.0",
+   "name": "v9.0.0",
+   "published_at": "2025-02-05T08:44:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v9.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v9.0.0-linux-py312.zip",
+    "capa-v9.0.0-linux.zip",
+    "capa-v9.0.0-macos.zip",
+    "capa-v9.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v8.0.1",
+   "name": "v8.0.1",
+   "published_at": "2024-12-09T17:12:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v8.0.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v8.0.1-linux-py312.zip",
+    "capa-v8.0.1-linux.zip",
+    "capa-v8.0.1-macos.zip",
+    "capa-v8.0.1-windows.zip"
+   ]
+  },
+  {
+   "tag": "v8.0.0",
+   "name": "v8.0.0",
+   "published_at": "2024-12-09T13:17:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v8.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v8.0.0-linux-py312.zip",
+    "capa-v8.0.0-linux.zip",
+    "capa-v8.0.0-macos.zip",
+    "capa-v8.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.4.0",
+   "name": "v7.4.0",
+   "published_at": "2024-10-04T11:53:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.4.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.4.0-linux-py312.zip",
+    "capa-v7.4.0-linux.zip",
+    "capa-v7.4.0-macos.zip",
+    "capa-v7.4.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.3.0",
+   "name": "v7.3.0",
+   "published_at": "2024-09-20T08:43:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.3.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.3.0-linux-py311.zip",
+    "capa-v7.3.0-linux.zip",
+    "capa-v7.3.0-macos.zip",
+    "capa-v7.3.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.2.0",
+   "name": "v7.2.0",
+   "published_at": "2024-08-20T18:15:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.2.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.2.0-linux-py311.zip",
+    "capa-v7.2.0-linux.zip",
+    "capa-v7.2.0-macos.zip",
+    "capa-v7.2.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.1.0",
+   "name": "v7.1.0",
+   "published_at": "2024-06-14T11:00:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.1.0-linux-py311.zip",
+    "capa-v7.1.0-linux.zip",
+    "capa-v7.1.0-macos.zip",
+    "capa-v7.1.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.0.1",
+   "name": "v7.0.1",
+   "published_at": "2024-02-02T10:23:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.0.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.0.1-linux-py311.zip",
+    "capa-v7.0.1-linux.zip",
+    "capa-v7.0.1-macos.zip",
+    "capa-v7.0.1-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.0.0",
+   "name": "v7.0.0",
+   "published_at": "2024-02-01T14:26:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.0.0-linux-py311.zip",
+    "capa-v7.0.0-linux.zip",
+    "capa-v7.0.0-macos.zip",
+    "capa-v7.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v7.0.0-beta",
+   "name": "v7.0.0-beta",
+   "published_at": "2024-01-24T13:59:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v7.0.0-beta",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v7.0.0-beta-linux-py311.zip",
+    "capa-v7.0.0-beta-linux.zip",
+    "capa-v7.0.0-beta-macos.zip",
+    "capa-v7.0.0-beta-windows.zip"
+   ]
+  },
+  {
+   "tag": "v6.1.0",
+   "name": "v6.1.0",
+   "published_at": "2023-08-25T09:12:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v6.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "capa-v6.1.0-linux-py311.zip",
+    "capa-v6.1.0-linux.zip",
+    "capa-v6.1.0-macos.zip",
+    "capa-v6.1.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v6.0.0",
+   "name": "v6.0.0",
+   "published_at": "2023-07-18T16:29:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v6.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v6.0.0-linux.zip",
+    "capa-v6.0.0-macos.zip",
+    "capa-v6.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v5.1.0",
+   "name": "v5.1.0",
+   "published_at": "2023-04-06T11:11:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v5.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v5.1.0-linux.zip",
+    "capa-v5.1.0-macos.zip",
+    "capa-v5.1.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v5.0.0",
+   "name": "v5.0.0",
+   "published_at": "2023-02-08T20:37:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v5.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v5.0.0-linux.zip",
+    "capa-v5.0.0-macos.zip",
+    "capa-v5.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.1",
+   "name": "v4.0.1",
+   "published_at": "2022-08-15T11:28:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v4.0.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v4.0.1-linux.zip",
+    "capa-v4.0.1-macos.zip",
+    "capa-v4.0.1-windows.zip"
+   ]
+  },
+  {
+   "tag": "v4.0.0",
+   "name": "v4.0.0",
+   "published_at": "2022-08-10T13:36:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v4.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v4.0.0-linux.zip",
+    "capa-v4.0.0-macos.zip",
+    "capa-v4.0.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.2.1",
+   "name": "v3.2.1",
+   "published_at": "2022-07-06T20:49:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.2.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "capa-v3.2.1-linux.zip"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "v3.2.0",
+   "published_at": "2022-03-03T19:03:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.2.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.2.0-linux.zip",
+    "capa-v3.2.0-macos.zip",
+    "capa-v3.2.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "v3.1.0",
+   "published_at": "2022-01-12T21:19:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.1.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.1.0-linux.zip",
+    "capa-v3.1.0-macos.zip",
+    "capa-v3.1.0-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.3",
+   "name": "v3.0.3",
+   "published_at": "2021-10-27T16:15:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.0.3",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.0.3-linux.zip",
+    "capa-v3.0.3-macos.zip",
+    "capa-v3.0.3-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "v3.0.2",
+   "published_at": "2021-09-28T16:25:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.0.2",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.0.2-linux.zip",
+    "capa-v3.0.2-macos.zip",
+    "capa-v3.0.2-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1",
+   "published_at": "2021-09-27T19:01:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.0.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.0.1-linux.zip",
+    "capa-v3.0.1-macos.zip",
+    "capa-v3.0.1-windows.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "v3.0.0",
+   "published_at": "2021-09-15T03:40:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/mandiant/capa/releases/tag/v3.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "capa-v3.0.0-linux.zip",
+    "capa-v3.0.0-macos.zip",
+    "capa-v3.0.0-windows.zip"
+   ]
+  }
+ ]
+}

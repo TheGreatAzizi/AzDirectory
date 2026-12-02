@@ -1,0 +1,2605 @@
+{
+ "slug": "horsicq-die-engine",
+ "id": "horsicq/DIE-engine",
+ "name": "DIE-engine",
+ "repo_name": "DIE-engine",
+ "owner": "horsicq",
+ "description": "DIE engine",
+ "homepage": "",
+ "repo_url": "https://github.com/horsicq/DIE-engine",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7762949?v=4",
+ "icon_url": "https://github.com/horsicq.png?size=200",
+ "stars": 3396,
+ "forks": 421,
+ "watchers": 86,
+ "open_issues": 18,
+ "language": "C++",
+ "license": "MIT",
+ "topics": [
+  "binary-analysis",
+  "disassembler",
+  "elf",
+  "entropy",
+  "hacktoberfest",
+  "hacktoberfest22",
+  "program-analysis",
+  "reverse-engineering",
+  "signature",
+  "unpacker",
+  "yara"
+ ],
+ "tags": [
+  "binary-analysis",
+  "disassembler",
+  "elf",
+  "entropy",
+  "hacktoberfest",
+  "hacktoberfest22",
+  "program-analysis",
+  "reverse-engineering",
+  "signature",
+  "unpacker",
+  "yara"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2014-10-13T15:20:21Z",
+ "updated_at": "2026-12-02T17:35:56Z",
+ "pushed_at": "2026-12-02T13:29:27Z",
+ "releases_count": 24,
+ "assets_count": 303,
+ "total_downloads": 2444685,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "pkg",
+  "rpm",
+  "tar.gz",
+  "tar.zst",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "riscv64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "tar.gz"
+  ],
+  "any": [
+   "tar.gz",
+   "tar.zst",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "dmg",
+   "pkg",
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64"
+  ],
+  "any": [
+   "x86",
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "riscv64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "4.0.0",
+  "name": "4.0.0",
+  "published_at": "2026-11-05T05:53:29Z",
+  "prerelease": false,
+  "url": "https://github.com/horsicq/DIE-engine/releases/tag/4.0.0",
+  "assets": [
+   {
+    "name": "detect-it-easy-4.0.0-1-x86_64.pkg.tar.zst",
+    "size": 20097672,
+    "downloads": 1425,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "detect-it-easy-4.0.0-nix-closure.nar.xz",
+    "size": 134021152,
+    "downloads": 154,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0-nix-closure.nar.xz",
+    "kind": "metadata",
+    "format": "xz",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "detect-it-easy-4.0.0.pkg",
+    "size": 23792654,
+    "downloads": 241,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "DetectItEasy-fedora-qt5-aarch64.rpm",
+    "size": 29320729,
+    "downloads": 158,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy-fedora-qt5-aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "DetectItEasy_4.0.0_fedora_45_amd64.rpm",
+    "size": 30793491,
+    "downloads": 248,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy_4.0.0_fedora_45_amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "DetectItEasy_Termux_CLI_aarch64.tar.gz",
+    "size": 9762491,
+    "downloads": 214,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy_Termux_CLI_aarch64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Detect_It_Easy-4.0.0-x86_64.AppImage",
+    "size": 48105976,
+    "downloads": 2588,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/Detect_It_Easy-4.0.0-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "DIE-engine-opensuse-qt5-aarch64.rpm",
+    "size": 22693396,
+    "downloads": 142,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DIE-engine-opensuse-qt5-aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "DIE-engine-opensuse-qt5-x86_64.rpm",
+    "size": 24039512,
+    "downloads": 173,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DIE-engine-opensuse-qt5-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_jammy_amd64.deb",
+    "size": 28769616,
+    "downloads": 1028,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_jammy_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_kalilinux_amd64.deb",
+    "size": 28583268,
+    "downloads": 774,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_kalilinux_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_mac_arm64_qt6.dmg",
+    "size": 59148154,
+    "downloads": 510,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_arm64_qt6.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_mac_portable_arm64_qt6.zip",
+    "size": 53859285,
+    "downloads": 721,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_arm64_qt6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_4.0.0_mac_portable_x86_64_qt5.zip",
+    "size": 37153628,
+    "downloads": 230,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_x86_64_qt5.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_4.0.0_mac_portable_x86_64_qt6.zip",
+    "size": 55249397,
+    "downloads": 249,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_x86_64_qt6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_4.0.0_mac_x86_64_qt5.dmg",
+    "size": 40872262,
+    "downloads": 184,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_x86_64_qt5.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_mac_x86_64_qt6.dmg",
+    "size": 60841332,
+    "downloads": 320,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_x86_64_qt6.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_noble_amd64.deb",
+    "size": 29729010,
+    "downloads": 1719,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_noble_arm64.deb",
+    "size": 28658426,
+    "downloads": 383,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_noble_ppc64el.deb",
+    "size": 30163566,
+    "downloads": 158,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_ppc64el.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_noble_riscv64.deb",
+    "size": 30306430,
+    "downloads": 164,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_riscv64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_noble_s390x.deb",
+    "size": 31207638,
+    "downloads": 149,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_s390x.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_4.0.0_parrotos_amd64.deb",
+    "size": 27391452,
+    "downloads": 218,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_parrotos_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "die_sourcecode_4.0.0.tar.gz",
+    "size": 48322347,
+    "downloads": 1529,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_sourcecode_4.0.0.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "die_win32_4.0.0.zip",
+    "size": 28814513,
+    "downloads": 4190,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win32_4.0.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_win64_4.0.0.zip",
+    "size": 31415455,
+    "downloads": 43827,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_4.0.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_win64_qt6_4.0.0.zip",
+    "size": 43355383,
+    "downloads": 6147,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_qt6_4.0.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "die_winarm64_qt6_4.0.0.zip",
+    "size": 50920498,
+    "downloads": 775,
+    "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_winarm64_qt6_4.0.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2016-06-08T06:38:02Z",
+ "last_release_at": "2026-11-05T05:53:29Z",
+ "releases": [
+  {
+   "tag": "4.0.0",
+   "name": "4.0.0",
+   "published_at": "2026-11-05T05:53:29Z",
+   "created_at": "2026-11-04T15:35:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/4.0.0",
+   "body": "Please see the file [CHANGELOG](https://github.com/horsicq/Detect-It-Easy/blob/master/changelog.txt) for a detailed list of changes. | Asset / File | Description / Host OS | | ----------- | ----------- | | [die_sourcecode_4.0.0.tar.gz](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_sourcecode_4.0.0.tar.gz) | Source code tarball | | [Detect_It_Easy-4.0.0-x86_64.AppImage](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/Detect_It_Easy-4.0.0-x86_64.AppImage) | Portable version for Linux (x86_64) [How to run](https://github.com/horsicq/Detect-It-Easy/blob/master/docs/RUN.md) | | [die_4.0.0_jammy_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_jammy_amd64.deb) | Installer for Ubuntu 22.04 (x86_64) | | [die_4.0.0_kalilinux_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_kalilinux_amd64.deb) | Installer for Kali Linux (x86_64) | | [die_4.0.0_noble_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_amd64.deb) | Installer for Ubuntu 24.04 (x86_64) | | [die_4.0.0_noble_arm64.deb](https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_no…",
+   "assets": [
+    {
+     "name": "detect-it-easy-4.0.0-1-x86_64.pkg.tar.zst",
+     "size": 20097672,
+     "downloads": 1425,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "detect-it-easy-4.0.0-nix-closure.nar.xz",
+     "size": 134021152,
+     "downloads": 154,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0-nix-closure.nar.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "detect-it-easy-4.0.0.pkg",
+     "size": 23792654,
+     "downloads": 241,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/detect-it-easy-4.0.0.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy-fedora-qt5-aarch64.rpm",
+     "size": 29320729,
+     "downloads": 158,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy-fedora-qt5-aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy_4.0.0_fedora_45_amd64.rpm",
+     "size": 30793491,
+     "downloads": 248,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy_4.0.0_fedora_45_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy_Termux_CLI_aarch64.tar.gz",
+     "size": 9762491,
+     "downloads": 214,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DetectItEasy_Termux_CLI_aarch64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Detect_It_Easy-4.0.0-x86_64.AppImage",
+     "size": 48105976,
+     "downloads": 2588,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/Detect_It_Easy-4.0.0-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DIE-engine-opensuse-qt5-aarch64.rpm",
+     "size": 22693396,
+     "downloads": 142,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DIE-engine-opensuse-qt5-aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DIE-engine-opensuse-qt5-x86_64.rpm",
+     "size": 24039512,
+     "downloads": 173,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/DIE-engine-opensuse-qt5-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_jammy_amd64.deb",
+     "size": 28769616,
+     "downloads": 1028,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_jammy_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_kalilinux_amd64.deb",
+     "size": 28583268,
+     "downloads": 774,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_kalilinux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_mac_arm64_qt6.dmg",
+     "size": 59148154,
+     "downloads": 510,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_arm64_qt6.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_mac_portable_arm64_qt6.zip",
+     "size": 53859285,
+     "downloads": 721,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_arm64_qt6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.0.0_mac_portable_x86_64_qt5.zip",
+     "size": 37153628,
+     "downloads": 230,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_x86_64_qt5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.0.0_mac_portable_x86_64_qt6.zip",
+     "size": 55249397,
+     "downloads": 249,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_portable_x86_64_qt6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.0.0_mac_x86_64_qt5.dmg",
+     "size": 40872262,
+     "downloads": 184,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_x86_64_qt5.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_mac_x86_64_qt6.dmg",
+     "size": 60841332,
+     "downloads": 320,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_mac_x86_64_qt6.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_noble_amd64.deb",
+     "size": 29729010,
+     "downloads": 1719,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_noble_arm64.deb",
+     "size": 28658426,
+     "downloads": 383,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_noble_ppc64el.deb",
+     "size": 30163566,
+     "downloads": 158,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_ppc64el.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_noble_riscv64.deb",
+     "size": 30306430,
+     "downloads": 164,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_riscv64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_noble_s390x.deb",
+     "size": 31207638,
+     "downloads": 149,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_noble_s390x.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.0.0_parrotos_amd64.deb",
+     "size": 27391452,
+     "downloads": 218,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_4.0.0_parrotos_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_sourcecode_4.0.0.tar.gz",
+     "size": 48322347,
+     "downloads": 1529,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_sourcecode_4.0.0.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "die_win32_4.0.0.zip",
+     "size": 28814513,
+     "downloads": 4190,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win32_4.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_win64_4.0.0.zip",
+     "size": 31415455,
+     "downloads": 43827,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_4.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_win64_qt6_4.0.0.zip",
+     "size": 43355383,
+     "downloads": 6147,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_qt6_4.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_winarm64_qt6_4.0.0.zip",
+     "size": 50920498,
+     "downloads": 775,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_winarm64_qt6_4.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 26
+  },
+  {
+   "tag": "Beta",
+   "name": "Beta",
+   "published_at": "2026-06-03T18:23:54Z",
+   "created_at": "2025-03-25T13:41:03Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/Beta",
+   "body": "",
+   "assets": [
+    {
+     "name": "detect-it-easy-4.1.0-1-x86_64.pkg.tar.zst",
+     "size": 20822827,
+     "downloads": 1,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/detect-it-easy-4.1.0-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "detect-it-easy-4.1.0-nix-closure.nar.xz",
+     "size": 134563092,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/detect-it-easy-4.1.0-nix-closure.nar.xz",
+     "kind": "metadata",
+     "format": "xz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "detect-it-easy-4.1.0.pkg",
+     "size": 24369752,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/detect-it-easy-4.1.0.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy-fedora-qt5-aarch64.rpm",
+     "size": 29594759,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/DetectItEasy-fedora-qt5-aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy_4.1.0_fedora_45_amd64.rpm",
+     "size": 31080127,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/DetectItEasy_4.1.0_fedora_45_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DetectItEasy_Termux_CLI_aarch64.tar.gz",
+     "size": 9982343,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/DetectItEasy_Termux_CLI_aarch64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Detect_It_Easy-4.1.0-x86_64.AppImage",
+     "size": 48306680,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/Detect_It_Easy-4.1.0-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DIE-engine-opensuse-qt5-aarch64.rpm",
+     "size": 22953688,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/DIE-engine-opensuse-qt5-aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "DIE-engine-opensuse-qt5-x86_64.rpm",
+     "size": 24304268,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/DIE-engine-opensuse-qt5-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_jammy_amd64.deb",
+     "size": 29301280,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_jammy_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_kalilinux_amd64.deb",
+     "size": 29106000,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_kalilinux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_linux_amd64.deb",
+     "size": 29118864,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_mac_arm64_qt6.dmg",
+     "size": 59669983,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_arm64_qt6.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_mac_portable_arm64_qt6.zip",
+     "size": 54399330,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_portable_arm64_qt6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.1.0_mac_portable_x86_64_qt5.zip",
+     "size": 37697529,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_portable_x86_64_qt5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.1.0_mac_portable_x86_64_qt6.zip",
+     "size": 55795362,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_portable_x86_64_qt6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_4.1.0_mac_x86_64_qt5.dmg",
+     "size": 41528923,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_x86_64_qt5.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_mac_x86_64_qt6.dmg",
+     "size": 61438484,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_mac_x86_64_qt6.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_noble_amd64.deb",
+     "size": 30256934,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_noble_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_noble_arm64.deb",
+     "size": 29248254,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_noble_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_noble_ppc64el.deb",
+     "size": 30697288,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_noble_ppc64el.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_noble_riscv64.deb",
+     "size": 30949820,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_noble_riscv64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_noble_s390x.deb",
+     "size": 31774382,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_noble_s390x.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_4.1.0_parrotos_amd64.deb",
+     "size": 27897452,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_4.1.0_parrotos_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_win32_4.1.0.zip",
+     "size": 31051176,
+     "downloads": 4,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_win32_4.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_win64_4.1.0.zip",
+     "size": 33658927,
+     "downloads": 28,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_win64_4.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_win64_qt6_4.1.0.zip",
+     "size": 45457856,
+     "downloads": 3,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_win64_qt6_4.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_winarm64_qt6_4.1.0.zip",
+     "size": 53695873,
+     "downloads": 0,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/Beta/die_winarm64_qt6_4.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 27
+  },
+  {
+   "tag": "3.21",
+   "name": "3.21",
+   "published_at": "2026-04-21T22:44:21Z",
+   "created_at": "2026-04-21T21:30:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.21",
+   "body": "Please see the file [CHANGELOG](https://github.com/horsicq/Detect-It-Easy/blob/master/changelog.txt) for a detailed list of changes. | Asset / File | Description / Host OS | | ----------- | ----------- | | [die_sourcecode_3.21.tar.gz](https://github.com/horsicq/DIE-engine/releases/download/3.21/die_sourcecode_3.21.tar.gz) | Source code tarball | | [Detect_It_Easy-3.21-x86_64.AppImage](https://github.com/horsicq/DIE-engine/releases/download/3.21/Detect_It_Easy-3.21-x86_64.AppImage) | Portable version for Linux [How to run](https://github.com/horsicq/Detect-It-Easy/blob/master/docs/RUN.md) | | [die_3.21_Debian_10_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_10_amd64.deb) | Installer for Debian 10 | | [die_3.21_Debian_11_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_11_amd64.deb) | Installer for Debian 11 | | [die_3.21_Debian_12_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_12_amd64.deb) | Installer for Debian 12 | | [die_3.21_Debian_13_amd64.deb](https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_13_amd64.deb) | Installer for Debian…",
+   "assets": [
+    {
+     "name": "detect-it-easy-3.21-1-x86_64.pkg.tar.zst",
+     "size": 12970512,
+     "downloads": 4683,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/detect-it-easy-3.21-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Detect_It_Easy-3.21-x86_64.AppImage",
+     "size": 36162040,
+     "downloads": 10232,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/Detect_It_Easy-3.21-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Debian_10_amd64.deb",
+     "size": 11210092,
+     "downloads": 2693,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_10_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Debian_11_amd64.deb",
+     "size": 11185060,
+     "downloads": 1469,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_11_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Debian_12_amd64.deb",
+     "size": 11283156,
+     "downloads": 3565,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_12_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Debian_13_amd64.deb",
+     "size": 11275568,
+     "downloads": 4724,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Debian_13_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Kali_2026.1_amd64.deb",
+     "size": 11335288,
+     "downloads": 2137,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Kali_2026.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_portable_Ubuntu_20.04_amd64.tar.gz",
+     "size": 27429929,
+     "downloads": 4659,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_portable_Ubuntu_20.04_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_3.21_Ubuntu_16.04_amd64.deb",
+     "size": 9786656,
+     "downloads": 1272,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Ubuntu_16.04_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Ubuntu_20.04_amd64.deb",
+     "size": 11145764,
+     "downloads": 1279,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Ubuntu_20.04_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Ubuntu_22.04_amd64.deb",
+     "size": 11806884,
+     "downloads": 6137,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Ubuntu_22.04_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Ubuntu_24.04_amd64.deb",
+     "size": 11785982,
+     "downloads": 5554,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Ubuntu_24.04_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_3.21_Ubuntu_26.04_amd64.deb",
+     "size": 11896592,
+     "downloads": 2538,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_3.21_Ubuntu_26.04_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_mac_3.21_x86_64.pkg",
+     "size": 25584373,
+     "downloads": 2342,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_mac_3.21_x86_64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_mac_portable_3.21_x86_64.zip",
+     "size": 26331684,
+     "downloads": 3615,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_mac_portable_3.21_x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_mac_qt6_3.21_arm64.pkg",
+     "size": 41179549,
+     "downloads": 3833,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_mac_qt6_3.21_arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "die_sourcecode_3.21.tar.gz",
+     "size": 36519616,
+     "downloads": 6987,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_sourcecode_3.21.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "die_win32_portable_3.21_x86.zip",
+     "size": 22950191,
+     "downloads": 25679,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_win32_portable_3.21_x86.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_win64_portable_3.21_x64.zip",
+     "size": 25197854,
+     "downloads": 227884,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_win64_portable_3.21_x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "die_winxp_portable_3.21_x86.zip",
+     "size": 21802698,
+     "downloads": 6367,
+     "url": "https://github.com/horsicq/DIE-engine/releases/download/3.21/die_winxp_portable_3.21_x86.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "pkg",
+    "tar.gz",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 19
+  },
+  {
+   "tag": "3.20",
+   "name": "3.20",
+   "published_at": "2026-04-21T00:35:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.20",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 18,
+   "assets": [
+    "detect-it-easy-3.20-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.20-x86_64.AppImage",
+    "die_3.20_Debian_10_amd64.deb",
+    "die_3.20_Debian_11_amd64.deb",
+    "die_3.20_Debian_12_amd64.deb",
+    "die_3.20_Debian_13_amd64.deb",
+    "die_3.20_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.20_Ubuntu_16.04_amd64.deb",
+    "die_3.20_Ubuntu_20.04_amd64.deb",
+    "die_3.20_Ubuntu_22.04_amd64.deb",
+    "die_3.20_Ubuntu_24.04_amd64.deb",
+    "die_3.20_Ubuntu_26.04_amd64.deb",
+    "die_mac_3.20_x86_64.pkg",
+    "die_mac_portable_3.20_x86_64.zip",
+    "die_mac_qt6_3.20_arm64.pkg",
+    "die_win32_portable_3.20_x86.zip",
+    "die_win64_portable_3.20_x64.zip",
+    "die_winxp_portable_3.20_x86.zip"
+   ]
+  },
+  {
+   "tag": "3.10",
+   "name": "3.10",
+   "published_at": "2024-11-03T17:04:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.10",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 23,
+   "assets": [
+    "detect-it-easy-3.10-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.10-x86_64.AppImage",
+    "die_3.10_Debian_10_amd64.deb",
+    "die_3.10_Debian_11_amd64.deb",
+    "die_3.10_Debian_12_amd64.deb",
+    "die_3.10_Kali_2024.3_amd64.deb",
+    "die_3.10_Parrot_5.3_amd64.deb",
+    "die_3.10_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.10_Ubuntu_14.04_amd64.deb",
+    "die_3.10_Ubuntu_16.04_amd64.deb",
+    "die_3.10_Ubuntu_18.04_amd64.deb",
+    "die_3.10_Ubuntu_20.04_amd64.deb",
+    "die_3.10_Ubuntu_22.04_amd64.deb",
+    "die_3.10_Ubuntu_23.04_amd64.deb",
+    "die_3.10_Ubuntu_23.10_amd64.deb",
+    "die_3.10_Ubuntu_24.04_amd64.deb",
+    "die_3.10_Ubuntu_24.10_amd64.deb",
+    "die_mac_3.10_x86_64.pkg",
+    "die_mac_portable_3.10_x86_64.zip",
+    "die_mac_qt6_3.10_arm64.pkg",
+    "die_win32_portable_3.10_x86.zip",
+    "die_win64_portable_3.10_x64.zip",
+    "die_winxp_portable_3.10_x86.zip"
+   ]
+  },
+  {
+   "tag": "3.09",
+   "name": "3.09",
+   "published_at": "2023-12-28T21:22:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.09",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 22,
+   "assets": [
+    "detect-it-easy-3.09-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.09-x86_64.AppImage",
+    "die_3.09_Debian_10_amd64.deb",
+    "die_3.09_Debian_11_amd64.deb",
+    "die_3.09_Debian_12_amd64.deb",
+    "die_3.09_Kali_2023.4_amd64.deb",
+    "die_3.09_Parrot_5.3_amd64.deb",
+    "die_3.09_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.09_Ubuntu_14.04_amd64.deb",
+    "die_3.09_Ubuntu_16.04_amd64.deb",
+    "die_3.09_Ubuntu_18.04_amd64.deb",
+    "die_3.09_Ubuntu_20.04_amd64.deb",
+    "die_3.09_Ubuntu_22.04_amd64.deb",
+    "die_3.09_Ubuntu_23.04_amd64.deb",
+    "die_3.09_Ubuntu_23.10_amd64.deb",
+    "die_mac_3.09_x86_64.pkg",
+    "die_mac_portable_3.09_x86_64.zip",
+    "die_mac_qt6_3.09_arm64.pkg",
+    "die_win32_portable_3.09_x86.zip",
+    "die_win64_portable_3.09_x64.zip",
+    "die_win64_qt6_portable_3.09_x64.zip",
+    "die_winxp_portable_3.09_x86.zip"
+   ]
+  },
+  {
+   "tag": "3.08",
+   "name": "3.08",
+   "published_at": "2023-07-21T22:49:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.08",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 21,
+   "assets": [
+    "detect-it-easy-3.08-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.08-x86_64.AppImage",
+    "die_3.08_Debian_10_amd64.deb",
+    "die_3.08_Debian_11_amd64.deb",
+    "die_3.08_Debian_12_amd64.deb",
+    "die_3.08_Parrot_5.3_amd64.deb",
+    "die_3.08_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.08_Ubuntu_14.04_amd64.deb",
+    "die_3.08_Ubuntu_16.04_amd64.deb",
+    "die_3.08_Ubuntu_18.04_amd64.deb",
+    "die_3.08_Ubuntu_20.04_amd64.deb",
+    "die_3.08_Ubuntu_22.04_amd64.deb",
+    "die_3.08_Ubuntu_22.10_amd64.deb",
+    "die_3.08_Ubuntu_23.04_amd64.deb",
+    "die_mac_3.08_x86_64.pkg",
+    "die_mac_portable_3.08_x86_64.zip",
+    "die_mac_qt6_3.08_arm64.pkg",
+    "die_win32_portable_3.08_x86.zip",
+    "die_win64_portable_3.08_x64.zip",
+    "die_win64_qt6_portable_3.08_x64.zip",
+    "die_winxp_portable_3.08_x86.zip"
+   ]
+  },
+  {
+   "tag": "3.07",
+   "name": "3.07",
+   "published_at": "2023-01-03T22:13:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.07",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 19,
+   "assets": [
+    "detect-it-easy-3.07-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.07-x86_64.AppImage",
+    "die_3.07_Debian_10_amd64.deb",
+    "die_3.07_Debian_11_amd64.deb",
+    "die_3.07_Debian_9.13_amd64.deb",
+    "die_3.07_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.07_Ubuntu_14.04_amd64.deb",
+    "die_3.07_Ubuntu_16.04_amd64.deb",
+    "die_3.07_Ubuntu_18.04_amd64.deb",
+    "die_3.07_Ubuntu_20.04_amd64.deb",
+    "die_3.07_Ubuntu_22.04_amd64.deb",
+    "die_3.07_Ubuntu_22.10_amd64.deb",
+    "die_mac_3.07.pkg",
+    "die_mac_portable_3.07.zip",
+    "die_mac_qt6_3.07.pkg",
+    "die_win32_portable_3.07.zip",
+    "die_win64_portable_3.07.zip",
+    "die_win64_qt6_portable_3.07.zip",
+    "die_winxp_portable_3.07.zip"
+   ]
+  },
+  {
+   "tag": "3.06",
+   "name": "3.06",
+   "published_at": "2022-08-24T23:14:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.06",
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.zst",
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 18,
+   "assets": [
+    "detect-it-easy-3.06-1-x86_64.pkg.tar.zst",
+    "Detect_It_Easy-3.06-x86_64.AppImage",
+    "die_3.06_Debian_10_amd64.deb",
+    "die_3.06_Debian_11_amd64.deb",
+    "die_3.06_Debian_9.13_amd64.deb",
+    "die_3.06_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.06_Ubuntu_14.04_amd64.deb",
+    "die_3.06_Ubuntu_16.04_amd64.deb",
+    "die_3.06_Ubuntu_18.04_amd64.deb",
+    "die_3.06_Ubuntu_20.04_amd64.deb",
+    "die_3.06_Ubuntu_22.04_amd64.deb",
+    "die_mac_3.06.pkg",
+    "die_mac_portable_3.06.zip",
+    "die_mac_qt6_3.06.pkg",
+    "die_win32_portable_3.06.zip",
+    "die_win64_portable_3.06.zip",
+    "die_win64_qt6_portable_3.06.zip",
+    "die_winxp_portable_3.06.zip"
+   ]
+  },
+  {
+   "tag": "3.05",
+   "name": "3.05",
+   "published_at": "2022-06-16T20:04:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.05",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 19,
+   "assets": [
+    "Detect_It_Easy-3.05-x86_64.AppImage",
+    "die_3.05_Debian_10_amd64.deb",
+    "die_3.05_Debian_11_amd64.deb",
+    "die_3.05_Debian_9.13_amd64.deb",
+    "die_3.05_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.05_Ubuntu_14.04_amd64.deb",
+    "die_3.05_Ubuntu_16.04_amd64.deb",
+    "die_3.05_Ubuntu_18.04_amd64.deb",
+    "die_3.05_Ubuntu_20.04_amd64.deb",
+    "die_3.05_Ubuntu_21.04_amd64.deb",
+    "die_3.05_Ubuntu_21.10_amd64.deb",
+    "die_3.05_Ubuntu_22.04_amd64.deb",
+    "die_mac_3.05.pkg",
+    "die_mac_portable_3.05.zip",
+    "die_mac_qt6_3.05.pkg",
+    "die_win32_portable_3.05.zip",
+    "die_win64_portable_3.05.zip",
+    "die_win64_qt6_portable_3.05.zip",
+    "die_winxp_portable_3.05.zip"
+   ]
+  },
+  {
+   "tag": "3.04",
+   "name": "3.04",
+   "published_at": "2022-02-02T22:38:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.04",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 17,
+   "assets": [
+    "Detect_It_Easy-3.04-x86_64.AppImage",
+    "die_3.04_Debian_10_amd64.deb",
+    "die_3.04_Debian_11_amd64.deb",
+    "die_3.04_Debian_9.13_amd64.deb",
+    "die_3.04_portable_Ubuntu_20.04_amd64.tar.gz",
+    "die_3.04_Ubuntu_14.04_amd64.deb",
+    "die_3.04_Ubuntu_16.04_amd64.deb",
+    "die_3.04_Ubuntu_18.04_amd64.deb",
+    "die_3.04_Ubuntu_20.04_amd64.deb",
+    "die_3.04_Ubuntu_21.04_amd64.deb",
+    "die_3.04_Ubuntu_21.10_amd64.deb",
+    "die_mac_3.04.pkg",
+    "die_mac_portable_3.04.zip",
+    "die_win32_portable_3.04.zip",
+    "die_win64_portable_3.04.zip",
+    "die_win64_qt6_portable_3.04.zip",
+    "die_winxp_portable_3.04.zip"
+   ]
+  },
+  {
+   "tag": "3.03",
+   "name": "3.03",
+   "published_at": "2021-11-14T01:49:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.03",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "zip"
+   ],
+   "asset_count": 14,
+   "assets": [
+    "Detect_It_Easy-3.03-x86_64.AppImage",
+    "die_3.03_Debian_10_amd64.deb",
+    "die_3.03_Debian_11_amd64.deb",
+    "die_3.03_Debian_9.13_amd64.deb",
+    "die_3.03_Ubuntu_14.04_amd64.deb",
+    "die_3.03_Ubuntu_16.04_amd64.deb",
+    "die_3.03_Ubuntu_18.04_amd64.deb",
+    "die_3.03_Ubuntu_20.04_amd64.deb",
+    "die_3.03_Ubuntu_21.04_amd64.deb",
+    "die_3.03_Ubuntu_21.10_amd64.deb",
+    "die_mac_portable_3.03.zip",
+    "die_win32_portable_3.03.zip",
+    "die_win64_portable_3.03.zip",
+    "die_winxp_portable_3.03.zip"
+   ]
+  },
+  {
+   "tag": "3.03b",
+   "name": "3.03b",
+   "published_at": "2021-07-09T22:40:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.03b",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "Detect_It_Easy-3.03-x86_64.AppImage",
+    "die_3.03-20210711_amd64.deb",
+    "die_mac_portable_3.03.dmg",
+    "die_mac_portable_3.03.zip",
+    "die_win32_portable_3.03.zip",
+    "die_win64_portable_3.03.zip",
+    "die_winxp_portable_3.03.zip"
+   ]
+  },
+  {
+   "tag": "3.02",
+   "name": "3.02",
+   "published_at": "2021-06-05T09:42:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.02",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "appimage",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "die_3.02-20210605_amd64.deb",
+    "die_linux_3.02.AppImage",
+    "die_mac_portable_3.02.dmg",
+    "die_mac_portable_3.02.zip",
+    "die_win32_portable_3.02.zip",
+    "die_win64_portable_3.02.zip",
+    "die_winxp_portable_3.02.zip"
+   ]
+  },
+  {
+   "tag": "3.01",
+   "name": "3.01",
+   "published_at": "2021-01-11T01:19:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.01",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "die_lin64_portable_3.01.tar.gz",
+    "die_mac_portable_3.01.dmg",
+    "die_mac_portable_3.01.zip",
+    "die_win32_portable_3.01.zip",
+    "die_win64_portable_3.01.zip",
+    "die_winxp_portable_3.01.zip"
+   ]
+  },
+  {
+   "tag": "3.01b",
+   "name": "3.01b",
+   "published_at": "2020-11-16T15:12:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.01b",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "die_win32_portable_3.01.zip",
+    "die_win64_portable_3.01.zip"
+   ]
+  },
+  {
+   "tag": "3.00",
+   "name": "3.00",
+   "published_at": "2020-08-01T14:21:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/3.00",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "die_lin64_portable_3.00.tar.gz",
+    "die_mac_portable_3.00.dmg",
+    "die_mac_portable_3.00.zip",
+    "die_win32_portable_3.00.zip",
+    "die_win32_portable_noloader_3.00.zip",
+    "die_winxp_portable_3.00.zip"
+   ]
+  },
+  {
+   "tag": "2.05",
+   "name": "Detect It Easy 2.05",
+   "published_at": "2019-10-06T21:13:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.05",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "die_lin64_portable_2.05.tar.gz",
+    "die_mac_portable_2.05.dmg",
+    "die_mac_portable_2.05.zip",
+    "die_win32_dll_2.05.zip",
+    "die_win32_portable_2.05.zip",
+    "die_win32_portable_upx_2.05.zip"
+   ]
+  },
+  {
+   "tag": "2.04",
+   "name": "Detect It Easy 2.04",
+   "published_at": "2019-06-29T20:54:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.04",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "die_lin64_portable_2.04.tar.gz",
+    "die_mac_portable_2.04.dmg",
+    "die_mac_portable_2.04.zip",
+    "die_win32_dll_2.04.zip",
+    "die_win32_portable_2.04.zip"
+   ]
+  },
+  {
+   "tag": "2.03",
+   "name": "Detect It Easy 2.03",
+   "published_at": "2019-05-01T18:11:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.03",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "die_lin64_portable_2.03.tar.gz",
+    "die_mac_portable_2.03.dmg",
+    "die_mac_portable_2.03.zip",
+    "die_win32_dll_2.03.zip",
+    "die_win32_portable_2.03.zip"
+   ]
+  },
+  {
+   "tag": "2.02",
+   "name": "Detect It Easy 2.02",
+   "published_at": "2019-02-23T01:15:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.02",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "die_lin64_portable_2.02.tar.gz",
+    "die_mac_portable_2.02.dmg",
+    "die_mac_portable_2.02.zip",
+    "die_win32_portable_2.02.zip",
+    "die_winxp_portable_2.02.zip"
+   ]
+  },
+  {
+   "tag": "2.01",
+   "name": "Detect it Easy 2.01",
+   "published_at": "2018-11-27T21:25:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.01",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "die_lin64_portable_2.01.tar.gz",
+    "die_mac_portable_2.01.dmg",
+    "die_mac_portable_2.01.zip",
+    "die_win32_portable_2.01.zip"
+   ]
+  },
+  {
+   "tag": "2.00",
+   "name": "Detect it Easy 2.00",
+   "published_at": "2018-08-03T16:18:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/2.00",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "die_lin64_portable_2.00.tar.gz",
+    "die_mac_portable_2.00.dmg",
+    "die_win32_portable_2.00.zip"
+   ]
+  },
+  {
+   "tag": "1.01",
+   "name": "Detect it Easy 1.01",
+   "published_at": "2016-06-08T06:38:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/horsicq/DIE-engine/releases/tag/1.01",
+   "platforms": [
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz",
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "DIE_1.01_lin32.tar.gz",
+    "DIE_1.01_lin64.tar.gz",
+    "DIE_1.01_mac.dmg",
+    "DIE_1.01_win.zip"
+   ]
+  }
+ ]
+}

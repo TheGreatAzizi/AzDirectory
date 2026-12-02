@@ -1,0 +1,841 @@
+{
+ "slug": "bethington-ghidra-mcp",
+ "id": "bethington/ghidra-mcp",
+ "name": "ghidra-mcp",
+ "repo_name": "ghidra-mcp",
+ "owner": "bethington",
+ "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+ "homepage": "",
+ "repo_url": "https://github.com/bethington/ghidra-mcp",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/5455441?v=4",
+ "icon_url": "https://github.com/bethington.png?size=200",
+ "stars": 6416,
+ "forks": 413,
+ "watchers": 27,
+ "open_issues": 20,
+ "language": "Java",
+ "license": "Apache-2.0",
+ "topics": [
+  "ai",
+  "binary-analysis",
+  "ghidra",
+  "ghidra-extension",
+  "java",
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "python",
+  "reverse-engineering",
+  "static-analysis"
+ ],
+ "tags": [
+  "ai",
+  "binary-analysis",
+  "ghidra",
+  "ghidra-extension",
+  "java",
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "python",
+  "reverse-engineering",
+  "static-analysis"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2025-08-30T06:40:03Z",
+ "updated_at": "2026-12-02T16:24:02Z",
+ "pushed_at": "2026-11-28T09:07:39Z",
+ "releases_count": 30,
+ "assets_count": 36,
+ "total_downloads": 72911,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "whl",
+  "zip"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "any": [
+   "whl",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "v7.1.0",
+  "name": "GhidraMCP 7.1.0",
+  "published_at": "2026-11-24T22:41:11Z",
+  "prerelease": false,
+  "url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.1.0",
+  "assets": [
+   {
+    "name": "GhidraMCP-7.1.0.zip",
+    "size": 1033921,
+    "downloads": 1980,
+    "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/GhidraMCP-7.1.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ghidra_mcp_bridge-7.1.0-py3-none-any.whl",
+    "size": 137684,
+    "downloads": 2804,
+    "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/ghidra_mcp_bridge-7.1.0-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "INSTALLATION.md",
+    "size": 934,
+    "downloads": 552,
+    "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/INSTALLATION.md",
+    "kind": "metadata",
+    "format": "md",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "README.md",
+    "size": 88340,
+    "downloads": 227,
+    "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/README.md",
+    "kind": "metadata",
+    "format": "md",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-04-14T20:32:13Z",
+ "last_release_at": "2026-11-24T22:41:11Z",
+ "releases": [
+  {
+   "tag": "v7.1.0",
+   "name": "GhidraMCP 7.1.0",
+   "published_at": "2026-11-24T22:41:11Z",
+   "created_at": "2026-11-20T08:03:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.1.0",
+   "body": "# GhidraMCP Release 7.1.0 Production-ready Model Context Protocol server for Ghidra reverse engineering platform. ## By the Numbers | Metric | Value | |--------|-------| | **MCP Tools** | 220 | | **GUI Endpoints** | 216 | | **Headless Endpoints** | 201 | | **Java** | 25 LTS | | **Ghidra** | 12.2 | ## Installation 1. Download **GhidraMCP-7.1.0.zip** below 2. In Ghidra: **File > Install Extensions > Add** and select the ZIP 3. Restart Ghidra, enable plugin: **File > Configure > Configure All Plugins > GhidraMCP** 4. Start server: **Tools > GhidraMCP > Start MCP Server** 5. Install Python bridge: `uv tool install ./ghidra_mcp_bridge-7.1.0-py3-none-any.whl` (or `pip install` the same wheel) 6. Run: `bridge-mcp-ghidra` (or `python -m bridge_mcp_ghidra`) ## What's Included - **GhidraMCP-7.1.0.zip** — Ghidra extension (GUI plugin) - **ghidra_mcp_bridge-7.1.0-py3-none-any.whl** — MCP protocol bridge wheel (220 tools) See [CHANGELOG.md](https://github.com/bethington/ghidra-mcp/blob/main/CHANGELOG.md) for detailed release notes. See [README.md](https://github.com/bethington/ghidra-mcp#readme) for full documentation.",
+   "assets": [
+    {
+     "name": "GhidraMCP-7.1.0.zip",
+     "size": 1033921,
+     "downloads": 1980,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/GhidraMCP-7.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ghidra_mcp_bridge-7.1.0-py3-none-any.whl",
+     "size": 137684,
+     "downloads": 2804,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/ghidra_mcp_bridge-7.1.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "INSTALLATION.md",
+     "size": 934,
+     "downloads": 552,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/INSTALLATION.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "README.md",
+     "size": 88340,
+     "downloads": 227,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.1.0/README.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v7.0.0",
+   "name": "GhidraMCP 7.0.0",
+   "published_at": "2026-10-21T19:13:30Z",
+   "created_at": "2026-10-21T19:11:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.0.0",
+   "body": "# GhidraMCP Release 7.0.0 Production-ready Model Context Protocol server for Ghidra reverse engineering platform. ## By the Numbers | Metric | Value | |--------|-------| | **MCP Tools** | 209 | | **GUI Endpoints** | 205 | | **Headless Endpoints** | 190 | | **Java** | 21 LTS | | **Ghidra** | 12.1.4 | ## Installation 1. Download **GhidraMCP-7.0.0.zip** below 2. In Ghidra: **File > Install Extensions > Add** and select the ZIP 3. Restart Ghidra, enable plugin: **File > Configure > Configure All Plugins > GhidraMCP** 4. Start server: **Tools > GhidraMCP > Start MCP Server** 5. Install Python bridge: `uv tool install ./ghidra_mcp_bridge-7.0.0-py3-none-any.whl` (or `pip install` the same wheel) 6. Run: `bridge-mcp-ghidra` (or `python -m bridge_mcp_ghidra`) ## What's Included - **GhidraMCP-7.0.0.zip** — Ghidra extension (GUI plugin) - **ghidra_mcp_bridge-7.0.0-py3-none-any.whl** — MCP protocol bridge wheel (209 tools) See [CHANGELOG.md](https://github.com/bethington/ghidra-mcp/blob/main/CHANGELOG.md) for detailed release notes. See [README.md](https://github.com/bethington/ghidra-mcp#readme) for full documentation.",
+   "assets": [
+    {
+     "name": "GhidraMCP-7.0.0.zip",
+     "size": 759416,
+     "downloads": 8672,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0/GhidraMCP-7.0.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ghidra_mcp_bridge-7.0.0-py3-none-any.whl",
+     "size": 97956,
+     "downloads": 9836,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0/ghidra_mcp_bridge-7.0.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "INSTALLATION.md",
+     "size": 934,
+     "downloads": 2290,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0/INSTALLATION.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "README.md",
+     "size": 84569,
+     "downloads": 838,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0/README.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v7.0.0-rc.3",
+   "name": "GhidraMCP 7.0.0-rc.3 (Pre-Release)",
+   "published_at": "2026-10-14T01:48:53Z",
+   "created_at": "2026-10-14T01:48:47Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.0.0-rc.3",
+   "body": "# GhidraMCP 7.0.0-rc.3 Pre-Release **This is a pre-release version for testing purposes.** - **Version:** 7.0.0-rc.3 - **Source Branch:** release/7.0 - **MCP Tools:** 209 - **Build Date:** 2026-10-14 01:48:48 UTC ## Recent Changes 295e3ad release: live-regression evidence for 7.0.0 with #509, and its two snapshots 19b13d3 docs: a five-step quickstart from the release files, and what is stable a9c326a ci: tests and CodeQL run on release/** branches 1c087ed docs(decompile): document the variant label on the 7.0 surface 65be5ff test(decompile): live and conformance checks for the variant label 0cb8046 test(decompile): ratchet every method in the tree that obtains decompiler C 5997b67 feat(decompile): label the SLEIGH variant on decompiled C, check it when named 9cc29c0 release: record live-regression evidence for 7.0.0 on Ghidra 12.1.4 789196f fix(release): multi-program targeting reads get_functions' address field bfd2c1b fix(release): benchmark smoke asserts the 7.0 check_connection and scopes list_calling_conventions e3f39da fix(release): the endpoint contract check accepts aliases the schema declares 59c3d90 docs: a debugger name collision is suffixed _2, not skipped (#554) 5acd4…",
+   "assets": [
+    {
+     "name": "GhidraMCP-7.0.0-rc.3.zip",
+     "size": 759298,
+     "downloads": 1091,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0-rc.3/GhidraMCP-7.0.0-rc.3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ghidra_mcp_bridge-7.0.0-py3-none-any.whl",
+     "size": 97714,
+     "downloads": 1431,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0-rc.3/ghidra_mcp_bridge-7.0.0-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "LICENSE",
+     "size": 11442,
+     "downloads": 95,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0-rc.3/LICENSE",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "README.md",
+     "size": 84569,
+     "downloads": 158,
+     "url": "https://github.com/bethington/ghidra-mcp/releases/download/v7.0.0-rc.3/README.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v7.0.0-rc.2",
+   "name": "GhidraMCP 7.0.0-rc.2 (Pre-Release)",
+   "published_at": "2026-10-09T17:40:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.0.0-rc.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "whl"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GhidraMCP-7.0.0-rc.2.zip",
+    "ghidra_mcp_bridge-7.0.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v7.0.0-rc.1",
+   "name": "GhidraMCP 7.0.0-rc.1 (Pre-Release)",
+   "published_at": "2026-09-24T08:27:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v7.0.0-rc.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "whl"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GhidraMCP-7.0.0-rc.1.zip",
+    "ghidra_mcp_bridge-7.0.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v6.0.0",
+   "name": "GhidraMCP 6.0.0",
+   "published_at": "2026-07-25T09:05:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v6.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip",
+    "whl"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "GhidraMCP-6.0.0.zip",
+    "ghidra_mcp_bridge-6.0.0-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "v5.14.2",
+   "name": "GhidraMCP 5.14.2",
+   "published_at": "2026-06-27T06:12:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.14.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.14.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.14.1",
+   "name": "GhidraMCP 5.14.1",
+   "published_at": "2026-06-18T21:23:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.14.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.14.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.14.0",
+   "name": "GhidraMCP 5.14.0",
+   "published_at": "2026-06-18T15:53:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.14.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.14.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.13.1",
+   "name": "GhidraMCP 5.13.1",
+   "published_at": "2026-06-08T17:19:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.13.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.13.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.13.0",
+   "name": "GhidraMCP 5.13.0",
+   "published_at": "2026-06-08T15:07:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.13.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.13.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.12.0",
+   "name": "GhidraMCP 5.12.0",
+   "published_at": "2026-05-23T19:03:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.12.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.12.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.4",
+   "name": "GhidraMCP 5.11.4",
+   "published_at": "2026-05-22T20:59:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.11.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.11.4.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.3",
+   "name": "GhidraMCP 5.11.3",
+   "published_at": "2026-05-22T20:28:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.11.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.11.3.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.1",
+   "name": "GhidraMCP 5.11.1",
+   "published_at": "2026-05-22T19:15:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.11.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.11.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.2",
+   "name": "GhidraMCP 5.11.2",
+   "published_at": "2026-05-22T19:15:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.11.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.11.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.11.0",
+   "name": "GhidraMCP 5.11.0",
+   "published_at": "2026-05-21T17:31:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.11.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.11.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.10.0",
+   "name": "GhidraMCP 5.10.0",
+   "published_at": "2026-05-15T05:16:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.10.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.9.1",
+   "name": "GhidraMCP 5.9.1",
+   "published_at": "2026-05-14T06:40:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.9.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.9.0",
+   "name": "GhidraMCP 5.9.0",
+   "published_at": "2026-05-14T06:01:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.9.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.8.0",
+   "name": "GhidraMCP 5.8.0",
+   "published_at": "2026-05-11T08:52:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.8.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.7.2",
+   "name": "GhidraMCP 5.7.2",
+   "published_at": "2026-05-10T20:03:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.7.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.7.1",
+   "name": "GhidraMCP 5.7.1",
+   "published_at": "2026-05-08T02:39:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.7.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.7.0",
+   "name": "GhidraMCP 5.7.0",
+   "published_at": "2026-05-06T04:57:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.7.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.6.0",
+   "name": "GhidraMCP 5.6.0",
+   "published_at": "2026-04-25T11:52:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.6.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.5.0",
+   "name": "v5.5.0",
+   "published_at": "2026-04-23T09:50:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.5.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.4.1",
+   "name": "GhidraMCP 5.4.1",
+   "published_at": "2026-04-19T00:50:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.4.1.zip"
+   ]
+  },
+  {
+   "tag": "v5.4.0",
+   "name": "GhidraMCP 5.4.0",
+   "published_at": "2026-04-18T22:51:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.4.0.zip"
+   ]
+  },
+  {
+   "tag": "v5.3.2",
+   "name": "GhidraMCP 5.3.2",
+   "published_at": "2026-04-15T19:53:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.3.2.zip"
+   ]
+  },
+  {
+   "tag": "v5.3.1",
+   "name": "GhidraMCP 5.3.1",
+   "published_at": "2026-04-14T20:32:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bethington/ghidra-mcp/releases/tag/v5.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GhidraMCP-5.3.1.zip"
+   ]
+  }
+ ]
+}

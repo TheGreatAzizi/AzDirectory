@@ -1,0 +1,115 @@
+{
+ "slug": "mandiant-flare-vm",
+ "id": "mandiant/flare-vm",
+ "name": "flare-vm",
+ "repo_name": "flare-vm",
+ "owner": "mandiant",
+ "description": "A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a reverse engineering environment on a VM.",
+ "homepage": "",
+ "repo_url": "https://github.com/mandiant/flare-vm",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/331209?v=4",
+ "icon_url": "https://github.com/mandiant.png?size=200",
+ "stars": 9394,
+ "forks": 1132,
+ "watchers": 210,
+ "open_issues": 29,
+ "language": "PowerShell",
+ "license": "Apache-2.0",
+ "topics": [
+  "flare",
+  "malware-analysis",
+  "reverse-engineering"
+ ],
+ "tags": [
+  "flare",
+  "malware-analysis",
+  "reverse-engineering"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2017-07-05T21:17:16Z",
+ "updated_at": "2026-12-02T16:38:10Z",
+ "pushed_at": "2026-10-07T14:43:37Z",
+ "releases_count": 1,
+ "assets_count": 1,
+ "total_downloads": 3710,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "vbox-1.0.0",
+  "name": "vbox-1.0.0",
+  "published_at": "2025-08-13T16:58:51Z",
+  "prerelease": false,
+  "url": "https://github.com/mandiant/flare-vm/releases/tag/vbox-1.0.0",
+  "assets": [
+   {
+    "name": "vbox.zip",
+    "size": 14346779,
+    "downloads": 3710,
+    "url": "https://github.com/mandiant/flare-vm/releases/download/vbox-1.0.0/vbox.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-08-13T16:58:51Z",
+ "last_release_at": "2025-08-13T16:58:51Z",
+ "releases": [
+  {
+   "tag": "vbox-1.0.0",
+   "name": "vbox-1.0.0",
+   "published_at": "2025-08-13T16:58:51Z",
+   "created_at": "2025-08-13T16:58:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/mandiant/flare-vm/releases/tag/vbox-1.0.0",
+   "body": "**FLARE-VM does not have releases**, as the project relies on external URLs outside of our control, making it impossible to install an older version. This release only includes standalone Linux executables for some of the scripts in the [`virtualbox`](https://github.com/mandiant/flare-vm/tree/main/virtualbox) folder (related to use FLARE-VM in VirtualBox) and a bash script to make it easier to use them. **To install FLARE-VM check the instructions in the [FLARE-VM README](https://github.com/mandiant/flare-vm)**. - **vbox-adapter-check**: Print the status of all internet adapters of all VMs in VirtualBox. Useful to detect internet access, which is undesirable for dynamic malware analysis. Compatibility is limited to Linux systems using the GTK graphical toolkit, which includes desktops like GNOME. - **vbox-clean-snapshots**: Delete a snapshot and its children recursively skipping snapshots with a substring in the name. Useful to delete several snapshots, which is not possible via the VirtualBox UI.",
+   "assets": [
+    {
+     "name": "vbox.zip",
+     "size": 14346779,
+     "downloads": 3710,
+     "url": "https://github.com/mandiant/flare-vm/releases/download/vbox-1.0.0/vbox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ]
+}
