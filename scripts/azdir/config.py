@@ -150,6 +150,10 @@ TOPIC_CATEGORY_MAP = {
     "utilities": "utilities",
     "utility": "utilities",
     "system": "utilities",
+    "appimage": "utilities",
+    "packaging": "utilities",
+    "flatpak": "utilities",
+    "snap": "utilities",
     "monitoring": "utilities",
     "cleaner": "utilities",
     "backup": "utilities",
@@ -183,16 +187,11 @@ TOPIC_CATEGORY_MAP = {
     "video": "video",
     "streaming": "video",
     "movie": "video",
-    "operating-system": "operating-systems",
-    "operating-systems": "operating-systems",
-    "distro": "operating-systems",
-    "distribution": "operating-systems",
-    "linux-distribution": "operating-systems",
-    "iso": "operating-systems",
-    "iso-image": "operating-systems",
-    "livecd": "operating-systems",
-    "live-usb": "operating-systems",
-    "rescue-disk": "operating-systems",
+    # Topics are self-assigned and noisy: a download manager once carried
+    # "linux-distribution", and "iso" is also the name of disk *mounting*
+    # tools.  Operating systems are recognised from the repository
+    # description (DESCRIPTION_CATEGORY_KEYWORDS above) instead, and from the
+    # curated seeds.
 }
 
 #: Keywords looked for in a repository description, used as a fallback.
@@ -205,6 +204,10 @@ DESCRIPTION_CATEGORY_KEYWORDS: list[tuple[str, str]] = [
     ("installer image", "operating-systems"),
     ("live image", "operating-systems"),
     ("disk image", "operating-systems"),
+    # The hyphenated form is what a distribution says about itself; the plain
+    # phrase would match any tool that runs "on common Linux-based operating
+    # systems" (AppImageKit, for example).
+    ("operating-system", "operating-systems"),
     ("game engine", "games"),
     ("game", "games"),
     ("rpg", "games"),

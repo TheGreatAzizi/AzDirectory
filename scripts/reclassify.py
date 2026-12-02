@@ -23,6 +23,7 @@ from azdir.catalog import (  # noqa: E402
     FULL_ASSET_RELEASES,
     compact_record,
     data_file_name,
+    infer_category,
 )
 from azdir.classify import (  # noqa: E402
     PLATFORM_LABELS,
@@ -260,7 +261,14 @@ def main(argv: list[str] | None = None) -> int:
         record = reclassify_record(original, original)
 
         # Seed overrides: a display name, a curated category and seed tags.
+        # A record without a seed keeps the automatic category, but the keyword
+        # list changes over time - re-infer it so a rule change can move a
+        # project out of a category it was put in by an older rule.
         seed = seeds.get(record["id"], {})
+        if not seed:
+            record["category"] = infer_category(
+                record.get("topics") or [], record.get("description") or "",
+            )
         seed_name = clip(str(seed.get("name") or ""), 120)
         if seed_name:
             record["name"] = seed_name
