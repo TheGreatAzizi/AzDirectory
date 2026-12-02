@@ -30,12 +30,16 @@
 
     var side = document.getElementById("stat-side");
     if (!side) return;
-    var platforms = Object.keys(stats.by_platform || {}).length;
+    var categories = stats.by_category || {};
+    // "Operating systems" counts the distributions and appliance images that
+    // are catalogued.  The platform ledger below is where the operating-system
+    // pages (Windows, Linux, macOS, ...) are counted.
+    var systems = categories["operating-systems"] || 0;
     var formats = Object.keys(stats.by_format || {}).length;
     var items = [
       ["releases", stats.releases || 0],
       ["binary files", stats.assets || 0],
-      ["operating systems", platforms],
+      ["operating systems indexed", systems],
       ["file formats", formats],
       ["recorded downloads", stats.total_downloads || 0]
     ];
