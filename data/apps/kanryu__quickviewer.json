@@ -1,0 +1,807 @@
+{
+ "slug": "kanryu-quickviewer",
+ "id": "kanryu/quickviewer",
+ "name": "quickviewer",
+ "repo_name": "quickviewer",
+ "owner": "kanryu",
+ "description": "A image/comic viewer application for Windows, Mac and Linux, it can show images very fast",
+ "homepage": "https://kanryu.github.io/quickviewer/",
+ "repo_url": "https://github.com/kanryu/quickviewer",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/759165?v=4",
+ "icon_url": "https://github.com/kanryu.png?size=200",
+ "stars": 679,
+ "forks": 86,
+ "watchers": 23,
+ "open_issues": 71,
+ "language": "C++",
+ "license": "GPL-3.0",
+ "topics": [
+  "appimage",
+  "c-plus-plus",
+  "comic",
+  "image-processing",
+  "mac-app",
+  "manga",
+  "opengl",
+  "qt",
+  "viewer"
+ ],
+ "tags": [
+  "appimage",
+  "c-plus-plus",
+  "comic",
+  "image-processing",
+  "mac-app",
+  "manga",
+  "opengl",
+  "qt",
+  "viewer"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2017-03-20T11:20:42Z",
+ "updated_at": "2026-11-25T10:53:02Z",
+ "pushed_at": "2025-12-27T08:36:52Z",
+ "releases_count": 30,
+ "assets_count": 68,
+ "total_downloads": 390544,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "dmg",
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "appimage"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86",
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.2.8",
+  "name": "Fix for unrar security vulnerability",
+  "published_at": "2025-12-12T14:31:26Z",
+  "prerelease": false,
+  "url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.8",
+  "assets": [
+   {
+    "name": "QuickViewer-portable-1.2.8-x64.zip",
+    "size": 41877815,
+    "downloads": 8366,
+    "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.8/QuickViewer-portable-1.2.8-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "QuickViewer-Installer-1.2.8.exe",
+    "size": 41906167,
+    "downloads": 7439,
+    "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.8/QuickViewer-Installer-1.2.8.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2017-09-20T13:57:38Z",
+ "last_release_at": "2025-12-12T14:31:26Z",
+ "releases": [
+  {
+   "tag": "v1.2.8",
+   "name": "Fix for unrar security vulnerability",
+   "published_at": "2025-12-12T14:31:26Z",
+   "created_at": "2025-12-12T14:30:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.8",
+   "body": "- update to unrar's official meticulous implementation #207 - English resource #165",
+   "assets": [
+    {
+     "name": "QuickViewer-portable-1.2.8-x64.zip",
+     "size": 41877815,
+     "downloads": 8366,
+     "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.8/QuickViewer-portable-1.2.8-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "QuickViewer-Installer-1.2.8.exe",
+     "size": 41906167,
+     "downloads": 7439,
+     "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.8/QuickViewer-Installer-1.2.8.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.2.7-final",
+   "name": "THE FINAL RELEASE",
+   "published_at": "2025-11-08T11:21:45Z",
+   "created_at": "2025-11-08T09:56:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.7-final",
+   "body": "This is sudden, but I will now end development. I would like to see continued development of QuickViewer managed by an open team by cloning a new repository. I developed this application to meet my needs for comfortably viewing large amounts of magazine scraps and camera photos. I have heard that it is now being used by a wide range of people, including researchers, professors, and experts. Seven years have passed since it was first released, but interestingly, there is still no app that can match QuickViewer in terms of image display speed. ## Ideas of software If you have an idea you want to realize and are not satisfied with existing software, you should start a project right away. Even if you have the desire to develop, like me, it is too late once you become immobile. I am sure that groundbreaking software will be born from your idea. My planned development list: - A free inventory management system that anyone can use. Supports any business need without programming, with fast, infinite rollbacks. - A comprehensive image batch editing software to replace Ralpha. - A PDF creation library that runs anywhere, whether in a browser, smartphone, or PC. ## Retired I currently suffer…",
+   "assets": [
+    {
+     "name": "QuickViewer-portable-1.2.7-x64.zip",
+     "size": 41844727,
+     "downloads": 1212,
+     "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.7-final/QuickViewer-portable-1.2.7-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "QuickViewer-Installer-1.2.7.exe",
+     "size": 41872054,
+     "downloads": 1277,
+     "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.7-final/QuickViewer-Installer-1.2.7.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.2.6",
+   "name": "3 of Improvement, 6 fixed",
+   "published_at": "2025-08-12T15:12:46Z",
+   "created_at": "2025-08-12T14:29:19Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.6",
+   "body": "- [Improvement] Update the status bar when you resize the window - [Improvement] Display at original resolution when resizing bicubic on a magnified display Commissioned by @Caleb13-2: - [Improvement] Keep center of viewport when zoomed in - FIXED: When I open an image file, the file name is not displayed in the status bar. - FIXED: Image files may not be displayed(*.jif) - FIXED: Animation did not start when an image file was specified - FIXED: Keyboard shortcuts didn't work in full screen - FIXED: When displaying with a shader other than Bilinear, canceling fitting will change the size to 100%. - FIXED: When the flag is enabled, the menu will not be checked the next time you start the program. - Hide the mouse cursor on fullscreen",
+   "assets": [
+    {
+     "name": "QuickViewer-portable-1.2.6-x64.zip",
+     "size": 41842630,
+     "downloads": 3939,
+     "url": "https://github.com/kanryu/quickviewer/releases/download/v1.2.6/QuickViewer-portable-1.2.6-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.2.5",
+   "name": "[Improved] for manual display scaling",
+   "published_at": "2025-08-03T08:51:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "QuickViewer-portable-1.2.5-x64-rev3.zip"
+   ]
+  },
+  {
+   "tag": "v1.2.4",
+   "name": "replace to QSVGRenderer for svg",
+   "published_at": "2025-07-12T11:32:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "QuickViewer-portable-1.2.4-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.2.3",
+   "name": "[Commission requested] support for SVG images",
+   "published_at": "2025-07-06T11:49:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "QuickViewer-portable-1.2.3-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.2.2",
+   "name": "3 Bug FIXED",
+   "published_at": "2025-06-22T04:25:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.2",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.2.2-x64.zip",
+    "QuickViewer-1.2.2-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.2.1",
+   "name": "AppImage on Linux is now supported",
+   "published_at": "2025-05-21T21:02:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.1",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.2.1-x64.zip",
+    "QuickViewer-1.2.1-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "Updated using Qt-9.6.0, support AVIF, 2 bugfixed",
+   "published_at": "2025-05-17T08:57:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "QuickViewer-portable-1.2.0-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.8",
+   "name": "Add Arabic translation, 3 bugfixed",
+   "published_at": "2019-12-18T14:54:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.8-x86.zip",
+    "QuickViewer-portable-1.1.8-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.7",
+   "name": "faster extracting 7z archives, support for more archive formats",
+   "published_at": "2019-09-23T15:14:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.7-x64.zip",
+    "QuickViewer-portable-1.1.7-x86.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.6",
+   "name": "2 bugfixed, default shortcut key changed",
+   "published_at": "2019-06-27T07:37:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.6-x64.zip",
+    "QuickViewer-portable-1.1.6-x86.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.5",
+   "name": "add Russian language resources, using official SevenZip, bugfixed",
+   "published_at": "2019-06-17T07:53:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.5-x64.zip",
+    "QuickViewer-portable-1.1.5-x86.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.4",
+   "name": "add French translation, Dark color theme, support as a normal  application",
+   "published_at": "2019-04-17T01:13:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.4-x64.zip",
+    "QuickViewer-portable-1.1.4-x86.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.3",
+   "name": "Improve slide show and add file sort",
+   "published_at": "2019-01-05T14:13:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.3-x86.zip",
+    "QuickViewer-portable-1.1.3-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "Support text based translations",
+   "published_at": "2018-11-25T14:19:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-portable-1.1.2-x86.zip",
+    "QuickViewer-portable-1.1.2-x64-rev2.zip"
+   ]
+  },
+  {
+   "tag": "v1.1.1",
+   "name": "toggled dialog toolchips, add a menu, fixed Lanczos4",
+   "published_at": "2018-07-29T10:47:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.1",
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "QuickViewer-1.1.1-x64.zip",
+    "QuickViewer-1.1.1-x86.zip",
+    "QuickViewer-1.1.1-x64.AppImage",
+    "QuickViewer-1.1.1-x64.dmg"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "add plugins for JPEG-XR/DDS/JPEG 2000, add options for Folder/Catalog views",
+   "published_at": "2018-03-13T13:44:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.1.0",
+   "platforms": [
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "appimage",
+    "dmg"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "QuickViewer-1.1.0-x86.zip",
+    "QuickViewer-1.1.0-x64.zip",
+    "QuickViewer-1.1.0-rev2-x64.AppImage",
+    "QuickViewer-1.1.0-rev2-x64.dmg"
+   ]
+  },
+  {
+   "tag": "v1.0.9",
+   "name": "add 4 menus, abolish 1 menu",
+   "published_at": "2018-01-15T11:12:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.9",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.9-x86.zip",
+    "QuickViewer-1.0.9-x64.zip",
+    "QuickViewer-1.0.9-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.8",
+   "name": "support for changing brightness/contrast/gamma value, bugfixed",
+   "published_at": "2018-01-08T16:53:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-1.0.8-x86.zip",
+    "QuickViewer-1.0.8-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.7",
+   "name": "hiding toolbars, volume orders, fitting modes, 2 bugfixed",
+   "published_at": "2017-12-16T12:59:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.7",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.7-x64-rev2.zip",
+    "QuickViewer-1.0.7-x86-rev2.zip",
+    "QuickViewer-1.0.7-rev2-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.6",
+   "name": "add 'Fit to width', 1 bugfixed",
+   "published_at": "2017-11-12T10:32:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-1.0.6-x86.zip",
+    "QuickViewer-1.0.6-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.5",
+   "name": "update Spanish, Chinese language, save path with open dialog, 5 bugfixed",
+   "published_at": "2017-11-03T14:20:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.5",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.5-x86.zip",
+    "QuickViewer-1.0.5-x64.zip",
+    "QuickViewer-1.0.5-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.4",
+   "name": "scrolling with mouse, start of zoom position of Loupe Tool, bugfixed",
+   "published_at": "2017-10-28T09:20:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.4",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.4-x86.zip",
+    "QuickViewer-1.0.4-x64.zip",
+    "QuickViewer-1.0.4-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.3",
+   "name": "add loupe, animation image with scaling, 2 bugfixed",
+   "published_at": "2017-10-26T08:07:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.3",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.3-x64.zip",
+    "QuickViewer-1.0.3-x86.zip",
+    "QuickViewer-1.0.3-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.2",
+   "name": "activate the window when needed, add a menu, bugfixed",
+   "published_at": "2017-10-15T07:00:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "QuickViewer-1.0.2-x86.zip",
+    "QuickViewer-1.0.2-x64.zip"
+   ]
+  },
+  {
+   "tag": "v1.0.1",
+   "name": "pinch with touch panel, support for solid 7z, bugfixed",
+   "published_at": "2017-10-13T21:41:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.1",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.1-x86.zip",
+    "QuickViewer-1.0.1-x64.zip",
+    "QuickViewer-1.0.1-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "support for changing text format, abolish a menu, 3 bugfixed",
+   "published_at": "2017-10-01T07:42:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v1.0.0",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-1.0.0-x86.zip",
+    "QuickViewer-1.0.0-x64.zip",
+    "QuickViewer-1.0.0-rev2-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.9.9",
+   "name": "Supports touch panel input, enlarge menubar/toolbar, hide bars, bugfixed",
+   "published_at": "2017-09-24T21:39:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v0.9.9",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-0.9.9-x86.zip",
+    "QuickViewer-0.9.9-x64.zip",
+    "QuickViewer-0.9.9-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.9.8",
+   "name": "improve behavior for tool windows and scroll bars, add 2 menus, 2 bugfixed",
+   "published_at": "2017-09-20T13:57:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kanryu/quickviewer/releases/tag/v0.9.8",
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "QuickViewer-0.9.8-x86.zip",
+    "QuickViewer-0.9.8-x64.zip",
+    "QuickViewer-0.9.8-x86_64.AppImage"
+   ]
+  }
+ ]
+}

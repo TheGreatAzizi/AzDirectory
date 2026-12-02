@@ -1,0 +1,865 @@
+{
+ "slug": "kem-a-appmanager",
+ "id": "kem-a/AppManager",
+ "name": "AppManager",
+ "repo_name": "AppManager",
+ "owner": "kem-a",
+ "description": "MacOS style AppImage installer and management application for Linux",
+ "homepage": "",
+ "repo_url": "https://github.com/kem-a/AppManager",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/33252703?v=4",
+ "icon_url": "https://github.com/kem-a.png?size=200",
+ "stars": 1629,
+ "forks": 46,
+ "watchers": 10,
+ "open_issues": 12,
+ "language": "Vala",
+ "license": "GPL-3.0",
+ "topics": [
+  "anylinux",
+  "appimage",
+  "applications",
+  "appmanager",
+  "gnome",
+  "gtk",
+  "kde",
+  "linux",
+  "vala"
+ ],
+ "tags": [
+  "anylinux",
+  "appimage",
+  "applications",
+  "appmanager",
+  "gnome",
+  "gtk",
+  "kde",
+  "linux",
+  "vala"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2025-11-20T08:29:24Z",
+ "updated_at": "2026-12-02T17:10:06Z",
+ "pushed_at": "2026-12-02T15:48:04Z",
+ "releases_count": 30,
+ "assets_count": 60,
+ "total_downloads": 42236,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "appimage"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v4.0.0-beta7",
+  "name": "Release v4.0.0-beta7",
+  "published_at": "2026-11-27T12:02:19Z",
+  "prerelease": true,
+  "url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta7",
+  "assets": [
+   {
+    "name": "AppManager-4.0.0-beta7-anylinux-aarch64.AppImage",
+    "size": 45223958,
+    "downloads": 23,
+    "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-aarch64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "AppManager-4.0.0-beta7-anylinux-aarch64.AppImage.zsync",
+    "size": 154809,
+    "downloads": 5,
+    "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-aarch64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "AppManager-4.0.0-beta7-anylinux-x86_64.AppImage",
+    "size": 45870211,
+    "downloads": 221,
+    "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "AppManager-4.0.0-beta7-anylinux-x86_64.AppImage.zsync",
+    "size": 157012,
+    "downloads": 461,
+    "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-x86_64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-02-08T19:12:27Z",
+ "last_release_at": "2026-11-27T12:02:19Z",
+ "releases": [
+  {
+   "tag": "v4.0.0-beta7",
+   "name": "Release v4.0.0-beta7",
+   "published_at": "2026-11-27T12:02:19Z",
+   "created_at": "2026-11-27T11:57:17Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta7",
+   "body": "## **Redesigned app details page, AppHub developer links and per-app update controls** ### **Testers needed** Please provide feedback and file any issues you find with apps not working properly in sandboxed environment ----- ## What's Changed * refactor(details): redesign the app details page with separate Advanced, Sandboxing and App Updates views (f6acfa4) * feat(updates): add per-app release asset patterns for repositories that ship several apps (ex. bitwarden/clients) and a Test button for the update link (19e9c50) * feat(details): show the incoming release version of pending updates. Not available for direct links. Fixes #222, relates to #242 (2f98400) * feat(details): add per-app clear pending updates button (060ce49) * feat(installer): add preference to enable app updates for new installations. Fixes #239 (0f03a6d) * feat(quick-install): add Run option to standalone launch prompt. Fixes #243 (f6b9af8) * feat(details): show AppHub developer and page links, badge AppHub-installed apps (0f9e659) (66f6a8a) (30b13ad) * feat(details): show download URL as location and app origin in AppImage info (1f3d1c0) (04b2e6a) * fix(updater): detect direct-URL updates by content when size is…",
+   "assets": [
+    {
+     "name": "AppManager-4.0.0-beta7-anylinux-aarch64.AppImage",
+     "size": 45223958,
+     "downloads": 23,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta7-anylinux-aarch64.AppImage.zsync",
+     "size": 154809,
+     "downloads": 5,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-aarch64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta7-anylinux-x86_64.AppImage",
+     "size": 45870211,
+     "downloads": 221,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta7-anylinux-x86_64.AppImage.zsync",
+     "size": 157012,
+     "downloads": 461,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta7/AppManager-4.0.0-beta7-anylinux-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.0.0-beta6",
+   "name": "Release v4.0.0-beta6",
+   "published_at": "2026-11-22T22:02:29Z",
+   "created_at": "2026-11-22T20:59:46Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta6",
+   "body": "### **Testers needed** Please provide feedback and file any issues you find with apps not working properly in sandboxed environment ## What's Changed * feat(details): add editable desktop Categories with original-value restore. Solves #236 (b0642db) * fix(updater): detect direct-URL changes without a stored baseline and reset it on link edit, #234 (d49d448) * fix(sandbox): bind NVIDIA kernel module initstate for driver detection. Fixes #217 (e81dd2d) * Merge pull request #227 from Samueru-sama/fix/dwarfs-metadata-sidecar-offset (1938114) * feat(sandbox): allow idle inhibition via ScreenSaver and Inhibit portal, mark ScreenSaver as call-only on Flathub (ccc9cc2) * fix(sandbox): guard suspend against FUSE mount deadlocks in sandboxed apps (8b018ed) https://github.com/VHSgunzo/uruntime/pull/32 * fix(installer): handle duplicate records and improve symlink management by @kem-a in https://github.com/kem-a/AppManager/pull/229 * feat(apphub): add AppHub submission workflow with dedicated token by @kem-a in https://github.com/kem-a/AppManager/pull/231 * fix(appimage): resolve payload offset past SquashFS metadata sidecar by @Samueru-sama in https://github.com/kem-a/AppManager/pull/227 ##…",
+   "assets": [
+    {
+     "name": "AppManager-4.0.0-beta6-anylinux-aarch64.AppImage",
+     "size": 45240294,
+     "downloads": 19,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta6/AppManager-4.0.0-beta6-anylinux-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta6-anylinux-aarch64.AppImage.zsync",
+     "size": 154858,
+     "downloads": 3,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta6/AppManager-4.0.0-beta6-anylinux-aarch64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta6-anylinux-x86_64.AppImage",
+     "size": 45906685,
+     "downloads": 186,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta6/AppManager-4.0.0-beta6-anylinux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta6-anylinux-x86_64.AppImage.zsync",
+     "size": 157138,
+     "downloads": 292,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta6/AppManager-4.0.0-beta6-anylinux-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.0.0-beta5",
+   "name": "Release v4.0.0-beta5",
+   "published_at": "2026-11-07T18:28:47Z",
+   "created_at": "2026-11-07T15:59:19Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta5",
+   "body": "## **AppImage sandboxing release with compatibility and UI improvements, bug fixes and update flow enhancements** ### **Testers needed** Please provide feedback and file any issues you find with apps not working properly in sandboxed environment ----- ## What's Changed * fix(background-update): resolve daemon exec path from registry and scope daemon control to current user. Fixes #201 (d0ec3bd) * fix(details): match installation size calculation with app list view (8c2a24c) * feat(updates): support private GitHub repositories via release-asset downloads. Fixes #216 (fa178a1) * fix: Fix where Nautilus 51 file thumbnails background missed css target (f721c55) * fix(tls): persist CA bundle link under XDG_CONFIG_HOME for AnyLinux AppImage. Fixes #209 (9cb031f) * feat(updates): persist failed update reasons in staged updates for retryable badge (f322612) * fix(nix): update flake.lock to use a newer nixpkgs snapshot by @jaherron in https://github.com/kem-a/AppManager/pull/220 * feat(updates): detect AppImages replaced by their own updater via file fingerprints (ex. Bitwarden, OpenChamber). Fixes #219 (c42aaea) * feat(ui): split list view into pending updates and others groups with cross…",
+   "assets": [
+    {
+     "name": "AppManager-4.0.0-beta5-anylinux-aarch64.AppImage",
+     "size": 44586328,
+     "downloads": 55,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta5/AppManager-4.0.0-beta5-anylinux-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta5-anylinux-aarch64.AppImage.zsync",
+     "size": 152625,
+     "downloads": 10,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta5/AppManager-4.0.0-beta5-anylinux-aarch64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta5-anylinux-x86_64.AppImage",
+     "size": 45510929,
+     "downloads": 435,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta5/AppManager-4.0.0-beta5-anylinux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "AppManager-4.0.0-beta5-anylinux-x86_64.AppImage.zsync",
+     "size": 155787,
+     "downloads": 655,
+     "url": "https://github.com/kem-a/AppManager/releases/download/v4.0.0-beta5/AppManager-4.0.0-beta5-anylinux-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v4.0.0-beta4",
+   "name": "Release v4.0.0-beta4",
+   "published_at": "2026-10-26T20:47:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-4.0.0-beta4-anylinux-aarch64.AppImage",
+    "AppManager-4.0.0-beta4-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v4.0.0-beta3",
+   "name": "Release v4.0.0-beta3",
+   "published_at": "2026-10-23T09:53:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-4.0.0-beta3-anylinux-aarch64.AppImage",
+    "AppManager-4.0.0-beta3-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v4.0.0-beta2",
+   "name": "Release v4.0.0-beta2",
+   "published_at": "2026-10-17T19:27:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-4.0.0-beta2-anylinux-aarch64.AppImage",
+    "AppManager-4.0.0-beta2-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v4.0.0-beta1",
+   "name": "Release v4.0.0-beta1",
+   "published_at": "2026-10-11T20:24:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v4.0.0-beta1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-4.0.0-beta1-anylinux-aarch64.AppImage",
+    "AppManager-4.0.0-beta1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.8.0",
+   "name": "Release v3.8.0",
+   "published_at": "2026-09-02T08:50:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.8.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.8.0-anylinux-aarch64.AppImage",
+    "AppManager-3.8.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.7.3",
+   "name": "Release v3.7.3",
+   "published_at": "2026-07-22T09:15:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.7.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.7.3-anylinux-aarch64.AppImage",
+    "AppManager-3.7.3-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.7.2",
+   "name": "Release v3.7.2",
+   "published_at": "2026-07-12T11:21:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.7.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.7.2-anylinux-aarch64.AppImage",
+    "AppManager-3.7.2-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.7.1",
+   "name": "Release v3.7.1",
+   "published_at": "2026-07-02T18:01:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.7.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.7.1-anylinux-aarch64.AppImage",
+    "AppManager-3.7.1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "Release v3.7.0",
+   "published_at": "2026-06-12T13:18:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.7.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.7.0-anylinux-aarch64.AppImage",
+    "AppManager-3.7.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.5",
+   "name": "Release v3.6.5",
+   "published_at": "2026-06-11T10:08:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.5-anylinux-aarch64.AppImage",
+    "AppManager-3.6.5-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.4",
+   "name": "Release v3.6.4",
+   "published_at": "2026-05-30T13:45:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.4-anylinux-aarch64.AppImage",
+    "AppManager-3.6.4-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.3",
+   "name": "Release v3.6.3",
+   "published_at": "2026-05-29T21:57:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.3-anylinux-aarch64.AppImage",
+    "AppManager-3.6.3-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.2",
+   "name": "Release v3.6.2",
+   "published_at": "2026-05-09T12:55:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.2-anylinux-aarch64.AppImage",
+    "AppManager-3.6.2-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.1",
+   "name": "Release v3.6.1",
+   "published_at": "2026-04-29T12:38:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.1-anylinux-aarch64.AppImage",
+    "AppManager-3.6.1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.6.0",
+   "name": "Release v3.6.0",
+   "published_at": "2026-04-23T14:26:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.6.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.6.0-anylinux-aarch64.AppImage",
+    "AppManager-3.6.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.5.2",
+   "name": "Release v3.5.2",
+   "published_at": "2026-04-19T12:11:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.5.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.5.2-anylinux-aarch64.AppImage",
+    "AppManager-3.5.2-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.5.1",
+   "name": "Release v3.5.1",
+   "published_at": "2026-04-18T09:53:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.5.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.5.1-anylinux-aarch64.AppImage",
+    "AppManager-3.5.1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "Release v3.5.0",
+   "published_at": "2026-04-17T21:39:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.5.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.5.0-anylinux-aarch64.AppImage",
+    "AppManager-3.5.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.4.4",
+   "name": "Release v3.4.4",
+   "published_at": "2026-04-09T12:49:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.4.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.4.4-anylinux-aarch64.AppImage",
+    "AppManager-3.4.4-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.4.3",
+   "name": "Release v3.4.3",
+   "published_at": "2026-03-13T07:00:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.4.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.4.3-anylinux-aarch64.AppImage",
+    "AppManager-3.4.3-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.4.2",
+   "name": "Release v3.4.2",
+   "published_at": "2026-03-03T20:38:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.4.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.4.2-anylinux-aarch64.AppImage",
+    "AppManager-3.4.2-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.4.1",
+   "name": "Release v3.4.1",
+   "published_at": "2026-03-01T13:26:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.4.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.4.1-anylinux-aarch64.AppImage",
+    "AppManager-3.4.1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "Release v3.4.0",
+   "published_at": "2026-02-28T09:38:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.4.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.4.0-anylinux-aarch64.AppImage",
+    "AppManager-3.4.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "Release v3.3.0",
+   "published_at": "2026-02-21T22:16:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.3.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.3.0-anylinux-aarch64.AppImage",
+    "AppManager-3.3.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.2.1",
+   "name": "Release v3.2.1",
+   "published_at": "2026-02-16T20:36:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.2.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.2.1-anylinux-aarch64.AppImage",
+    "AppManager-3.2.1-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "Release v3.2.0",
+   "published_at": "2026-02-13T14:10:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.2.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.2.0-anylinux-aarch64.AppImage",
+    "AppManager-3.2.0-anylinux-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v3.1.1",
+   "name": "Release v3.1.1",
+   "published_at": "2026-02-08T19:12:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kem-a/AppManager/releases/tag/v3.1.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "AppManager-3.1.1-anylinux-aarch64.AppImage",
+    "AppManager-3.1.1-anylinux-x86_64.AppImage"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,585 @@
+{
+ "slug": "fydeos-chromium-os-raspberry-pi",
+ "id": "FydeOS/chromium_os-raspberry_pi",
+ "name": "FydeOS for Raspberry Pi",
+ "repo_name": "chromium_os-raspberry_pi",
+ "owner": "FydeOS",
+ "description": "Build your Chromium OS for Raspberry Pi 4B, Pi400 and the latest Raspberry Pi 5",
+ "homepage": "https://chromiumos.io",
+ "repo_url": "https://github.com/FydeOS/chromium_os-raspberry_pi",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/37787012?v=4",
+ "icon_url": "https://github.com/FydeOS.png?size=200",
+ "stars": 1756,
+ "forks": 188,
+ "watchers": 75,
+ "open_issues": 11,
+ "language": "Shell",
+ "license": "BSD-2-Clause",
+ "topics": [
+  "boot-raspberry-pi",
+  "chrome-os",
+  "chromeos",
+  "chromium",
+  "chromium-os",
+  "chromiumos",
+  "disk-image",
+  "flint-os",
+  "flintos",
+  "fydeos",
+  "linux",
+  "linux-distribution",
+  "operating-system",
+  "overlay",
+  "raspberry-pi",
+  "raspberry-pi-3",
+  "raspberry-pi-3b"
+ ],
+ "tags": [
+  "boot-raspberry-pi",
+  "chrome-os",
+  "chromeos",
+  "chromium",
+  "chromium-os",
+  "chromiumos",
+  "disk-image",
+  "flint-os",
+  "flintos",
+  "fydeos",
+  "img",
+  "linux",
+  "linux-distribution",
+  "operating-system",
+  "overlay",
+  "raspberry-pi",
+  "raspberry-pi-3",
+  "raspberry-pi-3b",
+  "raspberrypi"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2018-08-24T08:40:27Z",
+ "updated_at": "2026-12-02T18:48:29Z",
+ "pushed_at": "2026-11-07T05:29:46Z",
+ "releases_count": 23,
+ "assets_count": 21,
+ "total_downloads": 136783,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "img.xz"
+ ],
+ "arches": [
+  "arm",
+  "arm64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "img.xz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "r114-r1",
+  "name": "r114-r1",
+  "published_at": "2024-01-24T01:55:02Z",
+  "prerelease": false,
+  "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r114-r1",
+  "assets": [
+   {
+    "name": "chromiumos_image_r114-r1-rpi4b.img.xz",
+    "size": 823427976,
+    "downloads": 8655,
+    "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114-r1/chromiumos_image_r114-r1-rpi4b.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "chromiumos_image_r114-r1-rpi5.img.xz",
+    "size": 835119272,
+    "downloads": 3205,
+    "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114-r1/chromiumos_image_r114-r1-rpi5.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2018-08-24T11:18:28Z",
+ "last_release_at": "2024-01-24T01:55:02Z",
+ "releases": [
+  {
+   "tag": "r114-r1",
+   "name": "r114-r1",
+   "published_at": "2024-01-24T01:55:02Z",
+   "created_at": "2024-01-23T09:37:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r114-r1",
+   "body": "[<img src=\"https://img.shields.io/endpoint?url=https://openfyde-referral-badge-njwdjt8vwpnb.runkit.sh/\">](https://github.com/openFyde/overlay-rpi4-openfyde) #### This is Chromium OS, not FydeOS. If you are looking for FydeOS for You, head over to the [download page](https://fydeos.io/download/) of https://fydeos.io. <br><br> # Chromium OS build for Raspberry Pi ## release highlights - Optimized performance for enhanced efficiency and responsiveness - r114 release with Chromium OS updated to [release-R114-15437.B](https://chromium.googlesource.com/chromiumos/manifest.git/+/refs/heads/release-R114-15437.B) ## Known issues - Only supports Raspberry Pi 4B, Pi 400 and the latest Raspberry Pi 5; choose the corresponding release image accordingly. - Linux subsystem will not work on this release - if you need to use Linux subsystem, check out [openFyde for Raspberry Pi](https://github.com/openFyde/overlay-rpi4-openfyde) instead. - No support for OS sleep, or it'd result in a non-recoverable state. Therefore it's necessary to install [Keep Awake](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb?hl=en) extension and always set it to Sunny Mode. - The CJK…",
+   "assets": [
+    {
+     "name": "chromiumos_image_r114-r1-rpi4b.img.xz",
+     "size": 823427976,
+     "downloads": 8655,
+     "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114-r1/chromiumos_image_r114-r1-rpi4b.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "chromiumos_image_r114-r1-rpi5.img.xz",
+     "size": 835119272,
+     "downloads": 3205,
+     "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114-r1/chromiumos_image_r114-r1-rpi5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "r114",
+   "name": "r114",
+   "published_at": "2023-12-21T08:33:32Z",
+   "created_at": "2023-12-20T08:48:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r114",
+   "body": "[<img src=\"https://img.shields.io/endpoint?url=https://openfyde-referral-badge-njwdjt8vwpnb.runkit.sh/\">](https://github.com/openFyde/overlay-rpi4-openfyde) #### This is Chromium OS, not FydeOS. If you are looking for FydeOS for You, head over to the [download page](https://fydeos.io/download/) of https://fydeos.io. <br><br> # Chromium OS build for Raspberry Pi ## release highlights - r114 release with Chromium OS updated to [release-R114-15437.B](https://chromium.googlesource.com/chromiumos/manifest.git/+/refs/heads/release-R114-15437.B) ## Known issues - Only supports Raspberry Pi 4B, Pi 400 and the latest Raspberry Pi 5; choose the corresponding release image accordingly. - Linux subsystem will not work on this release - if you need to use Linux subsystem, check out [openFyde for Raspberry Pi](https://github.com/openFyde/overlay-rpi4-openfyde) instead. - No support for OS sleep, or it'd result in a non-recoverable state. Therefore it's necessary to install [Keep Awake](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb?hl=en) extension and always set it to Sunny Mode. - The CJK IMEs are basic browser extensions that come with vanilla Chromium…",
+   "assets": [
+    {
+     "name": "chromiumos_image_r114-rpi4b.img.xz",
+     "size": 817012452,
+     "downloads": 1020,
+     "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114/chromiumos_image_r114-rpi4b.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "chromiumos_image_r114-rpi5.img.xz",
+     "size": 828006180,
+     "downloads": 373,
+     "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r114/chromiumos_image_r114-rpi5.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "r108",
+   "name": "chromiumos_image_r108-rpi4b",
+   "published_at": "2023-02-08T13:56:49Z",
+   "created_at": "2023-02-02T04:31:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r108",
+   "body": "[<img src=\"https://img.shields.io/endpoint?url=https://openfyde-referral-badge-njwdjt8vwpnb.runkit.sh/\">](https://github.com/openFyde/overlay-rpi4-openfyde) #### This is Chromium OS, not FydeOS. If you are looking for FydeOS for You - Raspberry Pi 400 (which has Android subsystem support), head over to the [download page](https://fydeos.io/download/) of https://fydeos.io. <br><br> # Chromium OS build for Raspberry Pi ## release highlights - r108 release with Chromium OS updated to [release-R108-15183.B](https://chromium.googlesource.com/chromiumos/manifest.git/+/refs/heads/release-R108-15183.B) ## Known issues - Only supports Raspberry Pi 4B & Pi 400. - Linux subsystem will not work on this release - if you need to use Linux subsystem, check out [openFyde for Raspberry Pi](https://github.com/openFyde/overlay-rpi4-openfyde) instead. - No support for OS sleep, or it'd result in a non-recoverable state. Therefore it's necessary to install [Keep Awake](https://chrome.google.com/webstore/detail/keep-awake/bijihlabcfdnabacffofojgmehjdielb?hl=en) extension and always set it to Sunny Mode. - The CJK IMEs are basic browser extensions that come with vanilla Chromium OS, not the ones shipped…",
+   "assets": [
+    {
+     "name": "chromiumos_image_r108-rpi4b.img.xz",
+     "size": 749128248,
+     "downloads": 6461,
+     "url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/download/r108/chromiumos_image_r108-rpi4b.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "r102-r2",
+   "name": "chromiumos_image_r102-r2-rpi4b",
+   "published_at": "2022-08-24T05:38:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r102-r2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r102-r2-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r102-r1",
+   "name": "chromiumos_image_r102-r1-rpi4b",
+   "published_at": "2022-08-09T08:50:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r102-r1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r102-r1-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r102",
+   "name": "chromiumos_image_r102-rpi4b",
+   "published_at": "2022-08-01T09:31:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r102",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r102-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r96-r1",
+   "name": "chromiumos_image_r96r1-rpi4b",
+   "published_at": "2022-04-14T08:41:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r96-r1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r96r1-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r96",
+   "name": "Chromium OS for Raspberry Pi 4B & Pi400",
+   "published_at": "2022-02-23T07:37:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r96",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r96-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r92-r2",
+   "name": "Chromium OS for Raspberry Pi 4B & Pi 400",
+   "published_at": "2021-11-09T15:45:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r92-r2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r92r2-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r92-r1",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+",
+   "published_at": "2021-10-27T06:26:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r92-r1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r92r1-rpi3.img.xz"
+   ]
+  },
+  {
+   "tag": "r92",
+   "name": "Chromium OS for Raspberry Pi 4B & Pi400",
+   "published_at": "2021-08-20T08:07:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r92",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r92r1-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r89",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+/4B & Pi400",
+   "published_at": "2021-04-15T15:15:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r89",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r89r1-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r86-r2",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+/4B & Pi400",
+   "published_at": "2020-12-30T05:04:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r86-r2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r86r2-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r86",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+/4B",
+   "published_at": "2020-12-30T05:02:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r86",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r86r1-rpi4b.img.xz"
+   ]
+  },
+  {
+   "tag": "r83",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+/4B",
+   "published_at": "2020-08-02T08:38:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r83",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "r80",
+   "name": "Chromium OS for Raspberry Pi 3B/3B+/4B",
+   "published_at": "2020-04-22T13:51:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r80",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "r77-kiosk",
+   "name": "Chromium OS for Raspberry Pi 3B",
+   "published_at": "2020-01-16T04:56:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r77-kiosk",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "r77-r2",
+   "name": "Chromium OS for Raspberry Pi 3B / 3B+ / 4B",
+   "published_at": "2019-11-19T06:47:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r77-r2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "r77-rpi4",
+   "name": "Chromium OS for Raspberry Pi 4B",
+   "published_at": "2019-09-25T16:13:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r77-rpi4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r77-rpi4.img.xz"
+   ]
+  },
+  {
+   "tag": "r77",
+   "name": "Chromium OS for Raspberry Pi 3B/B+",
+   "published_at": "2019-09-17T04:37:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r77",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r77.img.xz"
+   ]
+  },
+  {
+   "tag": "r72",
+   "name": "Chromium OS for Raspberry Pi 3B/B+",
+   "published_at": "2019-01-24T11:01:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r72",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r72.img.xz"
+   ]
+  },
+  {
+   "tag": "r70",
+   "name": "Chromium OS for Raspberry Pi 3B/B+",
+   "published_at": "2018-11-19T11:42:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r70",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image_r70.img.xz"
+   ]
+  },
+  {
+   "tag": "r68",
+   "name": "Chromium OS for Raspberry Pi 3B",
+   "published_at": "2018-08-24T11:18:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/FydeOS/chromium_os-raspberry_pi/releases/tag/r68",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "chromiumos_image.img.xz"
+   ]
+  }
+ ]
+}

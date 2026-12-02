@@ -1,0 +1,232 @@
+{
+ "slug": "apapamarkou-appimage-integrator",
+ "id": "apapamarkou/appimage-integrator",
+ "name": "appimage-integrator",
+ "repo_name": "appimage-integrator",
+ "owner": "apapamarkou",
+ "description": "A simple, non-intrusive AppImage integrator that automatically adds AppImages to desktop menus with their original icons and metadata.",
+ "homepage": "https://github.com/apapamarkou/appimage-integrator",
+ "repo_url": "https://github.com/apapamarkou/appimage-integrator",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/42995877?v=4",
+ "icon_url": "https://github.com/apapamarkou.png?size=200",
+ "stars": 63,
+ "forks": 5,
+ "watchers": 2,
+ "open_issues": 1,
+ "language": "Shell",
+ "license": "GPL-3.0",
+ "topics": [
+  "appimage",
+  "appimage-installation",
+  "appimage-installer",
+  "appimage-integration",
+  "appimage-integration-system",
+  "appimage-manager",
+  "appimages",
+  "appimagetool",
+  "cli",
+  "desktop",
+  "icons",
+  "linux",
+  "linux-app",
+  "linux-desktop",
+  "menus",
+  "open-source"
+ ],
+ "tags": [
+  "appimage",
+  "appimage-installation",
+  "appimage-installer",
+  "appimage-integration",
+  "appimage-integration-system",
+  "appimage-manager",
+  "appimages",
+  "appimagetool",
+  "cli",
+  "desktop",
+  "icons",
+  "linux",
+  "linux-app",
+  "linux-desktop",
+  "menus",
+  "open-source"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2024-09-10T02:07:02Z",
+ "updated_at": "2026-11-17T22:37:36Z",
+ "pushed_at": "2026-10-23T13:13:02Z",
+ "releases_count": 8,
+ "assets_count": 5,
+ "total_downloads": 185,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.9.8",
+  "name": "v0.9.8 – Maintenance release",
+  "published_at": "2026-02-08T23:34:27Z",
+  "prerelease": false,
+  "url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.8",
+  "assets": [
+   {
+    "name": "appimage-integrator-0.9.8.tar.gz",
+    "size": 144168,
+    "downloads": 37,
+    "url": "https://github.com/apapamarkou/appimage-integrator/releases/download/v0.9.8/appimage-integrator-0.9.8.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2025-04-10T20:33:29Z",
+ "last_release_at": "2026-02-08T23:34:27Z",
+ "releases": [
+  {
+   "tag": "v1.0.2",
+   "name": "v1.0.2",
+   "published_at": "2026-08-04T16:44:31Z",
+   "created_at": "2026-08-04T16:34:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v1.0.2",
+   "body": "### Installation ```bash wget https://github.com/apapamarkou/appimage-integrator/archive/refs/tags/v1.0.2.tar.gz tar -xzf v1.0.2.tar.gz cd appimage-integrator-1.0.2 ./install ``` Custom options: ```bash ./install [-user|-system] [-systemd|-autostart] ``` - `-user` (default): Install to `~/.local/share/appimage-integrator` - `-system`: Install to `/opt/appimage-integrator` (requires sudo) - `-systemd` (default): Run as systemd user service - `-autostart`: Run via XDG autostart ### Uninstallation ```bash ./uninstall ``` ### Bug Fixes - **Fix stray `~/tmp` parent directory left in `$HOME` after integration** (#5) `appimage-integrator-extract` cleaned up `$HOME/tmp/<appname>/` on exit but never removed the parent `$HOME/tmp/` directory, leaving it empty in the user's home folder after every run. The `cleanup` trap now also calls `rmdir $HOME/tmp` after removing the working directory, which silently no-ops if the directory is non-empty (e.g. another instance is running concurrently). - **Apply `wait_for_file_copy` infinite-loop fix to `appimage-integrator-extract`** (#4) The same spinning-loop bug fixed in `appimage-integrator-downloaded` in v1.0.1 was also present in `appimage-integra…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.0.1",
+   "name": "v1.0.1",
+   "published_at": "2026-08-01T18:15:11Z",
+   "created_at": "2026-07-29T19:13:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v1.0.1",
+   "body": "### Installation ```bash wget https://github.com/apapamarkou/appimage-integrator/archive/refs/tags/v1.0.1.tar.gz tar -xzf v1.0.1.tar.gz cd appimage-integrator-1.0.1 ./install ``` Custom options: ```bash ./install [-user|-system] [-systemd|-autostart] ``` - `-user` (default): Install to `~/.local/share/appimage-integrator` - `-system`: Install to `/opt/appimage-integrator` (requires sudo) - `-systemd` (default): Run as systemd user service - `-autostart`: Run via XDG autostart ### Uninstallation ```bash ./uninstall ``` ### Bug Fixes - **Fix infinite loop in `wait_for_file_copy` when file disappears** (#4) The polling loop in `appimage-integrator-downloaded` would spin forever if the target file was removed, renamed, or moved while waiting for the download to stabilise. Both `stat` variants would silently fail, leaving `current_size` empty and the stability counter never reaching its threshold. The function now exits immediately when the file is no longer present, and the call site logs a warning and exits cleanly instead of proceeding to notify. - **Fix stray `tmp` folder left in `$HOME` after integration** (#3) `appimage-integrator-extract` created a working directory under `$HOME…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "published_at": "2026-03-28T15:33:30Z",
+   "created_at": "2026-03-22T18:13:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v1.0.0",
+   "body": "# AppImage Integrator v1.0.0 This is a major milestone release that transforms AppImage Integrator from a simple integration script into a robust, well-tested, and fully-featured AppImage management tool. Under the hood, almost everything has been rewritten or significantly improved — the installer, the observer, the integration pipeline, and the test suite. If you've been using v0.9.x, this release is well worth the upgrade. --- ## What's New ### Downloads Folder Monitoring AppImage Integrator now watches your `~/Downloads` folder. When an AppImage lands there, a persistent desktop notification pops up with an **\"Integrate\"** button — one click moves it to `~/Applications` and integrates it automatically. No more manual moving. ### Configuration File A config file is now installed at `~/.config/appimage-integrator/appimage-integrator.conf`, giving you control over: | Option | Default | Description | |---|---|---| | `watch_directory` | `~/Applications` | Folder to monitor for AppImages | | `log_level` | `3` | `0` = none, `1` = errors, `2` = errors+warnings, `3` = all | | `silent` | `false` | Suppress desktop notifications | | `keep` | `true` | Keep old AppImage versions | ### Stru…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.9.8",
+   "name": "v0.9.8 – Maintenance release",
+   "published_at": "2026-02-08T23:34:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "appimage-integrator-0.9.8.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.7",
+   "name": "v0.9.7",
+   "published_at": "2025-09-10T15:25:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "appimage-integrator-0.9.7.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.6",
+   "name": "v0.9.6",
+   "published_at": "2025-08-17T17:47:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "appimage-integrator-0.9.6.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.5",
+   "name": "v0.9.5",
+   "published_at": "2025-07-25T19:16:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "appimage-integrator-0.9.5.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.4",
+   "name": "v0.9.4",
+   "published_at": "2025-04-10T20:33:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/apapamarkou/appimage-integrator/releases/tag/v0.9.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "appimage-integrator-0.9.4.tar.gz"
+   ]
+  }
+ ]
+}

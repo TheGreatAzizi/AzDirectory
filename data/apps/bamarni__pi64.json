@@ -1,0 +1,311 @@
+{
+ "slug": "bamarni-pi64",
+ "id": "bamarni/pi64",
+ "name": "pi64",
+ "repo_name": "pi64",
+ "owner": "bamarni",
+ "description": "A 64-bit OS for the Raspberry Pi 3",
+ "homepage": "",
+ "repo_url": "https://github.com/bamarni/pi64",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1205386?v=4",
+ "icon_url": "https://github.com/bamarni.png?size=200",
+ "stars": 708,
+ "forks": 122,
+ "watchers": 64,
+ "open_issues": 50,
+ "language": "Go",
+ "license": "",
+ "topics": [
+  "64-bit",
+  "debian",
+  "linux",
+  "linux-distribution",
+  "linux-kernel",
+  "os",
+  "raspberry-pi-3",
+  "raspberrypi"
+ ],
+ "tags": [
+  "64-bit",
+  "64bit",
+  "debian",
+  "linux",
+  "linux-distribution",
+  "linux-kernel",
+  "os",
+  "pi64",
+  "raspberry-pi-3",
+  "raspberrypi"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2017-03-02T11:52:58Z",
+ "updated_at": "2026-11-25T08:59:53Z",
+ "pushed_at": "2020-06-12T16:26:56Z",
+ "releases_count": 7,
+ "assets_count": 9,
+ "total_downloads": 188258,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "linux": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2017-07-31",
+  "name": "2017-07-31",
+  "published_at": "2017-07-31T02:28:14Z",
+  "prerelease": false,
+  "url": "https://github.com/bamarni/pi64/releases/tag/2017-07-31",
+  "assets": [
+   {
+    "name": "pi64-desktop.zip",
+    "size": 1339672298,
+    "downloads": 49980,
+    "url": "https://github.com/bamarni/pi64/releases/download/2017-07-31/pi64-desktop.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pi64-lite.zip",
+    "size": 160454123,
+    "downloads": 133618,
+    "url": "https://github.com/bamarni/pi64/releases/download/2017-07-31/pi64-lite.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-03-07T19:30:27Z",
+ "last_release_at": "2017-07-31T02:28:14Z",
+ "releases": [
+  {
+   "tag": "2017-07-31",
+   "name": "2017-07-31",
+   "published_at": "2017-07-31T02:28:14Z",
+   "created_at": "2017-07-31T01:59:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-07-31",
+   "body": "CHANGELOG : - upgrade to Linux 4.11.12 - add linux kernel headers - add a pi64-update command (#9 #10) - add Google TCP BBR module (#17) - [pi64-desktop] don't install / enable ssh by default SHA256 Checksums : pi64-lite.zip : `ee7c9274700aef0eb20e3eefc98f5b931747aeec11991eb6c10111d5fb3006b5` pi64-desktop : `11467c0dab2569c1985be20ef08a783fa8786e169352226fe003724a57dce76a`",
+   "assets": [
+    {
+     "name": "pi64-desktop.zip",
+     "size": 1339672298,
+     "downloads": 49980,
+     "url": "https://github.com/bamarni/pi64/releases/download/2017-07-31/pi64-desktop.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pi64-lite.zip",
+     "size": 160454123,
+     "downloads": 133618,
+     "url": "https://github.com/bamarni/pi64/releases/download/2017-07-31/pi64-lite.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2017-05-23",
+   "name": "2017-05-23",
+   "published_at": "2017-05-23T07:28:06Z",
+   "created_at": "2017-05-22T22:38:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-05-23",
+   "body": "CHANGELOG : * upgrade to linux kernel 4.11.2 * enable drivers for GPIO expander and VCIO (closes #6) * release a desktop version based on lxde * fix duplicate apt sources warning * pi64-config : order available wifi access points by signal quality * pi64-build : add a flag to build debug images (with kernel debug logs, device tree compiler, etc.) SHA256 Checksums : pi64-lite.zip : `97718c1915e0ac31f7f532644b3e264789a7a5a2a854db0dd7a7661beae65852` pi64-desktop : `169395a3e4d79cc3702cac1cf90b9906fdb7360f8fcdd7b91b44c8c44732719c`",
+   "assets": [
+    {
+     "name": "pi64-desktop.zip",
+     "size": 1205740806,
+     "downloads": 2514,
+     "url": "https://github.com/bamarni/pi64/releases/download/2017-05-23/pi64-desktop.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pi64-lite.zip",
+     "size": 156268228,
+     "downloads": 810,
+     "url": "https://github.com/bamarni/pi64/releases/download/2017-05-23/pi64-lite.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "2017-05-12",
+   "name": "2017-05-12",
+   "published_at": "2017-05-12T10:00:16Z",
+   "created_at": "2017-05-12T09:37:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-05-12",
+   "body": "CHANGELOG : * upgrade to Linux 4.11-stable * audio support * truncate images to make releases smaller * allow for a user-defined post-install script SHA256 checksums : pi64-lite.zip : `6ca5a1b14cf696b94c1284c1fed5f84c34a050f17e540e1f21c121c1d80ed2a9`",
+   "assets": [
+    {
+     "name": "pi64-lite.zip",
+     "size": 181754005,
+     "downloads": 183,
+     "url": "https://github.com/bamarni/pi64/releases/download/2017-05-12/pi64-lite.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2017-04-27",
+   "name": "2017-04-27",
+   "published_at": "2017-04-27T10:58:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-04-27",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pi64.zip"
+   ]
+  },
+  {
+   "tag": "2017-04-11",
+   "name": "2017-04-11",
+   "published_at": "2017-04-11T17:41:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-04-11",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pi64.zip"
+   ]
+  },
+  {
+   "tag": "2017-03-14",
+   "name": "2017-03-14",
+   "published_at": "2017-03-14T16:28:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-03-14",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pi64.zip"
+   ]
+  },
+  {
+   "tag": "2017-03-07",
+   "name": "2017-03-07",
+   "published_at": "2017-03-07T19:30:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/bamarni/pi64/releases/tag/2017-03-07",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "pi64.zip"
+   ]
+  }
+ ]
+}

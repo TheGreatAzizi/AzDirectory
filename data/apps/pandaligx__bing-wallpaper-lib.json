@@ -1,0 +1,806 @@
+{
+ "slug": "pandaligx-bing-wallpaper-lib",
+ "id": "pandaligx/bing-wallpaper-lib",
+ "name": "bing-wallpaper-lib",
+ "repo_name": "bing-wallpaper-lib",
+ "owner": "pandaligx",
+ "description": "必应每日壁纸库 · 浏览历年 Bing 壁纸，收藏与批量下载 4K 原图，定时更换 Windows 和 Linux 桌面背景。A daily Bing wallpaper archive and wallpaper changer built with Rust + NSH.",
+ "homepage": "",
+ "repo_url": "https://github.com/pandaligx/bing-wallpaper-lib",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/156283479?v=4",
+ "icon_url": "https://github.com/pandaligx.png?size=200",
+ "stars": 71,
+ "forks": 7,
+ "watchers": 0,
+ "open_issues": 0,
+ "language": "Rust",
+ "license": "GPL-3.0",
+ "topics": [
+  "4k-wallpapers",
+  "appimage",
+  "bing-wallpaper",
+  "desktop-wallpaper",
+  "linux",
+  "nsh",
+  "rust",
+  "wallpaper-changer",
+  "wallpaper-downloader",
+  "windows"
+ ],
+ "tags": [
+  "4k-wallpapers",
+  "appimage",
+  "bing-wallpaper",
+  "desktop-wallpaper",
+  "linux",
+  "nsh",
+  "rust",
+  "wallpaper-changer",
+  "wallpaper-downloader",
+  "windows"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-07-01T12:28:01Z",
+ "updated_at": "2026-12-02T04:57:55Z",
+ "pushed_at": "2026-12-02T18:37:34Z",
+ "releases_count": 30,
+ "assets_count": 34,
+ "total_downloads": 1818,
+ "platforms": [
+  "windows",
+  "linux"
+ ],
+ "formats": [
+  "appimage",
+  "exe"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.3.1",
+  "name": "v0.3.1 · 图库与窗口缩放 / Gallery and window resizing",
+  "published_at": "2026-12-02T17:26:28Z",
+  "prerelease": false,
+  "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.3.1",
+  "assets": [
+   {
+    "name": "bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+    "size": 25837496,
+    "downloads": 1,
+    "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "BingWallpaperLib-v0.3.1-linux-x86_64.AppImage",
+    "size": 40393208,
+    "downloads": 7,
+    "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/BingWallpaperLib-v0.3.1-linux-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "BingWallpaperLib-v0.3.1-windows-x64.exe",
+    "size": 52435144,
+    "downloads": 5,
+    "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/BingWallpaperLib-v0.3.1-windows-x64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "signed-release.json",
+    "size": 2822,
+    "downloads": 4,
+    "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/signed-release.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-07-02T06:05:44Z",
+ "last_release_at": "2026-12-02T17:26:28Z",
+ "releases": [
+  {
+   "tag": "v0.3.1",
+   "name": "v0.3.1 · 图库与窗口缩放 / Gallery and window resizing",
+   "published_at": "2026-12-02T17:26:28Z",
+   "created_at": "2026-12-02T14:39:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.3.1",
+   "body": "## 简体中文 - 拖动 Windows 窗口边缘时，预览图按比例缩放。图库跨列排版会保留正在浏览的位置。修复多次放大、缩小窗口后，滚轮输入到图片开始移动的延迟不断增加的问题。 - 首页首图淡入淡出，预览打开和关闭时带缩放过渡。图片动效默认跟随系统。标题栏可显示实时帧数，在设置中可以关闭。 - 明暗主题统一了工具栏、侧栏、预览和退出弹窗的玻璃外观。升级到 NSH 0.8.0，并改进 Windows 图形设备暂时不可用时的恢复。 - 诊断日志使用本地时间。GitCode 归档遇到访问频率限制时会等待重试，等待期间仍可浏览已缓存的壁纸。 0.3.0 用户可通过应用内更新升级。Windows 使用 x64 单文件，Linux 使用 x86_64 AppImage。经典版用户可参阅[首次迁移说明](https://github.com/pandaligx/bing-wallpaper-lib/blob/v0.3.1/docs/releases/0.3.0.md#简体中文)。 ## English - Previews keep their aspect ratio as you drag a Windows window edge. When the gallery changes its column count, it keeps your place. Fixed a delay between wheel input and visible scrolling that used to grow after repeatedly resizing the window. - Cover photos crossfade. Previews ease in and out when you open or close them. Photo motion follows the system setting by default. The optional frame counter can be turned off in Settings. - Light and dark themes share glass controls across the toolbar, sidebar, photo viewer and quit dialog. The desktop app now uses NSH 0.8.0 and recovers more reliably when the Windows graphics device becomes temporarily unavailable. - Diagnostic logs use local time. If GitCode rate-limits archive requests, the a…",
+   "assets": [
+    {
+     "name": "bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+     "size": 25837496,
+     "downloads": 1,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BingWallpaperLib-v0.3.1-linux-x86_64.AppImage",
+     "size": 40393208,
+     "downloads": 7,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/BingWallpaperLib-v0.3.1-linux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BingWallpaperLib-v0.3.1-windows-x64.exe",
+     "size": 52435144,
+     "downloads": 5,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/BingWallpaperLib-v0.3.1-windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "signed-release.json",
+     "size": 2822,
+     "downloads": 4,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.1/signed-release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "Bing Daily Wallpaper Library 0.3.0 · Rust + NSH",
+   "published_at": "2026-11-29T09:58:38Z",
+   "created_at": "2026-11-29T07:52:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.3.0",
+   "body": "# 0.3.0 · Rust + NSH ## 简体中文 从 0.2.37 的 Windows 应用，到 Windows 和 Linux 共用的原生桌面版。界面用 NSH 和 TSX 重写，归档、下载、定时换图和系统集成由 Rust 负责。 - **浏览和预览** 首页加入最近两周的轮播，点开照片即可查看日期、标题与版权。侧栏按年月定位，图库随窗口宽度调整列数。支持平滑滚动、键盘切图和明暗主题。 - **批量下载** 进程内的 Rust 下载引擎 gosh-dl 取代 aria2c。可按当月、收藏、日期范围或全部历史建队列，选择原图 UHD、4K、2K 或 1K。已有完整图片直接复用。修复了整月下载结束后最后一条进度条仍停留的问题。 - **本地图库与自动换图** 可预览已下载图片、批量删除或直接设为壁纸。保留每日定时和登录后按间隔换图。Windows 和 KDE Plasma 可选单个显示器或全部屏幕，GNOME 可更换整个桌面背景。 - **系统和更新** Windows 提供已签名的 x64 便携单文件，Linux 提供已在 GNOME 和 KDE Plasma 验证的 x86_64 AppImage。默认跟随系统主题和语言，支持六种界面语言。中国大陆从 GitCode 更新，其他地区从 GitHub 更新，安装前验证清单签名与文件 SHA-256。 **从 0.2.37 升级** 请先从系统托盘彻底退出旧版，再手动打开新的 Windows exe。新版沿用收藏、归档缓存、自定义下载目录和已有原图。旧版未下载完的文件会保留。Gitee 仅提供本次过渡版本，后续发行见 [GitCode](https://gitcode.com/gcw_qWIjmve7/bing-wallpaper-lib/releases) 和 [GitHub](https://github.com/pandaligx/bing-wallpaper-lib/releases)。 **Windows 下载文件** 新版桌面应用是 `BingWallpaperLib-v0.3.0-windows-x64.exe`。带 `migration` 的附件供经典版检查更新时使用。0.2.37 打开迁移说明，关闭后回到原版。0.2.36 在原启动路径打开经典图库，可从设置查看迁移说明。 ## English Version 0.3.0 brings the Windows-only 0.2.37 app to Windows and Linux. NSH and TSX power the redesigned native interface. Rust handles the archive, downloads, scheduling and desktop integration. - *…",
+   "assets": [
+    {
+     "name": "bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+     "size": 25837496,
+     "downloads": 25,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.0/bing-wallpaper-lib-v0.3.0-migration-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BingWallpaperLib-v0.3.0-linux-x86_64.AppImage",
+     "size": 42531320,
+     "downloads": 140,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.0/BingWallpaperLib-v0.3.0-linux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BingWallpaperLib-v0.3.0-windows-x64.exe",
+     "size": 49218432,
+     "downloads": 157,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.0/BingWallpaperLib-v0.3.0-windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "signed-release.json",
+     "size": 1266,
+     "downloads": 8,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.0/signed-release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.2.37",
+   "name": "必应每日壁纸库 v0.2.37",
+   "published_at": "2026-09-06T16:10:29Z",
+   "created_at": "2026-09-06T16:09:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.37",
+   "body": "- 修复高 DPI 缩放下窗口偏移、超出屏幕的问题；根据工作区和缩放比例调整窗口并居中。 - 自动更新使用新版发行文件名，迁移开机自启及计划任务路径；兼容旧更新器保留旧文件名的情况，失败时保留旧程序并回退。 - 修复设置、语言浮层鼠标悬停穿透，避免触发下层图片 tooltip 和导航高亮。 验证：cargo check、cargo test（53 项通过）、cargo clippy --all-targets -- -D warnings、cargo build --release 全部通过；通过 ICU/VC 运行库依赖检查及更新脚本成功/失败回退验证。 下载 bing-wallpaper-lib-v0.2.37-x64.exe 直接运行。用户自行创建且指向旧版本文件名的快捷方式，需更新目标路径。 SHA-256: 3467D0D3874F05428FC03B83FE2487807950F00B5A7CFC7D576239DE0D5D4EE4",
+   "assets": [
+    {
+     "name": "bing-wallpaper-lib-v0.2.37-x64.exe",
+     "size": 23737856,
+     "downloads": 346,
+     "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.2.37/bing-wallpaper-lib-v0.2.37-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.2.36",
+   "name": "必应每日壁纸库 v0.2.36",
+   "published_at": "2026-09-05T01:21:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.36",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.36-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.35",
+   "name": "v0.2.35",
+   "published_at": "2026-08-07T01:24:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.35",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.35-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.34",
+   "name": "必应每日壁纸库 v0.2.34",
+   "published_at": "2026-07-18T03:47:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.34",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.34-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.33",
+   "name": "必应每日壁纸库 v0.2.33",
+   "published_at": "2026-07-17T05:08:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.33",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.33-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.32",
+   "name": "必应每日壁纸库 v0.2.32",
+   "published_at": "2026-07-14T05:42:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.32",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.32-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.31",
+   "name": "必应每日壁纸库 v0.2.31",
+   "published_at": "2026-07-14T04:32:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.31",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.31-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.30",
+   "name": "必应每日壁纸库 v0.2.30",
+   "published_at": "2026-07-07T03:36:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.30",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.30-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.29",
+   "name": "必应每日壁纸库 v0.2.29",
+   "published_at": "2026-07-06T08:30:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.29",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.29-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.28",
+   "name": "必应每日壁纸库 v0.2.28",
+   "published_at": "2026-07-06T07:30:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.28",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.28-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.27",
+   "name": "必应每日壁纸库 v0.2.27",
+   "published_at": "2026-07-06T06:36:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.27",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.27-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.26",
+   "name": "v0.2.26",
+   "published_at": "2026-07-05T13:54:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.26",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.26-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.25",
+   "name": "v0.2.25",
+   "published_at": "2026-07-05T08:58:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.25",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.25-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.24",
+   "name": "v0.2.24",
+   "published_at": "2026-07-04T15:03:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.24",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.24-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.23",
+   "name": "v0.2.23",
+   "published_at": "2026-07-04T10:24:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.23",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.23-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.22",
+   "name": "v0.2.22",
+   "published_at": "2026-07-04T03:22:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.22",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.22-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.21",
+   "name": "v0.2.21",
+   "published_at": "2026-07-03T09:31:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.21",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.21-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.20",
+   "name": "v0.2.20",
+   "published_at": "2026-07-03T07:22:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.20",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.20-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.19",
+   "name": "v0.2.19",
+   "published_at": "2026-07-03T05:49:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.19",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.19-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.18",
+   "name": "v0.2.18",
+   "published_at": "2026-07-02T18:25:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.18",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.18-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.17",
+   "name": "v0.2.17",
+   "published_at": "2026-07-02T17:52:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.17",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.17-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.16",
+   "name": "v0.2.16",
+   "published_at": "2026-07-02T15:52:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.16",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.16-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.15",
+   "name": "v0.2.15",
+   "published_at": "2026-07-02T15:31:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.15",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.15-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.14",
+   "name": "v0.2.14",
+   "published_at": "2026-07-02T14:37:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.14",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.14-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.13",
+   "name": "v0.2.13",
+   "published_at": "2026-07-02T14:16:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.13",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.13-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.12",
+   "name": "v0.2.12",
+   "published_at": "2026-07-02T13:23:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.12-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.10",
+   "name": "v0.2.10",
+   "published_at": "2026-07-02T06:19:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.10",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.10-x64.exe"
+   ]
+  },
+  {
+   "tag": "v0.2.9",
+   "name": "v0.2.9",
+   "published_at": "2026-07-02T06:05:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/tag/v0.2.9",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "bing-wallpaper-lib-v0.2.9-x64.exe"
+   ]
+  }
+ ]
+}

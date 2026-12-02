@@ -1,0 +1,481 @@
+{
+ "slug": "nondeletable-comfylauncher",
+ "id": "nondeletable/ComfyLauncher",
+ "name": "ComfyLauncher",
+ "repo_name": "ComfyLauncher",
+ "owner": "nondeletable",
+ "description": "Desktop launcher and lightweight browser for portable ComfyUI - low memory use, built-in console, startup-flag presets. Windows and Linux.",
+ "homepage": "",
+ "repo_url": "https://github.com/nondeletable/ComfyLauncher",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/248010708?v=4",
+ "icon_url": "https://github.com/nondeletable.png?size=200",
+ "stars": 64,
+ "forks": 5,
+ "watchers": 2,
+ "open_issues": 3,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "ai-art",
+  "appimage",
+  "comfyui",
+  "desktop-app",
+  "launcher",
+  "linux",
+  "portable",
+  "pyqt6",
+  "python",
+  "stable-diffusion",
+  "webview2",
+  "windows"
+ ],
+ "tags": [
+  "ai-art",
+  "appimage",
+  "comfyui",
+  "desktop-app",
+  "launcher",
+  "linux",
+  "portable",
+  "pyqt6",
+  "python",
+  "stable-diffusion",
+  "webview2",
+  "windows"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2025-12-14T05:54:28Z",
+ "updated_at": "2026-11-30T15:27:14Z",
+ "pushed_at": "2026-11-02T07:51:28Z",
+ "releases_count": 10,
+ "assets_count": 19,
+ "total_downloads": 1352,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "appimage"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.10.1",
+  "name": "ComfyLauncher v1.10.1",
+  "published_at": "2026-10-26T11:25:41Z",
+  "prerelease": false,
+  "url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.10.1",
+  "assets": [
+   {
+    "name": "ComfyLauncher_v1.10.1_portable.zip",
+    "size": 60648188,
+    "downloads": 184,
+    "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ComfyLauncher_v1.10.1_setup.exe",
+    "size": 48025503,
+    "downloads": 66,
+    "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ComfyLauncher_v1.10.1_x86_64.AppImage",
+    "size": 227842552,
+    "downloads": 37,
+    "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-01-22T07:16:07Z",
+ "last_release_at": "2026-10-26T11:25:41Z",
+ "releases": [
+  {
+   "tag": "v1.10.1",
+   "name": "ComfyLauncher v1.10.1",
+   "published_at": "2026-10-26T11:25:41Z",
+   "created_at": "2026-10-26T11:23:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.10.1",
+   "body": "<img width=\"1600\" height=\"900\" alt=\"project_comfy\" src=\"https://github.com/user-attachments/assets/02fbb5bc-9141-47f9-b49b-5dc03f15938f\" /> # ComfyLauncher v1.10.1 **Status:** Stable · hotfix **Platform:** Windows 10/11 · Linux (Ubuntu 24.04+) **Builds:** Installer (.exe), Portable archive (.zip), Linux AppImage ## Notes A fix for slow ComfyUI starts. The launcher used to give up after 90 seconds and show \"ComfyUI is not responding\" - even when ComfyUI was still busy loading custom nodes on a slower machine. Now it waits as long as ComfyUI is working. > Your builds, settings and flags carry over untouched. ## Changes - ⏳ **No more false timeouts.** The launcher watches the ComfyUI process itself: while it is busy, the launcher keeps waiting. It shows an error only if ComfyUI crashes (right away, no waiting) or does nothing at all for a while. - ⚙️ **Your own limit.** Settings - Startup - choose how long ComfyUI may stay silent before the error: 2, 5 or 10 minutes, or Never. - 🐢 **\"Taking longer than usual\".** After 90 seconds a small card appears under the splash with the time elapsed and two buttons: **Wait** or **Stop**. - 🔁 **Restart works from the error screen** - it runs the…",
+   "assets": [
+    {
+     "name": "ComfyLauncher_v1.10.1_portable.zip",
+     "size": 60648188,
+     "downloads": 184,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ComfyLauncher_v1.10.1_setup.exe",
+     "size": 48025503,
+     "downloads": 66,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ComfyLauncher_v1.10.1_x86_64.AppImage",
+     "size": 227842552,
+     "downloads": 37,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.1/ComfyLauncher_v1.10.1_x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "ComfyLauncher v1.10.0",
+   "published_at": "2026-10-15T13:27:01Z",
+   "created_at": "2026-10-14T11:15:18Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.10.0",
+   "body": "<img width=\"1600\" height=\"900\" alt=\"project_comfy\" src=\"https://github.com/user-attachments/assets/e7b189a7-662c-44b8-b9e8-8e80bfecf0a2\" /> # ComfyLauncher v1.10.0 **Status:** Stable **Platform:** Windows 10/11 · Linux (Ubuntu 24.04+) **Builds:** Installer (.exe), Portable archive (.zip), Linux AppImage ## Notes 1.10.0 is about the rough edges around the launcher rather than the launcher itself. The windows behave like normal windows now - they resize, they minimize, they remember their size. The settings window opens without the pause it used to have. And when something does go wrong, the launcher can both install what is missing and help you report what broke, instead of dying with a raw error. > Your builds, settings and flags carry over untouched. ## Changes ### New - 🧩 **The launcher installs the WebView2 Runtime for you.** Without it the launcher used to fail with a raw error that said nothing about what was missing. It now checks for the Runtime on every start - before the first setup screen - and offers to install it. The installer is Microsoft's own bootstrapper (1.85 MB) and runs for the current user, so no admin rights and no UAC prompt. You can also open Microsoft's do…",
+   "assets": [
+    {
+     "name": "ComfyLauncher_v1.10.0_portable.zip",
+     "size": 62188417,
+     "downloads": 89,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.0/ComfyLauncher_v1.10.0_portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ComfyLauncher_v1.10.0_setup.exe",
+     "size": 48007804,
+     "downloads": 51,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.0/ComfyLauncher_v1.10.0_setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ComfyLauncher_v1.10.0_x86_64.AppImage",
+     "size": 227830264,
+     "downloads": 26,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.10.0/ComfyLauncher_v1.10.0_x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "ComfyLauncher v1.9.0",
+   "published_at": "2026-09-21T12:47:38Z",
+   "created_at": "2026-09-21T12:17:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.9.0",
+   "body": "<img width=\"1920\" height=\"1080\" alt=\"render\" src=\"https://github.com/user-attachments/assets/fea2c92a-a9e3-40f2-90c3-0e177927050e\" /> # ComfyLauncher v1.9.0 **Status:** Stable **Platform:** Windows 10/11 · Linux (Ubuntu 24.04+) **Builds:** Installer (.exe), Portable archive (.zip), Linux AppImage ## Notes 1.9.0 brings Comfy Launcher to Linux. The launcher now runs natively on Linux, shipped as a single AppImage, alongside the usual Windows installer and portable builds. Under the hood the web view is now selected per platform — Windows keeps the lightweight system WebView2, while Linux uses QtWebEngine — behind one shared interface, so both platforms behave the same. This release also folds in a round of stability and UI fixes that apply to Windows as well. > **Windows behavior is unchanged** — your builds, settings, and flags carry over untouched. ## Changes - 🐧 **Linux support.** Comfy Launcher now runs on Linux (tested on Ubuntu 24.04 LTS), distributed as a portable AppImage — no installation required. - 🌐 **Per-platform web engine.** Windows continues to use the native Microsoft WebView2; Linux uses QtWebEngine (bundles its own Chromium). Because of this, the Linux AppImage is…",
+   "assets": [
+    {
+     "name": "ComfyLauncher_v1.9.0_portable.zip",
+     "size": 112664854,
+     "downloads": 133,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.9.0/ComfyLauncher_v1.9.0_portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ComfyLauncher_v1.9.0_setup.exe",
+     "size": 100466938,
+     "downloads": 47,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.9.0/ComfyLauncher_v1.9.0_setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ComfyLauncher_v1.9.0_x86_64.AppImage",
+     "size": 219929080,
+     "downloads": 84,
+     "url": "https://github.com/nondeletable/ComfyLauncher/releases/download/v1.9.0/ComfyLauncher_v1.9.0_x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "ComfyLauncher v1.8.0",
+   "published_at": "2026-09-14T09:43:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.8.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ComfyLauncher_v1.8.0_portable.zip",
+    "ComfyLauncher_v1.8.0_setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "ComfyLauncher v1.7.1",
+   "published_at": "2026-09-07T14:07:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.7.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ComfyLauncher_v1.7.1_portable.zip",
+    "ComfyLauncher_v1.7.1_setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "ComfyLauncher v1.7.0",
+   "published_at": "2026-03-08T11:19:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.7.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "ComfyLauncher_v1.7.0_portable.zip",
+    "ComfyLauncher_v1.7.0_setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "ComfyLauncher v1.6.0",
+   "published_at": "2026-02-27T07:24:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.6.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ComfyLauncher_v1.6.0_setup.exe"
+   ]
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "ComfyLauncher v1.5.0",
+   "published_at": "2026-01-29T13:31:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Comfy_Launcher_1.5.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.8_beta",
+   "name": "ComfyLauncher v1.3.8 beta",
+   "published_at": "2026-01-25T02:32:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.3.8_beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Comfy.Launcher.v1.3.8.beta.zip"
+   ]
+  },
+  {
+   "tag": "v1.3.7_beta",
+   "name": "ComfyLauncher v1.3.7 beta",
+   "published_at": "2026-01-22T07:16:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nondeletable/ComfyLauncher/releases/tag/v1.3.7_beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Comfy.Launcher.v1.3.7.beta.zip"
+   ]
+  }
+ ]
+}

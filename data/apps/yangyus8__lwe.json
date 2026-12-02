@@ -1,0 +1,916 @@
+{
+ "slug": "yangyus8-lwe",
+ "id": "YangYuS8/lwe",
+ "name": "lwe",
+ "repo_name": "lwe",
+ "owner": "YangYuS8",
+ "description": "LWE is a Linux desktop app for browsing, managing, and applying Wallpaper Engine content.",
+ "homepage": "https://yangyus8.top/lwe/",
+ "repo_url": "https://github.com/YangYuS8/lwe",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/107938462?v=4",
+ "icon_url": "https://github.com/YangYuS8.png?size=200",
+ "stars": 145,
+ "forks": 4,
+ "watchers": 0,
+ "open_issues": 17,
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "topics": [
+  "appimage",
+  "aur",
+  "dynamic-wallpaper",
+  "linux",
+  "linux-desktop",
+  "niri",
+  "rust",
+  "steam-workshop",
+  "svelte",
+  "tauri-app",
+  "tauri2",
+  "wallpaper",
+  "wallpaper-engine",
+  "wayland"
+ ],
+ "tags": [
+  "appimage",
+  "aur",
+  "dynamic-wallpaper",
+  "linux",
+  "linux-desktop",
+  "niri",
+  "rust",
+  "steam-workshop",
+  "svelte",
+  "tauri-app",
+  "tauri2",
+  "wallpaper",
+  "wallpaper-engine",
+  "wayland"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2025-10-20T05:24:52Z",
+ "updated_at": "2026-11-23T06:49:15Z",
+ "pushed_at": "2026-11-16T08:53:03Z",
+ "releases_count": 30,
+ "assets_count": 90,
+ "total_downloads": 756,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "rpm"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.9.11-beta.234+abf7696",
+  "name": "LWE 0.9.11-beta.234+abf7696",
+  "published_at": "2026-11-16T08:39:10Z",
+  "prerelease": true,
+  "url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.234%2Babf7696",
+  "assets": [
+   {
+    "name": "lwe-0.9.11-1.x86_64.rpm",
+    "size": 7579108,
+    "downloads": 3,
+    "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe-0.9.11-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "lwe_0.9.11_amd64.AppImage",
+    "size": 143268344,
+    "downloads": 10,
+    "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe_0.9.11_amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "lwe_0.9.11_amd64.deb",
+    "size": 7578076,
+    "downloads": 5,
+    "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe_0.9.11_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-06-05T04:58:56Z",
+ "last_release_at": "2026-11-16T08:39:10Z",
+ "releases": [
+  {
+   "tag": "v0.9.11-beta.234+abf7696",
+   "name": "LWE 0.9.11-beta.234+abf7696",
+   "published_at": "2026-11-16T08:39:10Z",
+   "created_at": "2026-11-16T08:27:05Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.234%2Babf7696",
+   "body": "Automated release notes generated from commits since `v0.9.11`. ## Features - feat(scene): preserve authored visibility and support MP3 loops (`9c21901`, YangYuS8) - feat(scene): support relative and linked property timelines (`b290544`, YangYuS8) - feat(scene): sample property timelines before SceneScript updates (`1a8961a`, YangYuS8) - feat(scene): support authored text controls and typed script options (`656f6e8`, YangYuS8) - feat(scene): inherit visibility and scripted poses on authored 2D hierarchies (`c443752`, YangYuS8) - feat(scene): compose static planar layer hierarchies (`7edadcc`, YangYuS8) - feat(scene): add Miku images, timed playback, and history (`415b017`, YangYuS8) - Add Scene property groups and bounded timed atlas resources (`be6fb69`, YangYuS8) - feat: share immutable Scene textures within EGL contexts (`8c3f23f`, YangYuS8) - feat: add bounded native Scene wallpaper playback (`a3aa608`, YangYuS8) - feat: publish verified GitHub artifacts to CNB with safe retry and checksum guards (`17e872f`, YangYuS8) ## Bug Fixes - fix(aur): declare AppIndicator as a runtime dependency (`68e7ea2`, YangYuS8) - fix(aur): avoid GCC LTO in lwe-git native dependencies (`a9974c6`,…",
+   "assets": [
+    {
+     "name": "lwe-0.9.11-1.x86_64.rpm",
+     "size": 7579108,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe-0.9.11-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.AppImage",
+     "size": 143268344,
+     "downloads": 10,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe_0.9.11_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.deb",
+     "size": 7578076,
+     "downloads": 5,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.234%2Babf7696/lwe_0.9.11_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.9.11-beta.233+adec253",
+   "name": "LWE 0.9.11-beta.233+adec253",
+   "published_at": "2026-11-16T08:16:25Z",
+   "created_at": "2026-11-16T08:03:17Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.233%2Badec253",
+   "body": "Automated release notes generated from commits since `v0.9.11`. ## Features - feat(scene): support relative and linked property timelines (`b290544`, YangYuS8) - feat(scene): sample property timelines before SceneScript updates (`1a8961a`, YangYuS8) - feat(scene): support authored text controls and typed script options (`656f6e8`, YangYuS8) - feat(scene): inherit visibility and scripted poses on authored 2D hierarchies (`c443752`, YangYuS8) - feat(scene): compose static planar layer hierarchies (`7edadcc`, YangYuS8) - feat(scene): add Miku images, timed playback, and history (`415b017`, YangYuS8) - Add Scene property groups and bounded timed atlas resources (`be6fb69`, YangYuS8) - feat: share immutable Scene textures within EGL contexts (`8c3f23f`, YangYuS8) - feat: add bounded native Scene wallpaper playback (`a3aa608`, YangYuS8) - feat: publish verified GitHub artifacts to CNB with safe retry and checksum guards (`17e872f`, YangYuS8) ## Bug Fixes - fix(aur): declare AppIndicator as a runtime dependency (`68e7ea2`, YangYuS8) - fix(aur): avoid GCC LTO in lwe-git native dependencies (`a9974c6`, YangYuS8) - fix(packaging): declare libmpv runtime dependencies (`e370b56`, YangYuS8) -…",
+   "assets": [
+    {
+     "name": "lwe-0.9.11-1.x86_64.rpm",
+     "size": 7576511,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.233%2Badec253/lwe-0.9.11-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.AppImage",
+     "size": 143256056,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.233%2Badec253/lwe_0.9.11_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.deb",
+     "size": 7575346,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.233%2Badec253/lwe_0.9.11_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.9.11-beta.232+a9b7b8c",
+   "name": "LWE 0.9.11-beta.232+a9b7b8c",
+   "published_at": "2026-11-16T07:56:03Z",
+   "created_at": "2026-11-16T07:44:42Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.232%2Ba9b7b8c",
+   "body": "Automated release notes generated from commits since `v0.9.11`. ## Features - feat(scene): sample property timelines before SceneScript updates (`1a8961a`, YangYuS8) - feat(scene): support authored text controls and typed script options (`656f6e8`, YangYuS8) - feat(scene): inherit visibility and scripted poses on authored 2D hierarchies (`c443752`, YangYuS8) - feat(scene): compose static planar layer hierarchies (`7edadcc`, YangYuS8) - feat(scene): add Miku images, timed playback, and history (`415b017`, YangYuS8) - Add Scene property groups and bounded timed atlas resources (`be6fb69`, YangYuS8) - feat: share immutable Scene textures within EGL contexts (`8c3f23f`, YangYuS8) - feat: add bounded native Scene wallpaper playback (`a3aa608`, YangYuS8) - feat: publish verified GitHub artifacts to CNB with safe retry and checksum guards (`17e872f`, YangYuS8) ## Bug Fixes - fix(aur): declare AppIndicator as a runtime dependency (`68e7ea2`, YangYuS8) - fix(aur): avoid GCC LTO in lwe-git native dependencies (`a9974c6`, YangYuS8) - fix(packaging): declare libmpv runtime dependencies (`e370b56`, YangYuS8) - fix(rust): address 1.100 workspace lints (`2b5c627`, YangYuS8) - fix: preserve truth…",
+   "assets": [
+    {
+     "name": "lwe-0.9.11-1.x86_64.rpm",
+     "size": 7570662,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.232%2Ba9b7b8c/lwe-0.9.11-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.AppImage",
+     "size": 143260152,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.232%2Ba9b7b8c/lwe_0.9.11_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "lwe_0.9.11_amd64.deb",
+     "size": 7569156,
+     "downloads": 3,
+     "url": "https://github.com/YangYuS8/lwe/releases/download/v0.9.11-beta.232%2Ba9b7b8c/lwe_0.9.11_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.9.11-beta.231+4d554ed",
+   "name": "LWE 0.9.11-beta.231+4d554ed",
+   "published_at": "2026-11-16T06:38:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.231%2B4d554ed",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.230+0bfd6cd",
+   "name": "LWE 0.9.11-beta.230+0bfd6cd",
+   "published_at": "2026-11-16T06:05:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.230%2B0bfd6cd",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.229+d46c384",
+   "name": "LWE 0.9.11-beta.229+d46c384",
+   "published_at": "2026-11-16T05:30:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.229%2Bd46c384",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.228+3f760ff",
+   "name": "LWE 0.9.11-beta.228+3f760ff",
+   "published_at": "2026-11-16T05:01:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.228%2B3f760ff",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.227+13c2ee1",
+   "name": "LWE 0.9.11-beta.227+13c2ee1",
+   "published_at": "2026-11-16T03:16:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.227%2B13c2ee1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.226+fd2d96d",
+   "name": "LWE 0.9.11-beta.226+fd2d96d",
+   "published_at": "2026-11-15T11:37:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.226%2Bfd2d96d",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.225+93e669e",
+   "name": "LWE 0.9.11-beta.225+93e669e",
+   "published_at": "2026-11-15T08:30:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.225%2B93e669e",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.224+655364b",
+   "name": "LWE 0.9.11-beta.224+655364b",
+   "published_at": "2026-11-13T11:12:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.224%2B655364b",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.221+2dbd606",
+   "name": "LWE 0.9.11-beta.221+2dbd606",
+   "published_at": "2026-11-13T08:18:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.221%2B2dbd606",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.216+71b69f5",
+   "name": "LWE 0.9.11-beta.216+71b69f5",
+   "published_at": "2026-10-15T10:30:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.216%2B71b69f5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.214+5df7317",
+   "name": "LWE 0.9.11-beta.214+5df7317",
+   "published_at": "2026-10-14T09:54:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.214%2B5df7317",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.212+4cb9fe1",
+   "name": "LWE 0.9.11-beta.212+4cb9fe1",
+   "published_at": "2026-10-14T07:49:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.212%2B4cb9fe1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.210+b092cbf",
+   "name": "LWE 0.9.11-beta.210+b092cbf",
+   "published_at": "2026-10-14T06:11:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.210%2Bb092cbf",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.208+9278023",
+   "name": "LWE 0.9.11-beta.208+9278023",
+   "published_at": "2026-10-14T04:49:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.208%2B9278023",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.206+00a8cee",
+   "name": "LWE 0.9.11-beta.206+00a8cee",
+   "published_at": "2026-10-13T17:04:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.206%2B00a8cee",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.203+214ecf5",
+   "name": "LWE 0.9.11-beta.203+214ecf5",
+   "published_at": "2026-10-13T08:36:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.203%2B214ecf5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.201+50d10a9",
+   "name": "LWE 0.9.11-beta.201+50d10a9",
+   "published_at": "2026-10-13T07:19:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.201%2B50d10a9",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.195+49cb6d0",
+   "name": "LWE 0.9.11-beta.195+49cb6d0",
+   "published_at": "2026-10-09T03:15:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.195%2B49cb6d0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.193+a70acff",
+   "name": "LWE 0.9.11-beta.193+a70acff",
+   "published_at": "2026-10-08T08:49:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.193%2Ba70acff",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11-beta.190+b45efdd",
+   "name": "LWE 0.9.11-beta.190+b45efdd",
+   "published_at": "2026-10-08T07:26:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11-beta.190%2Bb45efdd",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.11",
+   "name": "LWE v0.9.11",
+   "published_at": "2026-10-08T07:07:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.11",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.11-1.x86_64.rpm",
+    "lwe_0.9.11_amd64.AppImage",
+    "lwe_0.9.11_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.10",
+   "name": "LWE v0.9.10",
+   "published_at": "2026-10-08T06:06:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.10",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.10-1.x86_64.rpm",
+    "lwe_0.9.10_amd64.AppImage",
+    "lwe_0.9.10_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.10-beta.188+1255630",
+   "name": "LWE 0.9.10-beta.188+1255630",
+   "published_at": "2026-10-08T06:06:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.10-beta.188%2B1255630",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.10-1.x86_64.rpm",
+    "lwe_0.9.10_amd64.AppImage",
+    "lwe_0.9.10_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.9-beta.162+c7fb338",
+   "name": "LWE 0.9.9-beta.162+c7fb338",
+   "published_at": "2026-06-08T10:30:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.9-beta.162%2Bc7fb338",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.9-1.x86_64.rpm",
+    "lwe_0.9.9_amd64.AppImage",
+    "lwe_0.9.9_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.9-beta.161+1ff82bc",
+   "name": "LWE 0.9.9-beta.161+1ff82bc",
+   "published_at": "2026-06-08T06:39:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.9-beta.161%2B1ff82bc",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.9-1.x86_64.rpm",
+    "lwe_0.9.9_amd64.AppImage",
+    "lwe_0.9.9_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.9-beta.145+38e20ca",
+   "name": "LWE 0.9.9-beta.145+38e20ca",
+   "published_at": "2026-06-05T05:00:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.9-beta.145%2B38e20ca",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.9-1.x86_64.rpm",
+    "lwe_0.9.9_amd64.AppImage",
+    "lwe_0.9.9_amd64.deb"
+   ]
+  },
+  {
+   "tag": "v0.9.9",
+   "name": "LWE v0.9.9",
+   "published_at": "2026-06-05T04:58:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/YangYuS8/lwe/releases/tag/v0.9.9",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "rpm",
+    "appimage",
+    "deb"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "lwe-0.9.9-1.x86_64.rpm",
+    "lwe_0.9.9_amd64.AppImage",
+    "lwe_0.9.9_amd64.deb"
+   ]
+  }
+ ]
+}

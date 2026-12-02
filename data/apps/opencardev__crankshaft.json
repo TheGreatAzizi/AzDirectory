@@ -1,0 +1,747 @@
+{
+ "slug": "opencardev-crankshaft",
+ "id": "opencardev/crankshaft",
+ "name": "Crankshaft",
+ "repo_name": "crankshaft",
+ "owner": "opencardev",
+ "description": "Crankshaft: A turnkey GNU/Linux solution that transforms a Raspberry Pi to an Android Auto head unit.",
+ "homepage": "http://getcrankshaft.com",
+ "repo_url": "https://github.com/opencardev/crankshaft",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/38924493?v=4",
+ "icon_url": "https://github.com/opencardev.png?size=200",
+ "stars": 2706,
+ "forks": 286,
+ "watchers": 145,
+ "open_issues": 49,
+ "language": "Python",
+ "license": "GPL-3.0",
+ "topics": [
+  "aasdk",
+  "android-auto",
+  "crankshaft",
+  "distro",
+  "openauto",
+  "phone",
+  "raspberry-pi",
+  "raspberrypi",
+  "raspbian",
+  "raspbian-lite",
+  "rpi",
+  "rpi3",
+  "rpi4"
+ ],
+ "tags": [
+  "aasdk",
+  "android-auto",
+  "crankshaft",
+  "distro",
+  "img",
+  "openauto",
+  "phone",
+  "raspberry-pi",
+  "raspberrypi",
+  "raspbian",
+  "raspbian-lite",
+  "rpi",
+  "rpi3",
+  "rpi4"
+ ],
+ "category": "operating-systems",
+ "archived": false,
+ "created_at": "2018-02-23T17:45:14Z",
+ "updated_at": "2026-11-29T10:33:32Z",
+ "pushed_at": "2026-11-23T15:42:31Z",
+ "releases_count": 30,
+ "assets_count": 39,
+ "total_downloads": 99973,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "img.xz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "img.xz",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.1.1-alpha.18",
+  "name": "Crankshaft v1.1.1-alpha.18",
+  "published_at": "2026-10-04T21:06:43Z",
+  "prerelease": true,
+  "url": "https://github.com/opencardev/crankshaft/releases/tag/v1.1.1-alpha.18",
+  "assets": [
+   {
+    "name": "image_2026-09-26-1.1.1-alpha.18-2026-09-26-arm64-trixie-82c4097-lite.img.xz",
+    "size": 730036156,
+    "downloads": 399,
+    "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.1-alpha.18/image_2026-09-26-1.1.1-alpha.18-2026-09-26-arm64-trixie-82c4097-lite.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "image_2026-09-26-1.1.1-alpha.18-2026-09-26-armhf-trixie-82c4097-lite.img.xz",
+    "size": 734774812,
+    "downloads": 154,
+    "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.1-alpha.18/image_2026-09-26-1.1.1-alpha.18-2026-09-26-armhf-trixie-82c4097-lite.img.xz",
+    "kind": "disk_image",
+    "format": "img.xz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2018-10-07T10:28:41Z",
+ "last_release_at": "2026-10-04T21:06:43Z",
+ "releases": [
+  {
+   "tag": "v1.1.1-alpha.18",
+   "name": "Crankshaft v1.1.1-alpha.18",
+   "published_at": "2026-10-04T21:06:43Z",
+   "created_at": "2026-09-20T07:53:54Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/v1.1.1-alpha.18",
+   "body": "## Crankshaft v1.1.1-alpha.18 **Released:** 2026-09-26 **Architectures:** `armhf` (ARMv7 32-bit), `arm64` (AArch64 64-bit) ### Changes - Dependabot CI updates (82c4097) - Flicker fix/h264 refactor (e6cdf9c) - Add rpi flicker fix part 3 (24eded6) - updated submodule refs (9035cc8) - Updated submodules (62117f4) - Added fixes (b2b3703) - +semver: minor - fix debug and updated packages (ecc8cd9) - +semver: patch - dependabot update (17a2b2f) - +semver: patch - Add uv fix for debug collector (5fa4939) - +semver: minor - updated packages (e2cbce7) - +semver: minor - updated debug (ba5d6d2) - Bump actions/checkout from 5 to 7 (4b00fa1) - added extra debug pull info (e037989) - enhanced logger (4f8fe78) - Split out debug tool (c9aaf80) - added pipewire install and setup (303a812) ### Installation Flash the correct image for your Raspberry Pi to an SD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or `dd`. | Image suffix | Compatible hardware | |---|---| | `armhf` | Raspberry Pi 2 / 3 / 4 / 5 (32-bit OS) | | `arm64` | Raspberry Pi 3 / 4 / 5 (64-bit OS) | **Full changelog:** https://github.com/opencardev/crankshaft/compare/v1.1.1-alpha.1...v1.1.1-alpha.18",
+   "assets": [
+    {
+     "name": "image_2026-09-26-1.1.1-alpha.18-2026-09-26-arm64-trixie-82c4097-lite.img.xz",
+     "size": 730036156,
+     "downloads": 399,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.1-alpha.18/image_2026-09-26-1.1.1-alpha.18-2026-09-26-arm64-trixie-82c4097-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "image_2026-09-26-1.1.1-alpha.18-2026-09-26-armhf-trixie-82c4097-lite.img.xz",
+     "size": 734774812,
+     "downloads": 154,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.1-alpha.18/image_2026-09-26-1.1.1-alpha.18-2026-09-26-armhf-trixie-82c4097-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.1.0-alpha.2",
+   "name": "Crankshaft v1.1.0-alpha.2",
+   "published_at": "2026-06-04T10:52:26Z",
+   "created_at": "2026-05-23T08:22:13Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/v1.1.0-alpha.2",
+   "body": "## Crankshaft v1.1.0-alpha.2 **Released:** 2026-06-03 **Architectures:** `armhf` (ARMv7 32-bit), `arm64` (AArch64 64-bit) ### Changes - bump crankshaft-ui-slim (e426548) - Bump actions/stale from 10.1.0 to 10.3.0 (897e161) - This is a new totally re-written version not based on OpenAuto. It is based on Crankshaft-core which is a ground up rewrite with a separate UI. **NOTE** This is a MVP, so not all features are implemented, as it stands AndroidAuto support should work **NOTE** if the ui doesn't start. login with the user pi, password raspberry (default user/pass) and then you can run the command below to launch the UI. ```bash sudo systemctl enable crankshaft-ui-slim.service sudo systemctl start crankshaft-ui-slim.service ``` ### Installation Flash the correct image for your Raspberry Pi to an SD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or `dd`. | Image suffix | Compatible hardware | |---|---| | `armhf` | Raspberry Pi 2 / 3 / 4 / 5 (32-bit OS) | | `arm64` | Raspberry Pi 3 / 4 / 5 (64-bit OS) | **Full changelog:** https://github.com/opencardev/crankshaft/compare/v1.1.0-alpha.0...v1.1.0-alpha.2",
+   "assets": [
+    {
+     "name": "image_2026-06-03-1.1.0-alpha.2-2026-06-03-arm64-trixie-e426548-lite.img.xz",
+     "size": 702210356,
+     "downloads": 927,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.0-alpha.2/image_2026-06-03-1.1.0-alpha.2-2026-06-03-arm64-trixie-e426548-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "image_2026-06-03-1.1.0-alpha.2-2026-06-03-armhf-trixie-e426548-lite.img.xz",
+     "size": 716092248,
+     "downloads": 408,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.0-alpha.2/image_2026-06-03-1.1.0-alpha.2-2026-06-03-armhf-trixie-e426548-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.1.0-alpha.0",
+   "name": "Crankshaft v1.1.0-alpha.0",
+   "published_at": "2026-05-19T23:38:22Z",
+   "created_at": "2026-05-12T20:43:57Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/v1.1.0-alpha.0",
+   "body": "## Crankshaft v1.1.0-alpha.0 **Released:** 2026-05-19 **Architectures:** `armhf` (ARMv7 32-bit), `arm64` (AArch64 64-bit) ### Changes This is a new totally re-written version not based on OpenAuto. It is based on Crankshaft-core which is a ground up rewrite with a separate UI. **NOTE** This is a MVP, so not all features are implemented, as it stands AndroidAuto support should work **NOTE** if the ui doesn't start. login with the user pi, password raspberry (default user/pass) and then you can run the command below to launch the UI. ```bash sudo systemctl enable crankshaft-ui-slim.service sudo systemctl start crankshaft-ui-slim.service ``` ### Installation Flash the correct image for your Raspberry Pi to an SD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/) or `dd`. | Image suffix | Compatible hardware | |---|---| | `armhf` | Raspberry Pi 2 / 3 / 4 / 5 (32-bit OS) | | `arm64` | Raspberry Pi 3 / 4 / 5 (64-bit OS) | **Full changelog:** https://github.com/opencardev/crankshaft/compare/v1.0.0...v1.1.0-alpha.0",
+   "assets": [
+    {
+     "name": "image_2026-05-19-1.1.0-alpha.0-2026-05-19-arm64-trixie-19771af-lite.img.xz",
+     "size": 731214096,
+     "downloads": 230,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.0-alpha.0/image_2026-05-19-1.1.0-alpha.0-2026-05-19-arm64-trixie-19771af-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "image_2026-05-19-1.1.0-alpha.0-2026-05-19-armhf-trixie-19771af-lite.img.xz",
+     "size": 701844248,
+     "downloads": 108,
+     "url": "https://github.com/opencardev/crankshaft/releases/download/v1.1.0-alpha.0/image_2026-05-19-1.1.0-alpha.0-2026-05-19-armhf-trixie-19771af-lite.img.xz",
+     "kind": "disk_image",
+     "format": "img.xz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "img.xz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "20250111",
+   "name": "20250111",
+   "published_at": "2025-01-11T23:46:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/20250111",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "20250111-Debian_buster-arm7-pi2.zip",
+    "20250111-Debian_buster-armhf.zip"
+   ]
+  },
+  {
+   "tag": "20250108",
+   "name": "20250108",
+   "published_at": "2025-01-08T08:45:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/20250108",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "20250108-Debian_buster-arm7-pi2.zip",
+    "20250108-Debian_buster-armhf.zip"
+   ]
+  },
+  {
+   "tag": "20250107",
+   "name": "20250107",
+   "published_at": "2025-01-07T00:11:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/20250107",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "20250107-Debian_buster-arm7-pi2.zip",
+    "20250107-Debian_buster-armhf.zip"
+   ]
+  },
+  {
+   "tag": "20250105",
+   "name": "20250105",
+   "published_at": "2025-01-05T23:06:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/20250105",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "20250105-Debian_buster-arm7-pi2.zip",
+    "20250105-Debian_buster-armhf.zip"
+   ]
+  },
+  {
+   "tag": "v.2022.09.12.1",
+   "name": "Crankshaft OpenCarOS NG v2022.09.12.1 🌈",
+   "published_at": "2022-09-12T10:28:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/v.2022.09.12.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "2022-09-11-crankshaft-ng-66525ef-pi2.zip",
+    "2022-09-11-crankshaft-ng-66525ef.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha7.5",
+   "name": "Crankshaft OpenCarOS NG alpha-7.5 2022-06-29",
+   "published_at": "2022-06-29T21:17:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha7.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "2022-02-04-crankshaft-ng-496df4a-pi2.zip",
+    "2022-02-04-crankshaft-ng-496df4a.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha7.4",
+   "name": "Crankshaft OpenCarOS NG Alpha-7.4  2021-09-22",
+   "published_at": "2021-09-23T06:45:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha7.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2021-09-22-crankshaft-ng-ea9e288.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha7.2",
+   "name": "Crankshaft OpenCarOS NG Alpha7.2  2021-02-09",
+   "published_at": "2021-02-09T22:36:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2021-02-09-crankshaft-ng-d5fffdd.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha7.1",
+   "name": "DEV Crankshaft OpenCarOS NG  2021-02-06",
+   "published_at": "2021-02-06T09:51:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2021-02-06-crankshaft-ng-eff4779.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha7",
+   "name": "Crankshaft OpenCarOS csng-alpha7  2020-10-26",
+   "published_at": "2020-10-26T23:06:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2020-10-26-crankshaft-ng-f8d7ba3.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha6",
+   "name": "Crankshaft OpenCarOS NG csng-alpha6 2020-10-17",
+   "published_at": "2020-10-17T11:33:47Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2020-10-17-crankshaft-ng-0880cc8.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha5.7",
+   "name": "Crankshaft OpenCarOS NG csng-alpha5.7 2020-10-16",
+   "published_at": "2020-10-16T21:40:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha5.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2020-10-16-csng-alpha5.7-a951e7f.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha5.6",
+   "name": "Crankshaft OpenCarOS NG csng-alpha5.6 2020-10-16",
+   "published_at": "2020-10-16T09:39:24Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha5.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2020-10-16-csng-alpha5.6-e527265.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha5.5",
+   "name": "Crankshaft OpenCarOS csng-alpha5.5 2020-10-15",
+   "published_at": "2020-10-15T14:26:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha5.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2020-10-15-csng-alpha5.5-a73be17.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha53",
+   "name": "Crankshaft OpenCarOS NG Alpha-5.3 2020-10-03",
+   "published_at": "2020-10-03T22:07:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha53",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "v1-csng-alpha53-buster.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha52",
+   "name": "Crankshaft OpenCarOS NG Alpha-5.2 2020-10-01",
+   "published_at": "2020-10-01T21:48:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha52",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "csng-alpha52-buster.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha5.1",
+   "name": "Crankshaft OpenCarOS NG Alpha-5.1 2019-08-08",
+   "published_at": "2019-08-08T14:49:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-08-08-crankshaft-ng-E2B068B.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha5",
+   "name": "Crankshaft OpenCarOS NG Alpha-5 2019-06-08",
+   "published_at": "2019-06-10T09:43:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-06-08-crankshaft-ng-E2B068B.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha4",
+   "name": "Crankshaft OpenCarOS NG Alpha-4 2019-03-03",
+   "published_at": "2019-03-03T18:45:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-03-03-crankshaft-ng-299C16C.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha3",
+   "name": "Crankshaft OpenCarOS NG Alpha-3 2019-27-01",
+   "published_at": "2019-01-28T18:00:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-01-27-crankshaft-ng-6B8A704.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha2",
+   "name": "Crankshaft OpenCarOS NG Alpha-2 2019-19-01",
+   "published_at": "2019-01-21T11:38:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-01-19-crankshaft-ng-984C6D2.zip"
+   ]
+  },
+  {
+   "tag": "csng-alpha1",
+   "name": "Crankshaft OpenCarOS NG Alpha-1 2019-06-01",
+   "published_at": "2019-01-08T16:31:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-alpha1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2019-01-06-crankshaft-ng-A8FAA7E.zip"
+   ]
+  },
+  {
+   "tag": "csng-pre16",
+   "name": "Crankshaft OpenCarOS NG Pre16 2018-12-21",
+   "published_at": "2018-12-21T18:17:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-pre16",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2018-12-21-crankshaft-ng-9E72D3D.zip"
+   ]
+  },
+  {
+   "tag": "csng-pre15",
+   "name": "Crankshaft OpenCarOS NG Pre15 2018-12-07",
+   "published_at": "2018-12-09T14:25:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-pre15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2018-12-07-crankshaft-ng-E9028A9.zip"
+   ]
+  },
+  {
+   "tag": "csng-pre14",
+   "name": "Crankshaft OpenCarOS NG Pre14 2018-11-24",
+   "published_at": "2018-11-26T12:51:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-pre14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2018-11-24-crankshaft-ng-363CAE5.zip"
+   ]
+  },
+  {
+   "tag": "csng-pre13-1",
+   "name": "Crankshaft OpenCarOS NG Pre13-1 2018-10-24",
+   "published_at": "2018-10-24T02:56:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-pre13-1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2018-10-24-crankshaft-ng-02865AB.zip"
+   ]
+  },
+  {
+   "tag": "csng-pre12",
+   "name": "Crankshaft OpenCarOS NG Pre12 2018-10-05",
+   "published_at": "2018-10-07T10:28:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/opencardev/crankshaft/releases/tag/csng-pre12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "2018-10-05-crankshaft-ng-839AAA9.zip"
+   ]
+  }
+ ]
+}

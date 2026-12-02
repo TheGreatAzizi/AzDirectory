@@ -1,0 +1,373 @@
+{
+ "slug": "lseurttyuu-gpu-t",
+ "id": "lseurttyuu/GPU-T",
+ "name": "GPU-T",
+ "repo_name": "GPU-T",
+ "owner": "lseurttyuu",
+ "description": "A GPU-Z inspired diagnostic tool for Linux. GPU-T provides detailed hardware specs, real-time sensors, and advanced diagnostics for AMD and NVIDIA GPUs (Intel support planned). Built with .NET & Avalonia UI. Features hardware lookup, sensor logging, and ReBAR detection. Shipped as a self-contained AppImage. No root required.",
+ "homepage": "",
+ "repo_url": "https://github.com/lseurttyuu/GPU-T",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/56368375?v=4",
+ "icon_url": "https://github.com/lseurttyuu.png?size=200",
+ "stars": 367,
+ "forks": 8,
+ "watchers": 3,
+ "open_issues": 10,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "amd",
+  "amdgpu",
+  "appimage",
+  "avalonia",
+  "diagnostic-tool",
+  "dotnet",
+  "gpu",
+  "gpu-z",
+  "graphics-card",
+  "hardware",
+  "linux",
+  "monitoring",
+  "nvidia",
+  "open-source",
+  "sensors",
+  "vulkan"
+ ],
+ "tags": [
+  "amd",
+  "amdgpu",
+  "appimage",
+  "avalonia",
+  "diagnostic-tool",
+  "dotnet",
+  "gpu",
+  "gpu-z",
+  "graphics-card",
+  "hardware",
+  "linux",
+  "monitoring",
+  "nvidia",
+  "open-source",
+  "sensors",
+  "vulkan"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2026-01-09T22:02:52Z",
+ "updated_at": "2026-11-30T19:43:39Z",
+ "pushed_at": "2026-08-24T19:42:52Z",
+ "releases_count": 9,
+ "assets_count": 9,
+ "total_downloads": 7657,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "appimage"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.2.2",
+  "name": "GPU-T v0.2.2",
+  "published_at": "2026-08-13T17:57:48Z",
+  "prerelease": false,
+  "url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.2",
+  "assets": [
+   {
+    "name": "GPU-T-0.2.2-x86_64.AppImage",
+    "size": 25498753,
+    "downloads": 3504,
+    "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.2/GPU-T-0.2.2-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GPU-T-0.2.2-x86_64.AppImage.zsync",
+    "size": 87343,
+    "downloads": 5804,
+    "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.2/GPU-T-0.2.2-x86_64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-02-14T13:46:35Z",
+ "last_release_at": "2026-08-13T17:57:48Z",
+ "releases": [
+  {
+   "tag": "v0.2.2",
+   "name": "GPU-T v0.2.2",
+   "published_at": "2026-08-13T17:57:48Z",
+   "created_at": "2026-08-08T18:00:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.2",
+   "body": "### Quality of Life & Stellar Optimizations It's been a few months since our last release, and this update brings a steady wave of Quality of Life (QoL) improvements. While there were no burning bugs forcing a rushed patch, we've used this time to migrate the project to a modern LTS foundation, substantially optimize the Linux payload, and smooth out several edge-cases in AMD hardware detection. ### ✨ Highlights & Architecture Upgrade * **.NET 10 migration:** The entire project has been upgraded to .NET 10 (LTS) and Avalonia 12. With .NET 9 officially reaching End of Life (EOL) this coming November, this proactive upgrade ensures GPU-T remains on a stable, long-term foundation. * **Massively optimized AppImage:** Huge shoutout to @Samueru-sama for this! GPU-T is now built as a self-contained, partially trimmed binary. By stripping out unused runtime code, **the total AppImage file size has been cut almost in half** 🥳 * **First launch crash fix:** We completely resolved (#114) the rare crash that could occur on a user's very first launch. This was caused by a memory collision between SkiaSharp and the Linux host system, which we now bypass entirely by dynamically bundling and symli…",
+   "assets": [
+    {
+     "name": "GPU-T-0.2.2-x86_64.AppImage",
+     "size": 25498753,
+     "downloads": 3504,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.2/GPU-T-0.2.2-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPU-T-0.2.2-x86_64.AppImage.zsync",
+     "size": 87343,
+     "downloads": 5804,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.2/GPU-T-0.2.2-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "GPU-T v0.2.1",
+   "published_at": "2026-05-29T09:42:11Z",
+   "created_at": "2026-05-28T21:13:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.1",
+   "body": "### Quality of Life & AMD Parity Following the massive architectural rollout in v0.2.0, this release is a smaller Quality of Life (QoL) update. The primary focus here is bringing the AMD user experience perfectly in line with the new NVIDIA features, alongside a handful of under-the-hood detection improvements and a workaround for the broken TechPowerUp search engine. ### ✨ Highlights & AMD Parity * **Dynamic Performance Metrics (AMD):** The _Graphics Card_ tab now features dynamic GPU performance metrics for AMD graphics cards, bringing the real-time experience into full parity with NVIDIA. * **Accurate Radeon Clocks:** Overhauled how AMD clock speeds are calculated in the _Graphics Card_ tab. GPU-T now natively reads `pp_od_clk_voltage` to fetch highly precise clock speeds. For systems without that file, a new boost calculation algorithm has been introduced to ensure the data remains as accurate as possible and aligned with how NVIDIA handles boost states. * **Realistic AMD Base Clocks:** For modern Radeon GPUs, the static \"Default Clock\" field now utilizes the official \"Game Clock\" from the database rather than the traditional base clock. This provides a much more realistic and…",
+   "assets": [
+    {
+     "name": "GPU-T-0.2.1-x86_64.AppImage",
+     "size": 44229781,
+     "downloads": 1793,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.1/GPU-T-0.2.1-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPU-T-0.2.1-x86_64.AppImage.zsync",
+     "size": 151365,
+     "downloads": 2476,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.1/GPU-T-0.2.1-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "GPU-T v0.2.0",
+   "published_at": "2026-05-09T14:00:19Z",
+   "created_at": "2026-05-09T13:41:34Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.2.0",
+   "body": "### The NVIDIA Update The wait is over! GPU-T v0.2.0 is officially here, bringing **full, comprehensive support for NVIDIA graphics cards.** This release introduces a massive architectural upgrade, bringing GPU-T's feature set for NVIDIA users perfectly in line with our AMD support. From hardware lookup and real-time sensors to deep-dive API telemetry, GPU-T is now a true multi-vendor diagnostic powerhouse. ### ✨ Highlights & Architecture * **Full NVIDIA Support:** GPU-T now natively detects and monitors NVIDIA GPUs! To safely interact with proprietary NVIDIA libraries (`libnvidia-ml.so` / `libnvidia-api.so`), I've introduced the `GPU-T.Nvapi` sidecar. This secondary, Native AOT-compiled binary runs in the background to fetch advanced telemetry without compromising the stability or memory safety of the main UI. * **Advanced Tab Deep Dive (NVIDIA):** The _Advanced_ tab is now fully populated for team green. It features a completely new CUDA drop-down with detailed telemetry, Power & Limits readouts, and a hybrid diagnostic approach to accurately decode NVENC and NVDEC hardware encoding/decoding capabilities based on official NVIDIA headers. * **Async Sensor Telemetry:** The entire…",
+   "assets": [
+    {
+     "name": "GPU-T-0.2.0-x86_64.AppImage",
+     "size": 44225649,
+     "downloads": 743,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.0/GPU-T-0.2.0-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "GPU-T-0.2.0-x86_64.AppImage.zsync",
+     "size": 151351,
+     "downloads": 733,
+     "url": "https://github.com/lseurttyuu/GPU-T/releases/download/v0.2.0/GPU-T-0.2.0-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.1.5",
+   "name": "GPU-T v0.1.5",
+   "published_at": "2026-05-02T11:47:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.5-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.4",
+   "name": "GPU-T v0.1.4",
+   "published_at": "2026-03-28T22:27:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.4-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.3",
+   "name": "GPU-T v0.1.3",
+   "published_at": "2026-03-20T21:24:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.3-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.2",
+   "name": "GPU-T v0.1.2",
+   "published_at": "2026-02-24T19:11:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.2-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.1",
+   "name": "GPU-T v0.1.1",
+   "published_at": "2026-02-16T21:54:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.1-x86_64.AppImage"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "GPU-T v0.1.0 - Initial Release",
+   "published_at": "2026-02-14T13:46:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lseurttyuu/GPU-T/releases/tag/v0.1.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "GPU-T-0.1.0-x86_64.AppImage"
+   ]
+  }
+ ]
+}
