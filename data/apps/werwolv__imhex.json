@@ -1,0 +1,2806 @@
+{
+ "slug": "werwolv-imhex",
+ "id": "WerWolv/ImHex",
+ "name": "ImHex",
+ "repo_name": "ImHex",
+ "owner": "WerWolv",
+ "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.",
+ "homepage": "https://imhex.werwolv.net/",
+ "repo_url": "https://github.com/WerWolv/ImHex",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/10835354?v=4",
+ "icon_url": "https://github.com/WerWolv.png?size=200",
+ "stars": 56156,
+ "forks": 2656,
+ "watchers": 515,
+ "open_issues": 417,
+ "language": "C++",
+ "license": "GPL-2.0",
+ "topics": [
+  "analyzer",
+  "binary-analysis",
+  "c-plus-plus",
+  "cpp",
+  "cybersecurity",
+  "dark-mode",
+  "dear-imgui",
+  "disassembler",
+  "forensics",
+  "hacking",
+  "hacktoberfest",
+  "hex-editor",
+  "ips",
+  "linux",
+  "macos",
+  "multi-platform",
+  "pattern-language",
+  "reverse-engineering",
+  "static-analysis",
+  "windows"
+ ],
+ "tags": [
+  "analyzer",
+  "binary-analysis",
+  "c-plus-plus",
+  "cpp",
+  "cybersecurity",
+  "dark-mode",
+  "dear-imgui",
+  "disassembler",
+  "forensics",
+  "hacking",
+  "hacktoberfest",
+  "hex-editor",
+  "ips",
+  "linux",
+  "macos",
+  "multi-platform",
+  "pattern-language",
+  "reverse-engineering",
+  "static-analysis",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-11-10T14:27:00Z",
+ "updated_at": "2026-12-02T16:57:34Z",
+ "pushed_at": "2026-12-02T14:54:25Z",
+ "releases": [
+  {
+   "tag": "v1.38.1",
+   "name": "Windows installer, data inspector edit and updater fixes",
+   "published_at": "2025-12-21T18:57:18Z",
+   "created_at": "2025-12-21T15:04:44Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.38.1",
+   "body": "![](https://github.com/user-attachments/assets/2960ebab-246e-4a4c-ab3e-666454f2ff47) ## Improvements - **The Windows installers are now signed** - Huge thanks to SignPath for their help and sponsoring the certificate - The icons look slightly less blurry on low-resolution screens now - There's no longer any gaps in the selection of hex editor cells now with certain scaling factors - There's now better error messages when opening a data source failed. No more \"Unspecified Error\" - Opening a file that has already been opened now switches to its existing tab instead of just displaying an error - The auto-updater on macOS now automatically unpacks the new version instead of just opening the dmg ## Bug Fixes - Fixed the Windows installer not correctly replacing all files - Fixed dependencies of the deb packages - The Extended ASCII display is no longer active by default now - If you upgraded to v1.38.0 before, you can disable it now by clicking on the Paragraph icon in the hex editor footer. If you didn't upgrade to that version, it will now be disabled by default - Fixed a bunch of issues with the updater that caused it to not work correctly, mainly on Windows - Fixed various issues w…",
+   "assets": [
+    {
+     "name": "Full.Sources.tar.gz",
+     "size": 40630321,
+     "downloads": 10982,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/Full.Sources.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-ArchLinux-x86_64.pkg.tar.zst",
+     "size": 14554070,
+     "downloads": 12774,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-ArchLinux-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-arm64.AppImage",
+     "size": 183609864,
+     "downloads": 3744,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-arm64.AppImage.zsync",
+     "size": 314015,
+     "downloads": 1641,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-arm64.flatpak",
+     "size": 12795224,
+     "downloads": 1821,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-arm64.snap",
+     "size": 85540864,
+     "downloads": 1746,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Fedora-41-x86_64.rpm",
+     "size": 20022369,
+     "downloads": 1830,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-41-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Fedora-42-x86_64.rpm",
+     "size": 20074068,
+     "downloads": 1629,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-42-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Fedora-43-x86_64.rpm",
+     "size": 20248916,
+     "downloads": 2027,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-43-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Fedora-rawhide-x86_64.rpm",
+     "size": 20078165,
+     "downloads": 1684,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-rawhide-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-macOS-arm64.dmg",
+     "size": 47379315,
+     "downloads": 320503,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-macOS-NoGPU-x86_64.dmg",
+     "size": 41646016,
+     "downloads": 1906,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-macOS-x86_64.dmg",
+     "size": 41642477,
+     "downloads": 56617,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-RHEL-AlmaLinux-9-x86_64.rpm",
+     "size": 21604415,
+     "downloads": 1659,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-RHEL-AlmaLinux-9-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Ubuntu-24.04-x86_64.deb",
+     "size": 93771424,
+     "downloads": 6435,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Ubuntu-24.04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Ubuntu-25.04-x86_64.deb",
+     "size": 93421830,
+     "downloads": 3489,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Ubuntu-25.04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Web.zip",
+     "size": 9959366,
+     "downloads": 4805,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Web.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-Windows-arm64.msi",
+     "size": 26886792,
+     "downloads": 6324,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-Windows-Portable-arm64.zip",
+     "size": 41957076,
+     "downloads": 4929,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-Windows-Portable-NoGPU-x86_64.zip",
+     "size": 81465452,
+     "downloads": 8193,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-NoGPU-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-Windows-Portable-x86_64.zip",
+     "size": 66578670,
+     "downloads": 46067,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.1-Windows-x86_64.msi",
+     "size": 38244352,
+     "downloads": 100673,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-x86_64.AppImage",
+     "size": 189676024,
+     "downloads": 13890,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-x86_64.AppImage.zsync",
+     "size": 324384,
+     "downloads": 1778,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-x86_64.flatpak",
+     "size": 13975976,
+     "downloads": 2593,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.1-x86_64.snap",
+     "size": 93446144,
+     "downloads": 2096,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "snap",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 23
+  },
+  {
+   "tag": "v1.38.0",
+   "name": "Better Pattern Editor, new Data Sources, Save Editor Mode",
+   "published_at": "2025-12-06T22:45:32Z",
+   "created_at": "2025-12-06T21:24:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.38.0",
+   "body": "<img width=\"1536\" height=\"864\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2960ebab-246e-4a4c-ab3e-666454f2ff47\" /> ## Features - Added multiple new Data Sources - A UDP Provider that can display UDP packets received on a specified port - A SSH Provider that can connect to remote machines over SSH and read files from there using SSH or SFTP - This is pretty cool as it allows live-inspection of the RAM of remote machines over the network by opening `/dev/mem` - Tons of improvements to the Pattern Editor. Huge thanks to @paxcut - The pattern editor now supports semantic syntax highlighting for the PatternLanguage! - Matching brackets are now highlighted when the cursor is next to one - Patterns can now be opened in an external Editor and ImHex will update the pattern live when the file changes - Parenthesis and quotes are now auto-closed when typing them - Breakpoints in the pattern editor can now be toggled by clicking on the line numbers instead. - Fixed various scrolling and scrollbar issues - New and updated Languages! - Added a French translation. Thanks a lot to @antigeky - Added a Polish translation. Thanks a lot to @Shadow775711 - Added a Ukrainian translatio…",
+   "assets": [
+    {
+     "name": "Full.Sources.tar.gz",
+     "size": 40621322,
+     "downloads": 1459,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/Full.Sources.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-ArchLinux-x86_64.pkg.tar.zst",
+     "size": 14556350,
+     "downloads": 2433,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-ArchLinux-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-arm64.AppImage",
+     "size": 190814728,
+     "downloads": 374,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-arm64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-arm64.AppImage.zsync",
+     "size": 326328,
+     "downloads": 232,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-arm64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-arm64.flatpak",
+     "size": 19357456,
+     "downloads": 246,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-arm64.snap",
+     "size": 93179904,
+     "downloads": 261,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-arm64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Fedora-41-x86_64.rpm",
+     "size": 20011692,
+     "downloads": 259,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Fedora-41-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Fedora-42-x86_64.rpm",
+     "size": 20087366,
+     "downloads": 245,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Fedora-42-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Fedora-43-x86_64.rpm",
+     "size": 20246698,
+     "downloads": 261,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Fedora-43-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Fedora-rawhide-x86_64.rpm",
+     "size": 20088582,
+     "downloads": 239,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Fedora-rawhide-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-macOS-arm64.dmg",
+     "size": 47542573,
+     "downloads": 3345,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-macOS-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-macOS-NoGPU-x86_64.dmg",
+     "size": 41768137,
+     "downloads": 266,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-macOS-NoGPU-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-macOS-x86_64.dmg",
+     "size": 41721841,
+     "downloads": 736,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-macOS-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-RHEL-AlmaLinux-9-x86_64.rpm",
+     "size": 21598132,
+     "downloads": 236,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-RHEL-AlmaLinux-9-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Ubuntu-24.04-x86_64.deb",
+     "size": 93682398,
+     "downloads": 623,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Ubuntu-24.04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Ubuntu-25.04-x86_64.deb",
+     "size": 93281776,
+     "downloads": 354,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Ubuntu-25.04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Web.zip",
+     "size": 9941357,
+     "downloads": 437,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Web.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-Windows-arm64.msi",
+     "size": 26894944,
+     "downloads": 735,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-Windows-Portable-arm64.zip",
+     "size": 42131205,
+     "downloads": 432,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Windows-Portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-Windows-Portable-NoGPU-x86_64.zip",
+     "size": 81334513,
+     "downloads": 638,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Windows-Portable-NoGPU-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-Windows-Portable-x86_64.zip",
+     "size": 66447731,
+     "downloads": 4380,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Windows-Portable-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.38.0-Windows-x86_64.msi",
+     "size": 31900272,
+     "downloads": 8289,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-Windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-x86_64.AppImage",
+     "size": 196868600,
+     "downloads": 759,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-x86_64.AppImage.zsync",
+     "size": 336676,
+     "downloads": 223,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-x86_64.flatpak",
+     "size": 20707680,
+     "downloads": 235,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-x86_64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.38.0-x86_64.snap",
+     "size": 101093376,
+     "downloads": 246,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.0/imhex-1.38.0-x86_64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "snap",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 23
+  },
+  {
+   "tag": "nightly",
+   "name": "Nightly Builds",
+   "published_at": "2025-08-09T00:10:44Z",
+   "created_at": "2026-12-01T17:08:21Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/nightly",
+   "body": "## Nightly b4a3ad0 Changelog * build: avoid duplicating AppImage plugin libraries (#2966) * build: compress linked debug sections (#2967) * Use Azure Ubuntu mirrors in CI containers * fix: Avoid shadowed variable in project sidebar * fix: Repair language checks",
+   "assets": [
+    {
+     "name": "imhex-1.39.0.WIP-ArchLinux-x86_64.pkg.tar.zst",
+     "size": 16064115,
+     "downloads": 7,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-ArchLinux-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.39.0.WIP-arm64.AppImage",
+     "size": 83094024,
+     "downloads": 7,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-arm64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-arm64.AppImage.zsync",
+     "size": 284251,
+     "downloads": 6,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-arm64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-arm64.flatpak",
+     "size": 13484648,
+     "downloads": 7,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-arm64.snap",
+     "size": 129417216,
+     "downloads": 6,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-arm64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-macOS-arm64.dmg",
+     "size": 48367082,
+     "downloads": 18,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-macOS-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-macOS-x86_64.dmg",
+     "size": 44887507,
+     "downloads": 7,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-macOS-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Web.zip",
+     "size": 10591029,
+     "downloads": 8,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Web.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Windows-arm64.msi",
+     "size": 28618796,
+     "downloads": 18,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Windows-Portable-arm64.zip",
+     "size": 43415430,
+     "downloads": 7,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Windows-Portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Windows-Portable-NoGPU-x86_64.zip",
+     "size": 86431678,
+     "downloads": 11,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Windows-Portable-NoGPU-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Windows-Portable-x86_64.zip",
+     "size": 71544896,
+     "downloads": 23,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Windows-Portable-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "imhex-1.39.0.WIP-Windows-x86_64.msi",
+     "size": 35086512,
+     "downloads": 34,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-Windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-x86_64.AppImage",
+     "size": 88152568,
+     "downloads": 23,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-x86_64.AppImage.zsync",
+     "size": 301543,
+     "downloads": 17,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-x86_64.flatpak",
+     "size": 14958984,
+     "downloads": 6,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-x86_64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "imhex-1.39.0.WIP-x86_64.snap",
+     "size": 141033472,
+     "downloads": 6,
+     "url": "https://github.com/WerWolv/ImHex/releases/download/nightly/imhex-1.39.0.WIP-x86_64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "flatpak",
+    "msi",
+    "snap",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 15
+  },
+  {
+   "tag": "v1.37.4",
+   "name": " Bug fixes for Massive UX improvements, Custom Disassemblers, MSVC support",
+   "published_at": "2025-02-26T19:04:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.37.4",
+   "assets": [
+    "imhex-1.37.4-2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.37.4-arm64.AppImage",
+    "imhex-1.37.4-Fedora-40-x86_64.rpm",
+    "imhex-1.37.4-Fedora-41-x86_64.rpm",
+    "imhex-1.37.4-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.37.4-macOS-arm64.dmg",
+    "imhex-1.37.4-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.37.4-macOS-x86_64.dmg",
+    "imhex-1.37.4-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.37.4-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.37.4-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.37.4-Web.zip",
+    "imhex-1.37.4-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.37.4-Windows-Portable-x86_64.zip",
+    "imhex-1.37.4-Windows-x86_64.msi",
+    "imhex-1.37.4-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.37.3",
+   "name": " Bug fixes for Massive UX improvements, Custom Disassemblers, MSVC support Latest",
+   "published_at": "2025-02-25T14:18:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.37.3",
+   "assets": [
+    "artifact.tar",
+    "imhex-1.37.3-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.37.3-arm64.AppImage",
+    "imhex-1.37.3-Fedora-40-x86_64.rpm",
+    "imhex-1.37.3-Fedora-41-x86_64.rpm",
+    "imhex-1.37.3-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.37.3-macOS-arm64.dmg",
+    "imhex-1.37.3-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.37.3-macOS-x86_64.dmg",
+    "imhex-1.37.3-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.37.3-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.37.3-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.37.3-web.zip",
+    "imhex-1.37.3-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.37.3-Windows-Portable-x86_64.zip",
+    "imhex-1.37.3-Windows-x86_64.msi",
+    "imhex-1.37.3-x86_64.AppImage"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v1.37.2",
+   "name": " Bug fixes for Massive UX improvements, Custom Disassemblers, MSVC support Latest",
+   "published_at": "2025-02-24T20:14:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.37.2",
+   "assets": [
+    "artifact.tar",
+    "imhex-1.37.2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.37.2-arm64.AppImage",
+    "imhex-1.37.2-Fedora-40-x86_64.rpm",
+    "imhex-1.37.2-Fedora-41-x86_64.rpm",
+    "imhex-1.37.2-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.37.2-macOS-arm64.dmg",
+    "imhex-1.37.2-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.37.2-macOS-x86_64.dmg",
+    "imhex-1.37.2-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.37.2-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.37.2-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.37.2-web.zip",
+    "imhex-1.37.2-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.37.2-Windows-Portable-x86_64.zip",
+    "imhex-1.37.2-Windows-x86_64.msi",
+    "imhex-1.37.2-x86_64.AppImage"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v1.37.1",
+   "name": "Bug fixes for Massive UX improvements, Custom Disassemblers, MSVC support",
+   "published_at": "2025-02-18T10:18:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.37.1",
+   "assets": [
+    "artifact.tar",
+    "imhex-1.37.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.37.1-arm64.AppImage",
+    "imhex-1.37.1-Fedora-40-x86_64.rpm",
+    "imhex-1.37.1-Fedora-41-x86_64.rpm",
+    "imhex-1.37.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.37.1-macOS-arm64.dmg",
+    "imhex-1.37.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.37.1-macOS-x86_64.dmg",
+    "imhex-1.37.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.37.1-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.37.1-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.37.1-web.zip",
+    "imhex-1.37.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.37.1-Windows-Portable-x86_64.zip",
+    "imhex-1.37.1-Windows-x86_64.msi",
+    "imhex-1.37.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v1.37.0",
+   "name": "Massive UX improvements, Custom Disassemblers, MSVC support",
+   "published_at": "2025-02-16T16:37:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.37.0",
+   "assets": [
+    "imhex-1.37.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.37.0-arm64.AppImage",
+    "imhex-1.37.0-Fedora-40-x86_64.rpm",
+    "imhex-1.37.0-Fedora-41-x86_64.rpm",
+    "imhex-1.37.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.37.0-macOS-arm64.dmg",
+    "imhex-1.37.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.37.0-macOS-x86_64.dmg",
+    "imhex-1.37.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.37.0-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.37.0-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.37.0-web.zip",
+    "imhex-1.37.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.37.0-Windows-Portable-x86_64.zip",
+    "imhex-1.37.0-Windows-x86_64.msi",
+    "imhex-1.37.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.36.2",
+   "name": "Startup fix",
+   "published_at": "2024-12-28T15:37:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.36.2",
+   "assets": [
+    "imhex-1.36.2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.36.2-Fedora-40-x86_64.rpm",
+    "imhex-1.36.2-Fedora-41-x86_64.rpm",
+    "imhex-1.36.2-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.36.2-macOS-arm64.dmg",
+    "imhex-1.36.2-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.36.2-macOS-x86_64.dmg",
+    "imhex-1.36.2-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.36.2-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.36.2-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.36.2-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.36.2-Windows-Portable-x86_64.zip",
+    "imhex-1.36.2-Windows-x86_64.msi",
+    "imhex-1.36.2-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.36.1",
+   "name": "Shortcut fixes",
+   "published_at": "2024-12-28T13:33:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.36.1",
+   "assets": [
+    "imhex-1.36.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.36.1-Fedora-40-x86_64.rpm",
+    "imhex-1.36.1-Fedora-41-x86_64.rpm",
+    "imhex-1.36.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.36.1-macOS-arm64.dmg",
+    "imhex-1.36.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.36.1-macOS-x86_64.dmg",
+    "imhex-1.36.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.36.1-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.36.1-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.36.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.36.1-Windows-Portable-x86_64.zip",
+    "imhex-1.36.1-Windows-x86_64.msi",
+    "imhex-1.36.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.36.0",
+   "name": "We're back!",
+   "published_at": "2024-12-24T13:05:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.36.0",
+   "assets": [
+    "imhex-1.36.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.36.0-Fedora-40-x86_64.rpm",
+    "imhex-1.36.0-Fedora-41-x86_64.rpm",
+    "imhex-1.36.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.36.0-macOS-arm64.dmg",
+    "imhex-1.36.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.36.0-macOS-x86_64.dmg",
+    "imhex-1.36.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.36.0-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.36.0-Ubuntu-24.10-x86_64.deb",
+    "imhex-1.36.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.36.0-Windows-Portable-x86_64.zip",
+    "imhex-1.36.0-Windows-x86_64.msi",
+    "imhex-1.36.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.35.4",
+   "name": "Eradicate window flickering, improve pattern highlighting performance, crash fixes",
+   "published_at": "2024-07-09T06:39:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.35.4",
+   "assets": [
+    "imhex-1.35.4-2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.35.4-Fedora-39-x86_64.rpm",
+    "imhex-1.35.4-Fedora-40-x86_64.rpm",
+    "imhex-1.35.4-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.35.4-macOS-arm64.dmg",
+    "imhex-1.35.4-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.35.4-macOS-x86_64.dmg",
+    "imhex-1.35.4-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.35.4-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.35.4-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.35.4-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.35.4-Windows-Portable-x86_64.zip",
+    "imhex-1.35.4-Windows-x86_64.msi",
+    "imhex-1.35.4-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.35.3",
+   "name": "Hotfix hotfix hotfix for \"Rendering speed optimizations, bitfield improvements\"",
+   "published_at": "2024-06-29T19:57:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.35.3",
+   "assets": [
+    "imhex-1.35.3-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.35.3-Fedora-39-x86_64.rpm",
+    "imhex-1.35.3-Fedora-40-x86_64.rpm",
+    "imhex-1.35.3-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.35.3-macOS-arm64.dmg",
+    "imhex-1.35.3-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.35.3-macOS-x86_64.dmg",
+    "imhex-1.35.3-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.35.3-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.35.3-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.35.3-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.35.3-Windows-Portable-x86_64.zip",
+    "imhex-1.35.3-Windows-x86_64.msi",
+    "imhex-1.35.3-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.35.2",
+   "name": "Hotfix hotfix for \"Rendering speed optimizations, bitfield improvements\"",
+   "published_at": "2024-06-29T18:08:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.35.2",
+   "assets": [
+    "imhex-1.35.2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.35.2-Fedora-39-x86_64.rpm",
+    "imhex-1.35.2-Fedora-40-x86_64.rpm",
+    "imhex-1.35.2-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.35.2-macOS-arm64.dmg",
+    "imhex-1.35.2-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.35.2-macOS-x86_64.dmg",
+    "imhex-1.35.2-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.35.2-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.35.2-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.35.2-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.35.2-Windows-Portable-x86_64.zip",
+    "imhex-1.35.2-Windows-x86_64.msi",
+    "imhex-1.35.2-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.35.1",
+   "name": "Hotfix for \"Rendering speed optimizations, bitfield improvements\"",
+   "published_at": "2024-06-29T16:53:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.35.1",
+   "assets": [
+    "imhex-1.35.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.35.1-Fedora-39-x86_64.rpm",
+    "imhex-1.35.1-Fedora-40-x86_64.rpm",
+    "imhex-1.35.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.35.1-macOS-arm64.dmg",
+    "imhex-1.35.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.35.1-macOS-x86_64.dmg",
+    "imhex-1.35.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.35.1-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.35.1-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.35.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.35.1-Windows-Portable-x86_64.zip",
+    "imhex-1.35.1-Windows-x86_64.msi",
+    "imhex-1.35.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.35.0",
+   "name": "Rendering speed optimizations, bitfield improvements",
+   "published_at": "2024-06-29T09:54:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.35.0",
+   "assets": [
+    "imhex-1.35.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.35.0-Fedora-39-x86_64.rpm",
+    "imhex-1.35.0-Fedora-40-x86_64.rpm",
+    "imhex-1.35.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.35.0-macOS-arm64.dmg",
+    "imhex-1.35.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.35.0-macOS-x86_64.dmg",
+    "imhex-1.35.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.35.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.35.0-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.35.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.35.0-Windows-Portable-x86_64.zip",
+    "imhex-1.35.0-Windows-x86_64.msi",
+    "imhex-1.35.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.34.0",
+   "name": "Hex Editor Insert Mode, File update tracker and new logo",
+   "published_at": "2024-06-03T20:53:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.34.0",
+   "assets": [
+    "imhex-1.34.0-2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.34.0-Fedora-38-x86_64.rpm",
+    "imhex-1.34.0-Fedora-39-x86_64.rpm",
+    "imhex-1.34.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.34.0-macOS-arm64.dmg",
+    "imhex-1.34.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.34.0-macOS-x86_64.dmg",
+    "imhex-1.34.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.34.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.34.0-Ubuntu-24.04-x86_64.deb",
+    "imhex-1.34.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.34.0-Windows-Portable-x86_64.zip",
+    "imhex-1.34.0-Windows-x86_64.msi",
+    "imhex-1.34.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.33.2",
+   "name": "Low power mode fix, better unicode font handling, fixes for Arch Linux",
+   "published_at": "2024-03-23T10:06:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.33.2",
+   "assets": [
+    "imhex-1.33.2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.33.2-Fedora-38-x86_64.rpm",
+    "imhex-1.33.2-Fedora-39-x86_64.rpm",
+    "imhex-1.33.2-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.33.2-macOS-arm64.dmg",
+    "imhex-1.33.2-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.33.2-macOS-x86_64.dmg",
+    "imhex-1.33.2-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.33.2-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.33.2-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.33.2-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.33.2-Windows-Portable-x86_64.zip",
+    "imhex-1.33.2-Windows-x86_64.msi",
+    "imhex-1.33.2-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.33.1",
+   "name": "Drastically lower CPU usage, better error recovery, fixed import statements",
+   "published_at": "2024-03-02T16:06:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.33.1",
+   "assets": [
+    "imhex-1.33.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.33.1-Fedora-38-x86_64.rpm",
+    "imhex-1.33.1-Fedora-39-x86_64.rpm",
+    "imhex-1.33.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.33.1-macOS-arm64.dmg",
+    "imhex-1.33.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.33.1-macOS-x86_64.dmg",
+    "imhex-1.33.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.33.1-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.33.1-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.33.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.33.1-Windows-Portable-x86_64.zip",
+    "imhex-1.33.1-Windows-x86_64.msi",
+    "imhex-1.33.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.33.0",
+   "name": "Better data analysis, Myers diffing algorithm and UI improvements",
+   "published_at": "2024-02-25T22:00:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.33.0",
+   "assets": [
+    "imhex-1.33.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.33.0-Fedora-38-x86_64.rpm",
+    "imhex-1.33.0-Fedora-39-x86_64.rpm",
+    "imhex-1.33.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.33.0-macOS-arm64.dmg",
+    "imhex-1.33.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.33.0-macOS-x86_64.dmg",
+    "imhex-1.33.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.33.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.33.0-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.33.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.33.0-Windows-Portable-x86_64.zip",
+    "imhex-1.33.0-Windows-x86_64.msi",
+    "imhex-1.33.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.32.2",
+   "name": "Working M1 build, working custom plugins",
+   "published_at": "2024-01-04T21:28:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.32.2",
+   "assets": [
+    "imhex-1.32.2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.32.2-Fedora-38-x86_64.rpm",
+    "imhex-1.32.2-Fedora-39-x86_64.rpm",
+    "imhex-1.32.2-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.32.2-macOS-arm64.dmg",
+    "imhex-1.32.2-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.32.2-macOS-x86_64.dmg",
+    "imhex-1.32.2-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.32.2-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.32.2-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.32.2-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.32.2-Windows-Portable-x86_64.zip",
+    "imhex-1.32.2-Windows-x86_64.msi",
+    "imhex-1.32.2-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.32.1",
+   "name": "[Packaging fixes] Web and M1 version, Workspaces, Tutorials, Auto backups and more",
+   "published_at": "2023-12-28T18:53:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.32.1",
+   "assets": [
+    "imhex-1.32.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.32.1-Fedora-38-x86_64.rpm",
+    "imhex-1.32.1-Fedora-39-x86_64.rpm",
+    "imhex-1.32.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.32.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.32.1-macOS-x86_64.dmg",
+    "imhex-1.32.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.32.1-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.32.1-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.32.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.32.1-Windows-Portable-x86_64.zip",
+    "imhex-1.32.1-Windows-x86_64.msi",
+    "imhex-1.32.1-x86_64.AppImage",
+    "macOS.ZIP.arm64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.32.0",
+   "name": "Web and M1 version, Workspaces, Tutorials, Auto backups and more",
+   "published_at": "2023-12-28T00:00:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.32.0",
+   "assets": [
+    "imhex-1.32.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.32.0-Fedora-38-x86_64.rpm",
+    "imhex-1.32.0-Fedora-39-x86_64.rpm",
+    "imhex-1.32.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.32.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.32.0-macOS-x86_64.dmg",
+    "imhex-1.32.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.32.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.32.0-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.32.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.32.0-Windows-Portable-x86_64.zip",
+    "imhex-1.32.0-Windows-x86_64.msi",
+    "imhex-1.32.0-x86_64.AppImage",
+    "macOS-1.32.0-ARM64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.31.0",
+   "name": "Command Line Interface, .NET scripts, Achievements",
+   "published_at": "2023-09-24T18:52:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.31.0",
+   "assets": [
+    "imhex-1.31.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.31.0-Fedora-37-x86_64.rpm",
+    "imhex-1.31.0-Fedora-38-x86_64.rpm",
+    "imhex-1.31.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.31.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.31.0-macOS-x86_64.dmg",
+    "imhex-1.31.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.31.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.31.0-Ubuntu-23.04-x86_64.deb",
+    "imhex-1.31.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.31.0-Windows-Portable-x86_64.zip",
+    "imhex-1.31.0-Windows-x86_64.msi",
+    "imhex-1.31.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.30.1",
+   "name": "Font loading and favorite pattern fixes",
+   "published_at": "2023-06-24T15:47:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.30.1",
+   "assets": [
+    "imhex-1.30.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.30.1-Fedora-37-x86_64.rpm",
+    "imhex-1.30.1-Fedora-38-x86_64.rpm",
+    "imhex-1.30.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.30.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.30.1-macOS-x86_64.dmg",
+    "imhex-1.30.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.30.1-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.30.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.30.1-Windows-Portable-x86_64.zip",
+    "imhex-1.30.1-Windows-x86_64.msi",
+    "imhex-1.30.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.30.0",
+   "name": "Pattern language debugger, [[export]]ing local patterns, pattern data view improvements",
+   "published_at": "2023-06-24T10:29:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.30.0",
+   "assets": [
+    "imhex-1.30.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.30.0-Fedora-37-x86_64.rpm",
+    "imhex-1.30.0-Fedora-38-x86_64.rpm",
+    "imhex-1.30.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.30.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.30.0-macOS-x86_64.dmg",
+    "imhex-1.30.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.30.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.30.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.30.0-Windows-Portable-x86_64.zip",
+    "imhex-1.30.0-Windows-x86_64.msi",
+    "imhex-1.30.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.29.0",
+   "name": "Custom layouts, Spanish translation, try-catch statements",
+   "published_at": "2023-05-21T09:01:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.29.0",
+   "assets": [
+    "imhex-1.29.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.29.0-Fedora-36-x86_64.rpm",
+    "imhex-1.29.0-Fedora-37-x86_64.rpm",
+    "imhex-1.29.0-Fedora-38-x86_64.rpm",
+    "imhex-1.29.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.29.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.29.0-macOS-x86_64.dmg",
+    "imhex-1.29.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.29.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.29.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.29.0-Windows-Portable-x86_64.zip",
+    "imhex-1.29.0-Windows-x86_64.msi",
+    "imhex-1.29.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.28.0",
+   "name": "`match` statements, `bitfield` improvements, custom themes",
+   "published_at": "2023-04-04T11:56:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.28.0",
+   "assets": [
+    "imhex-1.28.0-2-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.28.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.28.0-Fedora-36-x86_64.rpm",
+    "imhex-1.28.0-Fedora-37-x86_64.rpm",
+    "imhex-1.28.0-Fedora-38-x86_64.rpm",
+    "imhex-1.28.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.28.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.28.0-macOS-x86_64.dmg",
+    "imhex-1.28.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.28.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.28.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.28.0-Windows-Portable-x86_64.zip",
+    "imhex-1.28.0-Windows-x86_64.msi",
+    "imhex-1.28.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.27.1",
+   "name": "Text Editor improvements, bug fixes",
+   "published_at": "2023-02-15T09:02:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.27.1",
+   "assets": [
+    "imhex-1.27.1-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.27.1-Fedora-36-x86_64.rpm",
+    "imhex-1.27.1-Fedora-37-x86_64.rpm",
+    "imhex-1.27.1-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.27.1-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.27.1-macOS-x86_64.dmg",
+    "imhex-1.27.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.27.1-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.27.1-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.27.1-Windows-Portable-x86_64.zip",
+    "imhex-1.27.1-Windows-x86_64.msi",
+    "imhex-1.27.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.27.0",
+   "name": "Pattern Visualizers, better data processor",
+   "published_at": "2023-02-12T20:17:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/WerWolv/ImHex/releases/tag/v1.27.0",
+   "assets": [
+    "imhex-1.27.0-ArchLinux-x86_64.pkg.tar.zst",
+    "imhex-1.27.0-Fedora-36-x86_64.rpm",
+    "imhex-1.27.0-Fedora-37-x86_64.rpm",
+    "imhex-1.27.0-Fedora-rawhide-x86_64.rpm",
+    "imhex-1.27.0-macOS-NoGPU-x86_64.dmg",
+    "imhex-1.27.0-macOS-x86_64.dmg",
+    "imhex-1.27.0-RHEL-AlmaLinux-9-x86_64.rpm",
+    "imhex-1.27.0-Ubuntu-22.04-x86_64.deb",
+    "imhex-1.27.0-Windows-Portable-NoGPU-x86_64.zip",
+    "imhex-1.27.0-Windows-Portable-x86_64.zip",
+    "imhex-1.27.0-Windows-x86_64.msi",
+    "imhex-1.27.0-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2023-02-12T20:17:23Z",
+ "assets_count": 442,
+ "total_downloads": 1326100,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "flatpak",
+  "msi",
+  "rpm",
+  "snap",
+  "tar",
+  "tar.zst",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "flatpak",
+   "rpm",
+   "snap",
+   "tar.zst"
+  ],
+  "macos": [
+   "dmg",
+   "zip"
+  ],
+  "windows": [
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2025-12-21T18:57:18Z",
+ "latest_release": {
+  "tag": "v1.38.1",
+  "name": "Windows installer, data inspector edit and updater fixes",
+  "published_at": "2025-12-21T18:57:18Z",
+  "prerelease": false,
+  "url": "https://github.com/WerWolv/ImHex/releases/tag/v1.38.1",
+  "assets": [
+   {
+    "name": "Full.Sources.tar.gz",
+    "size": 40630321,
+    "downloads": 10982,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/Full.Sources.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-ArchLinux-x86_64.pkg.tar.zst",
+    "size": 14554070,
+    "downloads": 12774,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-ArchLinux-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-arm64.AppImage",
+    "size": 183609864,
+    "downloads": 3744,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-arm64.AppImage.zsync",
+    "size": 314015,
+    "downloads": 1641,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-arm64.flatpak",
+    "size": 12795224,
+    "downloads": 1821,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-arm64.snap",
+    "size": 85540864,
+    "downloads": 1746,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-arm64.snap",
+    "kind": "package",
+    "format": "snap",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Fedora-41-x86_64.rpm",
+    "size": 20022369,
+    "downloads": 1830,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-41-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Fedora-42-x86_64.rpm",
+    "size": 20074068,
+    "downloads": 1629,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-42-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Fedora-43-x86_64.rpm",
+    "size": 20248916,
+    "downloads": 2027,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-43-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Fedora-rawhide-x86_64.rpm",
+    "size": 20078165,
+    "downloads": 1684,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Fedora-rawhide-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-macOS-arm64.dmg",
+    "size": 47379315,
+    "downloads": 320503,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-macOS-NoGPU-x86_64.dmg",
+    "size": 41646016,
+    "downloads": 1906,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-macOS-x86_64.dmg",
+    "size": 41642477,
+    "downloads": 56617,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-x86_64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "size": 21604415,
+    "downloads": 1659,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-RHEL-AlmaLinux-9-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Ubuntu-24.04-x86_64.deb",
+    "size": 93771424,
+    "downloads": 6435,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Ubuntu-24.04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Ubuntu-25.04-x86_64.deb",
+    "size": 93421830,
+    "downloads": 3489,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Ubuntu-25.04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Web.zip",
+    "size": 9959366,
+    "downloads": 4805,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Web.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-Windows-arm64.msi",
+    "size": 26886792,
+    "downloads": 6324,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-Windows-Portable-arm64.zip",
+    "size": 41957076,
+    "downloads": 4929,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-Windows-Portable-NoGPU-x86_64.zip",
+    "size": 81465452,
+    "downloads": 8193,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-NoGPU-x86_64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-Windows-Portable-x86_64.zip",
+    "size": 66578670,
+    "downloads": 46067,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-x86_64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "imhex-1.38.1-Windows-x86_64.msi",
+    "size": 38244352,
+    "downloads": 100673,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-x86_64.AppImage",
+    "size": 189676024,
+    "downloads": 13890,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-x86_64.AppImage.zsync",
+    "size": 324384,
+    "downloads": 1778,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-x86_64.flatpak",
+    "size": 13975976,
+    "downloads": 2593,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "imhex-1.38.1-x86_64.snap",
+    "size": 93446144,
+    "downloads": 2096,
+    "url": "https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-x86_64.snap",
+    "kind": "package",
+    "format": "snap",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

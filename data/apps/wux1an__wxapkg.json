@@ -1,0 +1,294 @@
+{
+ "slug": "wux1an-wxapkg",
+ "id": "wux1an/wxapkg",
+ "name": "wxapkg",
+ "repo_name": "wxapkg",
+ "owner": "wux1an",
+ "description": "跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具",
+ "homepage": "",
+ "repo_url": "https://github.com/wux1an/wxapkg",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/87492350?v=4",
+ "icon_url": "https://github.com/wux1an.png?size=200",
+ "stars": 4448,
+ "forks": 924,
+ "watchers": 19,
+ "open_issues": 16,
+ "language": "Vue",
+ "license": "",
+ "topics": [
+  "decompile",
+  "decrypt",
+  "reverse-engineering",
+  "wechat",
+  "wechat-app",
+  "wechat-mini-program",
+  "wexin"
+ ],
+ "tags": [
+  "decompile",
+  "decrypt",
+  "reverse-engineering",
+  "wechat",
+  "wechat-app",
+  "wechat-mini-program",
+  "wexin"
+ ],
+ "category": "communication",
+ "archived": false,
+ "created_at": "2023-05-22T14:35:29Z",
+ "updated_at": "2026-12-02T15:18:34Z",
+ "pushed_at": "2026-04-28T12:13:20Z",
+ "releases": [
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0 全新跨平台 GUI 版本",
+   "published_at": "2026-04-16T17:58:49Z",
+   "created_at": "2026-04-16T17:55:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wux1an/wxapkg/releases/tag/v2.0.0",
+   "body": "### 功能更新 - 使用 wails2 开发界面，在实现原有的功能基础上，操作更直观 - 支持 Windows、macOS 系统下 - 支持微信 v3 和 v4 版本的小程序默认安装路径检测 - 支持多种解包方式：单个 .wxapkg 文件解包、单个小程序目录解包 [Windows 下载](https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-windows-x64.exe) | [macOS 下载](https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-darwin.app.zip)",
+   "assets": [
+    {
+     "name": "wxapkg-gui-darwin.app.zip",
+     "size": 19492150,
+     "downloads": 5461,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-darwin.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "wxapkg-gui-windows-x64.exe",
+     "size": 9477120,
+     "downloads": 15741,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "v1.5.0",
+   "published_at": "2023-06-26T13:59:13Z",
+   "created_at": "2023-06-26T13:57:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wux1an/wxapkg/releases/tag/v1.5.0",
+   "body": "## Changelog ### Features * c185df8 feat: implemented JavaScript code beautification for HTML files * 6ce2b40 feat: allows disabling of code beautification with global flag '--disable-beautify' ### Bug fixes * 7e273d6 fix: fix flag '--disable-beautify'",
+   "assets": [
+    {
+     "name": "wxapkg_1.5.0_checksums.txt",
+     "size": 65,
+     "downloads": 2805,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v1.5.0/wxapkg_1.5.0_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "wxapkg_1.5.0_windows_amd64.exe",
+     "size": 2451456,
+     "downloads": 31290,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v1.5.0/wxapkg_1.5.0_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "v1.3.0",
+   "published_at": "2023-06-14T16:50:58Z",
+   "created_at": "2023-06-14T16:49:05Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wux1an/wxapkg/releases/tag/v1.3.0",
+   "body": "## Changelog ### Features * 9176db0 feat: implemented javascript beautification function",
+   "assets": [
+    {
+     "name": "wxapkg_1.3.0_checksums.txt",
+     "size": 65,
+     "downloads": 17,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v1.3.0/wxapkg_1.3.0_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "wxapkg_1.3.0_windows_amd64.exe",
+     "size": 2450944,
+     "downloads": 102,
+     "url": "https://github.com/wux1an/wxapkg/releases/download/v1.3.0/wxapkg_1.3.0_windows_amd64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "v1.2.0",
+   "published_at": "2023-06-14T16:48:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wux1an/wxapkg/releases/tag/v1.2.0",
+   "assets": [
+    "wxapkg_1.2.0_windows_amd64.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2023-05-26T15:30:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wux1an/wxapkg/releases/tag/v1.1.0",
+   "assets": [
+    "wxapkg_1.1.0_windows_amd64.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 5,
+ "first_release_at": "2023-05-26T15:30:13Z",
+ "assets_count": 6,
+ "total_downloads": 52684,
+ "platforms": [
+  "windows",
+  "macos"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-04-16T17:58:49Z",
+ "latest_release": {
+  "tag": "v2.0.0",
+  "name": "v2.0.0 全新跨平台 GUI 版本",
+  "published_at": "2026-04-16T17:58:49Z",
+  "prerelease": false,
+  "url": "https://github.com/wux1an/wxapkg/releases/tag/v2.0.0",
+  "assets": [
+   {
+    "name": "wxapkg-gui-darwin.app.zip",
+    "size": 19492150,
+    "downloads": 5461,
+    "url": "https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-darwin.app.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "wxapkg-gui-windows-x64.exe",
+    "size": 9477120,
+    "downloads": 15741,
+    "url": "https://github.com/wux1an/wxapkg/releases/download/v2.0.0/wxapkg-gui-windows-x64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

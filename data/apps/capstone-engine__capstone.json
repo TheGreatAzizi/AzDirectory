@@ -1,0 +1,1000 @@
+{
+ "slug": "capstone-engine-capstone",
+ "id": "capstone-engine/capstone",
+ "name": "capstone",
+ "repo_name": "capstone",
+ "owner": "capstone-engine",
+ "description": "Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum VM, HPPA, LoongArch, M68K, M680X, Mips, MOS65XX, PPC, RISC-V(rv32G/rv64G), SH, Sparc, SystemZ, TMS320C64X, TriCore, Webassembly, XCore and X86.",
+ "homepage": "http://www.capstone-engine.org",
+ "repo_url": "https://github.com/capstone-engine/capstone",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13388937?v=4",
+ "icon_url": "https://github.com/capstone-engine.png?size=200",
+ "stars": 9236,
+ "forks": 1757,
+ "watchers": 283,
+ "open_issues": 355,
+ "language": "C",
+ "license": "",
+ "topics": [
+  "arm",
+  "arm64",
+  "bpf",
+  "disassembler",
+  "ethereum",
+  "framework",
+  "m0s65xx",
+  "m680x",
+  "m68k",
+  "mips",
+  "powerpc",
+  "reverse-engineering",
+  "riscv",
+  "security",
+  "sparc",
+  "systemz",
+  "tms320c64x",
+  "webassembly",
+  "x86",
+  "x86-64"
+ ],
+ "tags": [
+  "arm",
+  "arm64",
+  "bpf",
+  "disassembler",
+  "ethereum",
+  "framework",
+  "m0s65xx",
+  "m680x",
+  "m68k",
+  "mips",
+  "powerpc",
+  "reverse-engineering",
+  "riscv",
+  "security",
+  "sparc",
+  "systemz",
+  "tms320c64x",
+  "webassembly",
+  "x86",
+  "x86-64"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2013-11-27T02:32:11Z",
+ "updated_at": "2026-12-02T17:38:05Z",
+ "pushed_at": "2026-12-01T13:47:21Z",
+ "releases": [
+  {
+   "tag": "6.0.0-Alpha11",
+   "name": "6.0.0-Alpha11",
+   "published_at": "2026-09-21T17:53:59Z",
+   "created_at": "2026-09-21T16:52:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha11",
+   "body": "# Highlights This is another patch release with multiple instruction fixes and bug fixes. This release adds an `AGENTS.md` file and developer AI guidelines. ## API changes/additions * x86: Support alternative disassembly for JO/JNO operands in 64-bit mode. This adds two modes for x86: `CS_MODE_X86_AMD` and `CS_MODE_X86_INTEL`. Setting either of these flags will currently only affect the `JO/JNO` instructions. Please check the [release guide](https://github.com/capstone-engine/capstone/blob/next/docs/cs_v6_release_guide.md) for more details. _The default behavior of the x86 module did not change._ * Xtensa: Gate ESP32-S3 and HIFI3 instructions behind `CS_MODE_XTENSA_ESP32S3` ## New instruction * PowerPC: add `mcrxr` instruction support ## Instruction fixes * AArch64: report `NZCV` access for `MRS/MSR` of `NZCV` * HHPA: Correct name of r0 register - flags -> r0 * x86: use effective address size for the loop counter register * x86: fix `VMOVUPS` memory operand access * PowerPC: Keep BI out of the CTR-only branch predicate * x86: fix EVEX writemask access in AT&T syntax ## What's Changed * Xtensa: gate ESP32-S3 and HIFI3 ops behind CS_MODE_XTENSA_ESP32S3 by @germiBest in https://githu…",
+   "assets": [
+    {
+     "name": "capstone-6.0.0-Alpha11-Windows-x64.exe",
+     "size": 5944299,
+     "downloads": 1018,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11-Windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capstone-6.0.0-Alpha11.tar.xz",
+     "size": 5914160,
+     "downloads": 539,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capstone-6.0.0-Alpha11.tar.xz.sha256",
+     "size": 96,
+     "downloads": 124,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capstone-devel-6.0.0-Alpha11.x86_64.rpm",
+     "size": 6660496,
+     "downloads": 201,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-devel-6.0.0-Alpha11.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "libcapstone-dev_6.0.0-Alpha11_amd64.deb",
+     "size": 6792294,
+     "downloads": 202,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/libcapstone-dev_6.0.0-Alpha11_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "6.0.0-Alpha10",
+   "name": "6.0.0-Alpha10",
+   "published_at": "2026-07-21T17:12:50Z",
+   "created_at": "2026-07-21T16:37:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha10",
+   "body": "## API changes and additions - Enum names of the Alpha architecture are now correctly all upper case. Because of an old Auto-Sync bug all the enum names were prefixed with `Alpha` instead of `ALPHA` and some contained lower case letters. Sadly, I just recently recognized that Alpha was effected by that bug. While this change is very annoying for everybody using the Alpha module, it must be done before the Beta release. Please excuse the inconvenience! A simple command to replace almost all of these occurrences in your code base is: ``` find . -type f -regex \".*\\.\\(c\\|h\\)$\" -exec sed -i -E \"s|Alpha_([A-Z0-9_]+)|ALPHA_\\1|g\" {} + ``` Author: @Rot127 - RISC-V got a v5 compatibility macro for its header. With its recent module update `CS_MODE_RISCVC` was renamed to `CS_MODE_RISCV_C` to be more consistent with the other `CS_MODE_` enums. This could break builds against a `v5` code base which only has `CS_MODE_RISCVC`. Now you can simply define `CAPSTONE_RISCV_COMPAT_HEADER` before including `capstone.h` and `CS_MODE_RISCVC` will be defined as alias for `CS_MODE_RISCV_C` ``` #define CAPSTONE_RISCV_COMPAT_HEADER #include <capstone/capstone.h> ``` Author: @moste00 - Prevent literal displac…",
+   "assets": [
+    {
+     "name": "capstone-6.0.0-Alpha10-Windows-x64.exe",
+     "size": 5942722,
+     "downloads": 461,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha10/capstone-6.0.0-Alpha10-Windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capstone-6.0.0-Alpha10.tar.xz",
+     "size": 5690240,
+     "downloads": 1627,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha10/capstone-6.0.0-Alpha10.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capstone-6.0.0-Alpha10.tar.xz.sha256",
+     "size": 96,
+     "downloads": 52,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha10/capstone-6.0.0-Alpha10.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capstone-devel-6.0.0-Alpha10.x86_64.rpm",
+     "size": 6650330,
+     "downloads": 97,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha10/capstone-devel-6.0.0-Alpha10.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "libcapstone-dev_6.0.0-Alpha10_amd64.deb",
+     "size": 6781870,
+     "downloads": 121,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha10/libcapstone-dev_6.0.0-Alpha10_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "6.0.0-Alpha9",
+   "name": "6.0.0-Alpha9",
+   "published_at": "2026-05-29T14:54:05Z",
+   "created_at": "2026-05-29T13:57:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha9",
+   "body": "## What's Changed * Fix GHSA-5m9f-vqcm-g5pr and GHSA-jrw4-wj52-2vw8 found by @sondt99 * Add pre-release version to capstone.h **Full Changelog**: https://github.com/capstone-engine/capstone/compare/6.0.0-Alpha8...6.0.0-Alpha9",
+   "assets": [
+    {
+     "name": "capstone-6.0.0-Alpha9-Windows-x64.exe",
+     "size": 5884315,
+     "downloads": 457,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha9/capstone-6.0.0-Alpha9-Windows-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capstone-6.0.0-Alpha9.tar.xz",
+     "size": 5738972,
+     "downloads": 1724,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha9/capstone-6.0.0-Alpha9.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capstone-6.0.0-Alpha9.tar.xz.sha256",
+     "size": 95,
+     "downloads": 50,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha9/capstone-6.0.0-Alpha9.tar.xz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capstone-devel-6.0.0-Alpha9.x86_64.rpm",
+     "size": 6649436,
+     "downloads": 65,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha9/capstone-devel-6.0.0-Alpha9.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "libcapstone-dev_6.0.0-Alpha9_amd64.deb",
+     "size": 6780244,
+     "downloads": 86,
+     "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha9/libcapstone-dev_6.0.0-Alpha9_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "5.0.9",
+   "name": "5.0.9",
+   "published_at": "2026-05-28T15:50:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.9",
+   "assets": [
+    "capstone-5.0.9.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.0.0-Alpha8",
+   "name": "6.0.0-Alpha8",
+   "published_at": "2026-05-23T19:23:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha8",
+   "assets": [
+    "capstone-6.0.0-Alpha8-Windows-x64.exe",
+    "capstone-6.0.0-Alpha8.tar.xz",
+    "capstone-devel-6.0.0-Alpha8.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha8_amd64.deb"
+   ],
+   "platforms": [
+    "windows",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "5.0.8",
+   "name": "5.0.8",
+   "published_at": "2026-05-23T18:01:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.8",
+   "assets": [
+    "capstone-5.0.8.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.0.0-Alpha7",
+   "name": "6.0.0-Alpha7",
+   "published_at": "2026-02-16T13:18:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha7",
+   "assets": [
+    "capstone-6.0.0-Alpha7-Windows-x64.exe",
+    "capstone-6.0.0-Alpha7.tar.xz",
+    "capstone-devel-6.0.0-Alpha7.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha7_amd64.deb"
+   ],
+   "platforms": [
+    "windows",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "5.0.7",
+   "name": "5.0.7",
+   "published_at": "2026-02-09T22:37:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.7",
+   "assets": [
+    "capstone-5.0.7.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.0.0-Alpha6",
+   "name": "6.0.0-Alpha6",
+   "published_at": "2026-01-13T15:53:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha6",
+   "assets": [
+    "capstone-6.0.0-Alpha6-Windows-x64.exe",
+    "capstone-6.0.0-Alpha6.tar.xz",
+    "capstone-devel-6.0.0-Alpha6.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha6_amd64.deb"
+   ],
+   "platforms": [
+    "windows",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "6.0.0-Alpha5",
+   "name": "6.0.0-Alpha5",
+   "published_at": "2025-08-05T12:11:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha5",
+   "assets": [
+    "capstone-6.0.0-Alpha5-Windows-x64.exe",
+    "capstone-6.0.0-Alpha5.tar.xz",
+    "capstone-devel-6.0.0-Alpha5.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha5_amd64.deb"
+   ],
+   "platforms": [
+    "windows",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "6.0.0-Alpha4",
+   "name": "6.0.0-Alpha4",
+   "published_at": "2025-04-14T11:01:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha4",
+   "assets": [
+    "capstone-6.0.0-Alpha4-Windows-x64.exe",
+    "capstone-6.0.0-Alpha4.tar.xz",
+    "capstone-devel-6.0.0-Alpha4.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha4_amd64.deb"
+   ],
+   "platforms": [
+    "windows",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "5.0.6",
+   "name": "Version 5.0.6",
+   "published_at": "2025-03-23T15:49:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.6",
+   "assets": [
+    "capstone-5.0.6.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.0.0-Alpha3",
+   "name": "Version 6.0.0-Alpha3",
+   "published_at": "2025-01-28T17:04:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha3",
+   "assets": [
+    "capstone-6.0.0-Alpha3.tar.xz",
+    "capstone-devel-6.0.0-Alpha3.x86_64.rpm",
+    "libcapstone-dev_6.0.0-Alpha3_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "5.0.5",
+   "name": "Version 5.0.5",
+   "published_at": "2025-01-17T02:25:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.5",
+   "assets": [
+    "capstone-5.0.5.tar.xz",
+    "capstone-devel-5.0.5.x86_64.rpm",
+    "libcapstone-dev_5.0.5_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "5.0.4",
+   "name": "Version 5.0.4",
+   "published_at": "2025-01-16T04:24:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.4",
+   "assets": [
+    "capstone-5.0.4.tar.xz",
+    "capstone-devel-.x86_64.rpm",
+    "libcapstone-dev__amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.xz"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "6.0.0-Alpha2",
+   "name": "Version 6.0.0-Alpha2",
+   "published_at": "2024-11-24T16:25:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha2",
+   "assets": [
+    "capstone-6.0.0-Alpha2.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.0.0-Alpha1",
+   "name": "Version 6.0.0-Alpha1",
+   "published_at": "2024-09-30T15:19:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "5.0.3",
+   "name": "Version 5.0.3",
+   "published_at": "2024-08-20T15:05:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "5.0.2",
+   "name": "Version 5.0.2",
+   "published_at": "2024-08-12T07:42:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.2",
+   "assets": [
+    "capstone-5.0.2.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.0.1",
+   "name": "Version 5.0.1",
+   "published_at": "2023-08-23T01:58:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "5.0-post1",
+   "name": "Version 5.0 post1",
+   "published_at": "2023-07-05T15:36:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0-post1",
+   "assets": [
+    "capstone-5.0-post1.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.0",
+   "name": "Version 5.0",
+   "published_at": "2023-07-05T14:58:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "5.0-rc4",
+   "name": "Version 5.0-rc4",
+   "published_at": "2023-06-18T12:47:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0-rc4",
+   "assets": [
+    "capstone-5.0-rc4.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.0-rc3",
+   "name": "Version 5.0-rc3",
+   "published_at": "2023-06-17T03:56:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0-rc3",
+   "assets": [
+    "capstone-5.0-rc3.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.0-rc2",
+   "name": "Version 5.0-rc2",
+   "published_at": "2022-02-28T14:48:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0-rc2",
+   "assets": [
+    "capstone-5.0-rc2.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "5.0-rc1",
+   "name": "Version 5.0-rc1",
+   "published_at": "2022-02-27T15:11:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/5.0-rc1",
+   "assets": [
+    "capstone-5.0-rc1.tar.xz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.xz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.0.2",
+   "name": "Version 4.0.2",
+   "published_at": "2020-05-08T11:58:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/4.0.2",
+   "assets": [
+    "capstone-4.0.2-win32.zip",
+    "capstone-4.0.2-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.0.1",
+   "name": "Version 4.0.1",
+   "published_at": "2019-01-10T14:20:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/4.0.1",
+   "assets": [
+    "capstone-4.0.1-win32.zip",
+    "capstone-4.0.1-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.0",
+   "name": "Version 4.0",
+   "published_at": "2018-12-18T17:02:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/4.0",
+   "assets": [
+    "capstone-4.0-win32.zip",
+    "capstone-4.0-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.5",
+   "name": "Version 3.0.5",
+   "published_at": "2018-07-18T16:21:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/capstone-engine/capstone/releases/tag/3.0.5",
+   "assets": [
+    "capstone-3.0.5-python-win32.msi",
+    "capstone-3.0.5-python-win64.msi",
+    "capstone-3.0.5-win32.zip",
+    "capstone-3.0.5-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "zip"
+   ],
+   "asset_count": 2
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2018-07-18T16:21:09Z",
+ "assets_count": 62,
+ "total_downloads": 123809,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "exe",
+  "msi",
+  "rpm",
+  "tar.xz",
+  "zip"
+ ],
+ "arches": [
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.xz"
+  ],
+  "linux": [
+   "deb",
+   "rpm"
+  ],
+  "windows": [
+   "exe",
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-09-21T17:53:59Z",
+ "latest_release": {
+  "tag": "6.0.0-Alpha11",
+  "name": "6.0.0-Alpha11",
+  "published_at": "2026-09-21T17:53:59Z",
+  "prerelease": false,
+  "url": "https://github.com/capstone-engine/capstone/releases/tag/6.0.0-Alpha11",
+  "assets": [
+   {
+    "name": "capstone-6.0.0-Alpha11-Windows-x64.exe",
+    "size": 5944299,
+    "downloads": 1018,
+    "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11-Windows-x64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "capstone-6.0.0-Alpha11.tar.xz",
+    "size": 5914160,
+    "downloads": 539,
+    "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capstone-6.0.0-Alpha11.tar.xz.sha256",
+    "size": 96,
+    "downloads": 124,
+    "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-6.0.0-Alpha11.tar.xz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "capstone-devel-6.0.0-Alpha11.x86_64.rpm",
+    "size": 6660496,
+    "downloads": 201,
+    "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/capstone-devel-6.0.0-Alpha11.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "libcapstone-dev_6.0.0-Alpha11_amd64.deb",
+    "size": 6792294,
+    "downloads": 202,
+    "url": "https://github.com/capstone-engine/capstone/releases/download/6.0.0-Alpha11/libcapstone-dev_6.0.0-Alpha11_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

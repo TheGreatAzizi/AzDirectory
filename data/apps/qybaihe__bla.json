@@ -1,0 +1,715 @@
+{
+ "slug": "qybaihe-bla",
+ "id": "qybaihe/bla",
+ "name": "bla",
+ "repo_name": "bla",
+ "owner": "qybaihe",
+ "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+ "homepage": "https://bla.tools",
+ "repo_url": "https://github.com/qybaihe/bla",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/137127051?v=4",
+ "icon_url": "https://github.com/qybaihe.png?size=200",
+ "stars": 7489,
+ "forks": 941,
+ "watchers": 31,
+ "open_issues": 14,
+ "language": "TypeScript",
+ "license": "MIT",
+ "topics": [
+  "adversarial-ai",
+  "ai-security",
+  "android-security",
+  "binary-protection",
+  "claude-code",
+  "codex",
+  "cursor",
+  "electron-security",
+  "gguf",
+  "ghidra",
+  "llm-security",
+  "mcp",
+  "mcp-server",
+  "obfuscation",
+  "python-security",
+  "reverse-engineering",
+  "safetensors",
+  "software-protection",
+  "webassembly"
+ ],
+ "tags": [
+  "adversarial-ai",
+  "ai-security",
+  "android-security",
+  "binary-protection",
+  "claude-code",
+  "codex",
+  "cursor",
+  "electron-security",
+  "gguf",
+  "ghidra",
+  "llm-security",
+  "mcp",
+  "mcp-server",
+  "obfuscation",
+  "python-security",
+  "reverse-engineering",
+  "safetensors",
+  "software-protection",
+  "webassembly"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-10-25T05:25:45Z",
+ "updated_at": "2026-12-02T17:48:22Z",
+ "pushed_at": "2026-12-02T05:10:01Z",
+ "releases": [
+  {
+   "tag": "bla-agents-3.7.0",
+   "name": "bla-agents: v3.7.0",
+   "published_at": "2026-11-29T13:44:34Z",
+   "created_at": "2026-11-29T13:41:44Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.7.0",
+   "body": "## What's Changed * fix(core): strip carriage returns from artifact-derived terminal text by @DeryFerd in https://github.com/qybaihe/bla/pull/311 * fix(core): hash registered outputs in chunks instead of reading them whole by @DeryFerd in https://github.com/qybaihe/bla/pull/312 * fix(honesty): drop the self-verified coverage claim when the matrix write fails by @DeryFerd in https://github.com/qybaihe/bla/pull/313 * perf(polymorph-report): count Kendall-tau inversions in O(n log n) by @DeryFerd in https://github.com/qybaihe/bla/pull/318 * chore(deps): bump the babel group with 4 updates by @dependabot[bot] in https://github.com/qybaihe/bla/pull/322 * fix(benchmark): land EVM showcase jumps on their JUMPDEST by @ege-arhan in https://github.com/qybaihe/bla/pull/321 * docs(benchmark): distinguish showcase estimates from metered runs by @qybaihe in https://github.com/qybaihe/bla/pull/324 * feat(readonly): ship a standalone offline audit and verification CLI by @qybaihe in https://github.com/qybaihe/bla/pull/325 * fix(lint): report the lane-independence scan window instead of hiding it by @DeryFerd in https://github.com/qybaihe/bla/pull/310 * fix(config): cap the package.json fallback r…",
+   "assets": [
+    {
+     "name": "bla-agents-3.7.0.tgz",
+     "size": 818733,
+     "downloads": 27,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/bla-agents-3.7.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bla-shield-3.7.0.tgz",
+     "size": 818733,
+     "downloads": 20,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/bla-shield-3.7.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "downloads": 18,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "bla-agents-3.6.1",
+   "name": "bla-agents: v3.6.1",
+   "published_at": "2026-11-26T01:00:36Z",
+   "created_at": "2026-11-26T00:57:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.6.1",
+   "body": "## What's Changed * fix(integrity-coverage): report unreadable JSON as parse-error by @DeryFerd in https://github.com/qybaihe/bla/pull/294 * fix(cli): reject unknown --client ids by @DeryFerd in https://github.com/qybaihe/bla/pull/296 * fix(weave): disclose crown-jewel checks skipped for post-harden output by @DeryFerd in https://github.com/qybaihe/bla/pull/297 * test(bun): assert REA limitation entries structurally by @DeryFerd in https://github.com/qybaihe/bla/pull/299 * test(mcp): skip symlink admissions when Windows refuses them by @DeryFerd in https://github.com/qybaihe/bla/pull/300 * feat(benchmark): cover GGUF and JavaScript string targets by @DeryFerd in https://github.com/qybaihe/bla/pull/301 * test(reporter): cover partial, honesty-cap, benchmark-failure and setup branches by @DeryFerd in https://github.com/qybaihe/bla/pull/302 * fix(sidecar): report requested sidecar paths that could not be bound by @DeryFerd in https://github.com/qybaihe/bla/pull/305 * fix(verify): do not follow or over-read an integrity-coverage.json by @DeryFerd in https://github.com/qybaihe/bla/pull/306 * docs(cli): document the intentional CLI vs MCP tool gap by @DeryFerd in https://github.com/qyba…",
+   "assets": [
+    {
+     "name": "bla-agents-3.6.1.tgz",
+     "size": 801104,
+     "downloads": 34,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.1/bla-agents-3.6.1.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bla-shield-3.6.1.tgz",
+     "size": 801107,
+     "downloads": 20,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.1/bla-shield-3.6.1.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "downloads": 18,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.1/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "bla-agents-3.6.0",
+   "name": "bla-agents: v3.6.0",
+   "published_at": "2026-11-24T12:24:31Z",
+   "created_at": "2026-11-24T12:20:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.6.0",
+   "body": "## What's Changed * docs: use the real Vite plugin option name in the honey source-map example by @DeryFerd in https://github.com/qybaihe/bla/pull/285 * fix(plist): report a skipped plist instead of inventing decoy metrics by @DeryFerd in https://github.com/qybaihe/bla/pull/286 * fix(harden): disclose a failed run-summary write instead of dropping it by @DeryFerd in https://github.com/qybaihe/bla/pull/288 * test(python): pick a PEP 701 interpreter that accepts the fixture by @DeryFerd in https://github.com/qybaihe/bla/pull/289 * docs: stop claiming a fixed 16-vector audit and 16x-51x amplification by @DeryFerd in https://github.com/qybaihe/bla/pull/292 * test(shields): pin contracts for modules no suite imported directly by @DeryFerd in https://github.com/qybaihe/bla/pull/293 * fix(audit): publish the middle exposure band only when real shielding is present by @DeryFerd in https://github.com/qybaihe/bla/pull/277 * fix(cli): sanitize argv-derived text in error output by @DeryFerd in https://github.com/qybaihe/bla/pull/279 * fix(lint): report the plaintext-secret scan window instead of hiding it by @DeryFerd in https://github.com/qybaihe/bla/pull/283 * feat(harden): recover a stale…",
+   "assets": [
+    {
+     "name": "bla-agents-3.6.0.tgz",
+     "size": 797889,
+     "downloads": 17,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.0/bla-agents-3.6.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bla-shield-3.6.0.tgz",
+     "size": 797889,
+     "downloads": 12,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.0/bla-shield-3.6.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 174,
+     "downloads": 10,
+     "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.6.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "bla-agents-3.5.9",
+   "name": "bla-agents: v3.5.9",
+   "published_at": "2026-11-23T16:33:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.9",
+   "assets": [
+    "bla-agents-3.5.9.tgz",
+    "bla-shield-3.5.9.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.5.7",
+   "name": "bla-agents: v3.5.7",
+   "published_at": "2026-11-21T18:16:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.7",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.5.6",
+   "name": "bla-agents: v3.5.6",
+   "published_at": "2026-11-21T06:47:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.6",
+   "assets": [
+    "bla-agents-3.5.6.tgz",
+    "bla-shield-3.5.6.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.5.5",
+   "name": "bla-agents: v3.5.5",
+   "published_at": "2026-11-21T02:41:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.5",
+   "assets": [
+    "bla-agents-3.5.5.tgz",
+    "bla-shield-3.5.5.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.5.4",
+   "name": "bla-agents: v3.5.4",
+   "published_at": "2026-11-20T18:10:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.5.3",
+   "name": "bla-agents: v3.5.3",
+   "published_at": "2026-11-20T16:54:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.3",
+   "assets": [
+    "bla-agents-3.5.3.tgz",
+    "bla-shield-3.5.3.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.5.2",
+   "name": "bla-agents: v3.5.2",
+   "published_at": "2026-11-19T18:10:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.5.1",
+   "name": "bla-agents: v3.5.1",
+   "published_at": "2026-11-18T18:12:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.5.0",
+   "name": "bla-agents: v3.5.0",
+   "published_at": "2026-11-18T08:02:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.5.0",
+   "assets": [
+    "bla-agents-3.5.0.tgz",
+    "bla-shield-3.5.0.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.4.4",
+   "name": "bla-agents 3.4.4",
+   "published_at": "2026-11-17T18:09:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.4.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.4.3",
+   "name": "bla-agents: v3.4.3",
+   "published_at": "2026-11-17T06:46:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.4.3",
+   "assets": [
+    "bla-agents-3.4.3.tgz",
+    "bla-shield-3.4.3.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.4.2",
+   "name": "bla-agents 3.4.2",
+   "published_at": "2026-11-16T18:29:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.4.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.4.1",
+   "name": "bla-agents 3.4.1",
+   "published_at": "2026-11-15T18:10:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.4.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.4.0",
+   "name": "bla-agents 3.4.0",
+   "published_at": "2026-11-15T16:27:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.4.0",
+   "assets": [
+    "bla-agents-3.4.0.tgz",
+    "bla-shield-3.4.0.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.3.2",
+   "name": "bla-agents 3.3.2",
+   "published_at": "2026-11-14T18:26:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.3.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.3.1",
+   "name": "bla-agents 3.3.1",
+   "published_at": "2026-11-13T18:28:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.3.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.3.0",
+   "name": "bla-agents: v3.3.0",
+   "published_at": "2026-11-13T08:36:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.3.0",
+   "assets": [
+    "bla-agents-3.3.0.tgz",
+    "bla-shield-3.3.0.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.2.6",
+   "name": "bla-agents 3.2.6",
+   "published_at": "2026-11-12T18:28:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.2.5",
+   "name": "bla-agents 3.2.5",
+   "published_at": "2026-11-11T18:27:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.2.4",
+   "name": "bla-agents@3.2.4",
+   "published_at": "2026-11-10T18:25:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.2.3",
+   "name": "bla-agents: v3.2.3",
+   "published_at": "2026-11-10T09:55:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.3",
+   "assets": [
+    "bla-agents-3.2.3.tgz",
+    "bla-shield-3.2.3.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.2.3",
+   "name": "v3.2.3 — Structural Audit Verification, Windows PE .enclave Hardening & Default Decoy Entanglement",
+   "published_at": "2026-11-10T09:55:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/v3.2.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.2.2",
+   "name": "bla-agents v3.2.2",
+   "published_at": "2026-11-09T18:16:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.2",
+   "assets": [
+    "bla-agents-3.2.2.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.2.1",
+   "name": "bla-agents: v3.2.1",
+   "published_at": "2026-11-09T06:24:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.1",
+   "assets": [
+    "bla-agents-3.2.1.tgz",
+    "bla-shield-3.2.1.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "bla-agents-3.2.0",
+   "name": "bla-agents: v3.2.0",
+   "published_at": "2026-11-08T18:16:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.2.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "bla-agents-3.1.2",
+   "name": "bla-agents: v3.1.2",
+   "published_at": "2026-11-08T13:20:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.1.2",
+   "assets": [
+    "bla-agents-3.1.2.tgz",
+    "bla-shield-3.1.2.tgz"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.1.2",
+   "name": "bla-agents v3.1.2",
+   "published_at": "2026-11-08T13:18:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/qybaihe/bla/releases/tag/v3.1.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-11-08T13:18:44Z",
+ "assets_count": 29,
+ "total_downloads": 388,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tgz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tgz"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-29T13:44:34Z",
+ "latest_release": {
+  "tag": "bla-agents-3.7.0",
+  "name": "bla-agents: v3.7.0",
+  "published_at": "2026-11-29T13:44:34Z",
+  "prerelease": false,
+  "url": "https://github.com/qybaihe/bla/releases/tag/bla-agents-3.7.0",
+  "assets": [
+   {
+    "name": "bla-agents-3.7.0.tgz",
+    "size": 818733,
+    "downloads": 27,
+    "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/bla-agents-3.7.0.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "bla-shield-3.7.0.tgz",
+    "size": 818733,
+    "downloads": 20,
+    "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/bla-shield-3.7.0.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 174,
+    "downloads": 18,
+    "url": "https://github.com/qybaihe/bla/releases/download/bla-agents-3.7.0/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

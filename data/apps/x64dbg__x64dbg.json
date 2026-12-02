@@ -1,0 +1,470 @@
+{
+ "slug": "x64dbg-x64dbg",
+ "id": "x64dbg/x64dbg",
+ "name": "x64dbg",
+ "repo_name": "x64dbg",
+ "owner": "x64dbg",
+ "description": "An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.",
+ "homepage": "http://x64dbg.com",
+ "repo_url": "https://github.com/x64dbg/x64dbg",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7937360?v=4",
+ "icon_url": "https://github.com/x64dbg.png?size=200",
+ "stars": 50473,
+ "forks": 2977,
+ "watchers": 2646,
+ "open_issues": 577,
+ "language": "C++",
+ "license": "",
+ "topics": [
+  "binary-analysis",
+  "ctf",
+  "cybersecurity",
+  "debugger",
+  "debugging",
+  "disassembler",
+  "dynamic-analysis",
+  "exploit-development",
+  "hacking",
+  "malware-analysis",
+  "offensive-security",
+  "oscp",
+  "program-analysis",
+  "reverse-engineering",
+  "security",
+  "security-tools",
+  "windows",
+  "x64",
+  "x86",
+  "x86-64"
+ ],
+ "tags": [
+  "binary-analysis",
+  "ctf",
+  "cybersecurity",
+  "debugger",
+  "debugging",
+  "disassembler",
+  "dynamic-analysis",
+  "exploit-development",
+  "hacking",
+  "malware-analysis",
+  "offensive-security",
+  "oscp",
+  "program-analysis",
+  "reverse-engineering",
+  "security",
+  "security-tools",
+  "windows",
+  "x64",
+  "x86",
+  "x86-64"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2015-04-11T20:48:23Z",
+ "updated_at": "2026-12-02T17:33:03Z",
+ "pushed_at": "2026-12-01T12:29:00Z",
+ "releases": [
+  {
+   "tag": "2026.05.27",
+   "name": "2026.05.27",
+   "published_at": "2026-05-27T13:04:55Z",
+   "created_at": "2026-05-26T23:01:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/2026.05.27",
+   "body": "# May 2026: Small hotfix release This is a small hotfix release after the April release. It fixes an `r8` register modification issue, a trace reader memory fault, dark theme label coloring, and support for passing an absolute path to `-cf`. It also includes a few small UI, packaging, testing, and experimental Linux debugger updates. ## 📜 Changelog - Added CPUStack (Linux) by @3rdit in #3839 - Make tests declarative by @mrexodia in #3837 - Fix cross CI windeployqt overwrite by @mrexodia in #3841 - Fix \"Running\" label font color for dark theme by @d2k2-git in #3844 - Fix r8 modification (closes #3850) - Add module RVA address display mode in CPU by @ZehMatt in #3848 - Add IMAGE_FILE_LARGE_ADDRESS_AWARE to x32dbg - Fix memory fault in trace reader when memory status change by @torusrxxx in #3863 - Move toggle FPU button into menu by @XanderSteyn in #3860 - Add PageUp/PageDown selection movement by @mrexodia in #3842 - Show hotkeys in toolbar tooltips (#3864) - Allow passing absolute path to -cf #3865 Full commit history: [`2026.04.20...2026.05.27`](https://github.com/x64dbg/x64dbg/compare/2026.04.20...2026.05.27)",
+   "assets": [
+    {
+     "name": "snapshot_2026-05-27_12-11.zip",
+     "size": 31526833,
+     "downloads": 220856,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/snapshot_2026-05-27_12-11.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "symbols-snapshot_2026-05-27_12-11.zip",
+     "size": 8775777,
+     "downloads": 8702,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/symbols-snapshot_2026-05-27_12-11.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk-cmake.zip",
+     "size": 104642,
+     "downloads": 6788,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/x64dbg-pluginsdk-cmake.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk.zip",
+     "size": 108710,
+     "downloads": 10433,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/x64dbg-pluginsdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "2026.04.20",
+   "name": "2026.04.20",
+   "published_at": "2026-04-20T19:59:06Z",
+   "created_at": "2026-04-20T18:59:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/2026.04.20",
+   "body": "# April 2026: Bug fixes, workflow polish, and initial accessibility support This release focuses mostly on bug fixes, workflow polish, and groundwork for future stability. The most visible addition is initial accessibility support across several core views, alongside a number of smaller improvements that should make day-to-day debugging smoother. ## 🤖 Automation **❗ If you are experimenting with agent-assisted reverse engineering, you might want to check out [x64dbg-skills](https://github.com/dariushoule/x64dbg-skills) by @darbonzo. It is built on top of x64dbg Automate MCP, and the accompanying [cookbook post](https://x64.ooo/posts/2026-02-12-cooking-with-x64dbg-and-mcp/) walks through practical reverse engineering workflows.** This is not part of x64dbg itself, but it is a nice example of the kind of tooling that is starting to form around automation and scripting. The `headless` executable has been fleshed out a bit more as well, mostly to support testing. ## ✨ Everyday improvements A lot of the work in this release shows up as small improvements in places you use all the time. Pattern finding got a usability/performance pass, making it easier to work with. Breakpoint expressio…",
+   "assets": [
+    {
+     "name": "snapshot_2026-04-20_19-04.zip",
+     "size": 31524116,
+     "downloads": 23734,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.04.20/snapshot_2026-04-20_19-04.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "symbols-snapshot_2026-04-20_19-04.zip",
+     "size": 8801500,
+     "downloads": 1680,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.04.20/symbols-snapshot_2026-04-20_19-04.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk-cmake.zip",
+     "size": 104641,
+     "downloads": 1179,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.04.20/x64dbg-pluginsdk-cmake.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk.zip",
+     "size": 108709,
+     "downloads": 1664,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.04.20/x64dbg-pluginsdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "2025.08.19",
+   "name": "2025.08.19",
+   "published_at": "2025-08-19T23:58:24Z",
+   "created_at": "2025-08-19T19:36:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/2025.08.19",
+   "body": "# August 2025: Bug fixes and stability This release has mostly been focused on fixing bugs and improving stability over the long term. ## 🐛 Bugs The migration to Visual Studio 2022 unfortunately caused some serious issues to slip through. The following bugs were fixed: - Systems with older versions of the [Visual C++ Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) would crash when you started debugging. - Pattern finding was completely broken. - Systems with AVX-512 would crash when using x32dbg. - CPUs AVX support would always show 0 for XMM registers (thanks to @CXVUSER). To prevent critical issues like this from slipping through we are working on an automated test system. The _headless_ version of x64dbg introduced in the previous release was a first step in this direction, but much more work is required. This release also introduced support for [AddressSanitizer](https://learn.microsoft.com/en-us/cpp/sanitizers/asan), which helps prevent memory safety issues. ## ❓ Documentation The [documentation](https://help.x64dbg.com) has now been moved to the `docs` folder in the x64dbg repository. This streamlines development, but…",
+   "assets": [
+    {
+     "name": "snapshot_2025-08-19_19-40.zip",
+     "size": 32261859,
+     "downloads": 82690,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2025.08.19/snapshot_2025-08-19_19-40.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "symbols-snapshot_2025-08-19_19-40.zip",
+     "size": 7569811,
+     "downloads": 6339,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2025.08.19/symbols-snapshot_2025-08-19_19-40.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk-cmake.zip",
+     "size": 109542,
+     "downloads": 1011,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2025.08.19/x64dbg-pluginsdk-cmake.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "x64dbg-pluginsdk.zip",
+     "size": 108197,
+     "downloads": 2320,
+     "url": "https://github.com/x64dbg/x64dbg/releases/download/2025.08.19/x64dbg-pluginsdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "2025.06.30",
+   "name": "2025.07.04",
+   "published_at": "2025-06-30T17:41:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/2025.06.30",
+   "assets": [
+    "snapshot_2025-07-04_16-03.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "snapshot",
+   "name": "snapshot_2025-03-15_15-57.zip",
+   "published_at": "2025-03-15T14:58:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/snapshot",
+   "assets": [
+    "snapshot_2025-03-15_15-57.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "Bitbucket",
+   "name": "Bitbucket files",
+   "published_at": "2015-04-12T20:31:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/x64dbg/x64dbg/releases/tag/Bitbucket",
+   "assets": [
+    "Qt_Linguist_for_Windows.zip",
+    "x64lang_chinese.zip"
+   ],
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 6,
+ "first_release_at": "2015-04-12T20:31:07Z",
+ "assets_count": 13,
+ "total_downloads": 407790,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-05-27T13:04:55Z",
+ "latest_release": {
+  "tag": "2026.05.27",
+  "name": "2026.05.27",
+  "published_at": "2026-05-27T13:04:55Z",
+  "prerelease": false,
+  "url": "https://github.com/x64dbg/x64dbg/releases/tag/2026.05.27",
+  "assets": [
+   {
+    "name": "snapshot_2026-05-27_12-11.zip",
+    "size": 31526833,
+    "downloads": 220856,
+    "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/snapshot_2026-05-27_12-11.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "symbols-snapshot_2026-05-27_12-11.zip",
+    "size": 8775777,
+    "downloads": 8702,
+    "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/symbols-snapshot_2026-05-27_12-11.zip",
+    "kind": "metadata",
+    "format": "zip",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "debug symbols"
+    ]
+   },
+   {
+    "name": "x64dbg-pluginsdk-cmake.zip",
+    "size": 104642,
+    "downloads": 6788,
+    "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/x64dbg-pluginsdk-cmake.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "x64dbg-pluginsdk.zip",
+    "size": 108710,
+    "downloads": 10433,
+    "url": "https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/x64dbg-pluginsdk.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

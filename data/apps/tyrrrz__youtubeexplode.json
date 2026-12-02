@@ -1,0 +1,657 @@
+{
+ "slug": "tyrrrz-youtubeexplode",
+ "id": "Tyrrrz/YoutubeExplode",
+ "name": "YoutubeExplode",
+ "repo_name": "YoutubeExplode",
+ "owner": "Tyrrrz",
+ "description": "Abstraction layer over YouTube's internal API",
+ "homepage": "https://nuget.org/packages/YoutubeExplode",
+ "repo_url": "https://github.com/Tyrrrz/YoutubeExplode",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1935960?v=4",
+ "icon_url": "https://github.com/Tyrrrz.png?size=200",
+ "stars": 3765,
+ "forks": 604,
+ "watchers": 97,
+ "open_issues": 7,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "dotnet",
+  "dotnet-core",
+  "dotnet-standard",
+  "download",
+  "downloader",
+  "parser",
+  "reverse-engineering",
+  "youtube"
+ ],
+ "tags": [
+  "dotnet",
+  "dotnet-core",
+  "dotnet-standard",
+  "download",
+  "downloader",
+  "parser",
+  "reverse-engineering",
+  "youtube"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2016-08-09T09:59:54Z",
+ "updated_at": "2026-12-02T05:21:08Z",
+ "pushed_at": "2026-12-01T16:24:02Z",
+ "releases": [
+  {
+   "tag": "6.6.4",
+   "name": "6.6.4",
+   "published_at": "2026-11-30T16:02:26Z",
+   "created_at": "2026-11-30T15:03:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.4",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at 6.6.4 --> ## What's Changed ### Enhancements * Resolve streams concurrently in `GetManifestAsync` by @fsoftt in https://github.com/Tyrrrz/YoutubeExplode/pull/978 * Identify YouTube shorts by @Tyrrrz in https://github.com/Tyrrrz/YoutubeExplode/pull/983 * Add `ChannelClient.GetAsync(string, ...)` that accepts ID-, username-, slug-, or handle-based URLs by @Tyrrrz in https://github.com/Tyrrrz/YoutubeExplode/pull/984 ## New Contributors * @fsoftt made their first contribution in https://github.com/Tyrrrz/YoutubeExplode/pull/978 **Full Changelog**: https://github.com/Tyrrrz/YoutubeExplode/compare/6.6.3...6.6.4",
+   "assets": [
+    {
+     "name": "YoutubeExplode.6.6.4.nupkg",
+     "size": 6409641,
+     "downloads": 3,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.4/YoutubeExplode.6.6.4.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "YoutubeExplode.Converter.6.6.4.nupkg",
+     "size": 3711009,
+     "downloads": 2,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.4/YoutubeExplode.Converter.6.6.4.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "6.6.3",
+   "name": "6.6.3",
+   "published_at": "2026-10-25T09:36:57Z",
+   "created_at": "2026-10-25T09:17:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.3",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at 6.6.3 --> ## What's Changed ### Bugs * Generate the SOCS consent cookie with the current date by @DamageESP in https://github.com/Tyrrrz/YoutubeExplode/pull/975 ## New Contributors * @DamageESP made their first contribution in https://github.com/Tyrrrz/YoutubeExplode/pull/975 **Full Changelog**: https://github.com/Tyrrrz/YoutubeExplode/compare/6.6.2...6.6.3",
+   "assets": [
+    {
+     "name": "YoutubeExplode.6.6.3.nupkg",
+     "size": 4416901,
+     "downloads": 180,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.3/YoutubeExplode.6.6.3.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "YoutubeExplode.Converter.6.6.3.nupkg",
+     "size": 2103258,
+     "downloads": 157,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.3/YoutubeExplode.Converter.6.6.3.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "6.6.2",
+   "name": "6.6.2",
+   "published_at": "2026-08-25T13:41:29Z",
+   "created_at": "2026-08-25T13:37:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.2",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at 6.6.2 --> ## What's Changed ### Bugs * Fix download errors by using mostly VISIONOS agent by @mysteryx93 in https://github.com/Tyrrrz/YoutubeExplode/pull/965 ## New Contributors * @mysteryx93 made their first contribution in https://github.com/Tyrrrz/YoutubeExplode/pull/965 **Full Changelog**: https://github.com/Tyrrrz/YoutubeExplode/compare/6.6.1...6.6.2",
+   "assets": [
+    {
+     "name": "YoutubeExplode.6.6.2.nupkg",
+     "size": 4373426,
+     "downloads": 170,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.2/YoutubeExplode.6.6.2.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "YoutubeExplode.Converter.6.6.2.nupkg",
+     "size": 2000396,
+     "downloads": 122,
+     "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.2/YoutubeExplode.Converter.6.6.2.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "6.6.1",
+   "name": "6.6.1",
+   "published_at": "2026-08-07T11:47:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.1",
+   "assets": [
+    "YoutubeExplode.6.6.1.nupkg",
+    "YoutubeExplode.Converter.6.6.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.6",
+   "name": "6.6",
+   "published_at": "2026-04-22T11:26:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6",
+   "assets": [
+    "YoutubeExplode.6.6.0.nupkg",
+    "YoutubeExplode.Converter.6.6.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.7",
+   "name": "6.5.7",
+   "published_at": "2026-02-12T09:53:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.7",
+   "assets": [
+    "YoutubeExplode.6.5.7.nupkg",
+    "YoutubeExplode.Converter.6.5.7.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.6",
+   "name": "6.5.6",
+   "published_at": "2025-10-25T13:33:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.6",
+   "assets": [
+    "YoutubeExplode.6.5.6.nupkg",
+    "YoutubeExplode.Converter.6.5.6.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.5",
+   "name": "6.5.5",
+   "published_at": "2025-10-04T00:46:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.5",
+   "assets": [
+    "YoutubeExplode.6.5.5.nupkg",
+    "YoutubeExplode.Converter.6.5.5.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.4",
+   "name": "6.5.4",
+   "published_at": "2025-03-13T19:18:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.4",
+   "assets": [
+    "YoutubeExplode.6.5.4.nupkg",
+    "YoutubeExplode.Converter.6.5.4.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.3",
+   "name": "6.5.3",
+   "published_at": "2025-02-03T18:45:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.3",
+   "assets": [
+    "YoutubeExplode.6.5.3.nupkg",
+    "YoutubeExplode.Converter.6.5.3.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.2",
+   "name": "6.5.2",
+   "published_at": "2025-01-25T21:32:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.2",
+   "assets": [
+    "YoutubeExplode.6.5.2.nupkg",
+    "YoutubeExplode.Converter.6.5.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5.1",
+   "name": "6.5.1",
+   "published_at": "2025-01-09T13:51:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5.1",
+   "assets": [
+    "YoutubeExplode.6.5.1.nupkg",
+    "YoutubeExplode.Converter.6.5.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.5",
+   "name": "6.5",
+   "published_at": "2024-12-05T14:25:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.5",
+   "assets": [
+    "YoutubeExplode.6.5.0.nupkg",
+    "YoutubeExplode.Converter.6.5.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.4.4",
+   "name": "6.4.4",
+   "published_at": "2024-11-13T01:23:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.4.4",
+   "assets": [
+    "YoutubeExplode.6.4.4.nupkg",
+    "YoutubeExplode.Converter.6.4.4.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.4.3",
+   "name": "6.4.3",
+   "published_at": "2024-10-03T17:28:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.4.3",
+   "assets": [
+    "YoutubeExplode.6.4.3.nupkg",
+    "YoutubeExplode.Converter.6.4.3.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.4.2",
+   "name": "6.4.2",
+   "published_at": "2024-09-27T16:46:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.4.2",
+   "assets": [
+    "YoutubeExplode.6.4.2.nupkg",
+    "YoutubeExplode.Converter.6.4.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.4.1",
+   "name": "6.4.1",
+   "published_at": "2024-09-18T20:07:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.4.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "6.4",
+   "name": "6.4",
+   "published_at": "2024-07-25T20:08:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.4",
+   "assets": [
+    "YoutubeExplode.6.4.0.nupkg",
+    "YoutubeExplode.Converter.6.4.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.16",
+   "name": "6.3.16",
+   "published_at": "2024-05-21T13:52:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.16",
+   "assets": [
+    "YoutubeExplode.6.3.16.nupkg",
+    "YoutubeExplode.Converter.6.3.16.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.15",
+   "name": "6.3.15",
+   "published_at": "2024-05-18T21:13:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.15",
+   "assets": [
+    "YoutubeExplode.6.3.15.nupkg",
+    "YoutubeExplode.Converter.6.3.15.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.14",
+   "name": "6.3.14",
+   "published_at": "2024-04-27T01:23:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.14",
+   "assets": [
+    "YoutubeExplode.6.3.14.nupkg",
+    "YoutubeExplode.Converter.6.3.14.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.13",
+   "name": "6.3.13",
+   "published_at": "2024-02-22T14:53:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.13",
+   "assets": [
+    "YoutubeExplode.6.3.13.nupkg",
+    "YoutubeExplode.Converter.6.3.13.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.12",
+   "name": "6.3.12",
+   "published_at": "2024-01-18T17:33:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.12",
+   "assets": [
+    "YoutubeExplode.6.3.12.nupkg",
+    "YoutubeExplode.Converter.6.3.12.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.11",
+   "name": "6.3.11",
+   "published_at": "2024-01-04T01:35:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.11",
+   "assets": [
+    "YoutubeExplode.6.3.11.nupkg",
+    "YoutubeExplode.Converter.6.3.11.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.10",
+   "name": "6.3.10",
+   "published_at": "2023-12-27T17:39:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.10",
+   "assets": [
+    "YoutubeExplode.6.3.10.nupkg",
+    "YoutubeExplode.Converter.6.3.10.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "6.3.9",
+   "name": "6.3.9",
+   "published_at": "2023-11-29T22:12:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.3.9",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 26,
+ "first_release_at": "2023-11-29T22:12:06Z",
+ "assets_count": 48,
+ "total_downloads": 3138,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "nupkg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "nupkg"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-30T16:02:26Z",
+ "latest_release": {
+  "tag": "6.6.4",
+  "name": "6.6.4",
+  "published_at": "2026-11-30T16:02:26Z",
+  "prerelease": false,
+  "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/tag/6.6.4",
+  "assets": [
+   {
+    "name": "YoutubeExplode.6.6.4.nupkg",
+    "size": 6409641,
+    "downloads": 3,
+    "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.4/YoutubeExplode.6.6.4.nupkg",
+    "kind": "package",
+    "format": "nupkg",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "YoutubeExplode.Converter.6.6.4.nupkg",
+    "size": 3711009,
+    "downloads": 2,
+    "url": "https://github.com/Tyrrrz/YoutubeExplode/releases/download/6.6.4/YoutubeExplode.Converter.6.6.4.nupkg",
+    "kind": "package",
+    "format": "nupkg",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   }
+  ]
+ }
+}

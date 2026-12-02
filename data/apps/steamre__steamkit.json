@@ -1,0 +1,659 @@
+{
+ "slug": "steamre-steamkit",
+ "id": "SteamRE/SteamKit",
+ "name": "SteamKit",
+ "repo_name": "SteamKit",
+ "owner": "SteamRE",
+ "description": "SteamKit2 is a .NET library designed to interoperate with Valve's Steam network. It aims to provide a simple, yet extensible, interface to perform various actions on the network.",
+ "homepage": "",
+ "repo_url": "https://github.com/SteamRE/SteamKit",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/4567126?v=4",
+ "icon_url": "https://github.com/SteamRE.png?size=200",
+ "stars": 3247,
+ "forks": 543,
+ "watchers": 126,
+ "open_issues": 30,
+ "language": "C#",
+ "license": "LGPL-2.1",
+ "topics": [
+  "c-sharp",
+  "networking",
+  "nuget",
+  "protobuf",
+  "reverse-engineering",
+  "steam",
+  "steam-network",
+  "steamkit2",
+  "valve"
+ ],
+ "tags": [
+  "c-sharp",
+  "networking",
+  "nuget",
+  "protobuf",
+  "reverse-engineering",
+  "steam",
+  "steam-network",
+  "steamkit2",
+  "valve"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2013-05-30T05:51:34Z",
+ "updated_at": "2026-12-02T04:37:59Z",
+ "pushed_at": "2026-12-01T23:31:51Z",
+ "releases": [
+  {
+   "tag": "4.0.0-Beta.2",
+   "name": "4.0.0-Beta.2",
+   "published_at": "2026-11-05T23:50:07Z",
+   "created_at": "2026-11-05T23:45:41Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/4.0.0-Beta.2",
+   "body": "## What's Changed * Fix encrypted connection decrypt failures and stale CMClient events by @xPaw in https://github.com/SteamRE/SteamKit/pull/1658 * Fix WebSocket connection teardown throwing and leaving stale state by @xPaw in https://github.com/SteamRE/SteamKit/pull/1657 **Full Changelog**: https://github.com/SteamRE/SteamKit/compare/4.0.0-Beta.1...4.0.0-Beta.2",
+   "assets": [
+    {
+     "name": "SteamKit2.4.0.0-Beta.2.nupkg",
+     "size": 9576719,
+     "downloads": 17,
+     "url": "https://github.com/SteamRE/SteamKit/releases/download/4.0.0-Beta.2/SteamKit2.4.0.0-Beta.2.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.0.0-Beta.1",
+   "name": "4.0.0-Beta.1",
+   "published_at": "2026-11-02T16:48:55Z",
+   "created_at": "2026-11-02T16:48:07Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/4.0.0-Beta.1",
+   "body": "* Added native AOT and trimming support with compile-time protobuf-net models (`SteamKitProtobuf.Model`, `UnifiedService.Model`). * Added `TypeModel` overloads to `ClientMsgProtobuf`, `ClientGCMsgProtobuf`, `SendMessage`, `SendNotification` and `CallProtobufAsync`. * WebAPI `Call` and `CallAsync` now flatten list arguments to `name[0]`, `name[1]`. * Fixed WebAPI key not being sent when a call had no arguments. * Fixed `CallProtobufAsync` rejecting `format=protobuf_raw` in arguments. * Fixed empty parameters in WebAPI query strings. * Updated dependencies. BREAKING CHANGES * Removed `dynamic` support from `WebAPI.Interface` and `WebAPI.AsyncInterface`, use `Call`, `CallAsync` or `CallProtobufAsync` instead.",
+   "assets": [
+    {
+     "name": "SteamKit2.4.0.0-Beta.1.nupkg",
+     "size": 9578521,
+     "downloads": 10,
+     "url": "https://github.com/SteamRE/SteamKit/releases/download/4.0.0-Beta.1/SteamKit2.4.0.0-Beta.1.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.5.1-Alpha.1",
+   "name": "3.5.1-Alpha.1",
+   "published_at": "2026-10-21T02:01:58Z",
+   "created_at": "2026-10-21T01:59:43Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.5.1-Alpha.1",
+   "body": "This is a test of NuGet Trusted Publishing. It is otherwise identical to v3.5.0.",
+   "assets": [
+    {
+     "name": "SteamKit2.3.5.1-Alpha.1.nupkg",
+     "size": 6712186,
+     "downloads": 13,
+     "url": "https://github.com/SteamRE/SteamKit/releases/download/3.5.1-Alpha.1/SteamKit2.3.5.1-Alpha.1.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.5.0",
+   "name": "3.5.0",
+   "published_at": "2026-10-19T09:07:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.5.0",
+   "assets": [
+    "SteamKit2.3.5.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.4.0",
+   "name": "3.4.0",
+   "published_at": "2026-01-14T22:23:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.4.0",
+   "assets": [
+    "SteamKit2.3.4.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.3.1",
+   "name": "3.3.1",
+   "published_at": "2025-08-21T09:59:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.3.1",
+   "assets": [
+    "SteamKit2.3.3.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.3.0",
+   "name": "3.3.0",
+   "published_at": "2025-06-09T09:33:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.3.0",
+   "assets": [
+    "SteamKit2.3.3.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.2.0",
+   "name": "3.2.0",
+   "published_at": "2025-05-09T19:18:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.2.0",
+   "assets": [
+    "SteamKit2.3.2.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.1.0",
+   "name": "3.1.0",
+   "published_at": "2025-04-21T11:05:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.1.0",
+   "assets": [
+    "SteamKit2.3.1.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.2",
+   "name": "3.0.2",
+   "published_at": "2025-02-03T01:54:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.2",
+   "assets": [
+    "SteamKit2.3.0.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.1",
+   "name": "3.0.1",
+   "published_at": "2024-12-29T10:09:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.1",
+   "assets": [
+    "SteamKit2.3.0.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0",
+   "name": "3.0.0",
+   "published_at": "2024-11-07T11:13:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0",
+   "assets": [
+    "SteamKit2.3.0.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Beta.5",
+   "name": "3.0.0-Beta.5",
+   "published_at": "2024-10-21T09:50:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Beta.5",
+   "assets": [
+    "SteamKit2.3.0.0-Beta.5.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Beta.4",
+   "name": "3.0.0-Beta.4",
+   "published_at": "2024-10-13T08:22:49Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Beta.4",
+   "assets": [
+    "SteamKit2.3.0.0-Beta.4.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Beta.3",
+   "name": "3.0.0-Beta.3",
+   "published_at": "2024-09-20T08:14:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Beta.3",
+   "assets": [
+    "SteamKit2.3.0.0-Beta.3.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Beta.2",
+   "name": "3.0.0-Beta.2",
+   "published_at": "2024-08-25T14:34:43Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Beta.2",
+   "assets": [
+    "SteamKit2.3.0.0-Beta.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Beta.1",
+   "name": "3.0.0-Beta.1",
+   "published_at": "2024-08-06T11:06:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Beta.1",
+   "assets": [
+    "SteamKit2.3.0.0-Beta.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Alpha.3",
+   "name": "3.0.0-Alpha.3",
+   "published_at": "2024-08-05T07:58:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Alpha.3",
+   "assets": [
+    "SteamKit2.3.0.0-Alpha.3.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Alpha.2",
+   "name": "3.0.0-Alpha.2",
+   "published_at": "2024-07-18T16:06:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Alpha.2",
+   "assets": [
+    "SteamKit2.3.0.0-Alpha.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "3.0.0-Alpha.1",
+   "name": "3.0.0-Alpha.1",
+   "published_at": "2024-03-19T11:31:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/3.0.0-Alpha.1",
+   "assets": [
+    "SteamKit-3.0.0-Alpha.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.5.0",
+   "name": "2.5.0",
+   "published_at": "2023-11-06T15:01:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.5.0",
+   "assets": [
+    "SteamKit-2.5.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.5.0-Beta.2",
+   "name": "SteamKit 2.5.0-Beta.2",
+   "published_at": "2023-10-30T11:03:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.5.0-Beta.2",
+   "assets": [
+    "SteamKit-2.5.0-Beta.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.5.0-Beta.1",
+   "name": "SteamKit 2.5.0-Beta.1",
+   "published_at": "2023-03-23T11:20:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.5.0-Beta.1",
+   "assets": [
+    "SteamKit-2.5.0-Beta.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.1",
+   "name": "SteamKit 2.4.1",
+   "published_at": "2022-01-10T01:01:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.1",
+   "assets": [
+    "SteamKit-2.4.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.0",
+   "name": "SteamKit 2.4.0",
+   "published_at": "2021-12-04T12:38:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.0",
+   "assets": [
+    "SteamKit-2.4.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.0-Beta.1",
+   "name": "SteamKit 2.4.0-Beta.1",
+   "published_at": "2021-11-18T04:34:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.0-Beta.1",
+   "assets": [
+    "SteamKit-2.4.0-Beta.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.0-Alpha.3",
+   "name": "SteamKit 2.4.0-Alpha.3",
+   "published_at": "2021-07-30T05:49:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.0-Alpha.3",
+   "assets": [
+    "SteamKit-2.4.0-Alpha.3.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.0-Alpha.2",
+   "name": "SteamKit 2.4.0-Alpha.2",
+   "published_at": "2021-03-09T00:33:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.0-Alpha.2",
+   "assets": [
+    "SteamKit-2.4.0-Alpha.2.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.4.0-Alpha.1",
+   "name": "SteamKit 2.4.0-Alpha.1",
+   "published_at": "2020-07-13T01:45:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.4.0-Alpha.1",
+   "assets": [
+    "SteamKit-2.4.0-Alpha.1.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.3.0",
+   "name": "SteamKit 2.3.0",
+   "published_at": "2020-07-05T04:41:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/SteamRE/SteamKit/releases/tag/2.3.0",
+   "assets": [
+    "NetHook2.zip",
+    "NetHookAnalyzer2.zip",
+    "SteamKit2.2.3.0.nupkg"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "nupkg",
+    "zip"
+   ],
+   "asset_count": 2
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2020-07-05T04:41:10Z",
+ "assets_count": 32,
+ "total_downloads": 7089,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "nupkg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "nupkg",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-05T23:50:07Z",
+ "latest_release": {
+  "tag": "4.0.0-Beta.2",
+  "name": "4.0.0-Beta.2",
+  "published_at": "2026-11-05T23:50:07Z",
+  "prerelease": true,
+  "url": "https://github.com/SteamRE/SteamKit/releases/tag/4.0.0-Beta.2",
+  "assets": [
+   {
+    "name": "SteamKit2.4.0.0-Beta.2.nupkg",
+    "size": 9576719,
+    "downloads": 17,
+    "url": "https://github.com/SteamRE/SteamKit/releases/download/4.0.0-Beta.2/SteamKit2.4.0.0-Beta.2.nupkg",
+    "kind": "package",
+    "format": "nupkg",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   }
+  ]
+ }
+}

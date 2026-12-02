@@ -1,0 +1,1664 @@
+{
+ "slug": "majd-ipatool",
+ "id": "majd/ipatool",
+ "name": "ipatool",
+ "repo_name": "ipatool",
+ "owner": "majd",
+ "description": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
+ "homepage": "https://ipatool.dev",
+ "repo_url": "https://github.com/majd/ipatool",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1644696?v=4",
+ "icon_url": "https://github.com/majd.png?size=200",
+ "stars": 12563,
+ "forks": 1119,
+ "watchers": 76,
+ "open_issues": 19,
+ "language": "Go",
+ "license": "MIT",
+ "topics": [
+  "apple",
+  "appstore",
+  "cli",
+  "command-line",
+  "command-line-tool",
+  "go",
+  "golang",
+  "golang-library",
+  "ios",
+  "ipa",
+  "itunes",
+  "macos",
+  "research",
+  "reverse-engineering",
+  "security",
+  "swift",
+  "tool",
+  "visionos"
+ ],
+ "tags": [
+  "apple",
+  "appstore",
+  "cli",
+  "command-line",
+  "command-line-tool",
+  "go",
+  "golang",
+  "golang-library",
+  "ios",
+  "ipa",
+  "itunes",
+  "macos",
+  "research",
+  "reverse-engineering",
+  "security",
+  "swift",
+  "tool",
+  "visionos"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2021-05-22T08:27:21Z",
+ "updated_at": "2026-12-02T14:54:48Z",
+ "pushed_at": "2026-11-17T23:43:04Z",
+ "releases": [
+  {
+   "tag": "v2.8.1",
+   "name": "v2.8.1",
+   "published_at": "2026-11-11T23:37:55Z",
+   "created_at": "2026-11-11T23:30:19Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.8.1",
+   "body": "This release adds parallel downloads and dynamic storefront discovery, and improves authentication and recovery of delisted apps. * Added parallel download streams for large app packages. * Added dynamic App Store storefront discovery to support regions missing from the built-in list. * Improved recovery of previously acquired, delisted iOS apps. * Improved sign-in errors by displaying Apple's authentication dialogs and links for required account actions. * Reduced memory usage and startup time, with faster initial setup. **Full Changelog**: https://github.com/majd/ipatool/compare/v2.8.0...v2.8.1",
+   "assets": [
+    {
+     "name": "ipatool-2.8.1-ios-arm64.tar.gz",
+     "size": 17897592,
+     "downloads": 1662,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-ios-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-ios-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 178,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-ios-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-linux-amd64.tar.gz",
+     "size": 25760341,
+     "downloads": 3418,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-linux-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 854,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-linux-arm64.tar.gz",
+     "size": 24183602,
+     "downloads": 580,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-linux-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 154,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-macos-amd64.tar.gz",
+     "size": 27449062,
+     "downloads": 1290,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-macos-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 247,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-macos-arm64.tar.gz",
+     "size": 26072820,
+     "downloads": 4349,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-macos-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 975,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-windows-amd64.tar.gz",
+     "size": 26928609,
+     "downloads": 9078,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-windows-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 1453,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.1-windows-arm64.tar.gz",
+     "size": 25280572,
+     "downloads": 981,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.1-windows-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 192,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "v2.8.0",
+   "published_at": "2026-11-08T13:58:08Z",
+   "created_at": "2026-11-08T13:41:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.8.0",
+   "body": "This release restores App Store authentication, modernizes store operations, and improves compatibility with delisted and legacy iOS apps. * Restored App Store authentication with local Anisette generation and provisioning. * Migrated store operations and signing to modern protocol. * Fixed redownloads of previously acquired, delisted iOS apps. * Fixed downloads of legacy iOS apps without platform declarations. **Full Changelog**: https://github.com/majd/ipatool/compare/v2.7.0...v2.8.0",
+   "assets": [
+    {
+     "name": "ipatool-2.8.0-ios-arm64.tar.gz",
+     "size": 17862757,
+     "downloads": 357,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-ios-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-ios-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 39,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-ios-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-linux-amd64.tar.gz",
+     "size": 25691240,
+     "downloads": 943,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-linux-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 195,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-linux-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-linux-arm64.tar.gz",
+     "size": 24122105,
+     "downloads": 131,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-linux-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 48,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-linux-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-macos-amd64.tar.gz",
+     "size": 27375847,
+     "downloads": 479,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-macos-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-macos-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 100,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-macos-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-macos-arm64.tar.gz",
+     "size": 26012003,
+     "downloads": 1567,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-macos-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-macos-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 390,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-macos-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-windows-amd64.tar.gz",
+     "size": 26855806,
+     "downloads": 2641,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-windows-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 462,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-windows-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.8.0-windows-arm64.tar.gz",
+     "size": 25216191,
+     "downloads": 368,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.8.0-windows-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 86,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.8.0/ipatool-2.8.0-windows-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "v2.7.0",
+   "published_at": "2026-10-09T21:39:19Z",
+   "created_at": "2026-10-09T21:22:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.7.0",
+   "body": "This release adds MCP integration and improves authentication, download reliability, and app version discovery. - MCP support: exposes tools for AI agents (search, download, list-purchases, list-versions, get-version-metadata, and purchase). - Phone-number sign-in: adds supported for phone-number login in mainland China and India. - tvOS downloads: allows delisted tvOS apps to be downloaded by numeric app ID. - watchOS: supports downloading standalone watchOS apps. - Apple Arcade: supports lookups for Apple Arcade apps. - Legacy macOS apps: supports retrieving old installer packages for macOS. - macOS: improves support for macOS 27. **Full Changelog**: https://github.com/majd/ipatool/compare/v2.6.0...v2.7.0",
+   "assets": [
+    {
+     "name": "ipatool-2.7.0-ios-arm64.tar.gz",
+     "size": 11458330,
+     "downloads": 2185,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-ios-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-ios-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 203,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-ios-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-linux-amd64.tar.gz",
+     "size": 18199658,
+     "downloads": 4371,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-linux-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 1007,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-linux-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-linux-arm64.tar.gz",
+     "size": 16872470,
+     "downloads": 937,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-linux-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 165,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-linux-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-macos-amd64.tar.gz",
+     "size": 19651738,
+     "downloads": 2004,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-macos-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-macos-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 374,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-macos-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-macos-arm64.tar.gz",
+     "size": 18443165,
+     "downloads": 6312,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-macos-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-macos-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 1615,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-macos-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-windows-amd64.tar.gz",
+     "size": 19471690,
+     "downloads": 11365,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-windows-amd64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 1862,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-windows-amd64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ipatool-2.7.0-windows-arm64.tar.gz",
+     "size": 18060386,
+     "downloads": 1437,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ipatool-2.7.0-windows-arm64.tar.gz.sha256sum",
+     "size": 65,
+     "downloads": 243,
+     "url": "https://github.com/majd/ipatool/releases/download/v2.7.0/ipatool-2.7.0-windows-arm64.tar.gz.sha256sum",
+     "kind": "checksum",
+     "format": "sha256sum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "v2.6.0",
+   "published_at": "2026-09-13T21:52:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.6.0",
+   "assets": [
+    "ipatool-2.6.0-ios-arm64.tar.gz",
+    "ipatool-2.6.0-linux-amd64.tar.gz",
+    "ipatool-2.6.0-linux-arm64.tar.gz",
+    "ipatool-2.6.0-macos-amd64.tar.gz",
+    "ipatool-2.6.0-macos-arm64.tar.gz",
+    "ipatool-2.6.0-windows-amd64.tar.gz",
+    "ipatool-2.6.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "v2.5.0",
+   "published_at": "2026-08-31T19:43:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.5.0",
+   "assets": [
+    "ipatool-2.5.0-linux-amd64.tar.gz",
+    "ipatool-2.5.0-linux-arm64.tar.gz",
+    "ipatool-2.5.0-macos-amd64.tar.gz",
+    "ipatool-2.5.0-macos-arm64.tar.gz",
+    "ipatool-2.5.0-windows-amd64.tar.gz",
+    "ipatool-2.5.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "v2.4.0",
+   "published_at": "2026-08-28T21:24:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.4.0",
+   "assets": [
+    "ipatool-2.4.0-linux-amd64.tar.gz",
+    "ipatool-2.4.0-linux-arm64.tar.gz",
+    "ipatool-2.4.0-macos-amd64.tar.gz",
+    "ipatool-2.4.0-macos-arm64.tar.gz",
+    "ipatool-2.4.0-windows-amd64.tar.gz",
+    "ipatool-2.4.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.2",
+   "name": "v2.3.2",
+   "published_at": "2026-08-03T08:00:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.3.2",
+   "assets": [
+    "ipatool-2.3.2-linux-amd64.tar.gz",
+    "ipatool-2.3.2-linux-arm64.tar.gz",
+    "ipatool-2.3.2-macos-amd64.tar.gz",
+    "ipatool-2.3.2-macos-arm64.tar.gz",
+    "ipatool-2.3.2-windows-amd64.tar.gz",
+    "ipatool-2.3.2-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "v2.3.1",
+   "published_at": "2026-07-05T14:41:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.3.1",
+   "assets": [
+    "ipatool-2.3.1-linux-amd64.tar.gz",
+    "ipatool-2.3.1-linux-arm64.tar.gz",
+    "ipatool-2.3.1-macos-amd64.tar.gz",
+    "ipatool-2.3.1-macos-arm64.tar.gz",
+    "ipatool-2.3.1-windows-amd64.tar.gz",
+    "ipatool-2.3.1-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2026-02-16T19:40:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.3.0",
+   "assets": [
+    "ipatool-2.3.0-linux-amd64.tar.gz",
+    "ipatool-2.3.0-linux-arm64.tar.gz",
+    "ipatool-2.3.0-macos-amd64.tar.gz",
+    "ipatool-2.3.0-macos-arm64.tar.gz",
+    "ipatool-2.3.0-windows-amd64.tar.gz",
+    "ipatool-2.3.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.0-rc.1",
+   "name": "v2.3.0-rc.1",
+   "published_at": "2026-02-16T19:14:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.3.0-rc.1",
+   "assets": [
+    "ipatool-2.3.0-rc.1-linux-amd64.tar.gz",
+    "ipatool-2.3.0-rc.1-linux-arm64.tar.gz",
+    "ipatool-2.3.0-rc.1-macos-amd64.tar.gz",
+    "ipatool-2.3.0-rc.1-macos-arm64.tar.gz",
+    "ipatool-2.3.0-rc.1-windows-amd64.tar.gz",
+    "ipatool-2.3.0-rc.1-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "v2.2.0",
+   "published_at": "2025-06-10T20:39:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.2.0",
+   "assets": [
+    "ipatool-2.2.0-linux-amd64.tar.gz",
+    "ipatool-2.2.0-linux-arm64.tar.gz",
+    "ipatool-2.2.0-macos-amd64.tar.gz",
+    "ipatool-2.2.0-macos-arm64.tar.gz",
+    "ipatool-2.2.0-windows-amd64.tar.gz",
+    "ipatool-2.2.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.6",
+   "name": "v2.1.6",
+   "published_at": "2025-02-10T22:35:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.6",
+   "assets": [
+    "ipatool-2.1.6-linux-amd64.tar.gz",
+    "ipatool-2.1.6-linux-arm64.tar.gz",
+    "ipatool-2.1.6-macos-amd64.tar.gz",
+    "ipatool-2.1.6-macos-arm64.tar.gz",
+    "ipatool-2.1.6-windows-amd64.tar.gz",
+    "ipatool-2.1.6-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.5",
+   "name": "v2.1.5",
+   "published_at": "2025-01-21T22:00:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.5",
+   "assets": [
+    "ipatool-2.1.5-linux-amd64.tar.gz",
+    "ipatool-2.1.5-linux-arm64.tar.gz",
+    "ipatool-2.1.5-macos-amd64.tar.gz",
+    "ipatool-2.1.5-macos-arm64.tar.gz",
+    "ipatool-2.1.5-windows-amd64.tar.gz",
+    "ipatool-2.1.5-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.4",
+   "name": "v2.1.4",
+   "published_at": "2024-01-20T09:30:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.4",
+   "assets": [
+    "ipatool-2.1.4-linux-amd64.tar.gz",
+    "ipatool-2.1.4-linux-arm64.tar.gz",
+    "ipatool-2.1.4-macos-amd64.tar.gz",
+    "ipatool-2.1.4-macos-arm64.tar.gz",
+    "ipatool-2.1.4-windows-amd64.tar.gz",
+    "ipatool-2.1.4-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "v2.1.3",
+   "published_at": "2023-06-11T06:44:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.3",
+   "assets": [
+    "ipatool-2.1.3-linux-amd64.tar.gz",
+    "ipatool-2.1.3-linux-arm64.tar.gz",
+    "ipatool-2.1.3-macos-amd64.tar.gz",
+    "ipatool-2.1.3-macos-arm64.tar.gz",
+    "ipatool-2.1.3-windows-amd64.tar.gz",
+    "ipatool-2.1.3-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2023-06-04T16:04:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.2",
+   "assets": [
+    "ipatool-2.1.2-linux-amd64.tar.gz",
+    "ipatool-2.1.2-linux-arm64.tar.gz",
+    "ipatool-2.1.2-macos-amd64.tar.gz",
+    "ipatool-2.1.2-macos-arm64.tar.gz",
+    "ipatool-2.1.2-windows-amd64.tar.gz",
+    "ipatool-2.1.2-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2023-05-29T18:33:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.1",
+   "assets": [
+    "ipatool-2.1.1-linux-amd64.tar.gz",
+    "ipatool-2.1.1-linux-arm64.tar.gz",
+    "ipatool-2.1.1-macos-amd64.tar.gz",
+    "ipatool-2.1.1-macos-arm64.tar.gz",
+    "ipatool-2.1.1-windows-amd64.tar.gz",
+    "ipatool-2.1.1-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2023-05-29T13:30:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.1.0",
+   "assets": [
+    "ipatool-2.1.0-linux-amd64.tar.gz",
+    "ipatool-2.1.0-linux-arm64.tar.gz",
+    "ipatool-2.1.0-macos-amd64.tar.gz",
+    "ipatool-2.1.0-macos-arm64.tar.gz",
+    "ipatool-2.1.0-windows-amd64.tar.gz",
+    "ipatool-2.1.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.3",
+   "name": "v2.0.3",
+   "published_at": "2023-04-08T21:27:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.3",
+   "assets": [
+    "ipatool-2.0.3-linux-amd64.tar.gz",
+    "ipatool-2.0.3-linux-arm64.tar.gz",
+    "ipatool-2.0.3-macos-amd64.tar.gz",
+    "ipatool-2.0.3-macos-arm64.tar.gz",
+    "ipatool-2.0.3-windows-amd64.tar.gz",
+    "ipatool-2.0.3-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.2",
+   "name": "v2.0.2",
+   "published_at": "2023-01-23T20:06:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.2",
+   "assets": [
+    "ipatool-2.0.2-linux-amd64.tar.gz",
+    "ipatool-2.0.2-linux-arm64.tar.gz",
+    "ipatool-2.0.2-macos-amd64.tar.gz",
+    "ipatool-2.0.2-macos-arm64.tar.gz",
+    "ipatool-2.0.2-windows-amd64.tar.gz",
+    "ipatool-2.0.2-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "v2.0.1",
+   "published_at": "2023-01-06T22:04:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.1",
+   "assets": [
+    "ipatool-2.0.1-linux-amd64.tar.gz",
+    "ipatool-2.0.1-linux-arm64.tar.gz",
+    "ipatool-2.0.1-macos-amd64.tar.gz",
+    "ipatool-2.0.1-macos-arm64.tar.gz",
+    "ipatool-2.0.1-windows-amd64.tar.gz",
+    "ipatool-2.0.1-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2022-12-08T18:55:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.0",
+   "assets": [
+    "ipatool-2.0.0-linux-amd64.tar.gz",
+    "ipatool-2.0.0-linux-arm64.tar.gz",
+    "ipatool-2.0.0-macos-amd64.tar.gz",
+    "ipatool-2.0.0-macos-arm64.tar.gz",
+    "ipatool-2.0.0-windows-amd64.tar.gz",
+    "ipatool-2.0.0-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0-rc.4",
+   "name": "v2.0.0-rc.4",
+   "published_at": "2022-12-07T23:22:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.0-rc.4",
+   "assets": [
+    "ipatool-2.0.0-rc.4-linux-amd64.tar.gz",
+    "ipatool-2.0.0-rc.4-linux-arm64.tar.gz",
+    "ipatool-2.0.0-rc.4-macos-amd64.tar.gz",
+    "ipatool-2.0.0-rc.4-macos-arm64.tar.gz",
+    "ipatool-2.0.0-rc.4-windows-amd64.tar.gz",
+    "ipatool-2.0.0-rc.4-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0-rc.3",
+   "name": "v2.0.0-rc.3",
+   "published_at": "2022-12-07T17:49:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.0-rc.3",
+   "assets": [
+    "ipatool-2.0.0-rc.3-linux-amd64.tar.gz",
+    "ipatool-2.0.0-rc.3-linux-arm64.tar.gz",
+    "ipatool-2.0.0-rc.3-macos-amd64.tar.gz",
+    "ipatool-2.0.0-rc.3-macos-arm64.tar.gz",
+    "ipatool-2.0.0-rc.3-windows-amd64.tar.gz",
+    "ipatool-2.0.0-rc.3-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0-rc.2",
+   "name": "v2.0.0-rc.2",
+   "published_at": "2022-12-05T22:05:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.0-rc.2",
+   "assets": [
+    "ipatool-2.0.0-rc.2-linux-amd64.tar.gz",
+    "ipatool-2.0.0-rc.2-linux-arm64.tar.gz",
+    "ipatool-2.0.0-rc.2-macos-amd64.tar.gz",
+    "ipatool-2.0.0-rc.2-macos-arm64.tar.gz",
+    "ipatool-2.0.0-rc.2-windows-amd64.tar.gz",
+    "ipatool-2.0.0-rc.2-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0-rc.1",
+   "name": "v2.0.0-rc.1",
+   "published_at": "2022-12-05T21:09:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v2.0.0-rc.1",
+   "assets": [
+    "ipatool-2.0.0-rc.1-linux-amd64.tar.gz",
+    "ipatool-2.0.0-rc.1-linux-arm64.tar.gz",
+    "ipatool-2.0.0-rc.1-macos-amd64.tar.gz",
+    "ipatool-2.0.0-rc.1-macos-arm64.tar.gz",
+    "ipatool-2.0.0-rc.1-windows-amd64.tar.gz",
+    "ipatool-2.0.0-rc.1-windows-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.4",
+   "name": "v1.1.4",
+   "published_at": "2022-07-03T14:44:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v1.1.4",
+   "assets": [
+    "ipatool-ios-v1.1.4.zip",
+    "ipatool-macos-v1.1.4.zip"
+   ],
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.3",
+   "name": "v1.1.3",
+   "published_at": "2022-07-02T22:02:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v1.1.3",
+   "assets": [
+    "ipatool-ios-v1.1.3.zip",
+    "ipatool-macos-v1.1.3.zip"
+   ],
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "v1.1.2",
+   "published_at": "2022-06-17T20:45:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v1.1.2",
+   "assets": [
+    "ipatool-ios-v1.1.2.zip",
+    "ipatool-macos-v1.1.2.zip"
+   ],
+   "platforms": [
+    "ios",
+    "macos"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.1.1",
+   "name": "v1.1.1",
+   "published_at": "2022-05-29T12:24:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/majd/ipatool/releases/tag/v1.1.1",
+   "assets": [
+    "ipatool-v1.1.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2022-05-29T12:24:14Z",
+ "assets_count": 167,
+ "total_downloads": 253341,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "ios",
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "ios": [
+   "tar.gz",
+   "zip"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz",
+   "zip"
+  ],
+  "windows": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "ios": [
+   "arm64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-11T23:37:55Z",
+ "latest_release": {
+  "tag": "v2.8.1",
+  "name": "v2.8.1",
+  "published_at": "2026-11-11T23:37:55Z",
+  "prerelease": false,
+  "url": "https://github.com/majd/ipatool/releases/tag/v2.8.1",
+  "assets": [
+   {
+    "name": "ipatool-2.8.1-ios-arm64.tar.gz",
+    "size": 17897592,
+    "downloads": 1662,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-ios-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "ios"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-ios-arm64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 178,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-ios-arm64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-linux-amd64.tar.gz",
+    "size": 25760341,
+    "downloads": 3418,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-linux-amd64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 854,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-amd64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-linux-arm64.tar.gz",
+    "size": 24183602,
+    "downloads": 580,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-linux-arm64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 154,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-linux-arm64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-macos-amd64.tar.gz",
+    "size": 27449062,
+    "downloads": 1290,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-macos-amd64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 247,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-amd64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-macos-arm64.tar.gz",
+    "size": 26072820,
+    "downloads": 4349,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-macos-arm64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 975,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-macos-arm64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-windows-amd64.tar.gz",
+    "size": 26928609,
+    "downloads": 9078,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-windows-amd64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 1453,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-amd64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ipatool-2.8.1-windows-arm64.tar.gz",
+    "size": 25280572,
+    "downloads": 981,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ipatool-2.8.1-windows-arm64.tar.gz.sha256sum",
+    "size": 65,
+    "downloads": 192,
+    "url": "https://github.com/majd/ipatool/releases/download/v2.8.1/ipatool-2.8.1-windows-arm64.tar.gz.sha256sum",
+    "kind": "checksum",
+    "format": "sha256sum",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

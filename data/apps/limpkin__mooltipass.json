@@ -1,0 +1,435 @@
+{
+ "slug": "limpkin-mooltipass",
+ "id": "limpkin/mooltipass",
+ "name": "mooltipass",
+ "repo_name": "mooltipass",
+ "owner": "limpkin",
+ "description": "Github repository dedicated to the mooltipass project",
+ "homepage": "https://www.themooltipass.com",
+ "repo_url": "https://github.com/limpkin/mooltipass",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/6170291?v=4",
+ "icon_url": "https://github.com/limpkin.png?size=200",
+ "stars": 532,
+ "forks": 109,
+ "watchers": 62,
+ "open_issues": 43,
+ "language": "C",
+ "license": "",
+ "topics": [
+  "password-keeper",
+  "password-manager",
+  "passwords",
+  "security"
+ ],
+ "tags": [
+  "password-keeper",
+  "password-manager",
+  "passwords",
+  "security"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2013-12-12T14:09:05Z",
+ "updated_at": "2026-11-19T19:07:10Z",
+ "pushed_at": "2024-10-04T06:56:03Z",
+ "releases": [
+  {
+   "tag": "v1.2_mini",
+   "name": "Mooltipass Mini v1.2 Final Firmware for Kickstarter Units",
+   "published_at": "2016-12-18T21:01:02Z",
+   "created_at": "2016-12-18T11:19:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v1.2_mini",
+   "body": "V1.2: - added option to display security hashes to the user before and after card unlock (configurable by settings) - adding an \"_unlock_\" service to enable computer lock/unlock feature (configurable by settings) - added function to randomize the PIN displayed upon card insertion (configurable by settings) - added a \"user db change number\" updated upon db changes, to make sync notifications - read card login/password commands replaced with a single read credentials one - added new command to know how many free slots for new users there are - handleSmartcardRemoved() call at the end of user erase routine - do not prompt for change password when adding new credential - mini: implemented click + scroll for faster cred. browsing - added \"SE\" to vendor id string, required by USB spec - changed USB keyboard Usage Maximum to allow win key - allowing by default credentials cancel requests - copying CPZ during card cloning process - display flip based on accelerometer - USB command to lock the mini - get/set description commands - back functionality on mini",
+   "assets": [
+    {
+     "name": "Mooltipass_KS_Units_8Mb.hex",
+     "size": 80637,
+     "downloads": 116,
+     "url": "https://github.com/limpkin/mooltipass/releases/download/v1.2_mini/Mooltipass_KS_Units_8Mb.hex",
+     "kind": "metadata",
+     "format": "hex",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Mooltipass_PreProd_Units_4Mb.hex",
+     "size": 80637,
+     "downloads": 66,
+     "url": "https://github.com/limpkin/mooltipass/releases/download/v1.2_mini/Mooltipass_PreProd_Units_4Mb.hex",
+     "kind": "metadata",
+     "format": "hex",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.1_main",
+   "name": "Mooltipass Standard v1.1 Firmware Update",
+   "published_at": "2016-05-28T21:59:08Z",
+   "created_at": "2016-05-28T21:49:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v1.1_main",
+   "body": "V1.1: post-indiegogo firmware get description command fixed user request cancelling bug add adjustable delay after manual typing mini: parameter in eeprom to control brightness updating date created/used field on child node update removed left out pixels in login menu (tiny bug) boolean in eeprom to prevent credentials LUT populating allow the get_login command to already specify the login allow pin entering from usb after user approval, last resort for broken screens eeprom values to allow customization of key sent after login AND password manual entry in card ISR, do not call handleSmartcardRemoved() but removeFunctionSMC() & clearSmartCardInsertedUnlocked() to only set protection bools (aes state reset in main())",
+   "assets": [
+    {
+     "name": "Mooltipass.hex",
+     "size": 80666,
+     "downloads": 62,
+     "url": "https://github.com/limpkin/mooltipass/releases/download/v1.1_main/Mooltipass.hex",
+     "kind": "metadata",
+     "format": "hex",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1_final",
+   "name": "final v1 release for crowdfunding campaign units",
+   "published_at": "2015-05-21T20:27:54Z",
+   "created_at": "2015-05-21T20:15:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v1_final",
+   "body": "Attached files for crowdfunding campaign units only!",
+   "assets": [
+    {
+     "name": "bundle_tutorial.img",
+     "size": 54223,
+     "downloads": 44,
+     "url": "https://github.com/limpkin/mooltipass/releases/download/v1_final/bundle_tutorial.img",
+     "kind": "disk_image",
+     "format": "img",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "final_fw.hex",
+     "size": 92173,
+     "downloads": 35,
+     "url": "https://github.com/limpkin/mooltipass/releases/download/v1_final/final_fw.hex",
+     "kind": "metadata",
+     "format": "hex",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1",
+   "name": "V1 release",
+   "published_at": "2015-05-12T21:01:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v1",
+   "assets": [
+    "bundle.img",
+    "bundle_tutorial.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "RC6",
+   "name": "RC6 Release",
+   "published_at": "2015-05-04T23:48:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC6",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "RC5",
+   "name": "RC5 Release",
+   "published_at": "2015-04-29T12:07:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "RC4",
+   "name": "RC4 Release",
+   "published_at": "2015-04-22T21:03:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC4",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "RC3",
+   "name": "RC3 release",
+   "published_at": "2015-04-14T18:30:16Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC3",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "RC2",
+   "name": "RC2 Release",
+   "published_at": "2015-04-11T19:00:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "RC1",
+   "name": "RC1 Release",
+   "published_at": "2015-04-09T20:50:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/RC1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.91",
+   "name": "v0.91 release",
+   "published_at": "2015-03-31T16:40:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.91",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8",
+   "name": "v0.8 release",
+   "published_at": "2015-03-21T17:31:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.8",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7",
+   "name": "v0.7 release",
+   "published_at": "2015-01-25T11:01:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.7",
+   "assets": [
+    "bundle.img"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "img"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.6.1",
+   "name": "v0.6 correct release",
+   "published_at": "2014-10-22T15:07:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.6.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.6",
+   "name": "v0.6 release",
+   "published_at": "2014-10-22T15:00:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.5",
+   "name": "v0.5 release",
+   "published_at": "2014-09-27T16:15:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.4",
+   "name": "v0.4 preview",
+   "published_at": "2014-09-11T23:14:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.3",
+   "name": "v0.3 release",
+   "published_at": "2014-09-04T18:24:53Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "pre v0.3 release",
+   "published_at": "2014-09-04T18:11:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.2.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.1",
+   "name": "Version 0.1 release",
+   "published_at": "2014-08-17T23:04:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/limpkin/mooltipass/releases/tag/v0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 20,
+ "first_release_at": "2014-08-17T23:04:21Z",
+ "assets_count": 9,
+ "total_downloads": 280,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "img"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "img"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2015-05-21T20:27:54Z",
+ "latest_release": {
+  "tag": "v1_final",
+  "name": "final v1 release for crowdfunding campaign units",
+  "published_at": "2015-05-21T20:27:54Z",
+  "prerelease": false,
+  "url": "https://github.com/limpkin/mooltipass/releases/tag/v1_final",
+  "assets": [
+   {
+    "name": "bundle_tutorial.img",
+    "size": 54223,
+    "downloads": 44,
+    "url": "https://github.com/limpkin/mooltipass/releases/download/v1_final/bundle_tutorial.img",
+    "kind": "disk_image",
+    "format": "img",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "final_fw.hex",
+    "size": 92173,
+    "downloads": 35,
+    "url": "https://github.com/limpkin/mooltipass/releases/download/v1_final/final_fw.hex",
+    "kind": "metadata",
+    "format": "hex",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

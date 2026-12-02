@@ -1,0 +1,308 @@
+{
+ "slug": "google-bindiff",
+ "id": "google/bindiff",
+ "name": "bindiff",
+ "repo_name": "bindiff",
+ "owner": "google",
+ "description": "Quickly find differences and similarities in disassembled code",
+ "homepage": "https://zynamics.com/bindiff.html",
+ "repo_url": "https://github.com/google/bindiff",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+ "icon_url": "https://github.com/google.png?size=200",
+ "stars": 3258,
+ "forks": 248,
+ "watchers": 34,
+ "open_issues": 55,
+ "language": "Java",
+ "license": "Apache-2.0",
+ "topics": [
+  "bindiff",
+  "binexport",
+  "c-plus-plus",
+  "diffing",
+  "ida-plugin",
+  "ida-pro",
+  "java",
+  "program-analysis",
+  "program-differencing",
+  "reverse-engineering",
+  "vxsig"
+ ],
+ "tags": [
+  "bindiff",
+  "binexport",
+  "c-plus-plus",
+  "diffing",
+  "ida-plugin",
+  "ida-pro",
+  "java",
+  "program-analysis",
+  "program-differencing",
+  "reverse-engineering",
+  "vxsig"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2023-09-20T06:41:55Z",
+ "updated_at": "2026-12-01T21:10:43Z",
+ "pushed_at": "2026-11-26T14:35:57Z",
+ "releases": [
+  {
+   "tag": "v8",
+   "name": "BinDiff 8 Open Source",
+   "published_at": "2023-09-25T08:12:54Z",
+   "created_at": "2023-09-25T07:50:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/google/bindiff/releases/tag/v8",
+   "body": "**BinDiff is now open source!!** 🥳 This is a snapshot release with the changes from version 7. Follow https://github.com/cblichmann/bindiff for experiments and changes that may be merged into `main` later. * IDA: Support IDA Pro 8.3, minimum required version is 8.0 * IDA: Replace obsolete input type `A` in \"Import symbols and Comments\" dialog * IDA: More robust handling of functions without names * Binary Ninja: Support current stable release 3.5 (\"Coruscant\") * Windows: Delay-load `dbghlp.dll` so that WinDbg debugging works as expected * Command line differ: Add option to just produce similarity scores, but no actual `.BinDiff` files * Internal changes to remove C++ exceptions in code * Fix a memory leak using the SQLite database class * Use faster Abseil maps in differ engine * Increased cut-off values for discarding large functions in BinExport * Includes BinExport @ [f908beb](https://github.com/google/binexport/tree/v12-20230925-bindiff8) This release is brought to you by [AdmVonSchneider](https://twitter.com/AdmVonSchneider). Special thanks to everyone involved making this possible! Shout out to [Halvar Flake](https://twitter.com/halvarflake), [BuschnicK](https://twitter.com/…",
+   "assets": [
+    {
+     "name": "BinDiff8.dmg",
+     "size": 97465630,
+     "downloads": 10105,
+     "url": "https://github.com/google/bindiff/releases/download/v8/BinDiff8.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff8.msi",
+     "size": 72237056,
+     "downloads": 122462,
+     "url": "https://github.com/google/bindiff/releases/download/v8/bindiff8.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff_8_amd64.deb",
+     "size": 62663460,
+     "downloads": 16499,
+     "url": "https://github.com/google/bindiff/releases/download/v8/bindiff_8_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff_8_amd64.deb.asc",
+     "size": 819,
+     "downloads": 3224,
+     "url": "https://github.com/google/bindiff/releases/download/v8/bindiff_8_amd64.deb.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v7",
+   "name": "BinDiff 7",
+   "published_at": "2023-09-20T16:16:55Z",
+   "created_at": "2023-09-20T16:09:59Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/google/bindiff/releases/tag/v7",
+   "body": "* IDA: Support IDA Pro 7.6 SP1, minimum required version is still 7.4 * Ghidra: The BinExport Ghidra extension is now included in the package. This is still considered beta and will require to manually export files from Ghidra in order to bindiff them. * Binary Ninja: A BinExport plugin for Binary Ninja is included. This is still considered beta. Use the third-party [BD Viewer](https://github.com/PistonMiner/binaryninja-bindiff-viewer) or export manually to bindiff files. * Function names are now exported in `.BinDiff` result files, making post-processing easier * Improved speed in native BinExport plugins. Exporting from IDA Pro and Binary Ninja is up to 30% faster compared to BinDiff 6. * User interface: Shipping with updated Java runtime based on JDK 16 on all platforms, including Linux * User interface: Better HiDPI support on all platforms * Installation packages: disassembler plugins are now symlinked into per-user plugin directories instead of being copied into the target disassembler installation. * User configuration now uses JSON format, making future changes easier and fixes some long-standing serialization issues. * macOS: Notarized binaries/package compatible with mac…",
+   "assets": [
+    {
+     "name": "BinDiff7.dmg",
+     "size": 93705631,
+     "downloads": 358,
+     "url": "https://github.com/google/bindiff/releases/download/v7/BinDiff7.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff7.msi",
+     "size": 70463488,
+     "downloads": 3712,
+     "url": "https://github.com/google/bindiff/releases/download/v7/bindiff7.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff_7_amd64.deb",
+     "size": 62739338,
+     "downloads": 468,
+     "url": "https://github.com/google/bindiff/releases/download/v7/bindiff_7_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bindiff_7_amd64.deb.asc",
+     "size": 819,
+     "downloads": 68,
+     "url": "https://github.com/google/bindiff/releases/download/v7/bindiff_7_amd64.deb.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 3
+  }
+ ],
+ "releases_count": 2,
+ "first_release_at": "2023-09-20T16:16:55Z",
+ "assets_count": 6,
+ "total_downloads": 153604,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "deb",
+  "dmg",
+  "msi"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2023-09-25T08:12:54Z",
+ "latest_release": {
+  "tag": "v8",
+  "name": "BinDiff 8 Open Source",
+  "published_at": "2023-09-25T08:12:54Z",
+  "prerelease": false,
+  "url": "https://github.com/google/bindiff/releases/tag/v8",
+  "assets": [
+   {
+    "name": "BinDiff8.dmg",
+    "size": 97465630,
+    "downloads": 10105,
+    "url": "https://github.com/google/bindiff/releases/download/v8/BinDiff8.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "bindiff8.msi",
+    "size": 72237056,
+    "downloads": 122462,
+    "url": "https://github.com/google/bindiff/releases/download/v8/bindiff8.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "bindiff_8_amd64.deb",
+    "size": 62663460,
+    "downloads": 16499,
+    "url": "https://github.com/google/bindiff/releases/download/v8/bindiff_8_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "bindiff_8_amd64.deb.asc",
+    "size": 819,
+    "downloads": 3224,
+    "url": "https://github.com/google/bindiff/releases/download/v8/bindiff_8_amd64.deb.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

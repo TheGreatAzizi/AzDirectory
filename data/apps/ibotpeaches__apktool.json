@@ -1,0 +1,634 @@
+{
+ "slug": "ibotpeaches-apktool",
+ "id": "iBotPeaches/Apktool",
+ "name": "Apktool",
+ "repo_name": "Apktool",
+ "owner": "iBotPeaches",
+ "description": "A tool for reverse engineering Android apk files",
+ "homepage": "https://apktool.org",
+ "repo_url": "https://github.com/iBotPeaches/Apktool",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/611784?v=4",
+ "icon_url": "https://github.com/iBotPeaches.png?size=200",
+ "stars": 27450,
+ "forks": 4284,
+ "watchers": 675,
+ "open_issues": 78,
+ "language": "Java",
+ "license": "Apache-2.0",
+ "topics": [
+  "9patch",
+  "android",
+  "apk",
+  "apktool",
+  "arsc",
+  "reverse-engineering"
+ ],
+ "tags": [
+  "9patch",
+  "android",
+  "apk",
+  "apktool",
+  "arsc",
+  "reverse-engineering"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2012-03-19T17:46:53Z",
+ "updated_at": "2026-12-02T15:45:04Z",
+ "pushed_at": "2026-12-01T15:44:58Z",
+ "releases": [
+  {
+   "tag": "v3.0.3",
+   "name": "v3.0.3",
+   "published_at": "2026-07-20T10:37:54Z",
+   "created_at": "2026-07-19T16:39:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.3",
+   "body": "## What's Changed * build(deps): bump commons-io:commons-io from 2.21.0 to 2.22.0 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4133 * build(deps): bump com.google.guava:guava from 33.5.0-jre to 33.6.0-jre by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4131 * chore: sanity check yaml + getters for ResConfig by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4135 * Optimize ResStringPool by @X1nto in https://github.com/iBotPeaches/Apktool/pull/4138 * Fix \"android:* not found\" errors by @Sleeeee in https://github.com/iBotPeaches/Apktool/pull/4137 * fix: support empty value for zero flags by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4140 * chore: convert tests to xpath by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4141 * build(deps): bump org.xmlunit:xmlunit-legacy from 2.11.0 to 2.12.0 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4146 * build(deps): bump gradle/actions from 6.1.0 to 6.2.0 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4149 * build(deps): bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4…",
+   "assets": [
+    {
+     "name": "apktool_3.0.3.jar",
+     "size": 15478013,
+     "downloads": 554952,
+     "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "v3.0.2",
+   "published_at": "2026-04-19T11:59:55Z",
+   "created_at": "2026-04-19T11:00:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.2",
+   "body": "## What's Changed * fix: use item tags for incompatible formats by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4097 * build(deps): bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4100 * build(deps): bump gradle/actions from 5.0.1 to 5.0.2 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4101 * ApkDecoder: allow getting ApkInfo after decode by @amartinz in https://github.com/iBotPeaches/Apktool/pull/4106 * fix: validate type names by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4113 * Fix slow resources.arsc decoding by @X1nto in https://github.com/iBotPeaches/Apktool/pull/4115 * build(deps): bump gradle/actions from 5.0.2 to 6.1.0 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4114 * fix: slow binary XML decoding by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4116 * build(deps): bump com.android.tools:r8 from 9.0.32 to 9.1.31 by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/4109 * chore: internalize buffering by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/4117 * Fix build output jar naming to use undersco…",
+   "assets": [
+    {
+     "name": "apktool_3.0.2.jar",
+     "size": 15476804,
+     "downloads": 147672,
+     "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.2/apktool_3.0.2.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "v3.0.1",
+   "published_at": "2026-02-22T22:17:50Z",
+   "created_at": "2026-02-22T22:02:20Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.1",
+   "body": "> [!IMPORTANT] > v3.0.0 was pulled due to missing .jar file on GitHub publish, which prevented Brew publish from working. v3.0.1 is identical to v3.0.0. ## What's Changed * [v3] build: start new dev cycle (3.0.0-SNAPSHOT) by @iBotPeaches in https://github.com/iBotPeaches/Apktool/pull/3882 * [v3] Remove aapt1 testing by @iBotPeaches in https://github.com/iBotPeaches/Apktool/pull/3883 * refactor: Apktool Remastered by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/3885 * organize: classes by context by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/3886 * refactor: ResChunkPullParser + BinaryDataInputStream by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/3888 * optimize: performance and sanity by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/3890 * Fix: correct bad Windows aapt2 builds by @iBotPeaches in https://github.com/iBotPeaches/Apktool/pull/3992 * fix: improve ResAttribute value formatting by @IgorEisberg in https://github.com/iBotPeaches/Apktool/pull/3994 * build(deps): bump com.google.guava:guava from 33.4.8-jre to 33.5.0-jre by @dependabot[bot] in https://github.com/iBotPeaches/Apktool/pull/3990 * chore: shorten versio…",
+   "assets": [
+    {
+     "name": "apktool_3.0.1.jar",
+     "size": 15479058,
+     "downloads": 91938,
+     "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.1/apktool_3.0.1.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.12.1",
+   "name": "v2.12.1",
+   "published_at": "2025-09-18T01:09:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.12.1",
+   "assets": [
+    "apktool_2.12.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.12.0",
+   "name": "v2.12.0",
+   "published_at": "2025-07-06T11:19:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.12.0",
+   "assets": [
+    "apktool_2.12.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.11.1",
+   "name": "v2.11.1",
+   "published_at": "2025-03-11T00:26:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.11.1",
+   "assets": [
+    "apktool_2.11.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.11.0",
+   "name": "v2.11.0",
+   "published_at": "2025-01-15T02:07:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.11.0",
+   "assets": [
+    "apktool_2.11.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.10.0",
+   "name": "v2.10.0",
+   "published_at": "2024-09-17T11:06:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.10.0",
+   "assets": [
+    "apktool_2.10.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.3",
+   "name": "v2.9.3",
+   "published_at": "2024-01-20T12:23:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.9.3",
+   "assets": [
+    "apktool_2.9.3.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.2",
+   "name": "v2.9.2",
+   "published_at": "2024-01-05T12:28:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.9.2",
+   "assets": [
+    "apktool_2.9.2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.1",
+   "name": "v2.9.1",
+   "published_at": "2023-12-06T11:54:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.9.1",
+   "assets": [
+    "apktool_2.9.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "v2.9.0",
+   "published_at": "2023-10-08T18:14:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.9.0",
+   "assets": [
+    "apktool_2.9.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.1",
+   "name": "v2.8.1",
+   "published_at": "2023-07-22T17:49:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.8.1",
+   "assets": [
+    "apktool_2.8.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "v2.8.0",
+   "published_at": "2023-07-17T10:10:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.8.0",
+   "assets": [
+    "apktool_2.8.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "v2.7.0",
+   "published_at": "2022-11-24T16:19:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.7.0",
+   "assets": [
+    "apktool_2.7.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "v2.6.1",
+   "published_at": "2022-02-26T17:47:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.6.1",
+   "assets": [
+    "apktool_2.6.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "Apktool v2.6.0",
+   "published_at": "2021-09-02T11:15:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.6.0",
+   "assets": [
+    "apktool_2.6.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "Apktool v2.5.0",
+   "published_at": "2020-12-02T11:46:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.5.0",
+   "assets": [
+    "apktool_2.5.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "Apktool v2.4.1",
+   "published_at": "2019-11-29T23:24:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.4.1",
+   "assets": [
+    "apktool_2.4.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "Apktool v2.4.0",
+   "published_at": "2019-03-03T11:32:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.4.0",
+   "assets": [
+    "apktool_2.4.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.4",
+   "name": "Apktool v2.3.4",
+   "published_at": "2018-09-05T23:49:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.3.4",
+   "assets": [
+    "apktool_2.3.4.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.3",
+   "name": "Apktool v2.3.3",
+   "published_at": "2018-04-26T16:15:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.3.3",
+   "assets": [
+    "apktool_2.3.3.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.2",
+   "name": "Apktool v2.3.2",
+   "published_at": "2018-04-07T20:24:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.3.2",
+   "assets": [
+    "apktool_2.3.2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "Apktool v2.3.1",
+   "published_at": "2017-12-26T12:55:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.3.1",
+   "assets": [
+    "apktool_2.3.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "Apktool v2.3.0",
+   "published_at": "2017-09-28T12:04:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.3.0",
+   "assets": [
+    "apktool_2.3.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.2.4",
+   "name": "Apktool v2.2.4",
+   "published_at": "2017-07-29T19:13:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.2.4",
+   "assets": [
+    "apktool_2.2.4.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.2.3",
+   "name": "Apktool v2.2.3",
+   "published_at": "2017-06-13T11:34:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.2.3",
+   "assets": [
+    "apktool_2.2.3.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "Apktool v2.2.2",
+   "published_at": "2017-01-23T12:54:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.2.2",
+   "assets": [
+    "apktool_2.2.2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.3",
+   "name": "v2.0.3",
+   "published_at": "2017-01-22T17:10:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "Apktool v2.2.1",
+   "published_at": "2016-10-18T13:23:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/iBotPeaches/Apktool/releases/tag/v2.2.1",
+   "assets": [
+    "apktool_2.2.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2016-10-18T13:23:20Z",
+ "assets_count": 29,
+ "total_downloads": 3994939,
+ "platforms": [
+  "java"
+ ],
+ "formats": [
+  "jar"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "java": [
+   "jar"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-07-20T10:37:54Z",
+ "latest_release": {
+  "tag": "v3.0.3",
+  "name": "v3.0.3",
+  "published_at": "2026-07-20T10:37:54Z",
+  "prerelease": false,
+  "url": "https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.3",
+  "assets": [
+   {
+    "name": "apktool_3.0.3.jar",
+    "size": 15478013,
+    "downloads": 554952,
+    "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

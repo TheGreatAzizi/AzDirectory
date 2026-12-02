@@ -1,0 +1,3521 @@
+{
+ "slug": "pwndbg-pwndbg",
+ "id": "pwndbg/pwndbg",
+ "name": "pwndbg",
+ "repo_name": "pwndbg",
+ "owner": "pwndbg",
+ "description": "Exploit Development and Reverse Engineering with GDB & LLDB Made Easy",
+ "homepage": "https://pwndbg.re/",
+ "repo_url": "https://github.com/pwndbg/pwndbg",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/19614813?v=4",
+ "icon_url": "https://github.com/pwndbg.png?size=200",
+ "stars": 11272,
+ "forks": 1342,
+ "watchers": 128,
+ "open_issues": 211,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "binary-ninja",
+  "capture-the-flag",
+  "ctf",
+  "debugging",
+  "disassembler",
+  "exploit-development",
+  "gdb",
+  "gef",
+  "hacking-tool",
+  "ida-pro",
+  "linux",
+  "lldb",
+  "low-level",
+  "malware-analysis",
+  "pwnable",
+  "pwndbg",
+  "python",
+  "reverse-engineering"
+ ],
+ "tags": [
+  "binary-ninja",
+  "capture-the-flag",
+  "ctf",
+  "debugging",
+  "disassembler",
+  "exploit-development",
+  "gdb",
+  "gef",
+  "hacking-tool",
+  "ida-pro",
+  "linux",
+  "lldb",
+  "low-level",
+  "malware-analysis",
+  "pwnable",
+  "pwndbg",
+  "python",
+  "reverse-engineering"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2015-02-22T21:35:19Z",
+ "updated_at": "2026-12-02T14:22:54Z",
+ "pushed_at": "2026-12-02T01:56:56Z",
+ "releases": [
+  {
+   "tag": "2026.10.28",
+   "name": "2026.10.28",
+   "published_at": "2026-10-28T22:03:41Z",
+   "created_at": "2026-10-28T20:04:48Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.10.28",
+   "body": "_This is a hotfix release for the [2026.10.22](https://github.com/pwndbg/pwndbg/releases/tag/2026.10.22) release._ **This release fixes Pwndbg for LLDB, which did not start at all in 2026.10.22 portable builds.** If you installed `pwndbg-lldb` 2026.10.22 (via the install script, Homebrew, or the release packages and tarballs), please upgrade. Pwndbg for GDB was not affected. It also brings a few fixes to the `spray`, `hexdump` and `try-free` commands. Thanks to everyone who reported the issue and contributed! Please [sponsor us at Pwndbg](https://github.com/sponsors/pwndbg) so we can keep improving it! -- We can give you a talk about Pwndbg too! ---- ## Quick install Install Pwndbg portable on Linux or macOS (choose one line for GDB or LLDB): ```sh curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-gdb curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-lldb ``` Homebrew package (macOS only; choose one line for GDB or LLDB): ```sh brew install pwndbg/tap/pwndbg-gdb # only allows for remote debugging of ELFs brew install pwndbg/tap/pwndbg-lldb ``` Nix package manager (Linux/macOS; choose one line for GDB or LLDB…",
+   "assets": [
+    {
+     "name": "pwndbg-2026.10.28-1-aarch64.pkg.tar.zst",
+     "size": 159821744,
+     "downloads": 59,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.10.28-1-x86_64.pkg.tar.zst",
+     "size": 162264038,
+     "downloads": 85,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.10.28-1.aarch64.rpm",
+     "size": 184584190,
+     "downloads": 52,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-2026.10.28-1.x86_64.rpm",
+     "size": 187369133,
+     "downloads": 101,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.28-1-aarch64.pkg.tar.zst",
+     "size": 212682528,
+     "downloads": 46,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.28-1-x86_64.pkg.tar.zst",
+     "size": 216229805,
+     "downloads": 51,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.28-1.aarch64.rpm",
+     "size": 242981526,
+     "downloads": 44,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.28-1.x86_64.rpm",
+     "size": 246273507,
+     "downloads": 64,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_aarch64.apk",
+     "size": 241063304,
+     "downloads": 99,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_amd64.deb",
+     "size": 234800902,
+     "downloads": 389,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_arm64-portable.tar.xz",
+     "size": 140484704,
+     "downloads": 59,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_arm64.deb",
+     "size": 233011066,
+     "downloads": 58,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_armv7-portable.tar.xz",
+     "size": 140395188,
+     "downloads": 46,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_loongarch64-portable.tar.xz",
+     "size": 93816536,
+     "downloads": 44,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_macos_amd64-portable.tar.xz",
+     "size": 143630916,
+     "downloads": 66,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_macos_arm64-portable.tar.xz",
+     "size": 132389580,
+     "downloads": 362,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_powerpc64le-portable.tar.xz",
+     "size": 163805952,
+     "downloads": 44,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_riscv64-portable.tar.xz",
+     "size": 166568408,
+     "downloads": 44,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_s390x-portable.tar.xz",
+     "size": 149446252,
+     "downloads": 47,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_x86_32-portable.tar.xz",
+     "size": 156347340,
+     "downloads": 60,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_x86_64-portable.tar.xz",
+     "size": 147995840,
+     "downloads": 431,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.28_x86_64.apk",
+     "size": 244410519,
+     "downloads": 67,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.28_aarch64.apk",
+     "size": 182832261,
+     "downloads": 45,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.28_amd64.deb",
+     "size": 177829482,
+     "downloads": 1864,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.28_arm64-portable.tar.xz",
+     "size": 106196048,
+     "downloads": 361,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_arm64.deb",
+     "size": 176062076,
+     "downloads": 281,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.28_armv7-portable.tar.xz",
+     "size": 105560348,
+     "downloads": 50,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_loongarch64-portable.tar.xz",
+     "size": 58099812,
+     "downloads": 47,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_macos_amd64-portable.tar.xz",
+     "size": 108922632,
+     "downloads": 74,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_macos_arm64-portable.tar.xz",
+     "size": 102252632,
+     "downloads": 329,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_powerpc64le-portable.tar.xz",
+     "size": 113739800,
+     "downloads": 52,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_riscv64-portable.tar.xz",
+     "size": 116355880,
+     "downloads": 40,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_s390x-portable.tar.xz",
+     "size": 114408916,
+     "downloads": 39,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_x86_32-portable.tar.xz",
+     "size": 116551168,
+     "downloads": 50,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_x86_64-portable.tar.xz",
+     "size": 110905720,
+     "downloads": 4748,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.28_x86_64.apk",
+     "size": 185625477,
+     "downloads": 56,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "2026.10.22",
+   "name": "2026.10.22",
+   "published_at": "2026-10-22T11:26:07Z",
+   "created_at": "2026-10-21T13:57:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.10.22",
+   "body": "**This release brings support for m68k architecture and unknown architectures, better C++ symbols, expression support and guides ([debugging C++](https://pwndbg.re/dev/tutorials/debugging-cxx/), [symbol mangling](https://pwndbg.re/dev/tutorials/mangling/), [pretty printing](https://pwndbg.re/dev/tutorials/pretty-printing/)), `nearpc -o` showing opcode bytes, Android Bionic detection and libc information, Objective-C class inspection (`objc show-class` and `objc list-classes`), better glibc heap discovery, Linux kernel 7.0 SLUB sheaf and barn inspection, a new `setrlimit` command to set debugee' resource limits, displaying SIMD registers with `regs` command and more!** Screenshots and details below. Thanks to everyone who contributed! Please [sponsor us at Pwndbg](https://github.com/sponsors/pwndbg) so we can keep improving it! -- We can give you a talk about Pwndbg too! ---- ## Quick install Install Pwndbg portable on Linux or macOS (choose one line for GDB or LLDB): ```sh curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-gdb curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-lldb ``` Homebrew package (macOS…",
+   "assets": [
+    {
+     "name": "pwndbg-2026.10.22-1-aarch64.pkg.tar.zst",
+     "size": 159839287,
+     "downloads": 26,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-2026.10.22-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.10.22-1-x86_64.pkg.tar.zst",
+     "size": 162255571,
+     "downloads": 27,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-2026.10.22-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.10.22-1.aarch64.rpm",
+     "size": 184544892,
+     "downloads": 26,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-2026.10.22-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-2026.10.22-1.x86_64.rpm",
+     "size": 187420904,
+     "downloads": 36,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-2026.10.22-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.22-1-aarch64.pkg.tar.zst",
+     "size": 212713566,
+     "downloads": 36,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb-2026.10.22-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.22-1-x86_64.pkg.tar.zst",
+     "size": 216275196,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb-2026.10.22-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.22-1.aarch64.rpm",
+     "size": 242959789,
+     "downloads": 82,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb-2026.10.22-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.10.22-1.x86_64.rpm",
+     "size": 246179416,
+     "downloads": 29,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb-2026.10.22-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_aarch64.apk",
+     "size": 241020044,
+     "downloads": 30,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_amd64.deb",
+     "size": 234795648,
+     "downloads": 88,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_arm64-portable.tar.xz",
+     "size": 140837240,
+     "downloads": 25,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_arm64.deb",
+     "size": 233008940,
+     "downloads": 26,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_armv7-portable.tar.xz",
+     "size": 140476252,
+     "downloads": 18,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_loongarch64-portable.tar.xz",
+     "size": 92942140,
+     "downloads": 21,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_macos_amd64-portable.tar.xz",
+     "size": 143653152,
+     "downloads": 28,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_macos_arm64-portable.tar.xz",
+     "size": 132385204,
+     "downloads": 146,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_powerpc64le-portable.tar.xz",
+     "size": 163771052,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_riscv64-portable.tar.xz",
+     "size": 166961988,
+     "downloads": 17,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_s390x-portable.tar.xz",
+     "size": 150029468,
+     "downloads": 18,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_x86_32-portable.tar.xz",
+     "size": 156452164,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_x86_64-portable.tar.xz",
+     "size": 149743340,
+     "downloads": 124,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.10.22_x86_64.apk",
+     "size": 244430522,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg-lldb_2026.10.22_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.22_aarch64.apk",
+     "size": 182873621,
+     "downloads": 20,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.22_amd64.deb",
+     "size": 177829514,
+     "downloads": 286,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.22_arm64-portable.tar.xz",
+     "size": 106480500,
+     "downloads": 93,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_arm64.deb",
+     "size": 176062074,
+     "downloads": 31,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.10.22_armv7-portable.tar.xz",
+     "size": 105351208,
+     "downloads": 17,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_loongarch64-portable.tar.xz",
+     "size": 58781068,
+     "downloads": 18,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_macos_amd64-portable.tar.xz",
+     "size": 108930464,
+     "downloads": 24,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_macos_arm64-portable.tar.xz",
+     "size": 102248692,
+     "downloads": 160,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_powerpc64le-portable.tar.xz",
+     "size": 113806076,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_riscv64-portable.tar.xz",
+     "size": 116591756,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_s390x-portable.tar.xz",
+     "size": 114688100,
+     "downloads": 19,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_x86_32-portable.tar.xz",
+     "size": 116741832,
+     "downloads": 22,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_x86_64-portable.tar.xz",
+     "size": 113498652,
+     "downloads": 797,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.10.22_x86_64.apk",
+     "size": 185690557,
+     "downloads": 20,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.22/pwndbg_2026.10.22_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "2026.09.15",
+   "name": "2026.09.15",
+   "published_at": "2026-09-20T12:08:49Z",
+   "created_at": "2026-09-15T21:50:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.09.15",
+   "body": "**This release brings lots of disassembly improvements: backwards disassembly in context and `nearpc`, better indirect jumps display and `nearpc -f|--function` working without debugging symbols; new `stack-vis` command to visualize stack frames (similarly to `vis-heap-chunks`); emulation working with x64 kernels; `v2p`, `p2v` and `pageinfo` commands displaying full page info; LLDB and portable fixes; improved glibc 2.42-2.44 support and many other!** See below for screenshots and more info! Also, please [sponsor the project to let us keep improving](https://github.com/sponsors/pwndbg)! Thanks to everyone who made this possible! ---- ## Quick install Install Pwndbg portable on Linux or macOS (choose one line for GDB or LLDB): ``` curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-gdb curl --proto '=https' --tlsv1.2 -LsSf 'https://install.pwndbg.re' | sh -s -- -t pwndbg-lldb ``` Homebrew package (macOS only; choose one line for GDB or LLDB): ``` brew install pwndbg/tap/pwndbg-gdb # only allows for remote debugging of ELFs brew install pwndbg/tap/pwndbg-lldb ``` Nix package manager (Linux/macOS; choose one line for GDB or LLDB): ``` nix shell githu…",
+   "assets": [
+    {
+     "name": "pwndbg-2026.09.15-1-aarch64.pkg.tar.zst",
+     "size": 152055029,
+     "downloads": 50,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-2026.09.15-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.09.15-1-x86_64.pkg.tar.zst",
+     "size": 154752382,
+     "downloads": 76,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-2026.09.15-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-2026.09.15-1.aarch64.rpm",
+     "size": 176433424,
+     "downloads": 46,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-2026.09.15-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-2026.09.15-1.x86_64.rpm",
+     "size": 179519007,
+     "downloads": 87,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-2026.09.15-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.09.15-1-aarch64.pkg.tar.zst",
+     "size": 205016875,
+     "downloads": 42,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb-2026.09.15-1-aarch64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.09.15-1-x86_64.pkg.tar.zst",
+     "size": 208554385,
+     "downloads": 50,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb-2026.09.15-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb-2026.09.15-1.aarch64.rpm",
+     "size": 234725099,
+     "downloads": 45,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb-2026.09.15-1.aarch64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb-2026.09.15-1.x86_64.rpm",
+     "size": 238133819,
+     "downloads": 43,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb-2026.09.15-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_aarch64.apk",
+     "size": 233104557,
+     "downloads": 187,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_amd64.deb",
+     "size": 227101334,
+     "downloads": 282,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_arm64-portable.tar.xz",
+     "size": 135480228,
+     "downloads": 46,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_arm64.deb",
+     "size": 225309892,
+     "downloads": 46,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_armv7-portable.tar.xz",
+     "size": 135318060,
+     "downloads": 45,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_loongarch64-portable.tar.xz",
+     "size": 93822592,
+     "downloads": 41,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_macos_amd64-portable.tar.xz",
+     "size": 138267924,
+     "downloads": 65,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_macos_arm64-portable.tar.xz",
+     "size": 126823756,
+     "downloads": 342,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_powerpc64le-portable.tar.xz",
+     "size": 158525164,
+     "downloads": 32,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_riscv64-portable.tar.xz",
+     "size": 160424876,
+     "downloads": 38,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_s390x-portable.tar.xz",
+     "size": 151998420,
+     "downloads": 39,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_x86_32-portable.tar.xz",
+     "size": 151842216,
+     "downloads": 36,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_x86_64-portable.tar.xz",
+     "size": 144460452,
+     "downloads": 301,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg-lldb_2026.09.15_x86_64.apk",
+     "size": 236376624,
+     "downloads": 40,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg-lldb_2026.09.15_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.09.15_aarch64.apk",
+     "size": 174766346,
+     "downloads": 40,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.09.15_amd64.deb",
+     "size": 170323750,
+     "downloads": 866,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.09.15_arm64-portable.tar.xz",
+     "size": 101906716,
+     "downloads": 400,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_arm64.deb",
+     "size": 168329384,
+     "downloads": 167,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "pwndbg_2026.09.15_armv7-portable.tar.xz",
+     "size": 100639928,
+     "downloads": 32,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_armv7-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_loongarch64-portable.tar.xz",
+     "size": 59643044,
+     "downloads": 29,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_loongarch64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_macos_amd64-portable.tar.xz",
+     "size": 103451280,
+     "downloads": 57,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_macos_amd64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_macos_arm64-portable.tar.xz",
+     "size": 96946584,
+     "downloads": 328,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_macos_arm64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_powerpc64le-portable.tar.xz",
+     "size": 109035532,
+     "downloads": 31,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_powerpc64le-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_riscv64-portable.tar.xz",
+     "size": 110144888,
+     "downloads": 37,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_riscv64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "riscv64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_s390x-portable.tar.xz",
+     "size": 116712560,
+     "downloads": 41,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_s390x-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_x86_32-portable.tar.xz",
+     "size": 112106716,
+     "downloads": 58,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_x86_32-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_x86_64-portable.tar.xz",
+     "size": 108200928,
+     "downloads": 4676,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_x86_64-portable.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "pwndbg_2026.09.15_x86_64.apk",
+     "size": 177846003,
+     "downloads": 56,
+     "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.09.15/pwndbg_2026.09.15_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 36
+  },
+  {
+   "tag": "2026.07.29",
+   "name": "2026.07.29",
+   "published_at": "2026-07-30T16:31:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.07.29",
+   "assets": [
+    "pwndbg-2026.07.29-1-aarch64.pkg.tar.zst",
+    "pwndbg-2026.07.29-1-x86_64.pkg.tar.zst",
+    "pwndbg-2026.07.29-1.aarch64.rpm",
+    "pwndbg-2026.07.29-1.x86_64.rpm",
+    "pwndbg-lldb-2026.07.29-1-aarch64.pkg.tar.zst",
+    "pwndbg-lldb-2026.07.29-1-x86_64.pkg.tar.zst",
+    "pwndbg-lldb-2026.07.29-1.aarch64.rpm",
+    "pwndbg-lldb-2026.07.29-1.x86_64.rpm",
+    "pwndbg-lldb_2026.07.29_aarch64.apk",
+    "pwndbg-lldb_2026.07.29_amd64.deb",
+    "pwndbg-lldb_2026.07.29_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_arm64.deb",
+    "pwndbg-lldb_2026.07.29_armv7-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_s390x-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_x86_64-portable.tar.xz",
+    "pwndbg-lldb_2026.07.29_x86_64.apk",
+    "pwndbg_2026.07.29_aarch64.apk",
+    "pwndbg_2026.07.29_amd64.deb",
+    "pwndbg_2026.07.29_arm64-portable.tar.xz",
+    "pwndbg_2026.07.29_arm64.deb",
+    "pwndbg_2026.07.29_armv7-portable.tar.xz",
+    "pwndbg_2026.07.29_loongarch64-portable.tar.xz",
+    "pwndbg_2026.07.29_macos_amd64-portable.tar.xz",
+    "pwndbg_2026.07.29_macos_arm64-portable.tar.xz",
+    "pwndbg_2026.07.29_powerpc64le-portable.tar.xz",
+    "pwndbg_2026.07.29_riscv64-portable.tar.xz",
+    "pwndbg_2026.07.29_s390x-portable.tar.xz",
+    "pwndbg_2026.07.29_x86_32-portable.tar.xz",
+    "pwndbg_2026.07.29_x86_64-portable.tar.xz",
+    "pwndbg_2026.07.29_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2026.02.18",
+   "name": "2026.02.18",
+   "published_at": "2026-02-18T14:54:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.02.18",
+   "assets": [
+    "pwndbg-2026.02.18-1-aarch64.pkg.tar.zst",
+    "pwndbg-2026.02.18-1-x86_64.pkg.tar.zst",
+    "pwndbg-2026.02.18-1.aarch64.rpm",
+    "pwndbg-2026.02.18-1.x86_64.rpm",
+    "pwndbg-lldb-2026.02.18-1-aarch64.pkg.tar.zst",
+    "pwndbg-lldb-2026.02.18-1-x86_64.pkg.tar.zst",
+    "pwndbg-lldb-2026.02.18-1.aarch64.rpm",
+    "pwndbg-lldb-2026.02.18-1.x86_64.rpm",
+    "pwndbg-lldb_2026.02.18_aarch64.apk",
+    "pwndbg-lldb_2026.02.18_amd64.deb",
+    "pwndbg-lldb_2026.02.18_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_arm64.deb",
+    "pwndbg-lldb_2026.02.18_armv7-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_s390x-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_x86_64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.18_x86_64.apk",
+    "pwndbg_2026.02.18_aarch64.apk",
+    "pwndbg_2026.02.18_amd64.deb",
+    "pwndbg_2026.02.18_arm64-portable.tar.xz",
+    "pwndbg_2026.02.18_arm64.deb",
+    "pwndbg_2026.02.18_armv7-portable.tar.xz",
+    "pwndbg_2026.02.18_loongarch64-portable.tar.xz",
+    "pwndbg_2026.02.18_macos_amd64-portable.tar.xz",
+    "pwndbg_2026.02.18_macos_arm64-portable.tar.xz",
+    "pwndbg_2026.02.18_powerpc64le-portable.tar.xz",
+    "pwndbg_2026.02.18_riscv64-portable.tar.xz",
+    "pwndbg_2026.02.18_s390x-portable.tar.xz",
+    "pwndbg_2026.02.18_x86_32-portable.tar.xz",
+    "pwndbg_2026.02.18_x86_64-portable.tar.xz",
+    "pwndbg_2026.02.18_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2026.02.17",
+   "name": "2026.02.17",
+   "published_at": "2026-02-17T21:39:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.02.17",
+   "assets": [
+    "pwndbg-2026.02.17-1-aarch64.pkg.tar.zst",
+    "pwndbg-2026.02.17-1-x86_64.pkg.tar.zst",
+    "pwndbg-2026.02.17-1.aarch64.rpm",
+    "pwndbg-2026.02.17-1.x86_64.rpm",
+    "pwndbg-lldb-2026.02.17-1-aarch64.pkg.tar.zst",
+    "pwndbg-lldb-2026.02.17-1-x86_64.pkg.tar.zst",
+    "pwndbg-lldb-2026.02.17-1.aarch64.rpm",
+    "pwndbg-lldb-2026.02.17-1.x86_64.rpm",
+    "pwndbg-lldb_2026.02.17_aarch64.apk",
+    "pwndbg-lldb_2026.02.17_amd64.deb",
+    "pwndbg-lldb_2026.02.17_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_arm64.deb",
+    "pwndbg-lldb_2026.02.17_armv7-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_s390x-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_x86_64-portable.tar.xz",
+    "pwndbg-lldb_2026.02.17_x86_64.apk",
+    "pwndbg_2026.02.17_aarch64.apk",
+    "pwndbg_2026.02.17_amd64.deb",
+    "pwndbg_2026.02.17_arm64-portable.tar.xz",
+    "pwndbg_2026.02.17_arm64.deb",
+    "pwndbg_2026.02.17_armv7-portable.tar.xz",
+    "pwndbg_2026.02.17_loongarch64-portable.tar.xz",
+    "pwndbg_2026.02.17_macos_amd64-portable.tar.xz",
+    "pwndbg_2026.02.17_macos_arm64-portable.tar.xz",
+    "pwndbg_2026.02.17_powerpc64le-portable.tar.xz",
+    "pwndbg_2026.02.17_riscv64-portable.tar.xz",
+    "pwndbg_2026.02.17_s390x-portable.tar.xz",
+    "pwndbg_2026.02.17_x86_32-portable.tar.xz",
+    "pwndbg_2026.02.17_x86_64-portable.tar.xz",
+    "pwndbg_2026.02.17_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.10.20",
+   "name": "2025.10.20",
+   "published_at": "2025-10-20T21:22:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.10.20",
+   "assets": [
+    "pwndbg-2025.10.20-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.10.20-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.10.20-1.aarch64.rpm",
+    "pwndbg-2025.10.20-1.x86_64.rpm",
+    "pwndbg-lldb-2025.10.20-1-aarch64.pkg.tar.zst",
+    "pwndbg-lldb-2025.10.20-1-x86_64.pkg.tar.zst",
+    "pwndbg-lldb-2025.10.20-1.aarch64.rpm",
+    "pwndbg-lldb-2025.10.20-1.x86_64.rpm",
+    "pwndbg-lldb_2025.10.20_aarch64.apk",
+    "pwndbg-lldb_2025.10.20_amd64.deb",
+    "pwndbg-lldb_2025.10.20_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_arm64.deb",
+    "pwndbg-lldb_2025.10.20_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_x86_64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.20_x86_64.apk",
+    "pwndbg_2025.10.20_aarch64.apk",
+    "pwndbg_2025.10.20_amd64.deb",
+    "pwndbg_2025.10.20_arm64-portable.tar.xz",
+    "pwndbg_2025.10.20_arm64.deb",
+    "pwndbg_2025.10.20_armv7-portable.tar.xz",
+    "pwndbg_2025.10.20_loongarch64-portable.tar.xz",
+    "pwndbg_2025.10.20_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.10.20_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.10.20_powerpc64-portable.tar.xz",
+    "pwndbg_2025.10.20_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.10.20_riscv64-portable.tar.xz",
+    "pwndbg_2025.10.20_s390x-portable.tar.xz",
+    "pwndbg_2025.10.20_x86_32-portable.tar.xz",
+    "pwndbg_2025.10.20_x86_64-portable.tar.xz",
+    "pwndbg_2025.10.20_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.10.10",
+   "name": "2025.10.10",
+   "published_at": "2025-10-09T20:55:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.10.10",
+   "assets": [
+    "pwndbg-2025.10.10-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.10.10-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.10.10-1.aarch64.rpm",
+    "pwndbg-2025.10.10-1.x86_64.rpm",
+    "pwndbg-lldb-2025.10.10-1-aarch64.pkg.tar.zst",
+    "pwndbg-lldb-2025.10.10-1-x86_64.pkg.tar.zst",
+    "pwndbg-lldb-2025.10.10-1.aarch64.rpm",
+    "pwndbg-lldb-2025.10.10-1.x86_64.rpm",
+    "pwndbg-lldb_2025.10.10_aarch64.apk",
+    "pwndbg-lldb_2025.10.10_amd64.deb",
+    "pwndbg-lldb_2025.10.10_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_arm64.deb",
+    "pwndbg-lldb_2025.10.10_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_x86_64-portable.tar.xz",
+    "pwndbg-lldb_2025.10.10_x86_64.apk",
+    "pwndbg_2025.10.10_aarch64.apk",
+    "pwndbg_2025.10.10_amd64.deb",
+    "pwndbg_2025.10.10_arm64-portable.tar.xz",
+    "pwndbg_2025.10.10_arm64.deb",
+    "pwndbg_2025.10.10_armv7-portable.tar.xz",
+    "pwndbg_2025.10.10_loongarch64-portable.tar.xz",
+    "pwndbg_2025.10.10_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.10.10_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.10.10_powerpc64-portable.tar.xz",
+    "pwndbg_2025.10.10_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.10.10_riscv64-portable.tar.xz",
+    "pwndbg_2025.10.10_s390x-portable.tar.xz",
+    "pwndbg_2025.10.10_x86_32-portable.tar.xz",
+    "pwndbg_2025.10.10_x86_64-portable.tar.xz",
+    "pwndbg_2025.10.10_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.05.30",
+   "name": "2025.05.30",
+   "published_at": "2025-05-31T23:09:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.05.30",
+   "assets": [
+    "pwndbg-2025.05.30-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.05.30-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.05.30-1.aarch64.rpm",
+    "pwndbg-2025.05.30-1.x86_64.rpm",
+    "pwndbg-lldb_2025.05.30_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.05.30_x86_64-portable.tar.xz",
+    "pwndbg_2025.05.30_aarch64.apk",
+    "pwndbg_2025.05.30_amd64.deb",
+    "pwndbg_2025.05.30_arm64-portable.tar.xz",
+    "pwndbg_2025.05.30_arm64.deb",
+    "pwndbg_2025.05.30_armv7-portable.tar.xz",
+    "pwndbg_2025.05.30_loongarch64-portable.tar.xz",
+    "pwndbg_2025.05.30_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.05.30_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.05.30_powerpc64-portable.tar.xz",
+    "pwndbg_2025.05.30_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.05.30_riscv64-portable.tar.xz",
+    "pwndbg_2025.05.30_s390x-portable.tar.xz",
+    "pwndbg_2025.05.30_x86_32-portable.tar.xz",
+    "pwndbg_2025.05.30_x86_64-portable.tar.xz",
+    "pwndbg_2025.05.30_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.04.18",
+   "name": "2025.04.18",
+   "published_at": "2025-04-19T12:29:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.04.18",
+   "assets": [
+    "pwndbg-2025.04.18-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.04.18-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.04.18-1.aarch64.rpm",
+    "pwndbg-2025.04.18-1.x86_64.rpm",
+    "pwndbg-lldb_2025.04.18_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.04.18_x86_64-portable.tar.xz",
+    "pwndbg_2025.04.18_aarch64.apk",
+    "pwndbg_2025.04.18_amd64.deb",
+    "pwndbg_2025.04.18_arm64-portable.tar.xz",
+    "pwndbg_2025.04.18_arm64.deb",
+    "pwndbg_2025.04.18_armv7-portable.tar.xz",
+    "pwndbg_2025.04.18_loongarch64-portable.tar.xz",
+    "pwndbg_2025.04.18_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.04.18_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.04.18_powerpc64-portable.tar.xz",
+    "pwndbg_2025.04.18_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.04.18_riscv64-portable.tar.xz",
+    "pwndbg_2025.04.18_s390x-portable.tar.xz",
+    "pwndbg_2025.04.18_x86_32-portable.tar.xz",
+    "pwndbg_2025.04.18_x86_64-portable.tar.xz",
+    "pwndbg_2025.04.18_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.04.13",
+   "name": "2025.04.13",
+   "published_at": "2025-04-16T23:42:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.04.13",
+   "assets": [
+    "pwndbg-2025.04.13-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.04.13-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.04.13-1.aarch64.rpm",
+    "pwndbg-2025.04.13-1.x86_64.rpm",
+    "pwndbg-lldb_2025.04.13_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_loongarch64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.04.13_x86_64-portable.tar.xz",
+    "pwndbg_2025.04.13_aarch64.apk",
+    "pwndbg_2025.04.13_amd64.deb",
+    "pwndbg_2025.04.13_arm64-portable.tar.xz",
+    "pwndbg_2025.04.13_arm64.deb",
+    "pwndbg_2025.04.13_armv7-portable.tar.xz",
+    "pwndbg_2025.04.13_loongarch64-portable.tar.xz",
+    "pwndbg_2025.04.13_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.04.13_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.04.13_powerpc64-portable.tar.xz",
+    "pwndbg_2025.04.13_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.04.13_riscv64-portable.tar.xz",
+    "pwndbg_2025.04.13_s390x-portable.tar.xz",
+    "pwndbg_2025.04.13_x86_32-portable.tar.xz",
+    "pwndbg_2025.04.13_x86_64-portable.tar.xz",
+    "pwndbg_2025.04.13_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.02.19",
+   "name": "2025.02.19 Release",
+   "published_at": "2025-02-21T01:52:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.02.19",
+   "assets": [
+    "pwndbg-2025.02.19-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.02.19-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.02.19-1.aarch64.rpm",
+    "pwndbg-2025.02.19-1.x86_64.rpm",
+    "pwndbg-lldb_2025.02.19_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_armv7-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_macos_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_powerpc64le-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_riscv64-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_s390x-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_x86_32-portable.tar.xz",
+    "pwndbg-lldb_2025.02.19_x86_64-portable.tar.xz",
+    "pwndbg_2025.02.19_aarch64.apk",
+    "pwndbg_2025.02.19_amd64.deb",
+    "pwndbg_2025.02.19_arm64-portable.tar.xz",
+    "pwndbg_2025.02.19_arm64.deb",
+    "pwndbg_2025.02.19_armv7-portable.tar.xz",
+    "pwndbg_2025.02.19_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.02.19_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.02.19_powerpc64-portable.tar.xz",
+    "pwndbg_2025.02.19_powerpc64le-portable.tar.xz",
+    "pwndbg_2025.02.19_riscv64-portable.tar.xz",
+    "pwndbg_2025.02.19_s390x-portable.tar.xz",
+    "pwndbg_2025.02.19_x86_32-portable.tar.xz",
+    "pwndbg_2025.02.19_x86_64-portable.tar.xz",
+    "pwndbg_2025.02.19_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.01.20",
+   "name": "2025.01.20 Release",
+   "published_at": "2025-01-20T10:30:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2025.01.20",
+   "assets": [
+    "pwndbg-2025.01.20-1-aarch64.pkg.tar.zst",
+    "pwndbg-2025.01.20-1-x86_64.pkg.tar.zst",
+    "pwndbg-2025.01.20-1.aarch64.rpm",
+    "pwndbg-2025.01.20-1.x86_64.rpm",
+    "pwndbg-lldb_2025.01.20_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.01.20_arm64-portable.tar.xz",
+    "pwndbg-lldb_2025.01.20_macos_amd64-portable.tar.xz",
+    "pwndbg-lldb_2025.01.20_macos_arm64-portable.tar.xz",
+    "pwndbg_2025.01.20_aarch64.apk",
+    "pwndbg_2025.01.20_amd64-portable.tar.xz",
+    "pwndbg_2025.01.20_amd64.deb",
+    "pwndbg_2025.01.20_arm64-portable.tar.xz",
+    "pwndbg_2025.01.20_arm64.deb",
+    "pwndbg_2025.01.20_macos_amd64-portable.tar.xz",
+    "pwndbg_2025.01.20_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2024.08.29",
+   "name": "2024.08.29",
+   "published_at": "2024-09-09T11:27:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2024.08.29",
+   "assets": [
+    "pwndbg-2024.08.29-1-aarch64.pkg.tar.zst",
+    "pwndbg-2024.08.29-1-x86_64.pkg.tar.zst",
+    "pwndbg-2024.08.29-1.aarch64.rpm",
+    "pwndbg-2024.08.29-1.x86_64.rpm",
+    "pwndbg_2024.08.29_aarch64.apk",
+    "pwndbg_2024.08.29_amd64-portable.tar.xz",
+    "pwndbg_2024.08.29_amd64.deb",
+    "pwndbg_2024.08.29_arm64-portable.tar.xz",
+    "pwndbg_2024.08.29_arm64.deb",
+    "pwndbg_2024.08.29_armv7-portable.tar.xz",
+    "pwndbg_2024.08.29_riscv64-portable.tar.xz",
+    "pwndbg_2024.08.29_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.xz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2024.02.14",
+   "name": "2024.02.14",
+   "published_at": "2024-02-18T20:37:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2024.02.14",
+   "assets": [
+    "pwndbg-2024.02.14-1-aarch64.pkg.tar.zst",
+    "pwndbg-2024.02.14-1-x86_64.pkg.tar.zst",
+    "pwndbg-2024.02.14-1.aarch64.rpm",
+    "pwndbg-2024.02.14-1.x86_64.rpm",
+    "pwndbg_2024.02.14_aarch64.apk",
+    "pwndbg_2024.02.14_amd64-portable.tar.gz",
+    "pwndbg_2024.02.14_amd64.deb",
+    "pwndbg_2024.02.14_arm64-portable.tar.gz",
+    "pwndbg_2024.02.14_arm64.deb",
+    "pwndbg_2024.02.14_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2023.07.17-pkgs",
+   "name": "2023.07.17 packages (debian10-final, ubuntu18.04-final)",
+   "published_at": "2023-10-05T12:34:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2023.07.17-pkgs",
+   "assets": [
+    "pwndbg-2023.07.17-1-x86_64.pkg.tar.zst",
+    "pwndbg-2023.07.17.x86_64.rpm",
+    "pwndbg_2023.07.17_amd64.deb",
+    "pwndbg_2023.07.17_amd64.tar.gz",
+    "pwndbg_2023.07.17_x86_64.apk"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "android"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "tar.zst"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2023.07.17",
+   "name": "2023.07.17 (debian10-final, ubuntu18.04-final)",
+   "published_at": "2023-07-17T13:02:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2023.07.17",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2023.03.19",
+   "name": "2023.03.19",
+   "published_at": "2023-03-19T10:56:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2023.03.19",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2022.12.19",
+   "name": "2022.12.19",
+   "published_at": "2022-12-19T22:34:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2022.12.19",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2022.08.30",
+   "name": "2022.08.30",
+   "published_at": "2022-08-30T03:02:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2022.08.30",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2022.01.05",
+   "name": "The 2022 release",
+   "published_at": "2022-01-05T11:34:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2022.01.05",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2021.06.22",
+   "name": "The 2021 release",
+   "published_at": "2021-06-22T12:05:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2021.06.22",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2020.07.23",
+   "name": "2020.07.23",
+   "published_at": "2020-07-22T22:24:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2020.07.23",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2019.12.09",
+   "name": "2019.12.09",
+   "published_at": "2019-12-09T22:56:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2019.12.09",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2019.01.25",
+   "name": "2019.01.25",
+   "published_at": "2019-01-25T00:14:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2019.01.25",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2018.07.29",
+   "name": "2018.07.29",
+   "published_at": "2018-07-29T20:13:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2018.07.29",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2017.02.01",
+   "name": "2017.02.01",
+   "published_at": "2017-02-01T08:20:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2017.02.01",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2016.09.22",
+   "name": "2016.09.22",
+   "published_at": "2016-09-22T21:49:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2016.09.22",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2016.09.12",
+   "name": "2016.09.12",
+   "published_at": "2016-09-22T21:46:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pwndbg/pwndbg/releases/tag/2016.09.12",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 29,
+ "first_release_at": "2016-09-22T21:46:18Z",
+ "assets_count": 446,
+ "total_downloads": 158722,
+ "platforms": [
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "deb",
+  "rpm",
+  "tar.gz",
+  "tar.xz",
+  "tar.zst"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "riscv64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.gz",
+   "tar.xz",
+   "tar.zst"
+  ],
+  "linux": [
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "tar.xz"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64",
+   "x86_64"
+  ],
+  "any": [
+   "arm",
+   "arm64",
+   "riscv64",
+   "x86",
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-10-28T22:03:41Z",
+ "latest_release": {
+  "tag": "2026.10.28",
+  "name": "2026.10.28",
+  "published_at": "2026-10-28T22:03:41Z",
+  "prerelease": false,
+  "url": "https://github.com/pwndbg/pwndbg/releases/tag/2026.10.28",
+  "assets": [
+   {
+    "name": "pwndbg-2026.10.28-1-aarch64.pkg.tar.zst",
+    "size": 159821744,
+    "downloads": 59,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1-aarch64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-2026.10.28-1-x86_64.pkg.tar.zst",
+    "size": 162264038,
+    "downloads": 85,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-2026.10.28-1.aarch64.rpm",
+    "size": 184584190,
+    "downloads": 52,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1.aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-2026.10.28-1.x86_64.rpm",
+    "size": 187369133,
+    "downloads": 101,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-2026.10.28-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb-2026.10.28-1-aarch64.pkg.tar.zst",
+    "size": 212682528,
+    "downloads": 46,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1-aarch64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb-2026.10.28-1-x86_64.pkg.tar.zst",
+    "size": 216229805,
+    "downloads": 51,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb-2026.10.28-1.aarch64.rpm",
+    "size": 242981526,
+    "downloads": 44,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1.aarch64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb-2026.10.28-1.x86_64.rpm",
+    "size": 246273507,
+    "downloads": 64,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb-2026.10.28-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_aarch64.apk",
+    "size": 241063304,
+    "downloads": 99,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_aarch64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_amd64.deb",
+    "size": 234800902,
+    "downloads": 389,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_arm64-portable.tar.xz",
+    "size": 140484704,
+    "downloads": 59,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_arm64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_arm64.deb",
+    "size": 233011066,
+    "downloads": 58,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_armv7-portable.tar.xz",
+    "size": 140395188,
+    "downloads": 46,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_armv7-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_loongarch64-portable.tar.xz",
+    "size": 93816536,
+    "downloads": 44,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_loongarch64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_macos_amd64-portable.tar.xz",
+    "size": 143630916,
+    "downloads": 66,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_amd64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_macos_arm64-portable.tar.xz",
+    "size": 132389580,
+    "downloads": 362,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_macos_arm64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_powerpc64le-portable.tar.xz",
+    "size": 163805952,
+    "downloads": 44,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_powerpc64le-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_riscv64-portable.tar.xz",
+    "size": 166568408,
+    "downloads": 44,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_riscv64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_s390x-portable.tar.xz",
+    "size": 149446252,
+    "downloads": 47,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_s390x-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_x86_32-portable.tar.xz",
+    "size": 156347340,
+    "downloads": 60,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_32-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_x86_64-portable.tar.xz",
+    "size": 147995840,
+    "downloads": 431,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg-lldb_2026.10.28_x86_64.apk",
+    "size": 244410519,
+    "downloads": 67,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg-lldb_2026.10.28_x86_64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg_2026.10.28_aarch64.apk",
+    "size": 182832261,
+    "downloads": 45,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_aarch64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg_2026.10.28_amd64.deb",
+    "size": 177829482,
+    "downloads": 1864,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg_2026.10.28_arm64-portable.tar.xz",
+    "size": 106196048,
+    "downloads": 361,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_arm64.deb",
+    "size": 176062076,
+    "downloads": 281,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "pwndbg_2026.10.28_armv7-portable.tar.xz",
+    "size": 105560348,
+    "downloads": 50,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_armv7-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_loongarch64-portable.tar.xz",
+    "size": 58099812,
+    "downloads": 47,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_loongarch64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_macos_amd64-portable.tar.xz",
+    "size": 108922632,
+    "downloads": 74,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_amd64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_macos_arm64-portable.tar.xz",
+    "size": 102252632,
+    "downloads": 329,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_macos_arm64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_powerpc64le-portable.tar.xz",
+    "size": 113739800,
+    "downloads": 52,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_powerpc64le-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_riscv64-portable.tar.xz",
+    "size": 116355880,
+    "downloads": 40,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_riscv64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "riscv64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_s390x-portable.tar.xz",
+    "size": 114408916,
+    "downloads": 39,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_s390x-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_x86_32-portable.tar.xz",
+    "size": 116551168,
+    "downloads": 50,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_32-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_x86_64-portable.tar.xz",
+    "size": 110905720,
+    "downloads": 4748,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64-portable.tar.xz",
+    "kind": "archive",
+    "format": "tar.xz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "pwndbg_2026.10.28_x86_64.apk",
+    "size": 185625477,
+    "downloads": 56,
+    "url": "https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_x86_64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

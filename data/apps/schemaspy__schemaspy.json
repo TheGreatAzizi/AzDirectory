@@ -1,0 +1,411 @@
+{
+ "slug": "schemaspy-schemaspy",
+ "id": "schemaspy/schemaspy",
+ "name": "schemaspy",
+ "repo_name": "schemaspy",
+ "owner": "schemaspy",
+ "description": "Database documentation built easy",
+ "homepage": "http://schemaspy.org",
+ "repo_url": "https://github.com/schemaspy/schemaspy",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/20635098?v=4",
+ "icon_url": "https://github.com/schemaspy.png?size=200",
+ "stars": 3745,
+ "forks": 355,
+ "watchers": 49,
+ "open_issues": 304,
+ "language": "HTML",
+ "license": "LGPL-3.0",
+ "topics": [
+  "data-dictionary",
+  "database",
+  "database-diagrams",
+  "database-documentation",
+  "database-schemas",
+  "documentation",
+  "entity-relationship-diagram",
+  "er-diagram",
+  "java",
+  "reverse-engineering",
+  "schema",
+  "schemaspy"
+ ],
+ "tags": [
+  "data-dictionary",
+  "database",
+  "database-diagrams",
+  "database-documentation",
+  "database-schemas",
+  "documentation",
+  "entity-relationship-diagram",
+  "er-diagram",
+  "java",
+  "reverse-engineering",
+  "schema",
+  "schemaspy"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2016-07-25T05:30:58Z",
+ "updated_at": "2026-12-01T18:46:54Z",
+ "pushed_at": "2026-03-05T20:31:40Z",
+ "releases": [
+  {
+   "tag": "v7.0.2",
+   "name": "Release v7.0.2",
+   "published_at": "2025-09-20T13:18:21Z",
+   "created_at": "2025-03-15T20:11:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v7.0.2",
+   "body": "# **Release v6.2.0** (2025-03-15) **Full Changelog**: https://github.com/schemaspy/schemaspy/compare/v6.2.4...v7.0.2 # Release Notes ## Features - Added Asciidoc markup processor and CLI parameters. - Routine definitions are now redacted by default (use `--include-routine-definition` to include). ## Breaking Changes - Java 17 or newer is required. - Dropped support for `-loadjars` CLI option. - Routine definitions not included by default. ## Maintenance - Multi-arch Docker build support. - Fixed layout and logging issues. - Improved Graphviz cell sizing. - Improved Docker and build artifact handling. - Improved logging and error handling. - Updated Docker images and build actions.",
+   "assets": [
+    {
+     "name": "schemaspy-app.jar",
+     "size": 43473429,
+     "downloads": 21327,
+     "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "schemaspy-app.jar.asc",
+     "size": 659,
+     "downloads": 215,
+     "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "schemaspy-app.jar.sha512",
+     "size": 154,
+     "downloads": 539,
+     "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar.sha512",
+     "kind": "checksum",
+     "format": "sha512",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.2.4",
+   "name": "Release v6.2.4",
+   "published_at": "2023-07-21T16:00:33Z",
+   "created_at": "2023-07-21T11:24:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.2.4",
+   "body": "Changes in v6.2.4 since v6.2.3 Features: Fixes: * links: send raw values to toFileName",
+   "assets": [
+    {
+     "name": "schemaspy-6.2.4.jar",
+     "size": 21102927,
+     "downloads": 204118,
+     "url": "https://github.com/schemaspy/schemaspy/releases/download/v6.2.4/schemaspy-6.2.4.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.2.3",
+   "name": "Release v6.2.3",
+   "published_at": "2023-06-20T20:30:49Z",
+   "created_at": "2023-06-20T20:18:59Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.2.3",
+   "body": "**Full Changelog**: https://github.com/schemaspy/schemaspy/compare/v6.2.2...v6.2.3 Features: Fixes: * pgsql11: handle long function names * docker: included drivers",
+   "assets": [
+    {
+     "name": "schemaspy-6.2.3.jar",
+     "size": 21100006,
+     "downloads": 70746,
+     "url": "https://github.com/schemaspy/schemaspy/releases/download/v6.2.3/schemaspy-6.2.3.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.2.2",
+   "name": "Release v6.2.2",
+   "published_at": "2023-03-26T00:03:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.2.2",
+   "assets": [
+    "schemaspy-6.2.2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.2.1",
+   "name": "Release v6.2.1",
+   "published_at": "2023-03-22T11:37:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.2.1",
+   "assets": [
+    "schemaspy-6.2.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.2.0",
+   "name": "Release v6.2.0",
+   "published_at": "2023-03-20T23:36:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.2.0",
+   "assets": [
+    "schemaspy-6.2.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.1.0",
+   "name": "SchemaSpy v6.1.0",
+   "published_at": "2019-09-17T23:09:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.1.0",
+   "assets": [
+    "schemaspy-6.1.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0",
+   "name": "SchemaSpy v6.0.0",
+   "published_at": "2018-11-17T14:41:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0",
+   "assets": [
+    "schemaspy-6.0.0.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0-rc2",
+   "name": "SchemaSpy v6.0.0-rc2",
+   "published_at": "2017-09-29T23:28:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0-rc2",
+   "assets": [
+    "schemaspy-6.0.0-rc2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0-rc1",
+   "name": "SchemaSpy v6.0.0-rc1",
+   "published_at": "2017-04-01T18:36:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0-rc1",
+   "assets": [
+    "schemaspy-6.0.0-rc1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0-beta.3",
+   "name": "SchemaSpy v6.0.0-beta.3",
+   "published_at": "2017-01-03T23:30:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0-beta.3",
+   "assets": [
+    "schemaspy-6.0.0-beta.3.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0-beta.2",
+   "name": "SchemaSpy v6.0.0-beta.2",
+   "published_at": "2016-12-30T18:43:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0-beta.2",
+   "assets": [
+    "schemaspy-6.0.0-beta.2.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v6.0.0-beta.1",
+   "name": "SchemaSpy v6.0.0-beta.1",
+   "published_at": "2016-12-12T23:44:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/schemaspy/schemaspy/releases/tag/v6.0.0-beta.1",
+   "assets": [
+    "schemaspy-6.0.0-beta.1.jar"
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 13,
+ "first_release_at": "2016-12-12T23:44:02Z",
+ "assets_count": 13,
+ "total_downloads": 894599,
+ "platforms": [
+  "java"
+ ],
+ "formats": [
+  "jar"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "java": [
+   "jar"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2025-09-20T13:18:21Z",
+ "latest_release": {
+  "tag": "v7.0.2",
+  "name": "Release v7.0.2",
+  "published_at": "2025-09-20T13:18:21Z",
+  "prerelease": false,
+  "url": "https://github.com/schemaspy/schemaspy/releases/tag/v7.0.2",
+  "assets": [
+   {
+    "name": "schemaspy-app.jar",
+    "size": 43473429,
+    "downloads": 21327,
+    "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "schemaspy-app.jar.asc",
+    "size": 659,
+    "downloads": 215,
+    "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "schemaspy-app.jar.sha512",
+    "size": 154,
+    "downloads": 539,
+    "url": "https://github.com/schemaspy/schemaspy/releases/download/v7.0.2/schemaspy-app.jar.sha512",
+    "kind": "checksum",
+    "format": "sha512",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

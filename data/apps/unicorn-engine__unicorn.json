@@ -1,0 +1,2191 @@
+{
+ "slug": "unicorn-engine-unicorn",
+ "id": "unicorn-engine/unicorn",
+ "name": "unicorn",
+ "repo_name": "unicorn",
+ "owner": "unicorn-engine",
+ "description": "Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)",
+ "homepage": "http://www.unicorn-engine.org",
+ "repo_url": "https://github.com/unicorn-engine/unicorn",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13391512?v=4",
+ "icon_url": "https://github.com/unicorn-engine.png?size=200",
+ "stars": 9635,
+ "forks": 1616,
+ "watchers": 203,
+ "open_issues": 285,
+ "language": "C",
+ "license": "GPL-2.0",
+ "topics": [
+  "arm",
+  "arm64",
+  "cpu",
+  "cpu-emulator",
+  "emulator",
+  "framework",
+  "m68k",
+  "mips",
+  "powerpc",
+  "reverse-engineering",
+  "riscv",
+  "s390x",
+  "security",
+  "sparc",
+  "systemz",
+  "tricore",
+  "x86",
+  "x86-64"
+ ],
+ "tags": [
+  "arm",
+  "arm64",
+  "cpu",
+  "cpu-emulator",
+  "emulator",
+  "framework",
+  "m68k",
+  "mips",
+  "powerpc",
+  "reverse-engineering",
+  "riscv",
+  "s390x",
+  "security",
+  "sparc",
+  "systemz",
+  "tricore",
+  "x86",
+  "x86-64"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2015-08-20T16:35:45Z",
+ "updated_at": "2026-12-02T16:40:02Z",
+ "pushed_at": "2026-11-10T13:58:02Z",
+ "releases": [
+  {
+   "tag": "2.1.4",
+   "name": "Version 2.1.4",
+   "published_at": "2025-09-09T17:21:00Z",
+   "created_at": "2025-09-09T16:38:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.4",
+   "body": "Hello everyone. It has been a while since last release and we are releasing Unicorn 2.1.4. Though it is a patch release, there are some highlights worth mentioning. The very first thing is that, Unicorn (finally!) offers consistent PC guarantee in all cases. Well, it might sound weird that why it was not. Generally QEMU is not designed to keep PC synced in all cases for performance and Unicorn once put necessary hacks but those hacks were too hard to maintain. Now we have architecture agnostic mechanism to offer the PC guarantee. In addition, we offer a standalone unicorn Rust crate `unicorn-engine-sys` to allows users to build their own bindings since v2.1.4 (actually v2.1.5 because of the mess of releasing new crates). There are also lots of bindings improvements contained in this release. We also fix the building and distribution issues for macos ARM and distribute wheels again. Our friend @patryk4815 from pwndbg helps sort this out. Kudos to him! For 2.2.0, personally I wish I could work it out before the end of this year, by merging lots of pending big PRs but my time budget is relatively limited recently. Please aware that 2.2.0 would probably bump QEMU version to 5.1.0 or e…",
+   "assets": [
+    {
+     "name": "alpine-cmake-aarch64.7z",
+     "size": 82094271,
+     "downloads": 793,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-aarch64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-ppc64le.7z",
+     "size": 85866488,
+     "downloads": 639,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-ppc64le.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-shared-x86.7z",
+     "size": 41699777,
+     "downloads": 660,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-shared-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-shared-x86_64.7z",
+     "size": 38813334,
+     "downloads": 788,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-shared-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-static-x86.7z",
+     "size": 103840372,
+     "downloads": 663,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-static-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-static-x86_64.7z",
+     "size": 99422498,
+     "downloads": 1031,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-static-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Android-x86_64.7z",
+     "size": 12161619,
+     "downloads": 1117,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/Android-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-shared-x64.7z",
+     "size": 9273310,
+     "downloads": 688,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-arm64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-static-x64.7z",
+     "size": 36293597,
+     "downloads": 661,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-arm64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-shared-x64.7z",
+     "size": 10340934,
+     "downloads": 604,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-x64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-static-x64.7z",
+     "size": 39657616,
+     "downloads": 590,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-x64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-aarch64.7z",
+     "size": 23169895,
+     "downloads": 674,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-aarch64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-ppc64le.7z",
+     "size": 12691694,
+     "downloads": 558,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-ppc64le.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x64.7z",
+     "size": 24226382,
+     "downloads": 1255,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x86.7z",
+     "size": 24226385,
+     "downloads": 574,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-shared-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x64.7z",
+     "size": 85312521,
+     "downloads": 746,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x86.7z",
+     "size": 85312521,
+     "downloads": 577,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-static-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw32-shared.7z",
+     "size": 15872561,
+     "downloads": 691,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw32-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw32-static.7z",
+     "size": 81881878,
+     "downloads": 671,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw32-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw64-shared.7z",
+     "size": 17216084,
+     "downloads": 59552,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw64-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw64-static.7z",
+     "size": 89098521,
+     "downloads": 1414,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw64-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc32-shared.7z",
+     "size": 39509936,
+     "downloads": 1039,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc32-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc32-static.7z",
+     "size": 201569319,
+     "downloads": 767,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc32-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc64-shared.7z",
+     "size": 43056681,
+     "downloads": 3539,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc64-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc64-static.7z",
+     "size": 213878545,
+     "downloads": 2926,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc64-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "7z"
+   ],
+   "asset_count": 25
+  },
+  {
+   "tag": "2.1.3",
+   "name": "Version v2.1.3",
+   "published_at": "2025-03-07T14:28:09Z",
+   "created_at": "2025-03-07T11:43:00Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.3",
+   "body": "2.1.3 includes a few fixes for distribution and stability issues. We urge users to update their versions as previous version contains security vulnerabilities. ## Fix & Improvements - Several security issues fixes. @PhilippTakacs - Add alpine workflow and fix several distribution issues. @Antelox @disconnect3d - Introduce importlib_resources for py3.8 (EOL already) @Arusekk @Antelox - Mips64 improvements. @OBarronCS - MIPS related fixes and implement a few registers. - x86 default CPU model is changed to `UC_CPU_X86_HASWELL` and remove a few quirks. - Fix CR4 implementation. - Fix python bindings break changes by adding back `ctl_tlb_mode`. @Antelox ## New Contributors * @OBarronCS made their first contribution in https://github.com/unicorn-engine/unicorn/pull/2111 **Full Changelog**: https://github.com/unicorn-engine/unicorn/compare/2.1.2...2.1.3 As usual, thanks to all contributors and sorry if I missed your name here (please tell me @wtdcode !).",
+   "assets": [
+    {
+     "name": "alpine-cmake-aarch64.7z",
+     "size": 75739330,
+     "downloads": 102,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-aarch64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-ppc64le.7z",
+     "size": 79171776,
+     "downloads": 56,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-ppc64le.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-shared-x86.7z",
+     "size": 41216358,
+     "downloads": 74,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-shared-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-shared-x86_64.7z",
+     "size": 38303988,
+     "downloads": 88,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-shared-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-static-x86.7z",
+     "size": 96767253,
+     "downloads": 75,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-static-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "alpine-cmake-static-x86_64.7z",
+     "size": 92639245,
+     "downloads": 133,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/alpine-cmake-static-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Android-x86_64.7z",
+     "size": 12073765,
+     "downloads": 146,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/Android-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-shared-x64.7z",
+     "size": 9213075,
+     "downloads": 78,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/macos-arm64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-static-x64.7z",
+     "size": 33396300,
+     "downloads": 84,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/macos-arm64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-shared-x64.7z",
+     "size": 10263263,
+     "downloads": 49,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/macos-x64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-static-x64.7z",
+     "size": 36659111,
+     "downloads": 51,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/macos-x64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-aarch64.7z",
+     "size": 22863046,
+     "downloads": 78,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-aarch64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-ppc64le.7z",
+     "size": 12545934,
+     "downloads": 40,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-ppc64le.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x64.7z",
+     "size": 24078781,
+     "downloads": 110,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x86.7z",
+     "size": 24078777,
+     "downloads": 68,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-shared-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x64.7z",
+     "size": 78699010,
+     "downloads": 126,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x86.7z",
+     "size": 78699007,
+     "downloads": 74,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/ubuntu-cmake-static-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw32-shared.7z",
+     "size": 15728904,
+     "downloads": 84,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-mingw32-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw32-static.7z",
+     "size": 73733784,
+     "downloads": 96,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-mingw32-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw64-shared.7z",
+     "size": 17036490,
+     "downloads": 283,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-mingw64-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-mingw64-static.7z",
+     "size": 80757379,
+     "downloads": 241,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-mingw64-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc32-shared.7z",
+     "size": 39251963,
+     "downloads": 140,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-msvc32-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc32-static.7z",
+     "size": 193609863,
+     "downloads": 167,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-msvc32-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc64-shared.7z",
+     "size": 42783531,
+     "downloads": 486,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-msvc64-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows-msvc64-static.7z",
+     "size": 204946345,
+     "downloads": 526,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.3/windows-msvc64-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "7z"
+   ],
+   "asset_count": 25
+  },
+  {
+   "tag": "2.1.2",
+   "name": "Version v2.1.2",
+   "published_at": "2025-02-13T15:32:44Z",
+   "created_at": "2025-02-13T14:21:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.2",
+   "body": "2.1.2 is a patch release to mainly resolve the stability issue of the 2.1.0 release series and fix a few distribution issues. All users of Unicorn are expected to upgrade. ## Highlights - macOS arm64 no longer provides binary wheels due to a feature missing from Github Action runners. - py3.8 support is brought back, python2 wheels are built and test as well and we migrate to cibuildwheel! @Antelox - Several polish to python bindings and implement new API. @elicn @droe - Revert previous break changes that return UC_ERR_ARG for non-existing registers. Now this prints a warning. We urge all users relying on this behavior to fix code as soon as possible. - Fix several segment faults, including a few long-standing random segfault issues. - Revive previous unicorn 1 test suite and related refactoring. @elicn @Antelox - Optimize memory handling and notdirty writes for faster memory access and snapshots, especially useful for fuzzing. @PhilippTakacs - RISC-V API updates. @apparentlymart - fix UC_HOOK_MEM_READ on aarch64. @glennsec - Support UC_TCG_OP_FLAG_CMP for ARM @dotCirill - An alternative tag prefixed with \"v\" is added for golang compatibility. ## Fix & Improvements - Implement UC_…",
+   "assets": [
+    {
+     "name": "Android-x86_64.7z",
+     "size": 12048945,
+     "downloads": 42,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/Android-x86_64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-shared-x64.7z",
+     "size": 9204220,
+     "downloads": 37,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/macos-arm64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-arm64-cmake-static-x64.7z",
+     "size": 33367644,
+     "downloads": 33,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/macos-arm64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64",
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-shared-x64.7z",
+     "size": 10226848,
+     "downloads": 25,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/macos-x64-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "macos-x64-cmake-static-x64.7z",
+     "size": 36412879,
+     "downloads": 27,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/macos-x64-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-aarch64.7z",
+     "size": 11817671,
+     "downloads": 30,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-aarch64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-ppc64le.7z",
+     "size": 12563652,
+     "downloads": 25,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-ppc64le.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x64.7z",
+     "size": 24069639,
+     "downloads": 73,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-shared-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-shared-x86.7z",
+     "size": 82817,
+     "downloads": 56,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-shared-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x64.7z",
+     "size": 78567439,
+     "downloads": 65,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-static-x64.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ubuntu-cmake-static-x86.7z",
+     "size": 82816,
+     "downloads": 50,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/ubuntu-cmake-static-x86.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_mingw64-shared.7z",
+     "size": 17011129,
+     "downloads": 61,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_mingw64-shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_mingw64-static.7z",
+     "size": 80643215,
+     "downloads": 76,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_mingw64-static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_msvc32_shared.7z",
+     "size": 36604192,
+     "downloads": 43,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_msvc32_shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_msvc32_static.7z",
+     "size": 187586361,
+     "downloads": 64,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_msvc32_static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_msvc64_shared.7z",
+     "size": 40408476,
+     "downloads": 89,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_msvc64_shared.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "windows_msvc64_static.7z",
+     "size": 200014385,
+     "downloads": 118,
+     "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.2/windows_msvc64_static.7z",
+     "kind": "archive",
+     "format": "7z",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "7z"
+   ],
+   "asset_count": 17
+  },
+  {
+   "tag": "2.1.1",
+   "name": "Version v2.1.1",
+   "published_at": "2024-09-26T12:25:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.1",
+   "assets": [
+    "Android-x86_64.7z",
+    "macos-arm64-cmake-shared-x64.7z",
+    "macos-arm64-cmake-static-x64.7z",
+    "macos-x64-cmake-shared-x64.7z",
+    "macos-x64-cmake-static-x64.7z",
+    "ubuntu-cmake-aarch64.7z",
+    "ubuntu-cmake-ppc64le.7z",
+    "ubuntu-cmake-shared-x64.7z",
+    "ubuntu-cmake-shared-x86.7z",
+    "ubuntu-cmake-static-x64.7z",
+    "ubuntu-cmake-static-x86.7z",
+    "windows_mingw64-shared.7z",
+    "windows_mingw64-static.7z",
+    "windows_msvc32_shared.7z",
+    "windows_msvc32_static.7z",
+    "windows_msvc64_shared.7z",
+    "windows_msvc64_static.7z"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "7z"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.1.0",
+   "name": "Version v2.1.0",
+   "published_at": "2024-09-21T16:06:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.0",
+   "assets": [
+    "Android-x86_64.7z",
+    "macos-arm64-cmake-shared-x64.7z",
+    "macos-arm64-cmake-static-x64.7z",
+    "macos-x64-cmake-shared-x64.7z",
+    "macos-x64-cmake-static-x64.7z",
+    "ubuntu-cmake-aarch64.7z",
+    "ubuntu-cmake-ppc64le.7z",
+    "ubuntu-cmake-shared-x64.7z",
+    "ubuntu-cmake-shared-x86.7z",
+    "ubuntu-cmake-static-x64.7z",
+    "ubuntu-cmake-static-x86.7z",
+    "windows_mingw64-shared.7z",
+    "windows_mingw64-static.7z",
+    "windows_msvc32_shared.7z",
+    "windows_msvc32_static.7z",
+    "windows_msvc64_shared.7z",
+    "windows_msvc64_static.7z"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "7z"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.0.1.post1",
+   "name": "Version 2.0.1.post1",
+   "published_at": "2022-11-22T20:18:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.1.post1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.1",
+   "name": "Version 2.0.1",
+   "published_at": "2022-11-01T15:39:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0",
+   "name": "Version 2.0.0",
+   "published_at": "2022-07-07T15:51:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc7",
+   "name": "Version 2.0.0-rc7",
+   "published_at": "2022-04-17T15:10:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc7",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc6",
+   "name": "Version 2.0.0-rc6",
+   "published_at": "2022-02-13T10:15:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc5",
+   "name": "Version 2.0.0-rc5",
+   "published_at": "2021-11-25T16:39:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc4",
+   "name": "Version 2.0.0-rc4",
+   "published_at": "2021-11-08T23:58:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc3",
+   "name": "Version 2.0.0-rc3",
+   "published_at": "2021-10-06T10:56:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc2",
+   "name": "Version 2.0.0-rc2",
+   "published_at": "2021-10-05T13:17:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "2.0.0-rc1",
+   "name": "Version 2.0.0-rc1",
+   "published_at": "2021-10-04T17:42:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.0.0-rc1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.3",
+   "name": "Version 1.0.3",
+   "published_at": "2021-05-26T15:35:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2",
+   "name": "Version 1.0.2",
+   "published_at": "2020-10-21T12:16:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2",
+   "assets": [
+    "unicorn-1.0.2-win32.zip",
+    "unicorn-1.0.2-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.0.2-rc6",
+   "name": "Version 1.0.2-rc6",
+   "published_at": "2020-09-24T14:56:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2-rc5",
+   "name": "Version 1.0.2-rc5",
+   "published_at": "2020-09-21T18:17:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2-rc4",
+   "name": "Version 1.0.2-rc4",
+   "published_at": "2020-05-29T04:02:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2-rc3",
+   "name": "Version 1.0.2-rc3",
+   "published_at": "2020-04-08T14:57:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2-rc2",
+   "name": "Version 1.0.2-rc2",
+   "published_at": "2020-02-15T00:23:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.2-rc1",
+   "name": "Version 1.0.2-rc1",
+   "published_at": "2019-10-08T10:52:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.2-rc1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "1.0.1",
+   "name": "Version 1.0.1",
+   "published_at": "2017-04-20T14:18:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0.1",
+   "assets": [
+    "unicorn-1.0.1-python-win32.msi",
+    "unicorn-1.0.1-python-win64.msi",
+    "unicorn-1.0.1-win32.zip",
+    "unicorn-1.0.1-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "1.0",
+   "name": "Version 1.0",
+   "published_at": "2017-02-23T14:30:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0",
+   "assets": [
+    "unicorn-1.0-win32.zip",
+    "unicorn-1.0-win64.zip",
+    "unicorn-1.0.0-python-win32.msi",
+    "unicorn-1.0.0-python-win64.msi"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msi",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "1.0-rc3",
+   "name": "Version 1.0-RC3",
+   "published_at": "2017-01-25T13:45:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0-rc3",
+   "assets": [
+    "unicorn-1.0-rc3-win32.zip",
+    "unicorn-1.0-rc3-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.0-rc2",
+   "name": "Version 1.0-rc2",
+   "published_at": "2017-01-04T12:54:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0-rc2",
+   "assets": [
+    "unicorn-1.0-rc2-win32.zip",
+    "unicorn-1.0-rc2-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.0-rc1",
+   "name": "Version 1.0-rc1",
+   "published_at": "2016-12-22T14:23:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/1.0-rc1",
+   "assets": [
+    "unicorn-1.0-rc1-win32.zip",
+    "unicorn-1.0-rc1-win64.zip"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.9",
+   "name": "Version 0.9",
+   "published_at": "2015-10-15T16:58:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/unicorn-engine/unicorn/releases/tag/0.9",
+   "assets": [
+    "unicorn-0.9-python2.6-win32.exe",
+    "unicorn-0.9-python2.6-win64.exe",
+    "unicorn-0.9-python2.7-win32.exe",
+    "unicorn-0.9-python2.7-win64.exe",
+    "unicorn-0.9-win32.zip",
+    "unicorn-0.9-win64.zip",
+    "unicorn.jar"
+   ],
+   "platforms": [
+    "windows",
+    "java"
+   ],
+   "formats": [
+    "exe",
+    "jar",
+    "zip"
+   ],
+   "asset_count": 3
+  }
+ ],
+ "releases_count": 29,
+ "first_release_at": "2015-10-15T16:58:36Z",
+ "assets_count": 124,
+ "total_downloads": 127900,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "java"
+ ],
+ "formats": [
+  "7z",
+  "exe",
+  "jar",
+  "msi",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "7z"
+  ],
+  "java": [
+   "jar"
+  ],
+  "linux": [
+   "7z"
+  ],
+  "macos": [
+   "7z"
+  ],
+  "windows": [
+   "7z",
+   "exe",
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2025-09-09T17:21:00Z",
+ "latest_release": {
+  "tag": "2.1.4",
+  "name": "Version 2.1.4",
+  "published_at": "2025-09-09T17:21:00Z",
+  "prerelease": false,
+  "url": "https://github.com/unicorn-engine/unicorn/releases/tag/2.1.4",
+  "assets": [
+   {
+    "name": "alpine-cmake-aarch64.7z",
+    "size": 82094271,
+    "downloads": 793,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-aarch64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "alpine-cmake-ppc64le.7z",
+    "size": 85866488,
+    "downloads": 639,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-ppc64le.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "alpine-cmake-shared-x86.7z",
+    "size": 41699777,
+    "downloads": 660,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-shared-x86.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "alpine-cmake-shared-x86_64.7z",
+    "size": 38813334,
+    "downloads": 788,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-shared-x86_64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "alpine-cmake-static-x86.7z",
+    "size": 103840372,
+    "downloads": 663,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-static-x86.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "alpine-cmake-static-x86_64.7z",
+    "size": 99422498,
+    "downloads": 1031,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/alpine-cmake-static-x86_64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Android-x86_64.7z",
+    "size": 12161619,
+    "downloads": 1117,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/Android-x86_64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "macos-arm64-cmake-shared-x64.7z",
+    "size": 9273310,
+    "downloads": 688,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-arm64-cmake-shared-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64",
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "macos-arm64-cmake-static-x64.7z",
+    "size": 36293597,
+    "downloads": 661,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-arm64-cmake-static-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64",
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "macos-x64-cmake-shared-x64.7z",
+    "size": 10340934,
+    "downloads": 604,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-x64-cmake-shared-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "macos-x64-cmake-static-x64.7z",
+    "size": 39657616,
+    "downloads": 590,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/macos-x64-cmake-static-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-aarch64.7z",
+    "size": 23169895,
+    "downloads": 674,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-aarch64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-ppc64le.7z",
+    "size": 12691694,
+    "downloads": 558,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-ppc64le.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-shared-x64.7z",
+    "size": 24226382,
+    "downloads": 1255,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-shared-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-shared-x86.7z",
+    "size": 24226385,
+    "downloads": 574,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-shared-x86.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-static-x64.7z",
+    "size": 85312521,
+    "downloads": 746,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-static-x64.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ubuntu-cmake-static-x86.7z",
+    "size": 85312521,
+    "downloads": 577,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/ubuntu-cmake-static-x86.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-mingw32-shared.7z",
+    "size": 15872561,
+    "downloads": 691,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw32-shared.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-mingw32-static.7z",
+    "size": 81881878,
+    "downloads": 671,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw32-static.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-mingw64-shared.7z",
+    "size": 17216084,
+    "downloads": 59552,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw64-shared.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-mingw64-static.7z",
+    "size": 89098521,
+    "downloads": 1414,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-mingw64-static.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-msvc32-shared.7z",
+    "size": 39509936,
+    "downloads": 1039,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc32-shared.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-msvc32-static.7z",
+    "size": 201569319,
+    "downloads": 767,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc32-static.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-msvc64-shared.7z",
+    "size": 43056681,
+    "downloads": 3539,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc64-shared.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "windows-msvc64-static.7z",
+    "size": 213878545,
+    "downloads": 2926,
+    "url": "https://github.com/unicorn-engine/unicorn/releases/download/2.1.4/windows-msvc64-static.7z",
+    "kind": "archive",
+    "format": "7z",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

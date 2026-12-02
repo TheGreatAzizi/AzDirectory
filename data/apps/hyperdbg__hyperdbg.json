@@ -1,0 +1,680 @@
+{
+ "slug": "hyperdbg-hyperdbg",
+ "id": "HyperDbg/HyperDbg",
+ "name": "HyperDbg",
+ "repo_name": "HyperDbg",
+ "owner": "HyperDbg",
+ "description": "State-of-the-art native debugging tools",
+ "homepage": "https://hyperdbg.org",
+ "repo_url": "https://github.com/HyperDbg/HyperDbg",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/65739646?v=4",
+ "icon_url": "https://github.com/HyperDbg.png?size=200",
+ "stars": 4237,
+ "forks": 531,
+ "watchers": 90,
+ "open_issues": 34,
+ "language": "C",
+ "license": "GPL-3.0",
+ "topics": [
+  "anti-debug",
+  "anti-debugging",
+  "anti-virtualization",
+  "binary-analysis",
+  "debug",
+  "debugger",
+  "debugging",
+  "debugging-tool",
+  "ept",
+  "game-security",
+  "hook",
+  "hyperdbg",
+  "hypervisor",
+  "kernel-debugger",
+  "malware-analysis",
+  "reverse-engineering",
+  "security",
+  "security-tools",
+  "virtual-machine-introspection",
+  "virtualization"
+ ],
+ "tags": [
+  "anti-debug",
+  "anti-debugging",
+  "anti-virtualization",
+  "binary-analysis",
+  "debug",
+  "debugger",
+  "debugging",
+  "debugging-tool",
+  "ept",
+  "game-security",
+  "hook",
+  "hyperdbg",
+  "hypervisor",
+  "kernel-debugger",
+  "malware-analysis",
+  "reverse-engineering",
+  "security",
+  "security-tools",
+  "virtual-machine-introspection",
+  "virtualization"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2020-01-01T12:34:32Z",
+ "updated_at": "2026-12-02T13:44:42Z",
+ "pushed_at": "2026-11-30T14:14:41Z",
+ "releases": [
+  {
+   "tag": "v0.25.1",
+   "name": "v0.25.1",
+   "published_at": "2026-11-17T16:09:40Z",
+   "created_at": "2026-11-17T16:05:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.25.1",
+   "body": "# HyperDbg v0.25.1 is released! **If you’re enjoying HyperDbg, don’t forget to give a star 🌟 on GitHub!** Please visit [Build & Install](https://docs.hyperdbg.org/getting-started/build-and-install) to configure the environment for running **HyperDbg**. Check out the [Quick Start](https://docs.hyperdbg.org/getting-started/quick-start) and [Frequently Asked Questions (FAQs)](https://docs.hyperdbg.org/getting-started/faq) to learn more. You can use the examples of [using the debugger](https://docs.hyperdbg.org/using-hyperdbg/kernel-mode-debugging/examples) and the [script engine](https://docs.hyperdbg.org/commands/scripting-language/examples) to get started with **HyperDbg**. ### Changed - Turn off showing messages related to errors for unknown symbols ([link](https://github.com/HyperDbg/HyperDbg/commit/8e56c2a3d286cc3771f2e3e9ac315bbc422898f9)) - Fix the parser for the 'dt' and 'struct' commands ([link](https://github.com/HyperDbg/HyperDbg/commit/71f948e2b5c02991d5b0de7c7b6ffe85dda2b444)) - Update pdbex dependency to fix the 'dt' command ([link](https://github.com/HyperDbg/HyperDbg/commit/7b38fc1a978cf8a7e8a7e348cc3ed66b4a3c649c)) - Change the symbol parameter error message ([link](…",
+   "assets": [
+    {
+     "name": "hyperdbg-v0.25.1.zip",
+     "size": 19919481,
+     "downloads": 677,
+     "url": "https://github.com/HyperDbg/HyperDbg/releases/download/v0.25.1/hyperdbg-v0.25.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.25",
+   "name": "v0.25",
+   "published_at": "2026-11-01T23:42:53Z",
+   "created_at": "2026-11-01T23:38:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.25",
+   "body": "# HyperDbg v0.25 is released! **If you’re enjoying HyperDbg, don’t forget to give a star 🌟 on GitHub!** Please visit [Build & Install](https://docs.hyperdbg.org/getting-started/build-and-install) to configure the environment for running **HyperDbg**. Check out the [Quick Start](https://docs.hyperdbg.org/getting-started/quick-start) and [Frequently Asked Questions (FAQs)](https://docs.hyperdbg.org/getting-started/faq) to learn more. You can use the examples of [using the debugger](https://docs.hyperdbg.org/using-hyperdbg/kernel-mode-debugging/examples) and the [script engine](https://docs.hyperdbg.org/commands/scripting-language/examples) to get started with **HyperDbg**. This release wouldn't have been possible without the help and outstanding work of @MaxRaulea, @nikzad66, @rainmurk, and @SinaKarvandi. ### Added - Starting from this version, you can use HyperDbg to debug a Windows machine (guest) from a Linux (host), thanks to [@maxraulea](https://github.com/maxraulea) - Filled in user-mode and kernel-mode stubs for Linux port ([link](https://github.com/HyperDbg/HyperDbg/commit/5b9f8e2c280fa4c0c1057f6cf9ca0a4344449595))([link](https://github.com/HyperDbg/HyperDbg/commit/11c2ea9b7…",
+   "assets": [
+    {
+     "name": "hyperdbg-v0.25.zip",
+     "size": 19913272,
+     "downloads": 796,
+     "url": "https://github.com/HyperDbg/HyperDbg/releases/download/v0.25/hyperdbg-v0.25.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.24",
+   "name": "v0.24",
+   "published_at": "2026-09-22T16:45:30Z",
+   "created_at": "2026-09-22T16:40:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.24",
+   "body": "# HyperDbg v0.24 is released! **If you’re enjoying HyperDbg, don’t forget to give a star 🌟 on GitHub!** Please visit [Build & Install](https://docs.hyperdbg.org/getting-started/build-and-install) to configure the environment for running **HyperDbg**. Check out the [Quick Start](https://docs.hyperdbg.org/getting-started/quick-start) and [Frequently Asked Questions (FAQs)](https://docs.hyperdbg.org/getting-started/faq) to learn more. You can use the examples of [using the debugger](https://docs.hyperdbg.org/using-hyperdbg/kernel-mode-debugging/examples) and the [script engine](https://docs.hyperdbg.org/commands/scripting-language/examples) to get started with **HyperDbg**. This release wouldn't have been possible without the help and outstanding work of @xmaple555, @MaxRaulea, @nikzad66, @FallinBinary, @enzo-berry, and @SinaKarvandi. ### Added - All HyperDbg's kernel modules now compile on Linux - Added the 'dw' and '!dw' commands to read word (2-byte) values ([link](https://docs.hyperdbg.org/commands/debugging-commands/d))([link](https://docs.hyperdbg.org/commands/extension-commands/d))([link](https://github.com/HyperDbg/HyperDbg/pull/666)) - Added the 'da' and '!da' commands to re…",
+   "assets": [
+    {
+     "name": "hyperdbg-v0.24.zip",
+     "size": 19929143,
+     "downloads": 1598,
+     "url": "https://github.com/HyperDbg/HyperDbg/releases/download/v0.24/hyperdbg-v0.24.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.23",
+   "name": "v0.23",
+   "published_at": "2026-08-02T22:10:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.23",
+   "assets": [
+    "hyperdbg-v0.23.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.22",
+   "name": "v0.22",
+   "published_at": "2026-07-20T06:13:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.22",
+   "assets": [
+    "hyperdbg-v0.22.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.21",
+   "name": "v0.21",
+   "published_at": "2026-07-05T13:48:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.21",
+   "assets": [
+    "hyperdbg-v0.21.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.20-beta",
+   "name": "v0.20-beta",
+   "published_at": "2026-06-21T12:36:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.20-beta",
+   "assets": [
+    "hyperdbg-v0.20-beta.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.19",
+   "name": "v0.19-beta",
+   "published_at": "2026-06-09T23:57:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.19",
+   "assets": [
+    "hyperdbg-v0.19.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.18.1",
+   "name": "v0.18.1",
+   "published_at": "2026-04-09T15:40:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.18.1",
+   "assets": [
+    "hyperdbg-v0.18.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.18",
+   "name": "v0.18",
+   "published_at": "2026-02-15T21:36:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.18",
+   "assets": [
+    "hyperdbg-v0.18.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.17",
+   "name": "v0.17",
+   "published_at": "2025-11-10T13:58:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.17",
+   "assets": [
+    "hyperdbg-v0.17.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.16",
+   "name": "v0.16",
+   "published_at": "2025-09-07T22:16:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.16",
+   "assets": [
+    "hyperdbg-v0.16.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.15",
+   "name": "v0.15",
+   "published_at": "2025-08-17T22:39:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.15",
+   "assets": [
+    "hyperdbg-v0.15.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.14.1",
+   "name": "v0.14.1",
+   "published_at": "2025-07-27T17:37:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.14.1",
+   "assets": [
+    "hyperdbg-v0.14.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.14",
+   "name": "v0.14",
+   "published_at": "2025-07-23T16:39:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.14",
+   "assets": [
+    "hyperdbg-v0.14.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.13.2",
+   "name": "v0.13.2",
+   "published_at": "2025-05-25T22:14:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.13.2",
+   "assets": [
+    "hyperdbg-v0.13.2.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.13.1",
+   "name": "v0.13.1",
+   "published_at": "2025-04-13T23:18:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.13.1",
+   "assets": [
+    "hyperdbg-v0.13.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.13",
+   "name": "v0.13",
+   "published_at": "2025-02-25T08:29:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.13",
+   "assets": [
+    "hyperdbg-v0.13.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.12",
+   "name": "v0.12",
+   "published_at": "2025-01-02T17:35:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.12",
+   "assets": [
+    "hyperdbg-v0.12.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.11.0",
+   "name": "v0.11.0",
+   "published_at": "2024-12-03T14:59:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.11.0",
+   "assets": [
+    "hyperdbg-v0.11.0.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.2",
+   "name": "v0.10.2",
+   "published_at": "2024-10-11T11:23:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.10.2",
+   "assets": [
+    "hyperdbg-v0.10.2.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.1",
+   "name": "v0.10.1",
+   "published_at": "2024-09-08T13:35:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.10.1",
+   "assets": [
+    "hyperdbg-v0.10.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10",
+   "name": "v0.10",
+   "published_at": "2024-07-22T03:48:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.10",
+   "assets": [
+    "hyperdbg-v0.10.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "v0.9.1",
+   "published_at": "2024-06-30T12:53:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.9.1",
+   "assets": [
+    "hyperdbg-v0.9.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0",
+   "published_at": "2024-06-09T10:55:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.9.0",
+   "assets": [
+    "hyperdbg-v0.9.0.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.4",
+   "name": "v0.8.4",
+   "published_at": "2024-05-10T05:49:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.8.4",
+   "assets": [
+    "hyperdbg-v0.8.4.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "v0.8.3",
+   "published_at": "2024-05-03T06:18:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.8.3",
+   "assets": [
+    "hyperdbg-v0.8.3.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "v0.8.1",
+   "published_at": "2024-02-01T08:54:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.8.1",
+   "assets": [
+    "hyperdbg-v0.8.1.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0",
+   "published_at": "2024-01-28T13:01:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.8.0",
+   "assets": [
+    "hyperdbg-v0.8.0.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "v0.7.2",
+   "published_at": "2024-01-23T04:03:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.7.2",
+   "assets": [
+    "hyperdbg-v0.7.2.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2024-01-23T04:03:12Z",
+ "assets_count": 30,
+ "total_downloads": 15515,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-17T16:09:40Z",
+ "latest_release": {
+  "tag": "v0.25.1",
+  "name": "v0.25.1",
+  "published_at": "2026-11-17T16:09:40Z",
+  "prerelease": false,
+  "url": "https://github.com/HyperDbg/HyperDbg/releases/tag/v0.25.1",
+  "assets": [
+   {
+    "name": "hyperdbg-v0.25.1.zip",
+    "size": 19919481,
+    "downloads": 677,
+    "url": "https://github.com/HyperDbg/HyperDbg/releases/download/v0.25.1/hyperdbg-v0.25.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1790 @@
+{
+ "slug": "mouseww-anything-analyzer",
+ "id": "Mouseww/anything-analyzer",
+ "name": "anything-analyzer",
+ "repo_name": "anything-analyzer",
+ "owner": "Mouseww",
+ "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE | All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+ "homepage": "",
+ "repo_url": "https://github.com/Mouseww/anything-analyzer",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/28473201?v=4",
+ "icon_url": "https://github.com/Mouseww.png?size=200",
+ "stars": 3949,
+ "forks": 691,
+ "watchers": 13,
+ "open_issues": 52,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "2api",
+  "ai-tools",
+  "analysis-cli",
+  "api-analysis",
+  "automation-tools",
+  "blackbox-testing",
+  "network-analysis",
+  "protocol-analysis",
+  "reverse-engineering",
+  "traffic-analysis"
+ ],
+ "tags": [
+  "2api",
+  "ai-tools",
+  "analysis-cli",
+  "api-analysis",
+  "automation-tools",
+  "blackbox-testing",
+  "network-analysis",
+  "protocol-analysis",
+  "reverse-engineering",
+  "traffic-analysis"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2026-04-12T09:12:57Z",
+ "updated_at": "2026-12-02T16:45:01Z",
+ "pushed_at": "2026-11-16T02:26:03Z",
+ "releases": [
+  {
+   "tag": "v3.7.1",
+   "name": "v3.7.1",
+   "published_at": "2026-11-10T05:14:35Z",
+   "created_at": "2026-11-10T05:06:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.7.1",
+   "body": "# Anything Analyzer v3.7.1 ## 新增 - **内置默认网关：无限星河AI** — 设置 → LLM 的 Provider 下拉新增首项“无限星河AI（内置默认网关）”，全新配置默认选中，自动填入 OpenAI 兼容地址 `https://infistar.cc/v1`，只需填写 API Key 与模型 ID 即可使用。 - **注册入口** — 选中该网关时显示“注册获取 API Key”与“接入文档”按钮，一键在系统浏览器中打开。 - **兼容性** — 内部仍按 custom（OpenAI 兼容）存储，已有用户配置不受影响。 ## 下载 | 平台 | 文件 | |------|------| | Windows | Anything-Analyzer-Setup-3.7.1.exe | | macOS (Apple Silicon) | Anything-Analyzer-3.7.1-arm64.dmg | | macOS (Intel) | Anything-Analyzer-3.7.1-x64.dmg | | Linux | Anything-Analyzer-3.7.1.AppImage |",
+   "assets": [
+    {
+     "name": "Anything-Analyzer-3.7.1-arm64.dmg",
+     "size": 130549815,
+     "downloads": 116,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-arm64.dmg.blockmap",
+     "size": 136892,
+     "downloads": 13,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-arm64.zip",
+     "size": 125574419,
+     "downloads": 116,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-arm64.zip.blockmap",
+     "size": 131085,
+     "downloads": 18,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-x64.dmg",
+     "size": 135000255,
+     "downloads": 78,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-x64.dmg.blockmap",
+     "size": 142034,
+     "downloads": 10,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-x64.zip",
+     "size": 130042093,
+     "downloads": 177,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1-x64.zip.blockmap",
+     "size": 136311,
+     "downloads": 14,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.1.AppImage",
+     "size": 138397983,
+     "downloads": 128,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.7.1.exe",
+     "size": 103730559,
+     "downloads": 759,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-Setup-3.7.1.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.7.1.exe.blockmap",
+     "size": 108877,
+     "downloads": 263,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-Setup-3.7.1.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "builder-debug.yml",
+     "size": 1277,
+     "downloads": 16,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/builder-debug.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 386,
+     "downloads": 125,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 523,
+     "downloads": 3278,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest-mac.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 363,
+     "downloads": 1393,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "v3.7.0",
+   "published_at": "2026-10-06T09:11:47Z",
+   "created_at": "2026-10-06T09:06:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.7.0",
+   "body": "# Anything Analyzer v3.7.0 ## 新增 - **内置逆向 / 安全方法论技能库** — 应用现在内置 reverse-skill 方法论技能库（72 个文件，约 632 KB），随安装包分发到安装目录的 `resources/skills/reverse-skill/`，开箱即用，无需联网下载或额外安装。 - **AI 可按需查阅技能库** — 新增三个只读工具：`list_skills` 查看技能目录、`search_skills` 全文检索、`read_skill` 按行读取原文。技能内容按需渐进加载，不会挤占首轮上下文。 - **分析与追问两条链路均已接入** — 首轮分析的系统提示会引导模型在遇到请求签名与加密、鉴权与越权、JS 混淆与 Webpack 拆包、协议还原、证据-结论链与报告结构等问题时主动查阅技能库；追问（chat）沿用同一套工具路由，可继续沿用同一套方法论。 - **安全边界** — 技能工具拒绝绝对路径与 `../` 目录穿越，只允许读取白名单文本扩展名，单文件与单次扫描均有限长；技能库缺失时工具静默降级，不影响正常分析。 - **覆盖模块** — `reverse-engineering`、`js-reverse`、`api-security`、`protocol-reverse`、`code-audit`、`browser-extension-reverse`、`docs-generator`、`ops`，以及 `field-journal` 实战案例库。 - **来源与许可** — 内容取自 [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) v1.0.1（commit `cab634bd`），MIT 许可，逐字保留；来源、校验与更新方式见 `resources/skills/reverse-skill/INSTALLED.md`。 ## 验证 - 新增 `tests/main/ai/skill-tools.test.ts`，26 项全部通过：覆盖 frontmatter 解析、目录列举与过滤、全文检索、分页读取、路径穿越与绝对路径拒绝、技能库缺失降级，以及针对真实技能库的端到端校验。 - Electron 生产构建通过；`electron-builder` 打包产物确认包含 `resources/skills/reverse-skill/`（72 个文件），技能库未被打入 `app.asar`。 ## 下载 | 平台 | 文件 | |------|------| | Windows | Anything-Analyzer-Setup-3.7.0.exe | | macOS (Apple Silicon)…",
+   "assets": [
+    {
+     "name": "Anything-Analyzer-3.7.0-arm64.dmg",
+     "size": 130573472,
+     "downloads": 225,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-arm64.dmg.blockmap",
+     "size": 136678,
+     "downloads": 13,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-arm64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-arm64.zip",
+     "size": 125574343,
+     "downloads": 201,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-arm64.zip.blockmap",
+     "size": 131314,
+     "downloads": 30,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-arm64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-x64.dmg",
+     "size": 135000748,
+     "downloads": 139,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-x64.dmg.blockmap",
+     "size": 141838,
+     "downloads": 16,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-x64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-x64.zip",
+     "size": 130042012,
+     "downloads": 261,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0-x64.zip.blockmap",
+     "size": 136565,
+     "downloads": 19,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0-x64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.7.0.AppImage",
+     "size": 138397953,
+     "downloads": 210,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-3.7.0.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.7.0.exe",
+     "size": 103729396,
+     "downloads": 1216,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-Setup-3.7.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.7.0.exe.blockmap",
+     "size": 108635,
+     "downloads": 452,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/Anything-Analyzer-Setup-3.7.0.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "builder-debug.yml",
+     "size": 1279,
+     "downloads": 17,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/builder-debug.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 386,
+     "downloads": 241,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 523,
+     "downloads": 5013,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/latest-mac.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 363,
+     "downloads": 2114,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.0/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.6.63",
+   "name": "v3.6.63",
+   "published_at": "2026-10-06T01:43:30Z",
+   "created_at": "2026-10-06T01:39:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.63",
+   "body": "# Anything Analyzer v3.6.63 ## 修复 - **内置浏览器遮挡其他标签页** — 修复原生 `WebContentsView` 在浏览器视图不可见时（Inspector / Report 页、未打开会话、设置弹窗打开）仍会被窗口缩放、最大化或还原重新撑满、完全遮挡界面的问题。`TabManager.updateBounds()` 现在会先检查浏览器区域可见性，不可见时保持 0×0 隐藏边界，不再写入计算出的全尺寸边界。 - **切换标签页时隐藏全部非活动视图** — 之前只隐藏上一个活动视图，残留的其他视图仍可能在窗口尺寸变化时重新铺满。现在切换标签页会隐藏所有非活动原生视图。 - **原生视图改为 fail-closed** — 主进程的视图可见状态初值改为不可见，原生视图只在渲染进程明确请求后显示，启动瞬间不再先显示再隐藏。 - **恢复浏览器页时使用实测边界** — 主进程记录渲染进程上报并钳制后的边界，重新显示时优先使用实测值，避免 IPC 顺序导致的“用估算边界显示”。 - **边界写入收敛为单一入口** — 所有可见边界写入统一经过 `TabManager.setTabBounds()`，并把“浏览器区域不可见时任何视图都不得有非零边界”作为 `TabManager` 的不变量，避免同类遮挡问题再次出现。 - **Windows 开始抓包无状态变化** — 抓包会话现在在 CDP/脚本注入等可选初始化之前立即切换为“运行中”。即使 Windows 的 debugger attach 被浏览器、杀毒软件或其他调试器拖慢，暂停和停止按钮也会立即可用，不再表现为“开始无反应”。 - **抓包控制错误可见** — 开始、暂停、恢复、停止 IPC 失败时在界面显示错误提示，不再只写到隐藏的开发者控制台。 - **Windows 抓包控制按钮失效** — 修复原生 `WebContentsView` 在会话创建后未重新同步实际占位区域的问题。旧版可能保留过大的原生浏览器边界，覆盖 React 工具栏并吞掉鼠标事件，导致“开始抓包 / 暂停 / 停止”无反应。现在会在会话或视图切换时重新测量并同步边界，并在主进程中限制边界不越过窗口内容区。 - **控制按钮可点击性回归保护** — 新增原生浏览器边界钳制测试，防止越界的原生视图再次覆盖界面控件。 - **Claude 工具上下文溢出** — 工具调用结果现在按上下文 token 预算统一限长，避免详情、Interactions 或第三方 MCP 返回大段数据后撑满模型窗口。 - **工具链上下文预留** — 进入工具循环前主动压缩初始消息，为后续工具结果和模型输出保留稳定空间。 - **工具轮次执行** — 默认安全上限由 10 轮提升至 64 轮，复杂分析可以持续调用工具；达到…",
+   "assets": [
+    {
+     "name": "Anything-Analyzer-3.6.63-arm64.dmg",
+     "size": 130294661,
+     "downloads": 12,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-arm64.dmg.blockmap",
+     "size": 135836,
+     "downloads": 10,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-arm64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-arm64.zip",
+     "size": 125256306,
+     "downloads": 12,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-arm64.zip.blockmap",
+     "size": 130703,
+     "downloads": 10,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-arm64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-x64.dmg",
+     "size": 134722798,
+     "downloads": 11,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-x64.dmg.blockmap",
+     "size": 141341,
+     "downloads": 10,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-x64.dmg.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-x64.zip",
+     "size": 129723977,
+     "downloads": 14,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63-x64.zip.blockmap",
+     "size": 136491,
+     "downloads": 10,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63-x64.zip.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-3.6.63.AppImage",
+     "size": 138094778,
+     "downloads": 12,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-3.6.63.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.6.63.exe",
+     "size": 103440583,
+     "downloads": 26,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-Setup-3.6.63.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Anything-Analyzer-Setup-3.6.63.exe.blockmap",
+     "size": 108523,
+     "downloads": 19,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/Anything-Analyzer-Setup-3.6.63.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "builder-debug.yml",
+     "size": 1239,
+     "downloads": 8,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/builder-debug.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-linux.yml",
+     "size": 389,
+     "downloads": 8,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest-mac.yml",
+     "size": 527,
+     "downloads": 37,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/latest-mac.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 366,
+     "downloads": 24,
+     "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.6.63/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.6.61",
+   "name": "v3.6.62",
+   "published_at": "2026-08-26T02:28:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.61",
+   "assets": [
+    "Anything-Analyzer-3.6.62-arm64.dmg",
+    "Anything-Analyzer-3.6.62-arm64.zip",
+    "Anything-Analyzer-3.6.62-x64.dmg",
+    "Anything-Analyzer-3.6.62-x64.zip",
+    "Anything-Analyzer-3.6.62.AppImage",
+    "Anything-Analyzer-Setup-3.6.62.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.60",
+   "name": "v3.6.60",
+   "published_at": "2026-08-07T04:06:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.60",
+   "assets": [
+    "Anything-Analyzer-3.6.60-arm64.dmg",
+    "Anything-Analyzer-3.6.60-arm64.zip",
+    "Anything-Analyzer-3.6.60-x64.dmg",
+    "Anything-Analyzer-3.6.60-x64.zip",
+    "Anything-Analyzer-3.6.60.AppImage",
+    "Anything-Analyzer-Setup-3.6.60.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.59",
+   "name": "v3.6.59",
+   "published_at": "2026-08-05T10:14:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.59",
+   "assets": [
+    "Anything-Analyzer-3.6.59-arm64.dmg",
+    "Anything-Analyzer-3.6.59-arm64.zip",
+    "Anything-Analyzer-3.6.59-x64.dmg",
+    "Anything-Analyzer-3.6.59-x64.zip",
+    "Anything-Analyzer-3.6.59.AppImage",
+    "Anything-Analyzer-Setup-3.6.59.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.58",
+   "name": "v3.6.58",
+   "published_at": "2026-08-05T08:17:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.58",
+   "assets": [
+    "Anything-Analyzer-3.6.58-arm64.dmg",
+    "Anything-Analyzer-3.6.58-arm64.zip",
+    "Anything-Analyzer-3.6.58-x64.dmg",
+    "Anything-Analyzer-3.6.58-x64.zip",
+    "Anything-Analyzer-3.6.58.AppImage",
+    "Anything-Analyzer-Setup-3.6.58.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.57",
+   "name": "v3.6.57",
+   "published_at": "2026-08-05T07:23:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.57",
+   "assets": [
+    "Anything-Analyzer-3.6.57-arm64.dmg",
+    "Anything-Analyzer-3.6.57-arm64.zip",
+    "Anything-Analyzer-3.6.57-x64.dmg",
+    "Anything-Analyzer-3.6.57-x64.zip",
+    "Anything-Analyzer-3.6.57.AppImage",
+    "Anything-Analyzer-Setup-3.6.57.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.56",
+   "name": "v3.6.56",
+   "published_at": "2026-08-05T05:41:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.56",
+   "assets": [
+    "Anything-Analyzer-3.6.56-arm64.dmg",
+    "Anything-Analyzer-3.6.56-arm64.zip",
+    "Anything-Analyzer-3.6.56-x64.dmg",
+    "Anything-Analyzer-3.6.56-x64.zip",
+    "Anything-Analyzer-3.6.56.AppImage",
+    "Anything-Analyzer-Setup-3.6.56.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.55",
+   "name": "v3.6.55",
+   "published_at": "2026-08-04T10:12:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.55",
+   "assets": [
+    "Anything-Analyzer-3.6.55-arm64.dmg",
+    "Anything-Analyzer-3.6.55-arm64.zip",
+    "Anything-Analyzer-3.6.55-x64.dmg",
+    "Anything-Analyzer-3.6.55-x64.zip",
+    "Anything-Analyzer-3.6.55.AppImage",
+    "Anything-Analyzer-Setup-3.6.55.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.54",
+   "name": "v3.6.54",
+   "published_at": "2026-08-04T09:08:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.54",
+   "assets": [
+    "Anything-Analyzer-3.6.54-arm64.dmg",
+    "Anything-Analyzer-3.6.54-arm64.zip",
+    "Anything-Analyzer-3.6.54-x64.dmg",
+    "Anything-Analyzer-3.6.54-x64.zip",
+    "Anything-Analyzer-3.6.54.AppImage",
+    "Anything-Analyzer-Setup-3.6.54.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.53",
+   "name": "v3.6.53",
+   "published_at": "2026-08-04T07:01:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.53",
+   "assets": [
+    "Anything-Analyzer-3.6.53-arm64.dmg",
+    "Anything-Analyzer-3.6.53-arm64.zip",
+    "Anything-Analyzer-3.6.53-x64.dmg",
+    "Anything-Analyzer-3.6.53-x64.zip",
+    "Anything-Analyzer-3.6.53.AppImage",
+    "Anything-Analyzer-Setup-3.6.53.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.52",
+   "name": "v3.6.52",
+   "published_at": "2026-07-13T03:41:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.52",
+   "assets": [
+    "Anything-Analyzer-3.6.52-arm64.dmg",
+    "Anything-Analyzer-3.6.52-arm64.zip",
+    "Anything-Analyzer-3.6.52-x64.dmg",
+    "Anything-Analyzer-3.6.52-x64.zip",
+    "Anything-Analyzer-3.6.52.AppImage",
+    "Anything-Analyzer-Setup-3.6.52.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.51",
+   "name": "v3.6.51",
+   "published_at": "2026-07-02T04:09:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.51",
+   "assets": [
+    "Anything-Analyzer-3.6.51-arm64.dmg",
+    "Anything-Analyzer-3.6.51-arm64.zip",
+    "Anything-Analyzer-3.6.51-x64.dmg",
+    "Anything-Analyzer-3.6.51-x64.zip",
+    "Anything-Analyzer-3.6.51.AppImage",
+    "Anything-Analyzer-Setup-3.6.51.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.50",
+   "name": "v3.6.50",
+   "published_at": "2026-06-03T03:12:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.50",
+   "assets": [
+    "Anything-Analyzer-3.6.50-arm64.dmg",
+    "Anything-Analyzer-3.6.50-arm64.zip",
+    "Anything-Analyzer-3.6.50-x64.dmg",
+    "Anything-Analyzer-3.6.50-x64.zip",
+    "Anything-Analyzer-3.6.50.AppImage",
+    "Anything-Analyzer-Setup-3.6.50.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.49",
+   "name": "v3.6.49",
+   "published_at": "2026-06-03T02:10:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.49",
+   "assets": [
+    "Anything-Analyzer-3.6.49-arm64.dmg",
+    "Anything-Analyzer-3.6.49-arm64.zip",
+    "Anything-Analyzer-3.6.49-x64.dmg",
+    "Anything-Analyzer-3.6.49-x64.zip",
+    "Anything-Analyzer-3.6.49.AppImage",
+    "Anything-Analyzer-Setup-3.6.49.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.48",
+   "name": "v3.6.48",
+   "published_at": "2026-06-03T01:09:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.48",
+   "assets": [
+    "Anything-Analyzer-3.6.48-arm64.dmg",
+    "Anything-Analyzer-3.6.48-arm64.zip",
+    "Anything-Analyzer-3.6.48-x64.dmg",
+    "Anything-Analyzer-3.6.48-x64.zip",
+    "Anything-Analyzer-3.6.48.AppImage",
+    "Anything-Analyzer-Setup-3.6.48.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.47",
+   "name": "v3.6.47",
+   "published_at": "2026-06-02T23:11:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.47",
+   "assets": [
+    "Anything-Analyzer-3.6.47-arm64.dmg",
+    "Anything-Analyzer-3.6.47-arm64.zip",
+    "Anything-Analyzer-3.6.47-x64.dmg",
+    "Anything-Analyzer-3.6.47-x64.zip",
+    "Anything-Analyzer-3.6.47.AppImage",
+    "Anything-Analyzer-Setup-3.6.47.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.46",
+   "name": "v3.6.46",
+   "published_at": "2026-06-02T22:04:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.46",
+   "assets": [
+    "Anything-Analyzer-3.6.46-arm64.dmg",
+    "Anything-Analyzer-3.6.46-arm64.zip",
+    "Anything-Analyzer-3.6.46-x64.dmg",
+    "Anything-Analyzer-3.6.46-x64.zip",
+    "Anything-Analyzer-3.6.46.AppImage",
+    "Anything-Analyzer-Setup-3.6.46.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.45",
+   "name": "v3.6.45",
+   "published_at": "2026-06-02T21:03:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.45",
+   "assets": [
+    "Anything-Analyzer-3.6.45-arm64.dmg",
+    "Anything-Analyzer-3.6.45-arm64.zip",
+    "Anything-Analyzer-3.6.45-x64.dmg",
+    "Anything-Analyzer-3.6.45-x64.zip",
+    "Anything-Analyzer-3.6.45.AppImage",
+    "Anything-Analyzer-Setup-3.6.45.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.44",
+   "name": "v3.6.44",
+   "published_at": "2026-06-02T20:02:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.44",
+   "assets": [
+    "Anything-Analyzer-3.6.44-arm64.dmg",
+    "Anything-Analyzer-3.6.44-arm64.zip",
+    "Anything-Analyzer-3.6.44-x64.dmg",
+    "Anything-Analyzer-3.6.44-x64.zip",
+    "Anything-Analyzer-3.6.44.AppImage",
+    "Anything-Analyzer-Setup-3.6.44.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.43",
+   "name": "v3.6.43",
+   "published_at": "2026-06-02T19:04:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.43",
+   "assets": [
+    "Anything-Analyzer-3.6.43-arm64.dmg",
+    "Anything-Analyzer-3.6.43-arm64.zip",
+    "Anything-Analyzer-3.6.43-x64.dmg",
+    "Anything-Analyzer-3.6.43-x64.zip",
+    "Anything-Analyzer-3.6.43.AppImage",
+    "Anything-Analyzer-Setup-3.6.43.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.42",
+   "name": "v3.6.42",
+   "published_at": "2026-06-02T17:58:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.42",
+   "assets": [
+    "Anything-Analyzer-3.6.42-arm64.dmg",
+    "Anything-Analyzer-3.6.42-arm64.zip",
+    "Anything-Analyzer-3.6.42-x64.dmg",
+    "Anything-Analyzer-3.6.42-x64.zip",
+    "Anything-Analyzer-3.6.42.AppImage",
+    "Anything-Analyzer-Setup-3.6.42.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.41",
+   "name": "v3.6.41",
+   "published_at": "2026-06-02T17:00:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.41",
+   "assets": [
+    "Anything-Analyzer-3.6.41-arm64.dmg",
+    "Anything-Analyzer-3.6.41-arm64.zip",
+    "Anything-Analyzer-3.6.41-x64.dmg",
+    "Anything-Analyzer-3.6.41-x64.zip",
+    "Anything-Analyzer-3.6.41.AppImage",
+    "Anything-Analyzer-Setup-3.6.41.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.40",
+   "name": "v3.6.40",
+   "published_at": "2026-06-02T15:56:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.40",
+   "assets": [
+    "Anything-Analyzer-3.6.40-arm64.dmg",
+    "Anything-Analyzer-3.6.40-arm64.zip",
+    "Anything-Analyzer-3.6.40-x64.dmg",
+    "Anything-Analyzer-3.6.40-x64.zip",
+    "Anything-Analyzer-3.6.40.AppImage",
+    "Anything-Analyzer-Setup-3.6.40.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.39",
+   "name": "v3.6.39",
+   "published_at": "2026-06-02T14:55:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.39",
+   "assets": [
+    "Anything-Analyzer-3.6.39-arm64.dmg",
+    "Anything-Analyzer-3.6.39-arm64.zip",
+    "Anything-Analyzer-3.6.39-x64.dmg",
+    "Anything-Analyzer-3.6.39-x64.zip",
+    "Anything-Analyzer-3.6.39.AppImage",
+    "Anything-Analyzer-Setup-3.6.39.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.38",
+   "name": "v3.6.38",
+   "published_at": "2026-06-02T13:53:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.38",
+   "assets": [
+    "Anything-Analyzer-3.6.38-arm64.dmg",
+    "Anything-Analyzer-3.6.38-arm64.zip",
+    "Anything-Analyzer-3.6.38-x64.dmg",
+    "Anything-Analyzer-3.6.38-x64.zip",
+    "Anything-Analyzer-3.6.38.AppImage",
+    "Anything-Analyzer-Setup-3.6.38.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.37",
+   "name": "v3.6.37",
+   "published_at": "2026-06-02T12:53:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.37",
+   "assets": [
+    "Anything-Analyzer-3.6.37-arm64.dmg",
+    "Anything-Analyzer-3.6.37-arm64.zip",
+    "Anything-Analyzer-3.6.37-x64.dmg",
+    "Anything-Analyzer-3.6.37-x64.zip",
+    "Anything-Analyzer-3.6.37.AppImage",
+    "Anything-Analyzer-Setup-3.6.37.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.36",
+   "name": "v3.6.36",
+   "published_at": "2026-06-02T11:58:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.36",
+   "assets": [
+    "Anything-Analyzer-3.6.36-arm64.dmg",
+    "Anything-Analyzer-3.6.36-arm64.zip",
+    "Anything-Analyzer-3.6.36-x64.dmg",
+    "Anything-Analyzer-3.6.36-x64.zip",
+    "Anything-Analyzer-3.6.36.AppImage",
+    "Anything-Analyzer-Setup-3.6.36.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v3.6.35",
+   "name": "v3.6.35",
+   "published_at": "2026-06-02T10:51:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.6.35",
+   "assets": [
+    "Anything-Analyzer-3.6.35-arm64.dmg",
+    "Anything-Analyzer-3.6.35-arm64.zip",
+    "Anything-Analyzer-3.6.35-x64.dmg",
+    "Anything-Analyzer-3.6.35-x64.zip",
+    "Anything-Analyzer-3.6.35.AppImage",
+    "Anything-Analyzer-Setup-3.6.35.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-06-02T10:51:14Z",
+ "assets_count": 180,
+ "total_downloads": 12717,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "dmg",
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "appimage"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-10T05:14:35Z",
+ "latest_release": {
+  "tag": "v3.7.1",
+  "name": "v3.7.1",
+  "published_at": "2026-11-10T05:14:35Z",
+  "prerelease": false,
+  "url": "https://github.com/Mouseww/anything-analyzer/releases/tag/v3.7.1",
+  "assets": [
+   {
+    "name": "Anything-Analyzer-3.7.1-arm64.dmg",
+    "size": 130549815,
+    "downloads": 116,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-arm64.dmg.blockmap",
+    "size": 136892,
+    "downloads": 13,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.dmg.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-arm64.zip",
+    "size": 125574419,
+    "downloads": 116,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-arm64.zip.blockmap",
+    "size": 131085,
+    "downloads": 18,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-arm64.zip.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-x64.dmg",
+    "size": 135000255,
+    "downloads": 78,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-x64.dmg.blockmap",
+    "size": 142034,
+    "downloads": 10,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.dmg.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-x64.zip",
+    "size": 130042093,
+    "downloads": 177,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1-x64.zip.blockmap",
+    "size": 136311,
+    "downloads": 14,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1-x64.zip.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-3.7.1.AppImage",
+    "size": 138397983,
+    "downloads": 128,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-3.7.1.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-Setup-3.7.1.exe",
+    "size": 103730559,
+    "downloads": 759,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-Setup-3.7.1.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Anything-Analyzer-Setup-3.7.1.exe.blockmap",
+    "size": 108877,
+    "downloads": 263,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/Anything-Analyzer-Setup-3.7.1.exe.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "builder-debug.yml",
+    "size": 1277,
+    "downloads": 16,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/builder-debug.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "latest-linux.yml",
+    "size": 386,
+    "downloads": 125,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest-linux.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "latest-mac.yml",
+    "size": 523,
+    "downloads": 3278,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest-mac.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "latest.yml",
+    "size": 363,
+    "downloads": 1393,
+    "url": "https://github.com/Mouseww/anything-analyzer/releases/download/v3.7.1/latest.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}
