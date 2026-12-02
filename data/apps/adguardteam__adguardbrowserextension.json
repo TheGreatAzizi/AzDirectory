@@ -1,0 +1,1253 @@
+{
+ "slug": "adguardteam-adguardbrowserextension",
+ "id": "AdguardTeam/AdguardBrowserExtension",
+ "name": "AdguardBrowserExtension",
+ "repo_name": "AdguardBrowserExtension",
+ "owner": "AdguardTeam",
+ "description": "AdGuard browser extension",
+ "homepage": "https://adguard.com/",
+ "repo_url": "https://github.com/AdguardTeam/AdguardBrowserExtension",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/8361145?v=4",
+ "icon_url": "https://github.com/AdguardTeam.png?size=200",
+ "stars": 4599,
+ "forks": 461,
+ "watchers": 149,
+ "open_issues": 345,
+ "language": "TypeScript",
+ "license": "GPL-3.0",
+ "topics": [
+  "adblock",
+  "adguard",
+  "chrome",
+  "firefox",
+  "javascript",
+  "open-source",
+  "privacy"
+ ],
+ "tags": [
+  "adblock",
+  "adguard",
+  "chrome",
+  "firefox",
+  "javascript",
+  "open-source",
+  "privacy"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2015-03-11T10:42:52Z",
+ "updated_at": "2026-12-02T11:42:55Z",
+ "pushed_at": "2026-12-02T11:40:45Z",
+ "releases": [
+  {
+   "tag": "v5.6.2-beta.8",
+   "name": "5.6.2 Beta",
+   "published_at": "2026-12-01T21:05:51Z",
+   "created_at": "2026-11-27T09:15:40Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.2-beta.8",
+   "body": "AdGuard is far more than a simple ad blocker. Instead of cluttering your browser with separate privacy add-ons, you get an all-in-one solution. Today, we’re expanding that protection to tackle one of the sneakiest tracking techniques around. With AdGuard Browser Extension v5.6, we are taking our first major step toward comprehensive anti-fingerprinting protection, starting with one of the most widespread vectors — canvas fingerprinting. This release also brings automatic disabling of unused language filters in Manifest V2, a smoother workflow for managing user rules, and numerous performance and stability fixes. Here is everything you need to know about this release. ## Shielding you from canvas fingerprinting When third-party cookies are blocked or wiped, data brokers turn to browser fingerprinting — a sneaky tracking method that profiles you based on the unique combination of your hardware, graphics drivers, operating system, and installed fonts. ### How canvas fingerprinting works 1. A tracking script calls the *Canvas API* and tells the browser to silently draw a specific 2D text with applied effects (such as shadows, gradients, and blur) or geometric shapes. 2. Because of sub…",
+   "assets": [
+    {
+     "name": "build.txt",
+     "size": 15,
+     "downloads": 3,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/build.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "chrome-mv2.crx",
+     "size": 25444702,
+     "downloads": 15,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv2.crx",
+     "kind": "metadata",
+     "format": "crx",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "chrome-mv2.zip",
+     "size": 22308258,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "chrome-mv3.zip",
+     "size": 31331395,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv2.zip",
+     "size": 22379035,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/edge-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv3.zip",
+     "size": 31386511,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/edge-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "firefox.xpi",
+     "size": 23564491,
+     "downloads": 8,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/firefox.xpi",
+     "kind": "metadata",
+     "format": "xpi",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "firefox.zip",
+     "size": 22455129,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv2.zip",
+     "size": 22321316,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/opera-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv3.zip",
+     "size": 31352278,
+     "downloads": 4,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/opera-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v5.6.2",
+   "name": "5.6.2",
+   "published_at": "2026-11-27T11:36:34Z",
+   "created_at": "2026-11-27T09:54:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.2",
+   "body": "![Chrome MV3](https://img.shields.io/badge/Chrome%20MV3%3A%20Published%20-purple) ![Chrome MV2](https://img.shields.io/badge/Chrome%20MV2%3A%20In%20review-red) ![AMO MV2](https://img.shields.io/badge/AMO%20MV2%3A%20In%20review-blue) ![Opera MV2](https://img.shields.io/badge/Opera%20MV2%3A%20In%20review-green) ![Edge MV3](https://img.shields.io/badge/Edge%20MV3%3A%20In%20review-yellow) AdGuard is far more than a simple ad blocker. Instead of cluttering your browser with separate privacy add-ons, you get an all-in-one solution. Today, we’re expanding that protection to tackle one of the sneakiest tracking techniques around. With AdGuard Browser Extension v5.6, we are taking our first major step toward comprehensive anti-fingerprinting protection, starting with one of the most widespread vectors — canvas fingerprinting. This release also brings automatic disabling of unused language filters in Manifest V2, a smoother workflow for managing user rules, and numerous performance and stability fixes. Here is everything you need to know about this release. ## Shielding you from canvas fingerprinting When third-party cookies are blocked or wiped, data brokers turn to browser fingerprinting…",
+   "assets": [
+    {
+     "name": "build.txt",
+     "size": 15,
+     "downloads": 24,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/build.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "chrome-mv2.zip",
+     "size": 22307888,
+     "downloads": 210,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/chrome-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "chrome-mv3.zip",
+     "size": 31331016,
+     "downloads": 356,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/chrome-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv2.zip",
+     "size": 22378649,
+     "downloads": 45,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/edge-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv3.zip",
+     "size": 31386129,
+     "downloads": 71,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/edge-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "firefox.zip",
+     "size": 22454538,
+     "downloads": 162,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv2.zip",
+     "size": 22320946,
+     "downloads": 21,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/opera-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv3.zip",
+     "size": 31351896,
+     "downloads": 20,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2/opera-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v5.6.1",
+   "name": "5.6.1",
+   "published_at": "2026-11-25T09:48:53Z",
+   "created_at": "2026-11-24T10:36:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.1",
+   "body": "AdGuard is far more than a simple ad blocker. Instead of cluttering your browser with separate privacy add-ons, you get an all-in-one solution. Today, we’re expanding that protection to tackle one of the sneakiest tracking techniques around. With AdGuard Browser Extension v5.6, we are taking our first major step toward comprehensive anti-fingerprinting protection, starting with one of the most widespread vectors — canvas fingerprinting. This release also brings automatic disabling of unused language filters in Manifest V2, a smoother workflow for managing user rules, and numerous performance and stability fixes. Here is everything you need to know about this release. ## Shielding you from canvas fingerprinting When third-party cookies are blocked or wiped, data brokers turn to browser fingerprinting — a sneaky tracking method that profiles you based on the unique combination of your hardware, graphics drivers, operating system, and installed fonts. ### How canvas fingerprinting works 1. A tracking script calls the *Canvas API* and tells the browser to silently draw a specific 2D text with applied effects (such as shadows, gradients, and blur) or geometric shapes. 2. Because of sub…",
+   "assets": [
+    {
+     "name": "build.txt",
+     "size": 15,
+     "downloads": 19,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/build.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "chrome-mv2.zip",
+     "size": 21833159,
+     "downloads": 103,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/chrome-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "chrome-mv3.zip",
+     "size": 31165894,
+     "downloads": 316,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/chrome-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv2.zip",
+     "size": 21903908,
+     "downloads": 30,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/edge-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "edge-mv3.zip",
+     "size": 31219318,
+     "downloads": 47,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/edge-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "firefox.zip",
+     "size": 21978542,
+     "downloads": 99,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/firefox.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv2.zip",
+     "size": 21847358,
+     "downloads": 17,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/opera-mv2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "opera-mv3.zip",
+     "size": 31185086,
+     "downloads": 16,
+     "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.1/opera-mv3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v5.6.1-beta.6",
+   "name": "5.6.1 Beta",
+   "published_at": "2026-11-25T05:46:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.1-beta.6",
+   "assets": [
+    "chrome-mv2.zip",
+    "chrome-mv3.zip",
+    "edge-mv2.zip",
+    "edge-mv3.zip",
+    "firefox.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.6.0-beta.3",
+   "name": "5.6.0 Beta",
+   "published_at": "2026-11-23T05:46:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.0-beta.3",
+   "assets": [
+    "chrome-mv2.zip",
+    "chrome-mv3.zip",
+    "edge-mv2.zip",
+    "edge-mv3.zip",
+    "firefox.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.4",
+   "name": "5.5.4",
+   "published_at": "2026-11-10T05:49:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.4",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge-mv3.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.4-beta.47",
+   "name": "5.5.4 Beta",
+   "published_at": "2026-11-09T17:10:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.4-beta.47",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge-mv3.zip",
+    "edge.zip",
+    "firefox.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.3.3",
+   "name": "v5.5.3.3",
+   "published_at": "2026-09-30T15:48:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.3.3",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge-mv3.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.2.3",
+   "name": "5.5.2.3",
+   "published_at": "2026-08-26T09:37:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.2.3",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.2.3-beta",
+   "name": "5.5.2.3 beta",
+   "published_at": "2026-08-26T09:04:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.2.3-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.1.0-beta",
+   "name": "5.5.1.0 beta",
+   "published_at": "2026-08-24T07:53:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.1.0-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.1.0",
+   "name": "5.5.1.0",
+   "published_at": "2026-08-21T18:10:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.1.0",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.0.5",
+   "name": "5.5.0.5",
+   "published_at": "2026-08-18T13:10:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.0.5",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.5.0.5-beta",
+   "name": "5.5.0.5 beta",
+   "published_at": "2026-08-17T07:19:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.5.0.5-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.3.1-beta",
+   "name": "5.4.3.1 beta",
+   "published_at": "2026-05-17T10:23:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.3.1-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.3.1",
+   "name": "5.4.3.1",
+   "published_at": "2026-05-15T09:39:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.3.1",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.1.3-beta",
+   "name": "5.4.1.3 beta",
+   "published_at": "2026-05-13T12:58:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.1.3-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.2.0-beta",
+   "name": "5.4.2.0 beta",
+   "published_at": "2026-05-13T12:58:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.2.0-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.2.0",
+   "name": "5.4.2.0",
+   "published_at": "2026-05-08T14:10:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.2.0",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.4.1.3",
+   "name": "5.4.1.3",
+   "published_at": "2026-05-07T14:22:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.4.1.3",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.3.1.7",
+   "name": "5.3.1.7",
+   "published_at": "2026-03-30T07:19:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.3.1.7",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera-mv3.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.3.1.4-beta",
+   "name": "5.3.1.4 beta",
+   "published_at": "2026-03-18T12:12:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.3.1.4-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.3.0.8-beta",
+   "name": "5.3.0.8 beta",
+   "published_at": "2026-02-11T09:44:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.3.0.8-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.3.0.8",
+   "name": "5.3.0.8",
+   "published_at": "2026-02-10T10:32:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.3.0.8",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.3.0.0-beta",
+   "name": "5.3.0.0 beta",
+   "published_at": "2026-02-02T13:14:07Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.3.0.0-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.700+1.build.20251216080045-beta",
+   "name": "5.2.700.1 beta",
+   "published_at": "2025-12-22T12:41:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.2.700%2B1.build.20251216080045-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.700+1.build.20251216080045",
+   "name": "5.2.700.1",
+   "published_at": "2025-12-19T15:17:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.2.700%2B1.build.20251216080045",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.600+3.build.20251209190042",
+   "name": "5.2.600.3",
+   "published_at": "2025-12-16T09:10:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.2.600%2B3.build.20251209190042",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip",
+    "firefox.zip",
+    "opera.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.500+0.build.20251127140045",
+   "name": "5.2.500",
+   "published_at": "2025-12-05T10:25:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.2.500%2B0.build.20251127140045",
+   "assets": [
+    "chrome-mv3.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v5.2.500+0.build.20251127140045-beta",
+   "name": "5.2.500 beta",
+   "published_at": "2025-11-28T10:58:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.2.500%2B0.build.20251127140045-beta",
+   "assets": [
+    "chrome-mv3.zip",
+    "chrome.zip",
+    "edge.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2025-11-28T10:58:41Z",
+ "assets_count": 143,
+ "total_downloads": 43560,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-12-01T21:05:51Z",
+ "latest_release": {
+  "tag": "v5.6.2-beta.8",
+  "name": "5.6.2 Beta",
+  "published_at": "2026-12-01T21:05:51Z",
+  "prerelease": true,
+  "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.2-beta.8",
+  "assets": [
+   {
+    "name": "build.txt",
+    "size": 15,
+    "downloads": 3,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/build.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "chrome-mv2.crx",
+    "size": 25444702,
+    "downloads": 15,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv2.crx",
+    "kind": "metadata",
+    "format": "crx",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "chrome-mv2.zip",
+    "size": 22308258,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "chrome-mv3.zip",
+    "size": 31331395,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/chrome-mv3.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edge-mv2.zip",
+    "size": 22379035,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/edge-mv2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "edge-mv3.zip",
+    "size": 31386511,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/edge-mv3.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "firefox.xpi",
+    "size": 23564491,
+    "downloads": 8,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/firefox.xpi",
+    "kind": "metadata",
+    "format": "xpi",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "firefox.zip",
+    "size": 22455129,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/firefox.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "opera-mv2.zip",
+    "size": 22321316,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/opera-mv2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "opera-mv3.zip",
+    "size": 31352278,
+    "downloads": 4,
+    "url": "https://github.com/AdguardTeam/AdguardBrowserExtension/releases/download/v5.6.2-beta.8/opera-mv3.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

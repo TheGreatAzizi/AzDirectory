@@ -1,0 +1,3051 @@
+{
+ "slug": "p4gefau1t-trojan-go",
+ "id": "p4gefau1t/trojan-go",
+ "name": "trojan-go",
+ "repo_name": "trojan-go",
+ "owner": "p4gefau1t",
+ "description": "Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifiable mechanism that helps you bypass GFW. https://p4gefau1t.github.io/trojan-go/",
+ "homepage": "",
+ "repo_url": "https://github.com/p4gefau1t/trojan-go",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/61629127?v=4",
+ "icon_url": "https://github.com/p4gefau1t.png?size=200",
+ "stars": 8384,
+ "forks": 1747,
+ "watchers": 125,
+ "open_issues": 152,
+ "language": "Go",
+ "license": "GPL-3.0",
+ "topics": [
+  "anticensorship",
+  "china",
+  "gfw",
+  "go",
+  "golang",
+  "network",
+  "privacy",
+  "proxy",
+  "tls",
+  "transparent-proxy",
+  "trojan-gfw",
+  "trojan-go",
+  "tunnel"
+ ],
+ "tags": [
+  "anticensorship",
+  "china",
+  "gfw",
+  "go",
+  "golang",
+  "network",
+  "privacy",
+  "proxy",
+  "tls",
+  "transparent-proxy",
+  "trojan-gfw",
+  "trojan-go",
+  "tunnel"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2020-03-17T16:56:35Z",
+ "updated_at": "2026-12-02T06:12:29Z",
+ "pushed_at": "2024-07-14T08:52:08Z",
+ "releases": [
+  {
+   "tag": "v0.10.6",
+   "name": "v0.10.6",
+   "published_at": "2021-09-14T08:12:05Z",
+   "created_at": "2021-09-14T07:57:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.6",
+   "body": "使用 Go v1.17.1 编译，以修复 Go v1.17 引入的 bug **特别提醒：** - 由于 geoip.dat 体积增大，导致 ROM/RAM 紧缺的设备难以使用。现压缩包和 Docker image 内新增 `geoip-only-cn-private.dat` 文件，只包含 `geoip:cn` 和 `geoip:private` 两项，可作为 geoip.dat 文件的替代品。 - 如需定制 geoip.dat 文件，查看 [v2fly/geoip](https://github.com/v2fly/geoip) 项目。",
+   "assets": [
+    {
+     "name": "trojan-go-darwin-amd64.zip",
+     "size": 8098253,
+     "downloads": 9019,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-darwin-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-darwin-arm64.zip",
+     "size": 8021565,
+     "downloads": 4566,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-darwin-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-386.zip",
+     "size": 7514338,
+     "downloads": 1293,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-freebsd-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-amd64.zip",
+     "size": 7974758,
+     "downloads": 1971,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-freebsd-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-386.zip",
+     "size": 7543889,
+     "downloads": 3619,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-amd64.zip",
+     "size": 7918291,
+     "downloads": 893565,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-arm.zip",
+     "size": 7495761,
+     "downloads": 4322,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv5.zip",
+     "size": 7495761,
+     "downloads": 9071,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv6.zip",
+     "size": 7491871,
+     "downloads": 952,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv7.zip",
+     "size": 7485747,
+     "downloads": 5766,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv8.zip",
+     "size": 7495061,
+     "downloads": 122715,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv8.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64",
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-hardfloat.zip",
+     "size": 7289546,
+     "downloads": 1132,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-softfloat.zip",
+     "size": 7290597,
+     "downloads": 974,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64.zip",
+     "size": 7282072,
+     "downloads": 1136,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64le.zip",
+     "size": 7172381,
+     "downloads": 799,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips64le.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-hardfloat.zip",
+     "size": 7211341,
+     "downloads": 16972,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mipsle-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-softfloat.zip",
+     "size": 7212312,
+     "downloads": 1241,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mipsle-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-386.zip",
+     "size": 7731449,
+     "downloads": 16120,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-amd64.zip",
+     "size": 7965593,
+     "downloads": 200961,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-arm.zip",
+     "size": 7595731,
+     "downloads": 1545,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-arm64.zip",
+     "size": 7531430,
+     "downloads": 54275,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv6.zip",
+     "size": 7591192,
+     "downloads": 909,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv7.zip",
+     "size": 7583368,
+     "downloads": 1033,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 23
+  },
+  {
+   "tag": "v0.10.5",
+   "name": "v0.10.5",
+   "published_at": "2021-08-28T05:35:06Z",
+   "created_at": "2021-08-28T05:22:47Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.5",
+   "body": "- 使用 Go v1.17 编译 - 支持 Windows ARM64：`trojan-go-windows-arm64.zip` (#377) - **修复**：无法读取配置文件中指定的 geoip.dat 和 geosite.dat (#375) **特别提醒：** - 由于 geoip.dat 体积增大，导致 ROM/RAM 紧缺的设备难以使用。现压缩包内新增 `geoip-only-cn-private.dat` 文件，只包含 `geoip:cn` 和 `geoip:private` 两项，可作为 geoip.dat 文件的替代品。 - 如需定制 geoip.dat 文件，查看 [v2fly/geoip](https://github.com/v2fly/geoip) 项目。",
+   "assets": [
+    {
+     "name": "trojan-go-darwin-amd64.zip",
+     "size": 8472674,
+     "downloads": 269,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-darwin-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-darwin-arm64.zip",
+     "size": 8397835,
+     "downloads": 143,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-darwin-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-386.zip",
+     "size": 7889981,
+     "downloads": 105,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-freebsd-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-amd64.zip",
+     "size": 8349499,
+     "downloads": 115,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-freebsd-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-386.zip",
+     "size": 7919964,
+     "downloads": 160,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-amd64.zip",
+     "size": 8294461,
+     "downloads": 9219,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-arm.zip",
+     "size": 7871701,
+     "downloads": 150,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv5.zip",
+     "size": 7871701,
+     "downloads": 284,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-armv5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv6.zip",
+     "size": 7865328,
+     "downloads": 112,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv7.zip",
+     "size": 7860799,
+     "downloads": 136,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv8.zip",
+     "size": 7869649,
+     "downloads": 2598,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-armv8.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64",
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-hardfloat.zip",
+     "size": 7665247,
+     "downloads": 105,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mips-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-softfloat.zip",
+     "size": 7665950,
+     "downloads": 109,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mips-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64.zip",
+     "size": 7657637,
+     "downloads": 134,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mips64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64le.zip",
+     "size": 7548004,
+     "downloads": 101,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mips64le.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-hardfloat.zip",
+     "size": 7586704,
+     "downloads": 296,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mipsle-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-softfloat.zip",
+     "size": 7587604,
+     "downloads": 108,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-linux-mipsle-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-386.zip",
+     "size": 8106923,
+     "downloads": 1359,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-amd64.zip",
+     "size": 8341385,
+     "downloads": 2626,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-arm.zip",
+     "size": 7970533,
+     "downloads": 171,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-arm64.zip",
+     "size": 7906175,
+     "downloads": 399,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv6.zip",
+     "size": 7966693,
+     "downloads": 124,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv7.zip",
+     "size": 7958054,
+     "downloads": 125,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.5/trojan-go-windows-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 23
+  },
+  {
+   "tag": "v0.10.4",
+   "name": "v0.10.4",
+   "published_at": "2021-06-03T03:20:29Z",
+   "created_at": "2021-06-03T03:07:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.4",
+   "body": "- 修复：在 32 位系统上 panic (#358)",
+   "assets": [
+    {
+     "name": "trojan-go-darwin-amd64.zip",
+     "size": 7099083,
+     "downloads": 816,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-darwin-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-386.zip",
+     "size": 6519883,
+     "downloads": 154,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-freebsd-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-386.zip",
+     "size": 6550117,
+     "downloads": 323,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-freebsd-amd64.zip",
+     "size": 6898673,
+     "downloads": 171,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-freebsd-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "bsd"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-arm.zip",
+     "size": 6465825,
+     "downloads": 269,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-darwin-arm64.zip",
+     "size": 6946319,
+     "downloads": 271,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-darwin-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-hardfloat.zip",
+     "size": 6295165,
+     "downloads": 135,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mips-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-amd64.zip",
+     "size": 6922768,
+     "downloads": 121362,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv8.zip",
+     "size": 6415704,
+     "downloads": 4454,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-armv8.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64",
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv5.zip",
+     "size": 6465825,
+     "downloads": 445,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-armv5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv7.zip",
+     "size": 6452643,
+     "downloads": 241,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-hardfloat.zip",
+     "size": 6210088,
+     "downloads": 653,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mipsle-hardfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64le.zip",
+     "size": 6165567,
+     "downloads": 146,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mips64le.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mipsle-softfloat.zip",
+     "size": 6213327,
+     "downloads": 161,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mipsle-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-386.zip",
+     "size": 6742778,
+     "downloads": 3978,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-amd64.zip",
+     "size": 6982921,
+     "downloads": 14492,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv6.zip",
+     "size": 6568321,
+     "downloads": 167,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-windows-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-arm.zip",
+     "size": 6578652,
+     "downloads": 278,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-windows-arm.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips64.zip",
+     "size": 6282760,
+     "downloads": 220,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mips64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-mips-softfloat.zip",
+     "size": 6296256,
+     "downloads": 137,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-mips-softfloat.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-linux-armv6.zip",
+     "size": 6458177,
+     "downloads": 133,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-linux-armv6.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "trojan-go-windows-armv7.zip",
+     "size": 6560476,
+     "downloads": 210,
+     "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.4/trojan-go-windows-armv7.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "bsd",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 22
+  },
+  {
+   "tag": "v0.10.3",
+   "name": "v0.10.3",
+   "published_at": "2021-05-31T07:51:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.3",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "linux",
+    "bsd",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.2",
+   "name": "v0.10.2",
+   "published_at": "2021-05-26T05:52:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.2",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip",
+    "trojan-go-linux-mips-hardfloat.zip"
+   ],
+   "platforms": [
+    "macos",
+    "linux",
+    "bsd",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "v0.10.0",
+   "published_at": "2021-05-06T03:16:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.0",
+   "assets": [
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-armv7.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv6.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "v0.9.1",
+   "published_at": "2021-05-02T23:01:43Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.9.1",
+   "assets": [
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-armv7.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-linux-mips64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0",
+   "published_at": "2021-05-02T15:30:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.9.0",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-armv7.zip",
+    "trojan-go-linux-mips64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "v0.8.3",
+   "published_at": "2021-04-01T16:35:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.8.3",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-darwin-arm64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "v0.8.2",
+   "published_at": "2020-09-06T05:55:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.8.2",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "v0.8.1",
+   "published_at": "2020-07-14T17:23:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.8.1",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0",
+   "published_at": "2020-07-12T10:32:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.8.0",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.8",
+   "name": "v0.7.8",
+   "published_at": "2020-06-30T17:54:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.8",
+   "assets": [
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-armv8.zip",
+    "trojan-go-linux-mips-hardfloat.zip",
+    "trojan-go-linux-mips-softfloat.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle-hardfloat.zip",
+    "trojan-go-linux-mipsle-softfloat.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.7",
+   "name": "v0.7.7",
+   "published_at": "2020-06-26T09:16:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.7",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.6",
+   "name": "v0.7.6",
+   "published_at": "2020-06-22T12:26:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.6",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.5",
+   "name": "v0.7.5",
+   "published_at": "2020-06-19T18:26:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.5",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.4",
+   "name": "v0.7.4",
+   "published_at": "2020-06-14T03:25:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.4",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "v0.7.2",
+   "published_at": "2020-06-12T16:53:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.2",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "v0.7.1",
+   "published_at": "2020-06-12T09:52:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.1",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "v0.7.0",
+   "published_at": "2020-06-11T07:21:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.7.0",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "v0.6.0",
+   "published_at": "2020-06-04T09:30:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.6.0",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.5.1",
+   "name": "v0.5.1",
+   "published_at": "2020-05-29T07:37:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.5.1",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "v0.5.0",
+   "published_at": "2020-05-28T09:56:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.5.0",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.12",
+   "name": "v0.4.12",
+   "published_at": "2020-05-28T05:20:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.12",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.11",
+   "name": "v0.4.11",
+   "published_at": "2020-05-20T06:43:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.11",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.10",
+   "name": "v0.4.10",
+   "published_at": "2020-05-17T04:50:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.10",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-freebsd-armv5.zip",
+    "trojan-go-freebsd-armv6.zip",
+    "trojan-go-freebsd-armv7.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-armv5.zip",
+    "trojan-go-linux-armv6.zip",
+    "trojan-go-linux-armv7.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-netbsd-armv5.zip",
+    "trojan-go-netbsd-armv6.zip",
+    "trojan-go-netbsd-armv7.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip",
+    "trojan-go-windows-armv5.zip",
+    "trojan-go-windows-armv6.zip",
+    "trojan-go-windows-armv7.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.9",
+   "name": "v0.4.9",
+   "published_at": "2020-05-15T06:23:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.9",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.8",
+   "name": "v0.4.8",
+   "published_at": "2020-05-11T09:01:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.8",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.7",
+   "name": "v0.4.7",
+   "published_at": "2020-05-08T06:15:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.7",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.4.6",
+   "name": "v0.4.6",
+   "published_at": "2020-05-07T17:30:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.4.6",
+   "assets": [
+    "trojan-go-darwin-386.zip",
+    "trojan-go-darwin-amd64.zip",
+    "trojan-go-dragonfly-amd64.zip",
+    "trojan-go-freebsd-386.zip",
+    "trojan-go-freebsd-amd64.zip",
+    "trojan-go-freebsd-arm.zip",
+    "trojan-go-freebsd-arm64.zip",
+    "trojan-go-linux-386.zip",
+    "trojan-go-linux-amd64.zip",
+    "trojan-go-linux-arm.zip",
+    "trojan-go-linux-arm64.zip",
+    "trojan-go-linux-mips.zip",
+    "trojan-go-linux-mips64.zip",
+    "trojan-go-linux-mips64le.zip",
+    "trojan-go-linux-mipsle.zip",
+    "trojan-go-linux-ppc64.zip",
+    "trojan-go-linux-ppc64le.zip",
+    "trojan-go-linux-s390x.zip",
+    "trojan-go-openbsd-386.zip",
+    "trojan-go-openbsd-amd64.zip",
+    "trojan-go-openbsd-arm.zip",
+    "trojan-go-openbsd-arm64.zip",
+    "trojan-go-windows-386.zip",
+    "trojan-go-windows-amd64.zip",
+    "trojan-go-windows-arm.zip"
+   ],
+   "platforms": [
+    "macos",
+    "bsd",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2020-05-07T17:30:41Z",
+ "assets_count": 852,
+ "total_downloads": 3608675,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "bsd"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "bsd": [
+   "zip"
+  ],
+  "linux": [
+   "zip"
+  ],
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "bsd": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2021-09-14T08:12:05Z",
+ "latest_release": {
+  "tag": "v0.10.6",
+  "name": "v0.10.6",
+  "published_at": "2021-09-14T08:12:05Z",
+  "prerelease": false,
+  "url": "https://github.com/p4gefau1t/trojan-go/releases/tag/v0.10.6",
+  "assets": [
+   {
+    "name": "trojan-go-darwin-amd64.zip",
+    "size": 8098253,
+    "downloads": 9019,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-darwin-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-darwin-arm64.zip",
+    "size": 8021565,
+    "downloads": 4566,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-darwin-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-freebsd-386.zip",
+    "size": 7514338,
+    "downloads": 1293,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-freebsd-386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-freebsd-amd64.zip",
+    "size": 7974758,
+    "downloads": 1971,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-freebsd-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "bsd"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-386.zip",
+    "size": 7543889,
+    "downloads": 3619,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-amd64.zip",
+    "size": 7918291,
+    "downloads": 893565,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-arm.zip",
+    "size": 7495761,
+    "downloads": 4322,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-arm.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-armv5.zip",
+    "size": 7495761,
+    "downloads": 9071,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv5.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-armv6.zip",
+    "size": 7491871,
+    "downloads": 952,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-armv7.zip",
+    "size": 7485747,
+    "downloads": 5766,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-armv8.zip",
+    "size": 7495061,
+    "downloads": 122715,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-armv8.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64",
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mips-hardfloat.zip",
+    "size": 7289546,
+    "downloads": 1132,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips-hardfloat.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mips-softfloat.zip",
+    "size": 7290597,
+    "downloads": 974,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips-softfloat.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mips64.zip",
+    "size": 7282072,
+    "downloads": 1136,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mips64le.zip",
+    "size": 7172381,
+    "downloads": 799,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mips64le.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mipsle-hardfloat.zip",
+    "size": 7211341,
+    "downloads": 16972,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mipsle-hardfloat.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-linux-mipsle-softfloat.zip",
+    "size": 7212312,
+    "downloads": 1241,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-linux-mipsle-softfloat.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-386.zip",
+    "size": 7731449,
+    "downloads": 16120,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-amd64.zip",
+    "size": 7965593,
+    "downloads": 200961,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-arm.zip",
+    "size": 7595731,
+    "downloads": 1545,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-arm.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-arm64.zip",
+    "size": 7531430,
+    "downloads": 54275,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-armv6.zip",
+    "size": 7591192,
+    "downloads": 909,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-armv6.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "trojan-go-windows-armv7.zip",
+    "size": 7583368,
+    "downloads": 1033,
+    "url": "https://github.com/p4gefau1t/trojan-go/releases/download/v0.10.6/trojan-go-windows-armv7.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

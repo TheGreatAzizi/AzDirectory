@@ -1,0 +1,1741 @@
+{
+ "slug": "komi-store-komi-store",
+ "id": "komi-store/komi-store",
+ "name": "komi-store",
+ "repo_name": "komi-store",
+ "owner": "komi-store",
+ "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
+ "homepage": "https://www.komistore.app",
+ "repo_url": "https://github.com/komi-store/komi-store",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/323530639?v=4",
+ "icon_url": "https://github.com/komi-store.png?size=200",
+ "stars": 23202,
+ "forks": 857,
+ "watchers": 89,
+ "open_issues": 137,
+ "language": "Kotlin",
+ "license": "Apache-2.0",
+ "topics": [
+  "android",
+  "app-store",
+  "compose-multiplatform",
+  "jetpack-compose",
+  "kotlin",
+  "kotlin-multiplatform",
+  "linux",
+  "macos",
+  "privacy",
+  "windows"
+ ],
+ "tags": [
+  "android",
+  "app-store",
+  "compose-multiplatform",
+  "jetpack-compose",
+  "kotlin",
+  "kotlin-multiplatform",
+  "linux",
+  "macos",
+  "privacy",
+  "windows"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2025-11-21T13:03:23Z",
+ "updated_at": "2026-12-02T17:17:14Z",
+ "pushed_at": "2026-12-01T04:25:36Z",
+ "releases": [
+  {
+   "tag": "v1.9.4",
+   "name": "🩹 Komi Store 1.9.4",
+   "published_at": "2026-10-24T06:23:03Z",
+   "created_at": "2026-10-24T03:31:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.4",
+   "body": "# 🩹 Komi Store 1.9.4 A fix-up release for 1.9.3. If app pages froze in Classic, this update is for you. ## 🐛 Bug Fixes - **Classic app pages no longer freeze** on apps you have installed. You no longer need to switch to Manga to get around it - **No more crash on big repositories**: opening a repository with a very long release list, like sing-box, no longer crashes the app after a restart - **READMEs**: HTML tables, such as team and contributor grids, render as text and images instead of code - **Releases**: when our server returns an empty release list, Komi Store checks GitHub before showing \"No releases\" - **Updates**: the Update button shows right after an update check and opens on the new release - **Backup import**: importing a backup on another phone skips apps that aren't installed there, and the summary lists them, instead of showing them as installed - **Auto-translate** also covers the release notes after you switch channel or app, or retry - **Download mirror**: Direct GitHub is always in the list - **Signature check**: the check before an update stays on after an app is updated outside Komi Store ## ✨ Also New - **Diagnostics (Android)**: Komi Store now keeps a log a…",
+   "assets": [
+    {
+     "name": "komi-store-1.9.4-1-x86_64.pkg.tar.zst",
+     "size": 190682567,
+     "downloads": 12942,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store-1.9.4-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.4-arm64.dmg",
+     "size": 208668959,
+     "downloads": 5832,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4-arm64.pkg",
+     "size": 200011292,
+     "downloads": 2135,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4-windows-portable.zip",
+     "size": 195780071,
+     "downloads": 14344,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-windows-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.4-x64.dmg",
+     "size": 210382846,
+     "downloads": 1945,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4-x64.pkg",
+     "size": 201554523,
+     "downloads": 1201,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-x64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4.apk",
+     "size": 44754752,
+     "downloads": 128801,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4.exe",
+     "size": 196463616,
+     "downloads": 23704,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.4.msi",
+     "size": 195867024,
+     "downloads": 8726,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage",
+     "size": 192317944,
+     "downloads": 2885,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage.zsync",
+     "size": 328895,
+     "downloads": 4066,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.4-1.9.4_amd64-debian12.deb",
+     "size": 174517174,
+     "downloads": 773,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store_1.9.4-1.9.4_amd64-debian12.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.4-1.9.4_amd64.deb",
+     "size": 174122550,
+     "downloads": 1621,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store_1.9.4-1.9.4_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 12
+  },
+  {
+   "tag": "v1.9.3",
+   "name": "✨ Komi Store 1.9.3 — Classic, reimagined",
+   "published_at": "2026-10-22T13:46:30Z",
+   "created_at": "2026-10-22T11:12:48Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.3",
+   "body": "# ✨ Komi Store 1.9.3 — Classic, reimagined > ## 🎨 New: Material 3 Expressive for Classic > The Classic look has been rebuilt with Material 3 Expressive. Back, actions and overall feel - all of them became way cooler! > > Classic's new look owes a lot to [Chocola](https://github.com/sosauce/Chocola) by [@sosauce](https://github.com/sosauce), the most expressive Material 3 app we know and our yardstick for this redesign. Go give it a try. ## ✨ Also New - **Smarter downloads** — interrupted downloads resume where they stopped, finished files are reused, pause is separate from delete, and an active download keeps running in the background with a notification - **Several apps from one repository** — install and track apps that ship from the same repo (like ente's Auth and Photos), grouped together in your Library - **Refresh rate** — pick your display's refresh rate in Tweaks - **Fastest mirror** — measure every download mirror from your device and switch to the quickest - **Traditional Chinese (繁體中文)** — a new app language - **Ready for Android 17** — predictive back, and the new local-network permission for proxies and self-hosted forges on your LAN ## 🛠️ Improved - App pages open on…",
+   "assets": [
+    {
+     "name": "komi-store-1.9.3-1-x86_64.pkg.tar.zst",
+     "size": 190517946,
+     "downloads": 385,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/komi-store-1.9.3-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.3-arm64.dmg",
+     "size": 208439558,
+     "downloads": 177,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3-arm64.pkg",
+     "size": 199900806,
+     "downloads": 86,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3-windows-portable.zip",
+     "size": 195654610,
+     "downloads": 250,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3-windows-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.3-x64.dmg",
+     "size": 210181628,
+     "downloads": 70,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3-x64.pkg",
+     "size": 201437088,
+     "downloads": 51,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3-x64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3.apk",
+     "size": 44719723,
+     "downloads": 18238,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3.exe",
+     "size": 196340736,
+     "downloads": 526,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.3.msi",
+     "size": 195744144,
+     "downloads": 153,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-1.9.3.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage",
+     "size": 192203256,
+     "downloads": 164,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage.zsync",
+     "size": 328699,
+     "downloads": 185,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/Komi-Store-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.3-1.9.3_amd64-debian12.deb",
+     "size": 174383976,
+     "downloads": 46,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/komi-store_1.9.3-1.9.3_amd64-debian12.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.3-1.9.3_amd64.deb",
+     "size": 173959182,
+     "downloads": 83,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.3/komi-store_1.9.3-1.9.3_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 12
+  },
+  {
+   "tag": "v1.9.2",
+   "name": "🎨 Komi Store 1.9.2 — Meet Manga, a whole new look",
+   "published_at": "2026-06-26T06:04:58Z",
+   "created_at": "2026-06-26T05:02:59Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.2",
+   "body": "# 🎨 Komi Store 1.9.2 — Meet Manga, a whole new look > ## 🖌️ New: Manga personality > Komi Store can now wear a completely different skin. **Manga** is a bold, inked, comic-panel look — loud display type, paper-textured Day / Night / Nord themes, and hand-drawn energy across the whole app. Switch between the classic Material look and Manga anytime in settings; your accent color and theme come along for the ride. ## ✨ Also New - **Explore tab** — a fresh daily feed of installable apps for your platform that loads more as you scroll, so there's always something new - **Top Charts tab** — see what's trending, just released, and most popular, ranked across the whole store ## 🐛 Bug Fixes - App downloads now auto-pick the build that matches your device's CPU (like aarch64) instead of defaulting to a larger universal APK - **Windows**: GitHub sign-in works again — the desktop app reliably opens and finishes login after you authorize in your browser - **Linux**: fixed the app not launching from the menu on some setups (like Arch/KDE), caused by a mismatched desktop-shortcut name **Full Changelog**: [1.9.1...1.9.2](https://github.com/kurikomi-labs/komi-store/compare/v1.9.1...v1.9.2) 🌐 [Webs…",
+   "assets": [
+    {
+     "name": "komi-store-1.9.2-1-x86_64.pkg.tar.zst",
+     "size": 186610533,
+     "downloads": 20907,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/komi-store-1.9.2-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.2-arm64.dmg",
+     "size": 204838274,
+     "downloads": 8457,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2-arm64.pkg",
+     "size": 196343125,
+     "downloads": 2963,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2-windows-portable.zip",
+     "size": 191594671,
+     "downloads": 9277,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-windows-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Komi-Store-1.9.2-x64.dmg",
+     "size": 206097035,
+     "downloads": 2424,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2-x64.pkg",
+     "size": 197376786,
+     "downloads": 1665,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-x64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2.apk",
+     "size": 44288718,
+     "downloads": 226661,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2.exe",
+     "size": 192306520,
+     "downloads": 24556,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-1.9.2.msi",
+     "size": 191717376,
+     "downloads": 6911,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage",
+     "size": 188156408,
+     "downloads": 4222,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Komi-Store-x86_64.AppImage.zsync",
+     "size": 321783,
+     "downloads": 6814,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/Komi-Store-x86_64.AppImage.zsync",
+     "kind": "metadata",
+     "format": "zsync",
+     "platforms": [],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.2-1.9.2_amd64-debian12.deb",
+     "size": 170368984,
+     "downloads": 1472,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/komi-store_1.9.2-1.9.2_amd64-debian12.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "komi-store_1.9.2-1.9.2_amd64.deb",
+     "size": 169975680,
+     "downloads": 2572,
+     "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.2/komi-store_1.9.2-1.9.2_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 12
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "Komi Store 1.9.1 — GitHub Store is now Komi Store",
+   "published_at": "2026-06-11T04:48:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.1",
+   "assets": [
+    "komi-store-1.9.1-1-x86_64.pkg.tar.zst",
+    "Komi-Store-1.9.1-arm64.dmg",
+    "Komi-Store-1.9.1-arm64.pkg",
+    "Komi-Store-1.9.1-windows-portable.zip",
+    "Komi-Store-1.9.1-x64.dmg",
+    "Komi-Store-1.9.1-x64.pkg",
+    "Komi-Store-1.9.1.apk",
+    "Komi-Store-1.9.1.exe",
+    "Komi-Store-1.9.1.msi",
+    "Komi-Store-x86_64.AppImage",
+    "komi-store_1.9.1-1.9.1_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "windows",
+    "android",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "GitHub Store 1.9 — Design Refresh & Desktop Maturity",
+   "published_at": "2026-05-27T18:05:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.0",
+   "assets": [
+    "github-store-1.9.0-1-x86_64.pkg.tar.zst",
+    "github-store-1.9.0-1.9.0.x86_64-debian12.rpm",
+    "github-store-1.9.0-1.9.0.x86_64.rpm",
+    "GitHub-Store-1.9.0-arm64.dmg",
+    "GitHub-Store-1.9.0-arm64.pkg",
+    "GitHub-Store-1.9.0-x64.dmg",
+    "GitHub-Store-1.9.0-x64.pkg",
+    "GitHub-Store-1.9.0.apk",
+    "GitHub-Store-1.9.0.exe",
+    "GitHub-Store-1.9.0.msi",
+    "GitHub-Store-x86_64.AppImage",
+    "github-store_1.9.0-1.9.0_amd64-debian12.deb",
+    "github-store_1.9.0-1.9.0_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.8.3",
+   "name": "GitHub Store 1.8.3 — Forges, Privacy Translators & Power-User Polish",
+   "published_at": "2026-05-20T15:39:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.8.3",
+   "assets": [
+    "github-store-1.8.3-1-x86_64.pkg.tar.zst",
+    "github-store-1.8.3-1.8.3.x86_64-debian12.rpm",
+    "github-store-1.8.3-1.8.3.x86_64.rpm",
+    "GitHub-Store-1.8.3-arm64.dmg",
+    "GitHub-Store-1.8.3-arm64.pkg",
+    "GitHub-Store-1.8.3-x64.dmg",
+    "GitHub-Store-1.8.3-x64.pkg",
+    "GitHub-Store-1.8.3.apk",
+    "GitHub-Store-1.8.3.exe",
+    "GitHub-Store-1.8.3.msi",
+    "GitHub-Store-x86_64.AppImage",
+    "github-store_1.8.3-1.8.3_amd64-debian12.deb",
+    "github-store_1.8.3-1.8.3_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.8.2",
+   "name": "GitHub Store 1.8.2 — Polish, Hide, Cross-OS",
+   "published_at": "2026-05-13T03:06:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.8.2",
+   "assets": [
+    "github-store-1.8.2-1-x86_64.pkg.tar.zst",
+    "github-store-1.8.2-1.8.2.x86_64-debian12.rpm",
+    "github-store-1.8.2-1.8.2.x86_64.rpm",
+    "GitHub-Store-1.8.2-arm64.dmg",
+    "GitHub-Store-1.8.2-arm64.pkg",
+    "GitHub-Store-1.8.2-x64.dmg",
+    "GitHub-Store-1.8.2-x64.pkg",
+    "GitHub-Store-1.8.2.apk",
+    "GitHub-Store-1.8.2.exe",
+    "GitHub-Store-1.8.2.msi",
+    "GitHub-Store-x86_64.AppImage",
+    "github-store_1.8.2-1.8.2_amd64-debian12.deb",
+    "github-store_1.8.2-1.8.2_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "GitHub Store 1.8.1 — Inspect, Migrate, Stay Out of Your Way",
+   "published_at": "2026-05-06T18:42:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.8.1",
+   "assets": [
+    "github-store-1.8.1-1-x86_64.pkg.tar.zst",
+    "GitHub-Store-1.8.1-arm64.dmg",
+    "GitHub-Store-1.8.1-arm64.pkg",
+    "GitHub-Store-1.8.1-x64.dmg",
+    "GitHub-Store-1.8.1-x64.pkg",
+    "GitHub-Store-1.8.1.apk",
+    "GitHub-Store-1.8.1.exe",
+    "GitHub-Store-1.8.1.msi",
+    "github-store-1.8.1.x86_64-debian12.rpm",
+    "github-store-1.8.1.x86_64.rpm",
+    "GitHub-Store-x86_64.AppImage",
+    "github-store_1.8.1_amd64-debian12.deb",
+    "github-store_1.8.1_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "android",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "1.8.0",
+   "published_at": "2026-05-01T02:42:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.8.0",
+   "assets": [
+    "github-store-1.8.0-1-x86_64.pkg.tar.zst",
+    "github-store-1.8.0-1.8.0.x86_64-debian12.rpm",
+    "github-store-1.8.0-1.8.0.x86_64.rpm",
+    "GitHub-Store-1.8.0-arm64.dmg",
+    "GitHub-Store-1.8.0-arm64.pkg",
+    "GitHub-Store-1.8.0-x64.dmg",
+    "GitHub-Store-1.8.0-x64.pkg",
+    "GitHub-Store-1.8.0.apk",
+    "GitHub-Store-1.8.0.exe",
+    "GitHub-Store-1.8.0.msi",
+    "GitHub-Store-x86_64.AppImage",
+    "github-store_1.8.0-1.8.0_amd64-debian12.deb",
+    "github-store_1.8.0-1.8.0_amd64.deb"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "1.7.0",
+   "name": "GitHub Store 1.7.0 — Tweaks, Link Apps & Power User Update",
+   "published_at": "2026-03-28T13:16:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.7.0",
+   "assets": [
+    "github-store-1.6.2-1-x86_64.pkg.tar.zst",
+    "github-store-1.6.2-1.6.2-deb12-.x86_64.rpm",
+    "GitHub-Store-1.7.0-arm64.dmg",
+    "GitHub-Store-1.7.0-arm64.pkg",
+    "GitHub-Store-1.7.0-x64.dmg",
+    "GitHub-Store-1.7.0-x64.pkg",
+    "GitHub-Store-1.7.0-x86_64.tar.zst",
+    "GitHub-Store-1.7.0.amd64-deb12.deb",
+    "GitHub-Store-1.7.0.apk",
+    "GitHub-Store-1.7.0.exe",
+    "GitHub-Store-1.7.0.msi",
+    "GitHub-Store-1.7.0.x86_64-deb12.rpm",
+    "GitHub-Store-1.7.0.x86_64.deb",
+    "GitHub-Store-1.7.0.x86_64.rpm",
+    "GitHub-Store-x86_64.AppImage"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "1.6.2",
+   "name": "1.6.2",
+   "published_at": "2026-03-08T06:40:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.6.2",
+   "assets": [
+    "GitHub-Store-1.6.2.apk",
+    "GitHub-Store-1.6.2.exe",
+    "GitHub-Store-1.6.2.msi",
+    "GitHub-Store-1.6.2.x86_64.rpm",
+    "GitHub-Store-1.6.2.zip",
+    "GitHub-Store-1.6.2_amd64.deb",
+    "GitHub-Store-1.6.2_arm64.dmg",
+    "GitHub-Store-1.6.2_arm64.pkg",
+    "GitHub-Store-1.6.2_deb12_.x86_64.rpm",
+    "GitHub-Store-1.6.2_deb12_amd64.deb",
+    "GitHub-Store-1.6.2_x64.dmg",
+    "GitHub-Store-1.6.2_x64.pkg",
+    "GitHub-Store-x86_64.AppImage"
+   ],
+   "platforms": [
+    "android",
+    "windows",
+    "linux",
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm",
+    "zip"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "1.6.1",
+   "name": "1.6.1 - Quick F-Droid Update",
+   "published_at": "2026-03-07T08:03:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.6.1",
+   "assets": [
+    "GitHub-Store-1.6.1-deb12-amd64.deb",
+    "GitHub-Store-1.6.1-deb12-x86_64.rpm",
+    "GitHub-Store-1.6.1.apk",
+    "GitHub-Store-1.6.1.exe",
+    "GitHub-Store-1.6.1.msi",
+    "GitHub-Store-1.6.1.x86_64.rpm",
+    "GitHub-Store-1.6.1_amd64.deb",
+    "GitHub-Store-1.6.1_arm64.dmg",
+    "GitHub-Store-1.6.1_arm64.pkg",
+    "GitHub-Store-1.6.1_x64.dmg",
+    "GitHub-Store-1.6.1_x64.pkg",
+    "GitHub-Store_1.6.1-x86_64.AppImage"
+   ],
+   "platforms": [
+    "linux",
+    "android",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "1.6.0",
+   "name": "1.6.0",
+   "published_at": "2026-03-02T03:33:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.6.0",
+   "assets": [
+    "GitHub-Store-1.6.0.apk",
+    "GitHub-Store-1.6.0.exe",
+    "GitHub-Store-1.6.0.msi",
+    "GitHub-Store-arm64-1.6.0.dmg",
+    "GitHub-Store-arm64-1.6.0.pkg",
+    "GitHub-Store-x64-1.6.0.dmg",
+    "GitHub-Store-x64-1.6.0.pkg",
+    "GitHub-Store-x86_64.AppImage",
+    "GitHub.Store-1.6.0.x86_64.rpm",
+    "GitHub.Store-1.6.0_amd64.deb",
+    "GitHub.Store-deb12-1.6.0.x86_64.rpm",
+    "GitHub.Store-deb12-1.6.0_amd64.deb"
+   ],
+   "platforms": [
+    "android",
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "1.5.1",
+   "name": "1.5.1",
+   "published_at": "2026-01-06T11:23:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.5.1",
+   "assets": [
+    "Github.Store-1.5.1.apk",
+    "GitHub.Store-1.5.1.exe",
+    "GitHub.Store-1.5.1.msi",
+    "Github.Store-1.5.1_amd64.deb",
+    "GitHub.Store-1.5.1_arm64.dmg",
+    "GitHub.Store-1.5.1_arm64.pkg",
+    "Github.Store-1.5.1_x64.dmg",
+    "Github.Store-1.5.1_x64.pkg",
+    "Github.Store-1.5.1_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "windows",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "1.5.0",
+   "name": "1.5.0",
+   "published_at": "2025-12-31T05:22:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.5.0",
+   "assets": [
+    "Github.Store-1.5.0.apk",
+    "GitHub.Store-1.5.0.exe",
+    "GitHub.Store-1.5.0.msi",
+    "Github.Store-1.5.0_amd64.deb",
+    "GitHub.Store-1.5.0_arm64.dmg",
+    "GitHub.Store-1.5.0_arm64.pkg",
+    "Github.Store-1.5.0_x64.dmg",
+    "Github.Store-1.5.0_x64.pkg",
+    "Github.Store-1.5.0_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "windows",
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "1.4.2",
+   "name": "1.4.2",
+   "published_at": "2025-12-22T18:56:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.4.2",
+   "assets": [
+    "Github.Store-1.4.2.apk",
+    "Github.Store-1.4.2.dmg",
+    "Github.Store-1.4.2.exe",
+    "Github.Store-1.4.2.msi",
+    "Github.Store-1.4.2.pkg",
+    "Github.Store-1.4.2_amd64.deb",
+    "Github.Store-1.4.2_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "1.4.1",
+   "name": "1.4.1",
+   "published_at": "2025-12-20T03:20:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.4.1",
+   "assets": [
+    "Github.Store-1.4.1.apk",
+    "Github.Store-1.4.1.dmg",
+    "Github.Store-1.4.1.exe",
+    "Github.Store-1.4.1.msi",
+    "Github.Store-1.4.1.pkg",
+    "Github.Store-1.4.1_amd64.deb",
+    "Github.Store-1.4.1_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "1.4.0",
+   "name": "1.4.0",
+   "published_at": "2025-12-19T07:19:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.4.0",
+   "assets": [
+    "github-store-1.4.0.pkg",
+    "Github.Store-1.4.0.apk",
+    "Github.Store-1.4.0.dmg",
+    "Github.Store-1.4.0.exe",
+    "Github.Store-1.4.0.msi",
+    "Github.Store-1.4.0_amd64.deb",
+    "Github.Store-1.4.0_x86_64.rpm"
+   ],
+   "platforms": [
+    "macos",
+    "android",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "pkg",
+    "rpm"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "1.3.0",
+   "name": "1.3.0",
+   "published_at": "2025-12-14T15:41:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.3.0",
+   "assets": [
+    "Github.Store-1.2.1.dmg",
+    "Github.Store-1.3.0.apk",
+    "Github.Store-1.3.0.exe",
+    "Github.Store-1.3.0.msi",
+    "Github.Store-1.3.0_amd64.deb",
+    "Github.Store-1.3.0_x86_64.rpm"
+   ],
+   "platforms": [
+    "macos",
+    "android",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "1.2.1",
+   "name": "1.2.1",
+   "published_at": "2025-12-11T17:34:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/1.2.1",
+   "assets": [
+    "Github.Store-1.2.1.apk",
+    "Github.Store-1.2.1.dmg",
+    "Github.Store-1.2.1.exe",
+    "Github.Store-1.2.1.msi",
+    "Github.Store-1.2.1_amd64.deb",
+    "Github.Store-1.2.1_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.2.0",
+   "name": "v1.2.0",
+   "published_at": "2025-12-09T05:07:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.2.0",
+   "assets": [
+    "Github.Store-1.2.0.apk",
+    "Github.Store-1.2.0.exe",
+    "Github.Store-1.2.0.msi",
+    "Github.Store-1.2.0_amd64.deb",
+    "Github.Store-1.2.0_x86_64.rpm"
+   ],
+   "platforms": [
+    "android",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v1.0.1",
+   "name": "v1.0.1",
+   "published_at": "2025-12-01T15:38:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.0.1",
+   "assets": [
+    "Github.Store-1.0.0.dmg",
+    "Github.Store-1.0.1-1.x86_64.rpm",
+    "Github.Store-1.0.1-1_amd64.deb",
+    "Github.Store-1.0.1.apk",
+    "Github.Store-1.0.1.exe",
+    "Github.Store-1.0.1.msi"
+   ],
+   "platforms": [
+    "macos",
+    "linux",
+    "android",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v1.0.0",
+   "name": "First release",
+   "published_at": "2025-11-30T00:32:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/komi-store/komi-store/releases/tag/v1.0.0",
+   "assets": [
+    "Github.Store-1.0.0-1.x86_64.rpm",
+    "Github.Store-1.0.0-1_amd64.deb",
+    "Github.Store-1.0.0.apk",
+    "Github.Store-1.0.0.dmg",
+    "Github.Store-1.0.0.exe",
+    "Github.Store-1.0.0.msi"
+   ],
+   "platforms": [
+    "linux",
+    "android",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  }
+ ],
+ "releases_count": 23,
+ "first_release_at": "2025-11-30T00:32:55Z",
+ "assets_count": 232,
+ "total_downloads": 1025947,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "msi",
+  "pkg",
+  "rpm",
+  "tar.zst",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.zst",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg",
+   "pkg"
+  ],
+  "windows": [
+   "exe",
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-10-24T06:23:03Z",
+ "latest_release": {
+  "tag": "v1.9.4",
+  "name": "🩹 Komi Store 1.9.4",
+  "published_at": "2026-10-24T06:23:03Z",
+  "prerelease": false,
+  "url": "https://github.com/komi-store/komi-store/releases/tag/v1.9.4",
+  "assets": [
+   {
+    "name": "komi-store-1.9.4-1-x86_64.pkg.tar.zst",
+    "size": 190682567,
+    "downloads": 12942,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store-1.9.4-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Komi-Store-1.9.4-arm64.dmg",
+    "size": 208668959,
+    "downloads": 5832,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4-arm64.pkg",
+    "size": 200011292,
+    "downloads": 2135,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-arm64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4-windows-portable.zip",
+    "size": 195780071,
+    "downloads": 14344,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-windows-portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Komi-Store-1.9.4-x64.dmg",
+    "size": 210382846,
+    "downloads": 1945,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-x64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4-x64.pkg",
+    "size": 201554523,
+    "downloads": 1201,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4-x64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4.apk",
+    "size": 44754752,
+    "downloads": 128801,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4.exe",
+    "size": 196463616,
+    "downloads": 23704,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-1.9.4.msi",
+    "size": 195867024,
+    "downloads": 8726,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-1.9.4.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-x86_64.AppImage",
+    "size": 192317944,
+    "downloads": 2885,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Komi-Store-x86_64.AppImage.zsync",
+    "size": 328895,
+    "downloads": 4066,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/Komi-Store-x86_64.AppImage.zsync",
+    "kind": "metadata",
+    "format": "zsync",
+    "platforms": [],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "komi-store_1.9.4-1.9.4_amd64-debian12.deb",
+    "size": 174517174,
+    "downloads": 773,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store_1.9.4-1.9.4_amd64-debian12.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "komi-store_1.9.4-1.9.4_amd64.deb",
+    "size": 174122550,
+    "downloads": 1621,
+    "url": "https://github.com/komi-store/komi-store/releases/download/v1.9.4/komi-store_1.9.4-1.9.4_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

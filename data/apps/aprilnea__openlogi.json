@@ -1,0 +1,2922 @@
+{
+ "slug": "aprilnea-openlogi",
+ "id": "AprilNEA/OpenLogi",
+ "name": "OpenLogi",
+ "repo_name": "OpenLogi",
+ "owner": "AprilNEA",
+ "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+ "homepage": "https://openlogi.org",
+ "repo_url": "https://github.com/AprilNEA/OpenLogi",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/37977109?v=4",
+ "icon_url": "https://github.com/AprilNEA.png?size=200",
+ "stars": 26468,
+ "forks": 1034,
+ "watchers": 77,
+ "open_issues": 752,
+ "language": "Rust",
+ "license": "Apache-2.0",
+ "topics": [
+  "dpi",
+  "gpui",
+  "hid",
+  "hidpp",
+  "local-first",
+  "logitech",
+  "logitech-mouse",
+  "logitech-options",
+  "mouse-remapping",
+  "mx-master",
+  "privacy",
+  "rust",
+  "smartshift"
+ ],
+ "tags": [
+  "dpi",
+  "gpui",
+  "hid",
+  "hidpp",
+  "local-first",
+  "logitech",
+  "logitech-mouse",
+  "logitech-options",
+  "mouse-remapping",
+  "mx-master",
+  "privacy",
+  "rust",
+  "smartshift"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2026-05-24T10:10:36Z",
+ "updated_at": "2026-12-02T17:08:36Z",
+ "pushed_at": "2026-12-02T03:30:41Z",
+ "releases": [
+  {
+   "tag": "v0.9.1-beta.144",
+   "name": "v0.9.1-beta.144",
+   "published_at": "2026-11-13T07:17:50Z",
+   "created_at": "2026-11-12T12:19:26Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1-beta.144",
+   "body": "## What's Changed * refactor(gui): migrate to upstream gpui-kit by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2229 * ci(release): approve a release once, before it builds by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2329 * fix(device): report a 0x1000 battery without mileage as a level by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2333 * fix(overlay): let go of the display on windows while nothing shows by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2339 * fix(inject): keep quotes in Windows Run Command by @amys94fr in https://github.com/AprilNEA/OpenLogi/pull/2337 * fix(desktop): name OpenLogi Agent in the Input Monitoring row while it is denied by @semmelrinde in https://github.com/AprilNEA/OpenLogi/pull/2113 * fix(gui): name every window before its first wayland commit by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2344 * fix(device): hear host keys from the moment they are armed by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2348 * fix(gui): consume the settings view on the macOS permissions page by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2354 * fix(device): switch hosts when a diverted Easy-S…",
+   "assets": [
+    {
+     "name": "install.sh",
+     "size": 14367,
+     "downloads": 69,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install.sh.minisig",
+     "size": 305,
+     "downloads": 45,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/install.sh.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.deb",
+     "size": 21419176,
+     "downloads": 126,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.deb.minisig",
+     "size": 335,
+     "downloads": 43,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.flatpak",
+     "size": 28816288,
+     "downloads": 101,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.flatpak.minisig",
+     "size": 339,
+     "downloads": 41,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst",
+     "size": 23865845,
+     "downloads": 67,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst.minisig",
+     "size": 343,
+     "downloads": 41,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.rpm",
+     "size": 45497653,
+     "downloads": 136,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-amd64.rpm.minisig",
+     "size": 335,
+     "downloads": 43,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.deb",
+     "size": 19038212,
+     "downloads": 48,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.deb.minisig",
+     "size": 335,
+     "downloads": 38,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.flatpak",
+     "size": 25614296,
+     "downloads": 48,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.flatpak.minisig",
+     "size": 339,
+     "downloads": 37,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst",
+     "size": 23069646,
+     "downloads": 40,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst.minisig",
+     "size": 343,
+     "downloads": 37,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.rpm",
+     "size": 43890207,
+     "downloads": 45,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.1-beta.144-linux-arm64.rpm.minisig",
+     "size": 335,
+     "downloads": 39,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-macos-arm64.dmg",
+     "size": 24654842,
+     "downloads": 225,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-macos-arm64.dmg.minisig",
+     "size": 335,
+     "downloads": 43,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-arm64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg",
+     "size": 28661053,
+     "downloads": 77,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg.minisig",
+     "size": 336,
+     "downloads": 39,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.msi",
+     "size": 24698880,
+     "downloads": 70,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.msi.minisig",
+     "size": 337,
+     "downloads": 38,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.zip",
+     "size": 32710373,
+     "downloads": 58,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.zip.minisig",
+     "size": 337,
+     "downloads": 41,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.msi",
+     "size": 27279360,
+     "downloads": 394,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.msi.minisig",
+     "size": 338,
+     "downloads": 40,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.zip",
+     "size": 34840723,
+     "downloads": 259,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.zip.minisig",
+     "size": 338,
+     "downloads": 43,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 1610,
+     "downloads": 72,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 15
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "v0.9.0",
+   "published_at": "2026-11-03T23:47:35Z",
+   "created_at": "2026-11-03T20:26:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.0",
+   "body": "## Highlights - **Flow: move between computers.** Pair two computers running OpenLogi and the pointer and keyboard follow you across the screen edge, with host switching handled for you. Set it up from the new Flow window: pairing, placing the other computer, per-device channels and removal (#1100, #1101, #1102, #1103, #1104, #2261, #2268). Idle Flow connections now stay alive instead of timing out. <table> <tr> <td width=\"33%\"><img src=\"https://static.openlogi.org/screenshot/2026-11-03-macos-flow-add-computer/shots-light.webp\" width=\"400\" alt=\"Add Computer dialog listing nearby computers\"></td> <td width=\"33%\"><img src=\"https://static.openlogi.org/screenshot/2026-11-03-macos-flow-check-code/shots-light.webp\" width=\"400\" alt=\"Check the Code dialog showing a six-digit code\"></td> <td width=\"33%\"><img src=\"https://static.openlogi.org/screenshot/2026-11-03-macos-flow/shots-light.webp\" width=\"400\" alt=\"Flow window with a paired computer connected\"></td> </tr> <tr> <td align=\"center\">1. Find the other computer</td> <td align=\"center\">2. Confirm the code</td> <td align=\"center\">3. Place it and choose devices</td> </tr> </table> - **A reworked Actions Ring.** Aim by direction instead of…",
+   "assets": [
+    {
+     "name": "install.sh",
+     "size": 14367,
+     "downloads": 1908,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install.sh.minisig",
+     "size": 305,
+     "downloads": 202,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/install.sh.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.deb",
+     "size": 21742764,
+     "downloads": 11166,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.deb.minisig",
+     "size": 326,
+     "downloads": 852,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.flatpak",
+     "size": 30348504,
+     "downloads": 770,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.flatpak.minisig",
+     "size": 330,
+     "downloads": 81,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.pkg.tar.zst",
+     "size": 24148148,
+     "downloads": 1150,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.pkg.tar.zst.minisig",
+     "size": 334,
+     "downloads": 433,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.rpm",
+     "size": 46430275,
+     "downloads": 3316,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-amd64.rpm.minisig",
+     "size": 326,
+     "downloads": 510,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-amd64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.deb",
+     "size": 19002416,
+     "downloads": 200,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.deb.minisig",
+     "size": 326,
+     "downloads": 58,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.flatpak",
+     "size": 25516056,
+     "downloads": 109,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.flatpak.minisig",
+     "size": 330,
+     "downloads": 39,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.pkg.tar.zst",
+     "size": 22979897,
+     "downloads": 84,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.pkg.tar.zst.minisig",
+     "size": 334,
+     "downloads": 44,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.rpm",
+     "size": 43800589,
+     "downloads": 137,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.9.0-linux-arm64.rpm.minisig",
+     "size": 326,
+     "downloads": 42,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/openlogi-v0.9.0-linux-arm64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-macos-arm64.dmg",
+     "size": 24291421,
+     "downloads": 7855,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-macos-arm64.dmg.minisig",
+     "size": 326,
+     "downloads": 62,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-macos-arm64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-macos-x86_64.dmg",
+     "size": 28212104,
+     "downloads": 638,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-macos-x86_64.dmg.minisig",
+     "size": 327,
+     "downloads": 43,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-macos-x86_64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-arm64.msi",
+     "size": 24555520,
+     "downloads": 503,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-arm64.msi.minisig",
+     "size": 328,
+     "downloads": 35,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-arm64.zip",
+     "size": 32727567,
+     "downloads": 211,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-arm64.zip.minisig",
+     "size": 328,
+     "downloads": 35,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-arm64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-x86_64.msi",
+     "size": 27361280,
+     "downloads": 22851,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-x86_64.msi.minisig",
+     "size": 329,
+     "downloads": 80,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-x86_64.zip",
+     "size": 34999845,
+     "downloads": 3079,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.9.0-windows-x86_64.zip.minisig",
+     "size": 329,
+     "downloads": 56,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/OpenLogi-v0.9.0-windows-x86_64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 1484,
+     "downloads": 2471,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.0/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 15
+  },
+  {
+   "tag": "v0.8.20",
+   "name": "v0.8.20",
+   "published_at": "2026-11-01T12:19:11Z",
+   "created_at": "2026-11-01T11:44:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.20",
+   "body": "## What's Changed * fix(overlay): keep the macos actions ring from taking key focus by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2152 * fix(windows): mark extended virtual keys with KEYEVENTF_EXTENDEDKEY by @Kissshot-2003 in https://github.com/AprilNEA/OpenLogi/pull/1958 * feat(hid): identify HID++ 1.0 devices behind a Unifying receiver by @akreager in https://github.com/AprilNEA/OpenLogi/pull/1750 * fix(device,agent): drop the linux kernel's echo of a diverted button by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2160 * fix: various fixes and usability improvements by @i0ntempest in https://github.com/AprilNEA/OpenLogi/pull/1228 * fix(device): deliver the click of a gesture source without raw xy by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2168 * fix(hid): name Karabiner-Elements when a granted device open fails by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2173 * fix(gui): fit new windows to the display work area by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2172 * test(windows): pin the scan code of navigation keys in shortcuts by @AprilNEA in https://github.com/AprilNEA/OpenLogi/pull/2174 * feat: add G502 LIGHTSPEED…",
+   "assets": [
+    {
+     "name": "install.sh",
+     "size": 14367,
+     "downloads": 246,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install.sh.minisig",
+     "size": 305,
+     "downloads": 44,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/install.sh.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.deb",
+     "size": 44186358,
+     "downloads": 2622,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.deb.minisig",
+     "size": 327,
+     "downloads": 91,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.flatpak",
+     "size": 27723016,
+     "downloads": 101,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.flatpak.minisig",
+     "size": 331,
+     "downloads": 29,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.pkg.tar.zst",
+     "size": 42298462,
+     "downloads": 142,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.pkg.tar.zst.minisig",
+     "size": 335,
+     "downloads": 66,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.rpm",
+     "size": 43896214,
+     "downloads": 553,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-amd64.rpm.minisig",
+     "size": 327,
+     "downloads": 77,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-amd64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.deb",
+     "size": 41853160,
+     "downloads": 44,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.deb.minisig",
+     "size": 327,
+     "downloads": 23,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.deb.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.flatpak",
+     "size": 25000832,
+     "downloads": 33,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.flatpak.minisig",
+     "size": 331,
+     "downloads": 21,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.flatpak.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.pkg.tar.zst",
+     "size": 39509907,
+     "downloads": 29,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.pkg.tar.zst.minisig",
+     "size": 335,
+     "downloads": 20,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.pkg.tar.zst.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.rpm",
+     "size": 41424844,
+     "downloads": 42,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "openlogi-v0.8.20-linux-arm64.rpm.minisig",
+     "size": 327,
+     "downloads": 21,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/openlogi-v0.8.20-linux-arm64.rpm.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-macos-arm64.dmg",
+     "size": 22829258,
+     "downloads": 1009,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-macos-arm64.dmg.minisig",
+     "size": 327,
+     "downloads": 29,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-macos-arm64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-macos-x86_64.dmg",
+     "size": 26434741,
+     "downloads": 141,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-macos-x86_64.dmg.minisig",
+     "size": 328,
+     "downloads": 28,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-macos-x86_64.dmg.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-arm64.msi",
+     "size": 22728704,
+     "downloads": 210,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-arm64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-arm64.msi.minisig",
+     "size": 329,
+     "downloads": 22,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-arm64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-arm64.zip",
+     "size": 30038094,
+     "downloads": 46,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-arm64.zip.minisig",
+     "size": 329,
+     "downloads": 19,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-arm64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-x86_64.msi",
+     "size": 25055232,
+     "downloads": 4327,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-x86_64.msi.minisig",
+     "size": 330,
+     "downloads": 25,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-x86_64.msi.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-x86_64.zip",
+     "size": 32046626,
+     "downloads": 677,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OpenLogi-v0.8.20-windows-x86_64.zip.minisig",
+     "size": 330,
+     "downloads": 32,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/OpenLogi-v0.8.20-windows-x86_64.zip.minisig",
+     "kind": "checksum",
+     "format": "minisig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 1498,
+     "downloads": 321,
+     "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.8.20/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 15
+  },
+  {
+   "tag": "v0.8.19",
+   "name": "v0.8.19",
+   "published_at": "2026-10-29T16:16:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.19",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.19-linux-amd64.deb",
+    "openlogi-v0.8.19-linux-amd64.flatpak",
+    "openlogi-v0.8.19-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.19-linux-amd64.rpm",
+    "openlogi-v0.8.19-linux-arm64.deb",
+    "openlogi-v0.8.19-linux-arm64.flatpak",
+    "openlogi-v0.8.19-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.19-linux-arm64.rpm",
+    "OpenLogi-v0.8.19-macos-arm64.dmg",
+    "OpenLogi-v0.8.19-macos-x86_64.dmg",
+    "OpenLogi-v0.8.19-windows-arm64.msi",
+    "OpenLogi-v0.8.19-windows-arm64.zip",
+    "OpenLogi-v0.8.19-windows-x86_64.msi",
+    "OpenLogi-v0.8.19-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v0.8.18",
+   "name": "v0.8.18",
+   "published_at": "2026-10-25T20:54:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.18",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.18-linux-amd64.deb",
+    "openlogi-v0.8.18-linux-amd64.flatpak",
+    "openlogi-v0.8.18-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.18-linux-amd64.rpm",
+    "openlogi-v0.8.18-linux-arm64.deb",
+    "openlogi-v0.8.18-linux-arm64.flatpak",
+    "openlogi-v0.8.18-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.18-linux-arm64.rpm",
+    "OpenLogi-v0.8.18-macos-arm64.dmg",
+    "OpenLogi-v0.8.18-macos-x86_64.dmg",
+    "OpenLogi-v0.8.18-windows-arm64.msi",
+    "OpenLogi-v0.8.18-windows-arm64.zip",
+    "OpenLogi-v0.8.18-windows-x86_64.msi",
+    "OpenLogi-v0.8.18-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v0.8.17",
+   "name": "v0.8.17",
+   "published_at": "2026-10-22T21:29:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.17",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.17-linux-amd64.deb",
+    "openlogi-v0.8.17-linux-amd64.flatpak",
+    "openlogi-v0.8.17-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.17-linux-amd64.rpm",
+    "openlogi-v0.8.17-linux-arm64.deb",
+    "openlogi-v0.8.17-linux-arm64.flatpak",
+    "openlogi-v0.8.17-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.17-linux-arm64.rpm",
+    "OpenLogi-v0.8.17-macos-arm64.dmg",
+    "OpenLogi-v0.8.17-macos-x86_64.dmg",
+    "OpenLogi-v0.8.17-windows-arm64.msi",
+    "OpenLogi-v0.8.17-windows-arm64.zip",
+    "OpenLogi-v0.8.17-windows-x86_64.msi",
+    "OpenLogi-v0.8.17-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v0.8.16",
+   "name": "v0.8.16",
+   "published_at": "2026-10-21T16:27:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.16",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.16-linux-amd64.deb",
+    "openlogi-v0.8.16-linux-amd64.flatpak",
+    "openlogi-v0.8.16-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.16-linux-amd64.rpm",
+    "openlogi-v0.8.16-linux-arm64.deb",
+    "openlogi-v0.8.16-linux-arm64.flatpak",
+    "openlogi-v0.8.16-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.16-linux-arm64.rpm",
+    "OpenLogi-v0.8.16-macos-arm64.dmg",
+    "OpenLogi-v0.8.16-macos-x86_64.dmg",
+    "OpenLogi-v0.8.16-windows-arm64.msi",
+    "OpenLogi-v0.8.16-windows-arm64.zip",
+    "OpenLogi-v0.8.16-windows-x86_64.msi",
+    "OpenLogi-v0.8.16-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v0.8.15",
+   "name": "v0.8.15",
+   "published_at": "2026-10-20T09:59:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.15",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.15-linux-amd64.deb",
+    "openlogi-v0.8.15-linux-amd64.flatpak",
+    "openlogi-v0.8.15-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.15-linux-amd64.rpm",
+    "openlogi-v0.8.15-linux-arm64.deb",
+    "openlogi-v0.8.15-linux-arm64.flatpak",
+    "openlogi-v0.8.15-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.15-linux-arm64.rpm",
+    "OpenLogi-v0.8.15-macos-arm64.dmg",
+    "OpenLogi-v0.8.15-macos-x86_64.dmg",
+    "OpenLogi-v0.8.15-windows-arm64.msi",
+    "OpenLogi-v0.8.15-windows-arm64.zip",
+    "OpenLogi-v0.8.15-windows-x86_64.msi",
+    "OpenLogi-v0.8.15-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "flatpak",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "v0.8.14",
+   "name": "v0.8.14",
+   "published_at": "2026-10-15T09:26:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.14",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.14-linux-amd64.deb",
+    "openlogi-v0.8.14-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.14-linux-amd64.rpm",
+    "openlogi-v0.8.14-linux-arm64.deb",
+    "openlogi-v0.8.14-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.14-linux-arm64.rpm",
+    "OpenLogi-v0.8.14-macos-arm64.dmg",
+    "OpenLogi-v0.8.14-macos-x86_64.dmg",
+    "OpenLogi-v0.8.14-windows-arm64.msi",
+    "OpenLogi-v0.8.14-windows-arm64.zip",
+    "OpenLogi-v0.8.14-windows-x86_64.msi",
+    "OpenLogi-v0.8.14-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.8.13",
+   "name": "v0.8.13",
+   "published_at": "2026-10-09T17:49:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.13",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.13-linux-amd64.deb",
+    "openlogi-v0.8.13-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.13-linux-amd64.rpm",
+    "openlogi-v0.8.13-linux-arm64.deb",
+    "openlogi-v0.8.13-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.13-linux-arm64.rpm",
+    "OpenLogi-v0.8.13-macos-arm64.dmg",
+    "OpenLogi-v0.8.13-macos-x86_64.dmg",
+    "OpenLogi-v0.8.13-windows-arm64.msi",
+    "OpenLogi-v0.8.13-windows-arm64.zip",
+    "OpenLogi-v0.8.13-windows-x86_64.msi",
+    "OpenLogi-v0.8.13-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.8.12",
+   "name": "v0.8.12",
+   "published_at": "2026-10-09T14:13:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.12",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.12-linux-amd64.deb",
+    "openlogi-v0.8.12-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.12-linux-amd64.rpm",
+    "openlogi-v0.8.12-linux-arm64.deb",
+    "openlogi-v0.8.12-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.12-linux-arm64.rpm",
+    "OpenLogi-v0.8.12-macos-arm64.dmg",
+    "OpenLogi-v0.8.12-macos-x86_64.dmg",
+    "OpenLogi-v0.8.12-windows-arm64.msi",
+    "OpenLogi-v0.8.12-windows-arm64.zip",
+    "OpenLogi-v0.8.12-windows-x86_64.msi",
+    "OpenLogi-v0.8.12-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.8.11",
+   "name": "v0.8.11",
+   "published_at": "2026-10-02T12:05:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.11",
+   "assets": [
+    "install.sh",
+    "openlogi-v0.8.11-linux-amd64.deb",
+    "openlogi-v0.8.11-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.11-linux-amd64.rpm",
+    "openlogi-v0.8.11-linux-arm64.deb",
+    "openlogi-v0.8.11-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.11-linux-arm64.rpm",
+    "OpenLogi-v0.8.11-macos-arm64.dmg",
+    "OpenLogi-v0.8.11-macos-x86_64.dmg",
+    "OpenLogi-v0.8.11-windows-arm64.msi",
+    "OpenLogi-v0.8.11-windows-arm64.zip",
+    "OpenLogi-v0.8.11-windows-x86_64.msi",
+    "OpenLogi-v0.8.11-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "sh",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.8.10",
+   "name": "v0.8.10",
+   "published_at": "2026-09-30T12:11:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.10",
+   "assets": [
+    "openlogi-v0.8.10-linux-amd64.deb",
+    "openlogi-v0.8.10-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.10-linux-amd64.rpm",
+    "openlogi-v0.8.10-linux-arm64.deb",
+    "openlogi-v0.8.10-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.10-linux-arm64.rpm",
+    "OpenLogi-v0.8.10-macos-arm64.dmg",
+    "OpenLogi-v0.8.10-macos-x86_64.dmg",
+    "OpenLogi-v0.8.10-windows-arm64.msi",
+    "OpenLogi-v0.8.10-windows-arm64.zip",
+    "OpenLogi-v0.8.10-windows-x86_64.msi",
+    "OpenLogi-v0.8.10-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.9",
+   "name": "v0.8.9",
+   "published_at": "2026-09-27T13:23:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.9",
+   "assets": [
+    "openlogi-v0.8.9-linux-amd64.deb",
+    "openlogi-v0.8.9-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.9-linux-amd64.rpm",
+    "openlogi-v0.8.9-linux-arm64.deb",
+    "openlogi-v0.8.9-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.9-linux-arm64.rpm",
+    "OpenLogi-v0.8.9-macos-arm64.dmg",
+    "OpenLogi-v0.8.9-macos-x86_64.dmg",
+    "OpenLogi-v0.8.9-windows-arm64.msi",
+    "OpenLogi-v0.8.9-windows-arm64.zip",
+    "OpenLogi-v0.8.9-windows-x86_64.msi",
+    "OpenLogi-v0.8.9-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.8",
+   "name": "v0.8.8",
+   "published_at": "2026-09-25T04:16:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.8",
+   "assets": [
+    "openlogi-v0.8.8-linux-amd64.deb",
+    "openlogi-v0.8.8-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.8-linux-amd64.rpm",
+    "openlogi-v0.8.8-linux-arm64.deb",
+    "openlogi-v0.8.8-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.8-linux-arm64.rpm",
+    "OpenLogi-v0.8.8-macos-arm64.dmg",
+    "OpenLogi-v0.8.8-macos-x86_64.dmg",
+    "OpenLogi-v0.8.8-windows-arm64.msi",
+    "OpenLogi-v0.8.8-windows-arm64.zip",
+    "OpenLogi-v0.8.8-windows-x86_64.msi",
+    "OpenLogi-v0.8.8-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.7",
+   "name": "v0.8.7",
+   "published_at": "2026-09-23T15:51:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.7",
+   "assets": [
+    "openlogi-v0.8.7-linux-amd64.deb",
+    "openlogi-v0.8.7-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.7-linux-amd64.rpm",
+    "openlogi-v0.8.7-linux-arm64.deb",
+    "openlogi-v0.8.7-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.7-linux-arm64.rpm",
+    "OpenLogi-v0.8.7-macos-arm64.dmg",
+    "OpenLogi-v0.8.7-macos-x86_64.dmg",
+    "OpenLogi-v0.8.7-windows-arm64.msi",
+    "OpenLogi-v0.8.7-windows-arm64.zip",
+    "OpenLogi-v0.8.7-windows-x86_64.msi",
+    "OpenLogi-v0.8.7-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.6",
+   "name": "v0.8.6",
+   "published_at": "2026-09-19T22:06:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.6",
+   "assets": [
+    "openlogi-v0.8.6-linux-amd64.deb",
+    "openlogi-v0.8.6-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.6-linux-amd64.rpm",
+    "openlogi-v0.8.6-linux-arm64.deb",
+    "openlogi-v0.8.6-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.6-linux-arm64.rpm",
+    "OpenLogi-v0.8.6-macos-arm64.dmg",
+    "OpenLogi-v0.8.6-macos-x86_64.dmg",
+    "OpenLogi-v0.8.6-windows-arm64.msi",
+    "OpenLogi-v0.8.6-windows-arm64.zip",
+    "OpenLogi-v0.8.6-windows-x86_64.msi",
+    "OpenLogi-v0.8.6-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.5",
+   "name": "v0.8.5",
+   "published_at": "2026-09-16T08:00:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.5",
+   "assets": [
+    "openlogi-v0.8.5-linux-amd64.deb",
+    "openlogi-v0.8.5-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.5-linux-amd64.rpm",
+    "openlogi-v0.8.5-linux-arm64.deb",
+    "openlogi-v0.8.5-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.5-linux-arm64.rpm",
+    "OpenLogi-v0.8.5-macos-arm64.dmg",
+    "OpenLogi-v0.8.5-macos-x86_64.dmg",
+    "OpenLogi-v0.8.5-windows-arm64.msi",
+    "OpenLogi-v0.8.5-windows-arm64.zip",
+    "OpenLogi-v0.8.5-windows-x86_64.msi",
+    "OpenLogi-v0.8.5-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.4",
+   "name": "v0.8.4",
+   "published_at": "2026-09-15T18:40:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.4",
+   "assets": [
+    "openlogi-v0.8.4-linux-amd64.deb",
+    "openlogi-v0.8.4-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.4-linux-amd64.rpm",
+    "openlogi-v0.8.4-linux-arm64.deb",
+    "openlogi-v0.8.4-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.4-linux-arm64.rpm",
+    "OpenLogi-v0.8.4-macos-arm64.dmg",
+    "OpenLogi-v0.8.4-macos-x86_64.dmg",
+    "OpenLogi-v0.8.4-windows-arm64.msi",
+    "OpenLogi-v0.8.4-windows-arm64.zip",
+    "OpenLogi-v0.8.4-windows-x86_64.msi",
+    "OpenLogi-v0.8.4-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.3",
+   "name": "v0.8.3",
+   "published_at": "2026-08-30T16:39:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.3",
+   "assets": [
+    "openlogi-v0.8.3-linux-amd64.deb",
+    "openlogi-v0.8.3-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.3-linux-amd64.rpm",
+    "openlogi-v0.8.3-linux-arm64.deb",
+    "openlogi-v0.8.3-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.3-linux-arm64.rpm",
+    "OpenLogi-v0.8.3-macos-arm64.dmg",
+    "OpenLogi-v0.8.3-macos-x86_64.dmg",
+    "OpenLogi-v0.8.3-windows-arm64.msi",
+    "OpenLogi-v0.8.3-windows-arm64.zip",
+    "OpenLogi-v0.8.3-windows-x86_64.msi",
+    "OpenLogi-v0.8.3-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.2",
+   "name": "v0.8.2",
+   "published_at": "2026-08-30T12:26:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.2",
+   "assets": [
+    "openlogi-v0.8.2-linux-amd64.deb",
+    "openlogi-v0.8.2-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.2-linux-amd64.rpm",
+    "openlogi-v0.8.2-linux-arm64.deb",
+    "openlogi-v0.8.2-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.2-linux-arm64.rpm",
+    "OpenLogi-v0.8.2-macos-arm64.dmg",
+    "OpenLogi-v0.8.2-macos-x86_64.dmg",
+    "OpenLogi-v0.8.2-windows-arm64.msi",
+    "OpenLogi-v0.8.2-windows-arm64.zip",
+    "OpenLogi-v0.8.2-windows-x86_64.msi",
+    "OpenLogi-v0.8.2-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "v0.8.1",
+   "published_at": "2026-08-26T13:36:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.1",
+   "assets": [
+    "openlogi-v0.8.1-linux-amd64.deb",
+    "openlogi-v0.8.1-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.1-linux-amd64.rpm",
+    "openlogi-v0.8.1-linux-arm64.deb",
+    "openlogi-v0.8.1-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.1-linux-arm64.rpm",
+    "OpenLogi-v0.8.1-macos-arm64.dmg",
+    "OpenLogi-v0.8.1-macos-x86_64.dmg",
+    "OpenLogi-v0.8.1-windows-arm64.msi",
+    "OpenLogi-v0.8.1-windows-arm64.zip",
+    "OpenLogi-v0.8.1-windows-x86_64.msi",
+    "OpenLogi-v0.8.1-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "v0.8.0",
+   "published_at": "2026-08-25T17:38:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.8.0",
+   "assets": [
+    "openlogi-v0.8.0-linux-amd64.deb",
+    "openlogi-v0.8.0-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.8.0-linux-amd64.rpm",
+    "openlogi-v0.8.0-linux-arm64.deb",
+    "openlogi-v0.8.0-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.8.0-linux-arm64.rpm",
+    "OpenLogi-v0.8.0-macos-arm64.dmg",
+    "OpenLogi-v0.8.0-macos-x86_64.dmg",
+    "OpenLogi-v0.8.0-windows-arm64.msi",
+    "OpenLogi-v0.8.0-windows-arm64.zip",
+    "OpenLogi-v0.8.0-windows-x86_64.msi",
+    "OpenLogi-v0.8.0-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.10",
+   "name": "v0.7.10",
+   "published_at": "2026-08-23T15:48:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.10",
+   "assets": [
+    "openlogi-v0.7.10-linux-amd64.deb",
+    "openlogi-v0.7.10-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.10-linux-amd64.rpm",
+    "openlogi-v0.7.10-linux-arm64.deb",
+    "openlogi-v0.7.10-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.10-linux-arm64.rpm",
+    "OpenLogi-v0.7.10-macos-arm64.dmg",
+    "OpenLogi-v0.7.10-macos-x86_64.dmg",
+    "OpenLogi-v0.7.10-windows-arm64.msi",
+    "OpenLogi-v0.7.10-windows-arm64.zip",
+    "OpenLogi-v0.7.10-windows-x86_64.msi",
+    "OpenLogi-v0.7.10-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.7",
+   "name": "v0.7.7",
+   "published_at": "2026-08-23T06:28:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.7",
+   "assets": [
+    "openlogi-v0.7.7-linux-amd64.deb",
+    "openlogi-v0.7.7-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.7-linux-amd64.rpm",
+    "openlogi-v0.7.7-linux-arm64.deb",
+    "openlogi-v0.7.7-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.7-linux-arm64.rpm",
+    "OpenLogi-v0.7.7-macos-arm64.dmg",
+    "OpenLogi-v0.7.7-macos-x86_64.dmg",
+    "OpenLogi-v0.7.7-windows-arm64.msi",
+    "OpenLogi-v0.7.7-windows-arm64.zip",
+    "OpenLogi-v0.7.7-windows-x86_64.msi",
+    "OpenLogi-v0.7.7-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.4",
+   "name": "v0.7.4",
+   "published_at": "2026-08-21T06:49:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.4",
+   "assets": [
+    "openlogi-v0.7.4-linux-amd64.deb",
+    "openlogi-v0.7.4-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.4-linux-amd64.rpm",
+    "openlogi-v0.7.4-linux-arm64.deb",
+    "openlogi-v0.7.4-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.4-linux-arm64.rpm",
+    "OpenLogi-v0.7.4-macos-arm64.dmg",
+    "OpenLogi-v0.7.4-macos-x86_64.dmg",
+    "OpenLogi-v0.7.4-windows-arm64.msi",
+    "OpenLogi-v0.7.4-windows-arm64.zip",
+    "OpenLogi-v0.7.4-windows-x86_64.msi",
+    "OpenLogi-v0.7.4-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.3",
+   "name": "v0.7.3",
+   "published_at": "2026-08-20T18:20:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.3",
+   "assets": [
+    "openlogi-v0.7.3-linux-amd64.deb",
+    "openlogi-v0.7.3-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.3-linux-amd64.rpm",
+    "openlogi-v0.7.3-linux-arm64.deb",
+    "openlogi-v0.7.3-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.3-linux-arm64.rpm",
+    "OpenLogi-v0.7.3-macos-arm64.dmg",
+    "OpenLogi-v0.7.3-macos-x86_64.dmg",
+    "OpenLogi-v0.7.3-windows-arm64.msi",
+    "OpenLogi-v0.7.3-windows-arm64.zip",
+    "OpenLogi-v0.7.3-windows-x86_64.msi",
+    "OpenLogi-v0.7.3-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.2",
+   "name": "v0.7.2",
+   "published_at": "2026-08-20T16:26:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.2",
+   "assets": [
+    "OpenLogi-v0.7.2-macos-arm64.dmg",
+    "OpenLogi-v0.7.2-macos-x86_64.dmg",
+    "OpenLogi-v0.7.2-windows-arm64.msi",
+    "OpenLogi-v0.7.2-windows-arm64.zip",
+    "OpenLogi-v0.7.2-windows-x86_64.msi",
+    "OpenLogi-v0.7.2-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "msi",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "v0.7.1",
+   "published_at": "2026-08-15T23:06:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.1",
+   "assets": [
+    "openlogi-v0.7.1-linux-amd64.deb",
+    "openlogi-v0.7.1-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.1-linux-amd64.rpm",
+    "openlogi-v0.7.1-linux-arm64.deb",
+    "openlogi-v0.7.1-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.1-linux-arm64.rpm",
+    "OpenLogi-v0.7.1-macos-arm64.dmg",
+    "OpenLogi-v0.7.1-macos-x86_64.dmg",
+    "OpenLogi-v0.7.1-windows-arm64.msi",
+    "OpenLogi-v0.7.1-windows-arm64.zip",
+    "OpenLogi-v0.7.1-windows-x86_64.msi",
+    "OpenLogi-v0.7.1-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "v0.7.0",
+   "published_at": "2026-08-15T19:49:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.7.0",
+   "assets": [
+    "openlogi-v0.7.0-linux-amd64.deb",
+    "openlogi-v0.7.0-linux-amd64.pkg.tar.zst",
+    "openlogi-v0.7.0-linux-amd64.rpm",
+    "openlogi-v0.7.0-linux-arm64.deb",
+    "openlogi-v0.7.0-linux-arm64.pkg.tar.zst",
+    "openlogi-v0.7.0-linux-arm64.rpm",
+    "OpenLogi-v0.7.0-macos-arm64.dmg",
+    "OpenLogi-v0.7.0-macos-x86_64.dmg",
+    "OpenLogi-v0.7.0-windows-arm64.msi",
+    "OpenLogi-v0.7.0-windows-arm64.zip",
+    "OpenLogi-v0.7.0-windows-x86_64.msi",
+    "OpenLogi-v0.7.0-windows-x86_64.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "dmg",
+    "msi",
+    "rpm",
+    "tar.zst",
+    "zip"
+   ],
+   "asset_count": 6
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-08-15T19:49:10Z",
+ "assets_count": 382,
+ "total_downloads": 310315,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "deb",
+  "dmg",
+  "flatpak",
+  "msi",
+  "rpm",
+  "sh",
+  "tar.zst",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb",
+   "flatpak",
+   "rpm",
+   "sh",
+   "tar.zst"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "msi",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-13T07:17:50Z",
+ "latest_release": {
+  "tag": "v0.9.1-beta.144",
+  "name": "v0.9.1-beta.144",
+  "published_at": "2026-11-13T07:17:50Z",
+  "prerelease": true,
+  "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1-beta.144",
+  "assets": [
+   {
+    "name": "install.sh",
+    "size": 14367,
+    "downloads": 69,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/install.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "install.sh.minisig",
+    "size": 305,
+    "downloads": 45,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/install.sh.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.deb",
+    "size": 21419176,
+    "downloads": 126,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.deb.minisig",
+    "size": 335,
+    "downloads": 43,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.deb.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.flatpak",
+    "size": 28816288,
+    "downloads": 101,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.flatpak.minisig",
+    "size": 339,
+    "downloads": 41,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.flatpak.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst",
+    "size": 23865845,
+    "downloads": 67,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst.minisig",
+    "size": 343,
+    "downloads": 41,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.pkg.tar.zst.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.rpm",
+    "size": 45497653,
+    "downloads": 136,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-amd64.rpm.minisig",
+    "size": 335,
+    "downloads": 43,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-amd64.rpm.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.deb",
+    "size": 19038212,
+    "downloads": 48,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.deb.minisig",
+    "size": 335,
+    "downloads": 38,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.deb.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.flatpak",
+    "size": 25614296,
+    "downloads": 48,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.flatpak.minisig",
+    "size": 339,
+    "downloads": 37,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.flatpak.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst",
+    "size": 23069646,
+    "downloads": 40,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst.minisig",
+    "size": 343,
+    "downloads": 37,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.pkg.tar.zst.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.rpm",
+    "size": 43890207,
+    "downloads": 45,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "openlogi-v0.9.1-beta.144-linux-arm64.rpm.minisig",
+    "size": 335,
+    "downloads": 39,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/openlogi-v0.9.1-beta.144-linux-arm64.rpm.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-macos-arm64.dmg",
+    "size": 24654842,
+    "downloads": 225,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-macos-arm64.dmg.minisig",
+    "size": 335,
+    "downloads": 43,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-arm64.dmg.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg",
+    "size": 28661053,
+    "downloads": 77,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg.minisig",
+    "size": 336,
+    "downloads": 39,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-macos-x86_64.dmg.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.msi",
+    "size": 24698880,
+    "downloads": 70,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.msi.minisig",
+    "size": 337,
+    "downloads": 38,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.msi.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.zip",
+    "size": 32710373,
+    "downloads": 58,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-arm64.zip.minisig",
+    "size": 337,
+    "downloads": 41,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-arm64.zip.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.msi",
+    "size": 27279360,
+    "downloads": 394,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.msi.minisig",
+    "size": 338,
+    "downloads": 40,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.msi.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.zip",
+    "size": 34840723,
+    "downloads": 259,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "OpenLogi-v0.9.1-beta.144-windows-x86_64.zip.minisig",
+    "size": 338,
+    "downloads": 43,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/OpenLogi-v0.9.1-beta.144-windows-x86_64.zip.minisig",
+    "kind": "checksum",
+    "format": "minisig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 1610,
+    "downloads": 72,
+    "url": "https://github.com/AprilNEA/OpenLogi/releases/download/v0.9.1-beta.144/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

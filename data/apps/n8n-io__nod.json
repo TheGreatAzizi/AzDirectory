@@ -1,0 +1,2811 @@
+{
+ "slug": "n8n-io-nod",
+ "id": "n8n-io/nod",
+ "name": "nod",
+ "repo_name": "nod",
+ "owner": "n8n-io",
+ "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+ "homepage": "https://nod.n8n.io/",
+ "repo_url": "https://github.com/n8n-io/nod",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
+ "icon_url": "https://github.com/n8n-io.png?size=200",
+ "stars": 6173,
+ "forks": 898,
+ "watchers": 21,
+ "open_issues": 178,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "agents",
+  "ai-agent",
+  "ai-assistant",
+  "anthropic",
+  "automation",
+  "browser-automation",
+  "computer-use",
+  "electron",
+  "llm",
+  "local-first",
+  "mcp",
+  "n8n",
+  "openai",
+  "personal-agent",
+  "personal-assistant",
+  "privacy",
+  "self-hosted",
+  "telegram-bot",
+  "typescript",
+  "whatsapp-bot"
+ ],
+ "tags": [
+  "agents",
+  "ai-agent",
+  "ai-assistant",
+  "anthropic",
+  "automation",
+  "browser-automation",
+  "computer-use",
+  "electron",
+  "llm",
+  "local-first",
+  "mcp",
+  "n8n",
+  "openai",
+  "personal-agent",
+  "personal-assistant",
+  "privacy",
+  "self-hosted",
+  "telegram-bot",
+  "typescript",
+  "whatsapp-bot"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2026-09-25T13:46:42Z",
+ "updated_at": "2026-12-02T17:35:48Z",
+ "pushed_at": "2026-12-02T17:36:35Z",
+ "releases": [
+  {
+   "tag": "nod-v0.10.6",
+   "name": "Nod v0.10.6",
+   "published_at": "2026-12-01T09:36:30Z",
+   "created_at": "2026-12-01T08:49:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.6",
+   "body": "https://github.com/user-attachments/assets/a6d99e04-bb4b-43ad-9afe-134a0ff8dffd This update gets WhatsApp working with Nod again. ## Fixed in this release - **WhatsApp connects again:** since 1 December, WhatsApp turned away Nod's connection, so setup showed no QR code and linked phones kept trying to reconnect. Nod now connects with the version WhatsApp currently accepts, and the QR code shows again. A phone you linked earlier tries to reconnect by itself after the update. If WhatsApp still shows as disconnected, open **Channels** and select **Reconnect** on WhatsApp. ## Get 0.10.6 [Mac · Apple silicon](https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-arm64.dmg) · [Mac · Intel](https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.dmg) · [Windows](https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Setup-x64.exe) · [Linux preview](https://nod.n8n.io/docs/get-started/install-desktop/#linux) <details> <summary>All changes, installation requirements, and build details</summary> ### Downloads - [Mac Intel](https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.dmg) - [Mac ARM](https://github.com/n8n-io/nod/releases/download/nod-v0…",
+   "assets": [
+    {
+     "name": "CHANGELOG.md",
+     "size": 1442,
+     "downloads": 26,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/CHANGELOG.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.dmg",
+     "size": 353723197,
+     "downloads": 1176,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.zip",
+     "size": 373609381,
+     "downloads": 4135,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-install.ps1",
+     "size": 7099,
+     "downloads": 31,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-install.sh",
+     "size": 12299,
+     "downloads": 33,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-linux-x64.flatpak",
+     "size": 282067336,
+     "downloads": 246,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-linux-x64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-release.sigstore.json",
+     "size": 15473,
+     "downloads": 12,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-release.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-Runtime-darwin-arm64-90963b201ec1.tar.gz",
+     "size": 1687019149,
+     "downloads": 6163,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-darwin-arm64-90963b201ec1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-darwin-x64-2fa7973bf153.tar.gz",
+     "size": 1744564628,
+     "downloads": 342,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-darwin-x64-2fa7973bf153.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-linux-x64-b9604cb23cce.tar.gz",
+     "size": 1743860346,
+     "downloads": 199,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-linux-x64-b9604cb23cce.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-win32-x64.tar.gz",
+     "size": 1332583224,
+     "downloads": 7431,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-win32-x64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Setup-x64.exe",
+     "size": 404905720,
+     "downloads": 8281,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.dmg",
+     "size": 330726941,
+     "downloads": 128,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.zip",
+     "size": 349414862,
+     "downloads": 236,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "release-darwin-x64.json",
+     "size": 1567,
+     "downloads": 1182,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-linux-x64.json",
+     "size": 350,
+     "downloads": 86,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-linux-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-win32-x64.json",
+     "size": 490,
+     "downloads": 14329,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-win32-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release.json",
+     "size": 1577,
+     "downloads": 15572,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-arm64-e78058f84d30af6a562f87c3b0a6e34b55f27c5537c17af2fda69d5ede3e77cf.json",
+     "size": 41255,
+     "downloads": 7,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-darwin-arm64-e78058f84d30af6a562f87c3b0a6e34b55f27c5537c17af2fda69d5ede3e77cf.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-x64-cd0b3b6472fd996f4f805e344b28978ba6becbceed4bd45b94999dbb1390387c.json",
+     "size": 30845,
+     "downloads": 4,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-darwin-x64-cd0b3b6472fd996f4f805e344b28978ba6becbceed4bd45b94999dbb1390387c.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release-darwin-x64.json",
+     "size": 30845,
+     "downloads": 1150,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release.json",
+     "size": 41255,
+     "downloads": 14675,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-win32-x64-8bf45266299f7bd248e443092ea5c1a0292a139f9866f750f48dbaf889dfd7cc.json",
+     "size": 1310,
+     "downloads": 15,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-win32-x64-8bf45266299f7bd248e443092ea5c1a0292a139f9866f750f48dbaf889dfd7cc.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 160,
+     "downloads": 41,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-darwin-x64",
+     "size": 156,
+     "downloads": 7,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-darwin-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-linux-x64",
+     "size": 88,
+     "downloads": 140,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-linux-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-win32-x64",
+     "size": 179,
+     "downloads": 32,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-win32-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "signing.cer",
+     "size": 1472,
+     "downloads": 7,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/signing.cer",
+     "kind": "metadata",
+     "format": "cer",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update-darwin-x64.json",
+     "size": 149,
+     "downloads": 1682,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/update-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update.json",
+     "size": 151,
+     "downloads": 20406,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/update.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 12
+  },
+  {
+   "tag": "nod-v0.10.5",
+   "name": "Nod v0.10.5",
+   "published_at": "2026-11-30T21:24:02Z",
+   "created_at": "2026-11-30T20:46:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.5",
+   "body": "https://github.com/user-attachments/assets/85adb814-1646-40bc-9c43-5872ee7afacc This update gets Nod's browser and workspace working on more Windows PCs, and helps new users find a good next step. ## 🪟 Browser and workspace on more Windows PCs Nod's browser and workspace run in Windows Subsystem for Linux (WSL). If your PC doesn't have it, the Windows installer now offers to install it, then asks whether to restart now or later. Nod opens after the restart, and chat works before it. Set up Nod earlier and still see \"Nod's browser and workspace aren't available\"? Nod asks you once, the next time you open it. Select **Install WSL**, approve the administrator request, and restart your PC. ## 👋 A next step when you're new If you're new and go quiet after Nod's first answer, Nod suggests one thing it can do next, based on an app it read, like your inbox. Select it or reply yes to start. It only does this once. ## Fixed in this release - **Connecting apps in the web app:** the sign-in window for apps like Gmail and Outlook no longer closes as soon as it opens. ## Get 0.10.5 [Mac · Apple silicon](https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-arm64.dmg) · [Mac · Intel](h…",
+   "assets": [
+    {
+     "name": "CHANGELOG.md",
+     "size": 1067,
+     "downloads": 18,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/CHANGELOG.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.dmg",
+     "size": 364416096,
+     "downloads": 393,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.zip",
+     "size": 383310143,
+     "downloads": 3290,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-install.ps1",
+     "size": 7099,
+     "downloads": 19,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-install.sh",
+     "size": 12299,
+     "downloads": 13,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-linux-x64.flatpak",
+     "size": 280250928,
+     "downloads": 66,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-linux-x64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-release.sigstore.json",
+     "size": 14846,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-release.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-Runtime-linux-x64-18cfb9ee3a74.tar.gz",
+     "size": 1743855655,
+     "downloads": 62,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-Runtime-linux-x64-18cfb9ee3a74.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-win32-x64.tar.gz",
+     "size": 1332574381,
+     "downloads": 3859,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-Runtime-win32-x64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Setup-x64.exe",
+     "size": 404854056,
+     "downloads": 4998,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.dmg",
+     "size": 340910280,
+     "downloads": 56,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.zip",
+     "size": 358670706,
+     "downloads": 166,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/nod-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "release-darwin-x64.json",
+     "size": 1567,
+     "downloads": 632,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-linux-x64.json",
+     "size": 350,
+     "downloads": 34,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/release-linux-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-win32-x64.json",
+     "size": 490,
+     "downloads": 6453,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/release-win32-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release.json",
+     "size": 1577,
+     "downloads": 8554,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-arm64-e016882fdc894f93749fe672410bef87de3f78685a0fad096421cf4e75a602b2.json",
+     "size": 41255,
+     "downloads": 3,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/runtime-darwin-arm64-e016882fdc894f93749fe672410bef87de3f78685a0fad096421cf4e75a602b2.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-x64-bbdd34e758c7f5b2471d930cbdf65fcac42ce15ba08645e87ce70e1ab997fdfe.json",
+     "size": 30845,
+     "downloads": 3,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/runtime-darwin-x64-bbdd34e758c7f5b2471d930cbdf65fcac42ce15ba08645e87ce70e1ab997fdfe.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release-darwin-x64.json",
+     "size": 30845,
+     "downloads": 617,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/runtime-release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release.json",
+     "size": 41255,
+     "downloads": 7761,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/runtime-release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-win32-x64-9d66fc6b22179673c446f10aee94415f9c56b8b89aba075e82e1d279588dedbb.json",
+     "size": 1310,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/runtime-win32-x64-9d66fc6b22179673c446f10aee94415f9c56b8b89aba075e82e1d279588dedbb.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 160,
+     "downloads": 14,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-darwin-x64",
+     "size": 156,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/SHA256SUMS-darwin-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-linux-x64",
+     "size": 88,
+     "downloads": 50,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/SHA256SUMS-linux-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-win32-x64",
+     "size": 179,
+     "downloads": 21,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/SHA256SUMS-win32-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "signing.cer",
+     "size": 1472,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/signing.cer",
+     "kind": "metadata",
+     "format": "cer",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update-darwin-x64.json",
+     "size": 149,
+     "downloads": 1062,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/update-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update.json",
+     "size": 151,
+     "downloads": 11881,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.5/update.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 10
+  },
+  {
+   "tag": "nod-v0.10.4",
+   "name": "Nod v0.10.4",
+   "published_at": "2026-11-30T16:20:49Z",
+   "created_at": "2026-11-30T14:58:55Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.4",
+   "body": "https://github.com/user-attachments/assets/376d3e91-bee5-4981-9eb6-eb78c047f788 This update keeps you in the loop on scheduled work, makes getting started easier, and fixes problems on Windows, in chat and with approvals. ## 🗓️ Schedules keep you in the loop If a scheduled run fails or starts late, Nod now tells you in chat what happened and why. When your AI model was the problem, select **Run now** to try again. If your monthly spending limit stopped it, Nod points you to **Usage**. If your phone isn't connected yet, Nod offers to send a new schedule's results to Telegram or WhatsApp. When you tell Nod a check is part of your routine, or ask about a change you're waiting for, such as a price drop, Nod may offer to do it for you regularly. Try telling Nod: “I check my inbox every morning. What needs my attention today?” ## ✨ A clearer start Setup now asks whether you want notifications and shows you how they will look. Your first chat suggests ideas from your connected apps and names apps that email you, such as Slack. Select one to connect it. If you connect to your own Nod server, the connect screen explains what a server is and where to find its address and token. ## Also in t…",
+   "assets": [
+    {
+     "name": "CHANGELOG.md",
+     "size": 8653,
+     "downloads": 9,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/CHANGELOG.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.dmg",
+     "size": 364445818,
+     "downloads": 255,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-arm64.zip",
+     "size": 383305935,
+     "downloads": 1919,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-install.ps1",
+     "size": 6718,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-install.ps1",
+     "kind": "script",
+     "format": "ps1",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-install.sh",
+     "size": 12299,
+     "downloads": 13,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-install.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-linux-x64.flatpak",
+     "size": 279976496,
+     "downloads": 47,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-linux-x64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-release.sigstore.json",
+     "size": 15371,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-release.sigstore.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "nod-Runtime-darwin-arm64-66a74ed7daf0.tar.gz",
+     "size": 1686988907,
+     "downloads": 5272,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-Runtime-darwin-arm64-66a74ed7daf0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-darwin-x64-8777bca7dba0.tar.gz",
+     "size": 1744552542,
+     "downloads": 306,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-Runtime-darwin-x64-8777bca7dba0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-linux-x64-e9e9f64a4842.tar.gz",
+     "size": 1743855639,
+     "downloads": 36,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-Runtime-linux-x64-e9e9f64a4842.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Runtime-win32-x64.tar.gz",
+     "size": 1332574381,
+     "downloads": 2941,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-Runtime-win32-x64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "nod-Setup-x64.exe",
+     "size": 404845240,
+     "downloads": 3191,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-Setup-x64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.dmg",
+     "size": 341058086,
+     "downloads": 29,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nod-x64.zip",
+     "size": 358665496,
+     "downloads": 107,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/nod-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "release-darwin-x64.json",
+     "size": 1567,
+     "downloads": 280,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-linux-x64.json",
+     "size": 350,
+     "downloads": 20,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/release-linux-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release-win32-x64.json",
+     "size": 490,
+     "downloads": 3314,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/release-win32-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "release.json",
+     "size": 1577,
+     "downloads": 3395,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-arm64-e016882fdc894f93749fe672410bef87de3f78685a0fad096421cf4e75a602b2.json",
+     "size": 41255,
+     "downloads": 6,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/runtime-darwin-arm64-e016882fdc894f93749fe672410bef87de3f78685a0fad096421cf4e75a602b2.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-darwin-x64-bbdd34e758c7f5b2471d930cbdf65fcac42ce15ba08645e87ce70e1ab997fdfe.json",
+     "size": 30845,
+     "downloads": 6,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/runtime-darwin-x64-bbdd34e758c7f5b2471d930cbdf65fcac42ce15ba08645e87ce70e1ab997fdfe.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release-darwin-x64.json",
+     "size": 30845,
+     "downloads": 277,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/runtime-release-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-release.json",
+     "size": 41255,
+     "downloads": 3269,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/runtime-release.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "runtime-win32-x64-9d66fc6b22179673c446f10aee94415f9c56b8b89aba075e82e1d279588dedbb.json",
+     "size": 1310,
+     "downloads": 4,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/runtime-win32-x64-9d66fc6b22179673c446f10aee94415f9c56b8b89aba075e82e1d279588dedbb.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS",
+     "size": 160,
+     "downloads": 6,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/SHA256SUMS",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-darwin-x64",
+     "size": 156,
+     "downloads": 5,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/SHA256SUMS-darwin-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-linux-x64",
+     "size": 88,
+     "downloads": 31,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/SHA256SUMS-linux-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS-win32-x64",
+     "size": 179,
+     "downloads": 10,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/SHA256SUMS-win32-x64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "signing.cer",
+     "size": 1472,
+     "downloads": 3,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/signing.cer",
+     "kind": "metadata",
+     "format": "cer",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update-darwin-x64.json",
+     "size": 149,
+     "downloads": 471,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/update-darwin-x64.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "update.json",
+     "size": 151,
+     "downloads": 5394,
+     "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.4/update.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 12
+  },
+  {
+   "tag": "nod-v0.10.3",
+   "name": "Nod v0.10.3",
+   "published_at": "2026-11-27T17:52:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.3",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-linux-x64.flatpak",
+    "nod-Runtime-linux-x64-425094cc61fd.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "nod-v0.10.2",
+   "name": "Nod v0.10.2",
+   "published_at": "2026-11-27T16:42:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.2",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-linux-x64.flatpak",
+    "nod-Runtime-darwin-arm64-abd64372ffbf.tar.gz",
+    "nod-Runtime-darwin-x64-a3f35aa68357.tar.gz",
+    "nod-Runtime-linux-x64-f70f50631e82.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "nod-v0.10.1",
+   "name": "Nod v0.10.1",
+   "published_at": "2026-11-27T13:55:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.1",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-linux-x64.flatpak",
+    "nod-Runtime-darwin-arm64-7842c7fb08f5.tar.gz",
+    "nod-Runtime-darwin-x64-1ec900912e55.tar.gz",
+    "nod-Runtime-linux-x64-98ae4bc569a7.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "nod-v0.10.0",
+   "name": "Nod v0.10.0",
+   "published_at": "2026-11-27T06:24:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.0",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-linux-x64.flatpak",
+    "nod-Runtime-darwin-arm64-a7a6ecb6a68c.tar.gz",
+    "nod-Runtime-darwin-x64-05bbb394fd4a.tar.gz",
+    "nod-Runtime-linux-x64-94abf5901edc.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "nod-v0.9.8",
+   "name": "Nod v0.9.8",
+   "published_at": "2026-11-26T11:27:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.8",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-linux-x64.flatpak",
+    "nod-Runtime-darwin-arm64-84bff0c8747a.tar.gz",
+    "nod-Runtime-darwin-x64-aaa36e119b93.tar.gz",
+    "nod-Runtime-linux-x64-49f303f58656.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "flatpak",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "nod-v0.9.7",
+   "name": "Nod v0.9.7",
+   "published_at": "2026-11-25T09:39:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.7",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.6",
+   "name": "Nod v0.9.6",
+   "published_at": "2026-11-24T13:13:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.6",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.5",
+   "name": "Nod v0.9.5",
+   "published_at": "2026-11-23T21:39:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.5",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-4f5901f4f46d.tar.gz",
+    "nod-Runtime-darwin-x64-f1e9db832de9.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.4",
+   "name": "Nod v0.9.4",
+   "published_at": "2026-11-23T18:02:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.4",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.3",
+   "name": "Nod v0.9.3",
+   "published_at": "2026-11-23T15:54:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.3",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-e45488f1c59e.tar.gz",
+    "nod-Runtime-darwin-x64-3dd6f516453e.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.2",
+   "name": "Nod v0.9.2",
+   "published_at": "2026-11-22T11:39:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.2",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.1",
+   "name": "Nod v0.9.1",
+   "published_at": "2026-11-20T14:38:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.1",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-72a334779b49.tar.gz",
+    "nod-Runtime-darwin-x64-3d7c17079309.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.9.0",
+   "name": "Nod v0.9.0",
+   "published_at": "2026-11-19T10:13:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.9.0",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-1e1c95dddec6.tar.gz",
+    "nod-Runtime-darwin-x64-7f8afdcd17ce.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.8.4",
+   "name": "Nod v0.8.4",
+   "published_at": "2026-11-17T21:13:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.8.4",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-09d560a82609.tar.gz",
+    "nod-Runtime-darwin-x64-d726d1902acb.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.8.3",
+   "name": "Nod v0.8.3",
+   "published_at": "2026-11-17T10:52:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.8.3",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-e18418417a5a.tar.gz",
+    "nod-Runtime-darwin-x64-9122adfea074.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.8.2",
+   "name": "Nod v0.8.2",
+   "published_at": "2026-11-16T17:47:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.8.2",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.8.1",
+   "name": "Nod v0.8.1",
+   "published_at": "2026-11-16T12:22:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.8.1",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-9a43ef4817c4.tar.gz",
+    "nod-Runtime-darwin-x64-e658fbbcf7ce.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.8.0",
+   "name": "Nod v0.8.0",
+   "published_at": "2026-11-16T08:09:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.8.0",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-6847bf2017d3.tar.gz",
+    "nod-Runtime-darwin-x64-f169737955e4.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.6",
+   "name": "Nod v0.7.6",
+   "published_at": "2026-11-13T22:45:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.6",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.5",
+   "name": "Nod v0.7.5",
+   "published_at": "2026-11-13T15:18:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.5",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.4",
+   "name": "Nod v0.7.4",
+   "published_at": "2026-11-13T12:44:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.4",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-965d0235819e.tar.gz",
+    "nod-Runtime-darwin-x64-5a93b1d94540.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.3",
+   "name": "Nod v0.7.3",
+   "published_at": "2026-11-12T18:30:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.3",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-eaa0861f3fcb.tar.gz",
+    "nod-Runtime-darwin-x64-b8ccc5f362f9.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.2",
+   "name": "Nod v0.7.2",
+   "published_at": "2026-11-12T17:51:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.2",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.1",
+   "name": "Nod v0.7.1",
+   "published_at": "2026-11-12T12:44:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.1",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.7.0",
+   "name": "Nod v0.7.0",
+   "published_at": "2026-11-12T10:26:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.7.0",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-darwin-arm64-25221a2d02ce.tar.gz",
+    "nod-Runtime-darwin-x64-fbf36bb7144b.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.6.2",
+   "name": "Nod v0.6.2",
+   "published_at": "2026-11-11T07:30:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.6.2",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-install.ps1",
+    "nod-install.sh",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "ps1",
+    "sh",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "nod-v0.6.1",
+   "name": "Nod v0.6.1",
+   "published_at": "2026-11-10T12:08:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.6.1",
+   "assets": [
+    "nod-arm64.dmg",
+    "nod-arm64.zip",
+    "nod-Runtime-darwin-arm64-581cb114e288.tar.gz",
+    "nod-Runtime-darwin-x64-8c21a4877993.tar.gz",
+    "nod-Runtime-win32-x64.tar.gz",
+    "nod-Setup-x64.exe",
+    "nod-x64.dmg",
+    "nod-x64.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-11-10T12:08:16Z",
+ "assets_count": 290,
+ "total_downloads": 355444,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "exe",
+  "flatpak",
+  "ps1",
+  "sh",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "flatpak",
+   "sh",
+   "tar.gz"
+  ],
+  "macos": [
+   "dmg",
+   "tar.gz"
+  ],
+  "windows": [
+   "exe",
+   "ps1",
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-12-01T09:36:30Z",
+ "latest_release": {
+  "tag": "nod-v0.10.6",
+  "name": "Nod v0.10.6",
+  "published_at": "2026-12-01T09:36:30Z",
+  "prerelease": false,
+  "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.6",
+  "assets": [
+   {
+    "name": "CHANGELOG.md",
+    "size": 1442,
+    "downloads": 26,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/CHANGELOG.md",
+    "kind": "metadata",
+    "format": "md",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "nod-arm64.dmg",
+    "size": 353723197,
+    "downloads": 1176,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-arm64.zip",
+    "size": 373609381,
+    "downloads": 4135,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "nod-install.ps1",
+    "size": 7099,
+    "downloads": 31,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-install.ps1",
+    "kind": "script",
+    "format": "ps1",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-install.sh",
+    "size": 12299,
+    "downloads": 33,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-install.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-linux-x64.flatpak",
+    "size": 282067336,
+    "downloads": 246,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-linux-x64.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-release.sigstore.json",
+    "size": 15473,
+    "downloads": 12,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-release.sigstore.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "nod-Runtime-darwin-arm64-90963b201ec1.tar.gz",
+    "size": 1687019149,
+    "downloads": 6163,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-darwin-arm64-90963b201ec1.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "nod-Runtime-darwin-x64-2fa7973bf153.tar.gz",
+    "size": 1744564628,
+    "downloads": 342,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-darwin-x64-2fa7973bf153.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "nod-Runtime-linux-x64-b9604cb23cce.tar.gz",
+    "size": 1743860346,
+    "downloads": 199,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-linux-x64-b9604cb23cce.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "nod-Runtime-win32-x64.tar.gz",
+    "size": 1332583224,
+    "downloads": 7431,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Runtime-win32-x64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "nod-Setup-x64.exe",
+    "size": 404905720,
+    "downloads": 8281,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-Setup-x64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-x64.dmg",
+    "size": 330726941,
+    "downloads": 128,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nod-x64.zip",
+    "size": 349414862,
+    "downloads": 236,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/nod-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "release-darwin-x64.json",
+    "size": 1567,
+    "downloads": 1182,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-darwin-x64.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "release-linux-x64.json",
+    "size": 350,
+    "downloads": 86,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-linux-x64.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "release-win32-x64.json",
+    "size": 490,
+    "downloads": 14329,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release-win32-x64.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "release.json",
+    "size": 1577,
+    "downloads": 15572,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/release.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "runtime-darwin-arm64-e78058f84d30af6a562f87c3b0a6e34b55f27c5537c17af2fda69d5ede3e77cf.json",
+    "size": 41255,
+    "downloads": 7,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-darwin-arm64-e78058f84d30af6a562f87c3b0a6e34b55f27c5537c17af2fda69d5ede3e77cf.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "runtime-darwin-x64-cd0b3b6472fd996f4f805e344b28978ba6becbceed4bd45b94999dbb1390387c.json",
+    "size": 30845,
+    "downloads": 4,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-darwin-x64-cd0b3b6472fd996f4f805e344b28978ba6becbceed4bd45b94999dbb1390387c.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "runtime-release-darwin-x64.json",
+    "size": 30845,
+    "downloads": 1150,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-release-darwin-x64.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "runtime-release.json",
+    "size": 41255,
+    "downloads": 14675,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-release.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "runtime-win32-x64-8bf45266299f7bd248e443092ea5c1a0292a139f9866f750f48dbaf889dfd7cc.json",
+    "size": 1310,
+    "downloads": 15,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/runtime-win32-x64-8bf45266299f7bd248e443092ea5c1a0292a139f9866f750f48dbaf889dfd7cc.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS",
+    "size": 160,
+    "downloads": 41,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS-darwin-x64",
+    "size": 156,
+    "downloads": 7,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-darwin-x64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS-linux-x64",
+    "size": 88,
+    "downloads": 140,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-linux-x64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS-win32-x64",
+    "size": 179,
+    "downloads": 32,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/SHA256SUMS-win32-x64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "signing.cer",
+    "size": 1472,
+    "downloads": 7,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/signing.cer",
+    "kind": "metadata",
+    "format": "cer",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "update-darwin-x64.json",
+    "size": 149,
+    "downloads": 1682,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/update-darwin-x64.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "update.json",
+    "size": 151,
+    "downloads": 20406,
+    "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.6/update.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

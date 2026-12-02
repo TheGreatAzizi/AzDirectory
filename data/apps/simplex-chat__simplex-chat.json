@@ -1,0 +1,2763 @@
+{
+ "slug": "simplex-chat-simplex-chat",
+ "id": "simplex-chat/simplex-chat",
+ "name": "simplex-chat",
+ "repo_name": "simplex-chat",
+ "owner": "simplex-chat",
+ "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+ "homepage": "https://simplex.chat",
+ "repo_url": "https://github.com/simplex-chat/simplex-chat",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/59927747?v=4",
+ "icon_url": "https://github.com/simplex-chat.png?size=200",
+ "stars": 19820,
+ "forks": 1332,
+ "watchers": 124,
+ "open_issues": 1083,
+ "language": "Haskell",
+ "license": "AGPL-3.0",
+ "topics": [
+  "chat",
+  "double-ratchet",
+  "e2ee",
+  "encryption",
+  "haskell",
+  "messaging",
+  "privacy",
+  "protocol",
+  "security"
+ ],
+ "tags": [
+  "chat",
+  "double-ratchet",
+  "e2ee",
+  "encryption",
+  "haskell",
+  "messaging",
+  "privacy",
+  "protocol",
+  "security"
+ ],
+ "category": "communication",
+ "archived": false,
+ "created_at": "2019-12-21T09:50:09Z",
+ "updated_at": "2026-12-02T16:32:33Z",
+ "pushed_at": "2026-12-02T13:10:21Z",
+ "releases": [
+  {
+   "tag": "v7.1.6",
+   "name": "v7.1.6",
+   "published_at": "2026-12-01T15:57:19Z",
+   "created_at": "2026-12-01T15:56:56Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.6",
+   "body": "New in v7.1-7.1.6: > [!NOTE] > New security audit by Trail of Bits! > The report and our comments about fixes will be published soon: https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html > > Please ask your contacts to upgrade. Supporter badges: larger files, available for longer. SimpleX public names: sale starts on December 12. Safer channels: add moderators and sign every message. Flat layout and markdown: enable in Appearance settings. Get your badge: https://simplex.chat/badges/ Read more about SimpleX public names: https://simplex.domains Commits: - ios, android, desktop: .simplex names by default (#8357) - ios, android, desktop: a name that is not registered links to simplex.domains (#8362) - ci: use the system sqlite3 for the schema dump on macOS (#8358) - desktop: restrict media playback to local files (#8354) - ci: run the VLC bundle tests without extra runners (#8370) - android: load the core on Android 8 again (#8383) - core: 7.1.6.0 (simplexmq 7.1.1.1) - ci: the Docker image built from last week's cache until master saves this week's (#8394) - scripts: verify Android releases signed with either ZIP padding (#8388) - deskto…",
+   "assets": [
+    {
+     "name": "LICENSE",
+     "size": 34523,
+     "downloads": 2,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/LICENSE",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "simplex-aarch64.apk",
+     "size": 93361833,
+     "downloads": 477,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-armv7a.apk",
+     "size": 100910773,
+     "downloads": 29,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-armv7a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-aarch64",
+     "size": 192690832,
+     "downloads": 4,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-macos-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-x86-64",
+     "size": 93386288,
+     "downloads": 3,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-macos-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64",
+     "size": 114790120,
+     "downloads": 3,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
+     "size": 17545586,
+     "downloads": 10,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64",
+     "size": 90988096,
+     "downloads": 8,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
+     "size": 14775152,
+     "downloads": 8,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64",
+     "size": 114929408,
+     "downloads": 8,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
+     "size": 17484464,
+     "downloads": 7,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64",
+     "size": 90992160,
+     "downloads": 8,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
+     "size": 14684502,
+     "downloads": 11,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-windows-x86-64",
+     "size": 155480064,
+     "downloads": 8,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-windows-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-aarch64.AppImage",
+     "size": 290073096,
+     "downloads": 11,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-aarch64.dmg",
+     "size": 258971926,
+     "downloads": 22,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-macos-aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-x86_64.dmg",
+     "size": 269358152,
+     "downloads": 6,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "size": 258531954,
+     "downloads": 5,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "size": 262420092,
+     "downloads": 18,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "size": 257349698,
+     "downloads": 4,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "size": 261342082,
+     "downloads": 18,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-windows-x86_64.msi",
+     "size": 224727040,
+     "downloads": 125,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-x86_64.AppImage",
+     "size": 294910456,
+     "downloads": 119,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex.apk",
+     "size": 93361833,
+     "downloads": 61,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 16
+  },
+  {
+   "tag": "v7.1.5",
+   "name": "v7.1.5",
+   "published_at": "2026-11-25T10:44:31Z",
+   "created_at": "2026-11-25T10:44:12Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5",
+   "body": "New in v7.1.5 Restore compatibility with Android 8 and armv7a. Improve flat layout. Desktop: - Zoom images and videos. - Dependency upgrades: vlc, skiko libraries. Trail of Bits completed the most comprehensive security audit of SimpleX so far, covering 16 areas: from the post-quantum double ratchet to groups, channels, file transfer, push notifications, calls and device storage. Please upgrade and ask your contacts to upgrade too! More details in the post: https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html v7.1.5 also includes supporter badges that allow larger files available for longer. Crowdfunding investors get a free badge, and with an investment of $500 or more, a free SimpleX public name too: [wefunder.com/simplex.chat](https://wefunder.com/simplex.chat?utm_source=github) The GitHub release build is independently reproduced by: | Verifier | Signatures | PGP key to verify | | ------- | --------- | ----------------- | | SimpleX Chat team | [_sha256sums.asc][sums] | [BBDF 7BDA D154 8B16 836A F5B9 D53B DFD1 53C3 66BA][pgpkey] | [sums]: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/_sha256sums.asc <!--- <br…",
+   "assets": [
+    {
+     "name": "LICENSE",
+     "size": 34523,
+     "downloads": 32,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/LICENSE",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "simplex-aarch64.apk",
+     "size": 93312681,
+     "downloads": 9889,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-armv7a.apk",
+     "size": 100914869,
+     "downloads": 1718,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-armv7a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-aarch64",
+     "size": 192690944,
+     "downloads": 85,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-macos-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-x86-64",
+     "size": 93386288,
+     "downloads": 50,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-macos-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64",
+     "size": 114773752,
+     "downloads": 44,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-22_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
+     "size": 17487526,
+     "downloads": 310,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64",
+     "size": 90988128,
+     "downloads": 315,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-22_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
+     "size": 14778156,
+     "downloads": 260,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64",
+     "size": 114929424,
+     "downloads": 70,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-24_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
+     "size": 17487050,
+     "downloads": 99,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64",
+     "size": 90992192,
+     "downloads": 255,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-24_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
+     "size": 14682718,
+     "downloads": 123,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-windows-x86-64",
+     "size": 155480064,
+     "downloads": 209,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-windows-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-aarch64.AppImage",
+     "size": 290077192,
+     "downloads": 96,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-aarch64.dmg",
+     "size": 259033146,
+     "downloads": 2816,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-macos-aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-x86_64.dmg",
+     "size": 269398134,
+     "downloads": 1517,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "size": 258538354,
+     "downloads": 110,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "size": 262491748,
+     "downloads": 588,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "size": 257337966,
+     "downloads": 63,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "size": 261327132,
+     "downloads": 273,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-windows-x86_64.msi",
+     "size": 224718848,
+     "downloads": 6300,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-x86_64.AppImage",
+     "size": 294910456,
+     "downloads": 2097,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex.apk",
+     "size": 93312681,
+     "downloads": 4304,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "_sha256sums",
+     "size": 763,
+     "downloads": 98,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/_sha256sums",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "_sha256sums.asc",
+     "size": 898,
+     "downloads": 71,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/_sha256sums.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 16
+  },
+  {
+   "tag": "v7.1.4",
+   "name": "v7.1.4",
+   "published_at": "2026-11-14T22:45:04Z",
+   "created_at": "2026-11-14T22:43:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.4",
+   "body": "v7.1.4 New security audit by Trail of Bits! The report and our comments about fixes will be published soon: https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html. Please ask your contacts to upgrade. The GitHub release build is independently reproduced by: | Verifier | Signatures | PGP key to verify | | ------- | --------- | ----------------- | | SimpleX Chat team | [_sha256sums.asc][sums] | [BBDF 7BDA D154 8B16 836A F5B9 D53B DFD1 53C3 66BA][pgpkey] | [sums]: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/_sha256sums.asc <!--- <br>[_simplex-aarch64.apk.asc][arm64]<br>[_simplex-armv7a.apk.asc][armv7] [arm64]: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/_simplex-aarch64.apk.asc [armv7]: https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/_simplex-armv7a.apk.asc --> [pgpkey]: https://keys.openpgp.org/search?q=build%40simplex.chat Read more about verifying and reproducing release builds: https://simplex.chat/reproduce/ Commits: - ui: show \"Already connected?\" when connecting via a used one-time link (#7813) - core: accept group file chunks only from the member who sent the…",
+   "assets": [
+    {
+     "name": "LICENSE",
+     "size": 34523,
+     "downloads": 85,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/LICENSE",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "simplex-aarch64.apk",
+     "size": 93341184,
+     "downloads": 17461,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-aarch64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-armv7a.apk",
+     "size": 100890124,
+     "downloads": 4591,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-armv7a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-aarch64",
+     "size": 192716992,
+     "downloads": 259,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-macos-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-macos-x86-64",
+     "size": 93379480,
+     "downloads": 175,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-macos-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64",
+     "size": 114761240,
+     "downloads": 216,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-22_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
+     "size": 17475798,
+     "downloads": 563,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64",
+     "size": 90971488,
+     "downloads": 1224,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-22_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
+     "size": 14770380,
+     "downloads": 610,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64",
+     "size": 114863664,
+     "downloads": 184,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-24_04-aarch64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
+     "size": 17478090,
+     "downloads": 131,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64",
+     "size": 90967360,
+     "downloads": 1005,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-24_04-x86_64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
+     "size": 14685980,
+     "downloads": 219,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-chat-windows-x86-64",
+     "size": 155502080,
+     "downloads": 529,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-chat-windows-x86-64",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-aarch64.AppImage",
+     "size": 352905736,
+     "downloads": 207,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-aarch64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-aarch64.dmg",
+     "size": 281579270,
+     "downloads": 6894,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-macos-aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-macos-x86_64.dmg",
+     "size": 295139497,
+     "downloads": 4219,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-macos-x86_64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "size": 310268894,
+     "downloads": 173,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-ubuntu-22_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "size": 314456462,
+     "downloads": 2043,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-ubuntu-22_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "size": 308443830,
+     "downloads": 176,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-ubuntu-24_04-aarch64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "size": 312562736,
+     "downloads": 668,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-ubuntu-24_04-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-windows-x86_64.msi",
+     "size": 265969664,
+     "downloads": 13469,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-windows-x86_64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex-desktop-x86_64.AppImage",
+     "size": 358263288,
+     "downloads": 4240,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex-desktop-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "simplex.apk",
+     "size": 93341184,
+     "downloads": 10576,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/simplex.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "_sha256sums",
+     "size": 763,
+     "downloads": 381,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/_sha256sums",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "_sha256sums.asc",
+     "size": 898,
+     "downloads": 260,
+     "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.4/_sha256sums.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 16
+  },
+  {
+   "tag": "v7.1.3",
+   "name": "v7.1.3",
+   "published_at": "2026-11-11T13:34:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.3",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v7.1.2",
+   "name": "v7.1.2",
+   "published_at": "2026-11-07T13:25:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.2",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0",
+   "name": "v7.1.0",
+   "published_at": "2026-11-04T16:32:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.10",
+   "name": "v7.1.0-beta.10",
+   "published_at": "2026-11-03T11:15:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.10",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.9",
+   "name": "v7.1.0-beta.9",
+   "published_at": "2026-11-02T14:38:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.9",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v7.1.0-beta.8",
+   "name": "v7.1.0-beta.8",
+   "published_at": "2026-10-31T09:39:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.8",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.7",
+   "name": "v7.1.0-beta.7",
+   "published_at": "2026-10-20T12:45:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.7",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.6",
+   "name": "v7.1.0-beta.6",
+   "published_at": "2026-10-03T13:38:01Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.6",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.4",
+   "name": "v7.0.4",
+   "published_at": "2026-10-03T09:28:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.4",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.5",
+   "name": "v7.1.0-beta.5",
+   "published_at": "2026-09-30T16:37:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.5",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.3",
+   "name": "v7.0.3",
+   "published_at": "2026-09-26T14:30:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.3",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.4",
+   "name": "v7.1.0-beta.4",
+   "published_at": "2026-09-19T14:28:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.4",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.3",
+   "name": "v7.1.0-beta.3",
+   "published_at": "2026-09-15T16:59:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.3",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.2",
+   "name": "v7.1.0-beta.2",
+   "published_at": "2026-09-02T15:31:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.2",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.2",
+   "name": "v7.0.2",
+   "published_at": "2026-09-02T12:38:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.2",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.1",
+   "name": "v7.1.0-beta.1",
+   "published_at": "2026-08-20T15:24:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.1",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.1",
+   "name": "v7.0.1",
+   "published_at": "2026-08-18T12:46:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.1",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.1.0-beta.0",
+   "name": "v7.1.0-beta.0",
+   "published_at": "2026-08-13T10:04:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.0-beta.0",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0",
+   "name": "v7.0.0",
+   "published_at": "2026-07-28T15:44:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.6",
+   "name": "v7.0.0-beta.6",
+   "published_at": "2026-07-25T17:17:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.6",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.5",
+   "name": "v7.0.0-beta.5",
+   "published_at": "2026-07-22T15:51:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.5",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.4",
+   "name": "v7.0.0-beta.4",
+   "published_at": "2026-07-20T09:30:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.4",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.3",
+   "name": "v7.0.0-beta.3",
+   "published_at": "2026-07-07T09:21:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.3",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.2",
+   "name": "v7.0.0-beta.2",
+   "published_at": "2026-06-26T10:08:46Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.2",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.1",
+   "name": "v7.0.0-beta.1",
+   "published_at": "2026-06-23T14:21:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.1",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v6.5.6",
+   "name": "v6.5.6",
+   "published_at": "2026-06-22T15:43:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v6.5.6",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v7.0.0-beta.0",
+   "name": "v7.0.0-beta.0",
+   "published_at": "2026-06-18T17:29:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.0.0-beta.0",
+   "assets": [
+    "simplex-aarch64.apk",
+    "simplex-armv7a.apk",
+    "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-aarch64.AppImage",
+    "simplex-desktop-macos-aarch64.dmg",
+    "simplex-desktop-macos-x86_64.dmg",
+    "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "simplex-desktop-windows-x86_64.msi",
+    "simplex-desktop-x86_64.AppImage",
+    "simplex.apk"
+   ],
+   "platforms": [
+    "android",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "msi"
+   ],
+   "asset_count": 5
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-06-18T17:29:25Z",
+ "assets_count": 453,
+ "total_downloads": 554501,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "msi"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "linux": [
+   "appimage",
+   "deb"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-12-01T15:57:19Z",
+ "latest_release": {
+  "tag": "v7.1.6",
+  "name": "v7.1.6",
+  "published_at": "2026-12-01T15:57:19Z",
+  "prerelease": true,
+  "url": "https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.6",
+  "assets": [
+   {
+    "name": "LICENSE",
+    "size": 34523,
+    "downloads": 2,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/LICENSE",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "not a software release"
+    ]
+   },
+   {
+    "name": "simplex-aarch64.apk",
+    "size": 93361833,
+    "downloads": 477,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-aarch64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-armv7a.apk",
+    "size": 100910773,
+    "downloads": 29,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-armv7a.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-macos-aarch64",
+    "size": 192690832,
+    "downloads": 4,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-macos-aarch64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-macos-x86-64",
+    "size": 93386288,
+    "downloads": 3,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-macos-x86-64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-22_04-aarch64",
+    "size": 114790120,
+    "downloads": 3,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-aarch64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-22_04-aarch64.deb",
+    "size": 17545586,
+    "downloads": 10,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-aarch64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-22_04-x86_64",
+    "size": 90988096,
+    "downloads": 8,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-x86_64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-22_04-x86_64.deb",
+    "size": 14775152,
+    "downloads": 8,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-22_04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-24_04-aarch64",
+    "size": 114929408,
+    "downloads": 8,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-aarch64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-24_04-aarch64.deb",
+    "size": 17484464,
+    "downloads": 7,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-aarch64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-24_04-x86_64",
+    "size": 90992160,
+    "downloads": 8,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-x86_64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-ubuntu-24_04-x86_64.deb",
+    "size": 14684502,
+    "downloads": 11,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-ubuntu-24_04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-chat-windows-x86-64",
+    "size": 155480064,
+    "downloads": 8,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-chat-windows-x86-64",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-aarch64.AppImage",
+    "size": 290073096,
+    "downloads": 11,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-aarch64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-macos-aarch64.dmg",
+    "size": 258971926,
+    "downloads": 22,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-macos-aarch64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-macos-x86_64.dmg",
+    "size": 269358152,
+    "downloads": 6,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-macos-x86_64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "size": 258531954,
+    "downloads": 5,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-22_04-aarch64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "size": 262420092,
+    "downloads": 18,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-22_04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "size": 257349698,
+    "downloads": 4,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-24_04-aarch64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "size": 261342082,
+    "downloads": 18,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-ubuntu-24_04-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-windows-x86_64.msi",
+    "size": 224727040,
+    "downloads": 125,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-windows-x86_64.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex-desktop-x86_64.AppImage",
+    "size": 294910456,
+    "downloads": 119,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex-desktop-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "simplex.apk",
+    "size": 93361833,
+    "downloads": 61,
+    "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.6/simplex.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

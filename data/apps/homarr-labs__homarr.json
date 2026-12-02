@@ -1,0 +1,1033 @@
+{
+ "slug": "homarr-labs-homarr",
+ "id": "homarr-labs/homarr",
+ "name": "homarr",
+ "repo_name": "homarr",
+ "owner": "homarr-labs",
+ "description": "A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.",
+ "homepage": "https://homarr.dev",
+ "repo_url": "https://github.com/homarr-labs/homarr",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/153325344?v=4",
+ "icon_url": "https://github.com/homarr-labs.png?size=200",
+ "stars": 5486,
+ "forks": 374,
+ "watchers": 13,
+ "open_issues": 91,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "dashboard",
+  "docker",
+  "organization",
+  "privacy",
+  "selfhosting",
+  "servarr"
+ ],
+ "tags": [
+  "dashboard",
+  "docker",
+  "organization",
+  "privacy",
+  "selfhosting",
+  "servarr"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2023-12-08T21:34:43Z",
+ "updated_at": "2026-12-02T16:33:43Z",
+ "pushed_at": "2026-12-02T04:07:24Z",
+ "releases": [
+  {
+   "tag": "v2.15.0",
+   "name": "v2.15.0",
+   "published_at": "2026-11-28T16:57:09Z",
+   "created_at": "2026-11-28T16:44:24Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.15.0",
+   "body": "# Homarr v2.15.0 — Docker-linked apps and faster boards Link Docker containers to your dashboard apps, monitor pfSense and Youtarr, and edit boards more comfortably on a phone. Boards load less JavaScript up front, with editor code loaded when you need it. ## Highlights ### Docker controls on App widgets Administrators can link an app to a Docker container in App settings. Import an app from Docker to save the link automatically. App widgets inherit the saved link and still support per-widget overrides. Hover or focus the app to reveal the control and see the container’s state. If the container or Docker endpoint is unavailable, the app link still opens. [#7498](https://github.com/homarr-labs/homarr/pull/7498) <img src=\"https://github.com/user-attachments/assets/4a542327-2bfe-4701-8319-f66dd357f832\" alt=\"Homarr dashboard showing a Docker control on the hovered app\" width=\"600\"> ### pfSense and Youtarr integrations - **pfSense** joins Firewall Monitoring with version, CPU, memory usage and interface traffic. CPU usage is also available in Statistics. Set up the pfSense REST API v2 package and a read-only API key. [Setup guide](https://github.com/homarr-labs/homarr/blob/5c397fde92a5…",
+   "assets": [
+    {
+     "name": "build-alpine-amd64.tar.gz",
+     "size": 110666668,
+     "downloads": 13,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-alpine-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-alpine-arm64.tar.gz",
+     "size": 109689636,
+     "downloads": 9,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-alpine-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-amd64.tar.gz",
+     "size": 110666668,
+     "downloads": 1350,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-debian-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-arm64.tar.gz",
+     "size": 109689596,
+     "downloads": 21,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-debian-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "homarr-discord-announcement.json",
+     "size": 57,
+     "downloads": 12,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/homarr-discord-announcement.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.14.0",
+   "name": "v2.14.0",
+   "published_at": "2026-11-20T17:55:26Z",
+   "created_at": "2026-11-20T17:43:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.14.0",
+   "body": "# Homarr v2.14.0: Header widgets and shareable themes Put widgets and notifications in your header, share complete themes through Workshop, and connect a Homey Pro or Yuvomi instance. Boards finish loading while slow integrations fetch their data. > [!IMPORTANT] > If you self-host Workshop, back up its `pb_data` volume before upgrading Workshop. Wait until clients support themes before converting legacy CSS listings, and take a fresh backup before conversion. Reload any listing edits opened before the upgrade to pick up the new revision. [Workshop upgrade instructions](https://github.com/homarr-labs/homarr/blob/v2.14.0/apps/workshop/README.md#convert-legacy-css-listings) > > If you run Homarr from source, use Node.js 24.22.3 or later. The Docker image already bundles the security update. [#7604](https://github.com/homarr-labs/homarr/pull/7604) ## Highlights ### Widgets and notifications in the header Add personal Widget and Notifications controls to the header. Click a control to open its popover, or open it in board edit mode to configure the widget and popover size. Notifications now include Beszel alerts, dismissible Home Assistant notifications, and Uptime Kuma incidents and m…",
+   "assets": [
+    {
+     "name": "build-alpine-amd64.tar.gz",
+     "size": 111409914,
+     "downloads": 22,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/build-alpine-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-alpine-arm64.tar.gz",
+     "size": 110434902,
+     "downloads": 12,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/build-alpine-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-amd64.tar.gz",
+     "size": 111409913,
+     "downloads": 2339,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/build-debian-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-arm64.tar.gz",
+     "size": 110434902,
+     "downloads": 24,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/build-debian-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "homarr-discord-announcement.json",
+     "size": 57,
+     "downloads": 14,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/homarr-discord-announcement.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "whats-new.png",
+     "size": 378133,
+     "downloads": 28554,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/whats-new.png",
+     "kind": "metadata",
+     "format": "png",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "whats-new.svg",
+     "size": 114334,
+     "downloads": 14,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.14.0/whats-new.svg",
+     "kind": "metadata",
+     "format": "svg",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.13.1",
+   "name": "v2.13.1",
+   "published_at": "2026-11-14T10:47:11Z",
+   "created_at": "2026-11-14T10:37:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.13.1",
+   "body": "<!-- Release notes generated using configuration in .github/release.yml at d37c954601bae7e2bfbefdc91cd3ff52e716554b --> ## What's Changed ### Fixed * fix: restore production WebSocket connections by @ajnart in https://github.com/homarr-labs/homarr/pull/7589 ### Other changes * chore(build): retain Linux bcrypt prebuilds by @ajnart in https://github.com/homarr-labs/homarr/pull/7574 * fix(beszel): keep chart tooltips visible outside widgets by @ajnart in https://github.com/homarr-labs/homarr/pull/7587 * fix: preserve board tab names and themed renaming by @ajnart in https://github.com/homarr-labs/homarr/pull/7583 * fix(smart-home): keep thermostat controls inside narrow tiles by @ajnart in https://github.com/homarr-labs/homarr/pull/7579 * fix(board): inherit canvas scale in item preview by @ajnart in https://github.com/homarr-labs/homarr/pull/7584 * fix(assistant): retain provider error diagnostics by @ajnart in https://github.com/homarr-labs/homarr/pull/7585 **Full Changelog**: https://github.com/homarr-labs/homarr/compare/v2.13.0...v2.13.1",
+   "assets": [
+    {
+     "name": "build-alpine-amd64.tar.gz",
+     "size": 103743193,
+     "downloads": 18,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.13.1/build-alpine-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-alpine-arm64.tar.gz",
+     "size": 102801150,
+     "downloads": 13,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.13.1/build-alpine-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-amd64.tar.gz",
+     "size": 103521881,
+     "downloads": 2242,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.13.1/build-debian-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "build-debian-arm64.tar.gz",
+     "size": 102495392,
+     "downloads": 28,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.13.1/build-debian-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "homarr-discord-announcement.json",
+     "size": 57,
+     "downloads": 15,
+     "url": "https://github.com/homarr-labs/homarr/releases/download/v2.13.1/homarr-discord-announcement.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.13.0",
+   "name": "v2.13.0",
+   "published_at": "2026-11-13T13:37:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.13.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.12.0",
+   "name": "v2.12.0",
+   "published_at": "2026-11-06T23:03:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.12.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.11.1",
+   "name": "v2.11.1",
+   "published_at": "2026-11-05T06:53:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.11.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.11.0",
+   "name": "v2.11.0",
+   "published_at": "2026-11-04T17:38:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.11.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.10.1",
+   "name": "v2.10.1",
+   "published_at": "2026-10-30T22:17:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.10.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.10.0",
+   "name": "v2.10.0",
+   "published_at": "2026-10-30T16:36:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.10.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.1",
+   "name": "v2.9.1",
+   "published_at": "2026-10-25T07:29:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.9.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "v2.9.0",
+   "published_at": "2026-10-24T19:30:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.9.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.2",
+   "name": "v2.8.2",
+   "published_at": "2026-10-23T20:24:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.8.2",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.1",
+   "name": "v2.8.1",
+   "published_at": "2026-10-23T07:28:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.8.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "v2.8.0",
+   "published_at": "2026-10-22T16:56:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.8.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.0",
+   "name": "v2.7.0",
+   "published_at": "2026-10-20T15:50:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.7.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "v2.6.0",
+   "published_at": "2026-10-15T16:42:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.6.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.5.2",
+   "name": "v2.5.2",
+   "published_at": "2026-10-13T15:00:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.5.2",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "v2.5.1",
+   "published_at": "2026-10-13T13:45:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.5.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "v2.5.0",
+   "published_at": "2026-10-13T12:13:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.5.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "v2.4.1",
+   "published_at": "2026-10-10T11:36:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.4.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "v2.4.0",
+   "published_at": "2026-10-09T16:42:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.4.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2026-10-07T18:27:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.3.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "v2.2.0",
+   "published_at": "2026-10-05T13:07:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.2.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2026-10-04T07:36:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.1.2",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2026-10-03T23:31:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.1.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2026-10-03T22:43:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.1.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2026-10-02T19:15:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v2.0.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.77.2",
+   "name": "v1.77.2",
+   "published_at": "2026-09-18T19:25:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v1.77.2",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.77.1",
+   "name": "v1.77.1",
+   "published_at": "2026-09-11T19:29:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v1.77.1",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.77.0",
+   "name": "v1.77.0",
+   "published_at": "2026-09-06T19:37:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/homarr-labs/homarr/releases/tag/v1.77.0",
+   "assets": [
+    "build-alpine-amd64.tar.gz",
+    "build-alpine-arm64.tar.gz",
+    "build-debian-amd64.tar.gz",
+    "build-debian-arm64.tar.gz"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-09-06T19:37:59Z",
+ "assets_count": 120,
+ "total_downloads": 31353,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-28T16:57:09Z",
+ "latest_release": {
+  "tag": "v2.15.0",
+  "name": "v2.15.0",
+  "published_at": "2026-11-28T16:57:09Z",
+  "prerelease": false,
+  "url": "https://github.com/homarr-labs/homarr/releases/tag/v2.15.0",
+  "assets": [
+   {
+    "name": "build-alpine-amd64.tar.gz",
+    "size": 110666668,
+    "downloads": 13,
+    "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-alpine-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "build-alpine-arm64.tar.gz",
+    "size": 109689636,
+    "downloads": 9,
+    "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-alpine-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "build-debian-amd64.tar.gz",
+    "size": 110666668,
+    "downloads": 1350,
+    "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-debian-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "build-debian-arm64.tar.gz",
+    "size": 109689596,
+    "downloads": 21,
+    "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/build-debian-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "homarr-discord-announcement.json",
+    "size": 57,
+    "downloads": 12,
+    "url": "https://github.com/homarr-labs/homarr/releases/download/v2.15.0/homarr-discord-announcement.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

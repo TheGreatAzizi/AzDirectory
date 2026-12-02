@@ -1,0 +1,494 @@
+{
+ "slug": "monero-project-monero",
+ "id": "monero-project/monero",
+ "name": "monero",
+ "repo_name": "monero",
+ "owner": "monero-project",
+ "description": "Monero: the secure, private, untraceable cryptocurrency",
+ "homepage": "https://getmonero.org",
+ "repo_url": "https://github.com/monero-project/monero",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7450663?v=4",
+ "icon_url": "https://github.com/monero-project.png?size=200",
+ "stars": 11033,
+ "forks": 3544,
+ "watchers": 501,
+ "open_issues": 565,
+ "language": "C++",
+ "license": "",
+ "topics": [
+  "blockchain",
+  "c-plus-plus",
+  "cmake",
+  "cryptocurrency",
+  "cryptography",
+  "cryptonote",
+  "monero",
+  "p2p",
+  "privacy",
+  "security"
+ ],
+ "tags": [
+  "blockchain",
+  "c-plus-plus",
+  "cmake",
+  "cryptocurrency",
+  "cryptography",
+  "cryptonote",
+  "monero",
+  "p2p",
+  "privacy",
+  "security"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2014-04-30T14:38:28Z",
+ "updated_at": "2026-12-02T14:47:23Z",
+ "pushed_at": "2026-12-02T16:15:25Z",
+ "releases": [
+  {
+   "tag": "v0.18.5.4",
+   "name": "Fluorine Fermi, Point Release 5.4",
+   "published_at": "2026-10-17T01:37:02Z",
+   "created_at": "2026-10-15T06:59:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.5.4",
+   "body": "# Overview This is the v0.18.5.4 release of the Monero software. This is a minor release that includes bug fixes. Some highlights of this minor release are: - Daemon: fix DNSSEC validation for checkpoints, blocklists and update checks (#11542) - RPC: restore string-to-integer conversion in JSON requests (to be removed in v0.19 as a breaking change) (#11552) # Contributors for this Release This release was the direct result of 2 people who worked to put out 6 commits containing 35 new lines of code. We'd like to thank them very much for their time and effort. In no particular order, they are: - selsta - tobtoht # Official Download Links [Windows, 64-bit](https://downloads.getmonero.org/cli/monero-win-x64-v0.18.5.4.zip) [Windows, 32-bit](https://downloads.getmonero.org/cli/monero-win-x86-v0.18.5.4.zip) [macOS, Intel](https://downloads.getmonero.org/cli/monero-mac-x64-v0.18.5.4.tar.bz2) [macOS, ARM](https://downloads.getmonero.org/cli/monero-mac-armv8-v0.18.5.4.tar.bz2) [Linux, 64-bit](https://downloads.getmonero.org/cli/monero-linux-x64-v0.18.5.4.tar.bz2) [Linux, 32-bit](https://downloads.getmonero.org/cli/monero-linux-x86-v0.18.5.4.tar.bz2) [Linux, armv7](https://downloads.getmoner…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.5.3",
+   "name": "Fluorine Fermi, Point Release 5.3",
+   "published_at": "2026-10-06T09:31:49Z",
+   "created_at": "2026-10-02T19:55:25Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.5.3",
+   "body": "# Overview This is the v0.18.5.3 release of the Monero software. This is a highly recommended release that includes a large number of bug fixes. Some highlights of this release are: - Daemon: fix P2P connection stalls (#10918) - Daemon: restore transaction relay after restart (#10845) - Daemon: improve block relay handling (#11299, #11301) - Daemon: improve duplicate handshake and timeout handling (#11157, #11305) - Daemon: group public IPv6 connection limits by /64 (#11013) - Daemon: flush rejected block spans from disconnected peers (#11145) - Daemon: improve transaction serialization and validation (#11302, #11349, #11360, #11372) - Daemon: limit output offsets cache size (#11303) - Daemon: improve LMDB resizing and transaction handling (#10946, #11159, #11205, #11290) - Daemon: disable `get_transaction_pool` in restricted mode (#10973) - Daemon: improve restricted RPC privacy filtering (#11034, #11147) - Daemon: restrict `get_public_nodes` to public zone peers (#11356) - Daemon: reject deep block submissions on restricted RPC (#11239) - ZMQ: recover from oversized requests (#10959) - ZMQ: hide request contents from logs in restricted mode (#10971) - Wallet: improve transaction…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.5.1",
+   "name": "Fluorine Fermi, Point Release 5.1",
+   "published_at": "2026-07-08T20:25:48Z",
+   "created_at": "2026-07-02T21:36:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.5.1",
+   "body": "# Overview This is the v0.18.5.1 release of the Monero software. This recommended release includes a large number of bug fixes. Some highlights of this release are: - Daemon: display IPv6 connections (#10611) - Daemon: fix slow shutdown with Tor/I2P enabled (#10698) - Daemon: avoid unsafe pidfile truncation (#10608) - Daemon: use latest hard fork block for approximate blockchain height (#10580) - Daemon: restrict `get_alt_blocks_hashes` RPC (#10610) - Daemon: fix wrong `block_weight` in `handle_get_objects` (#10715) - Daemon: improve incoming block scan table handling (#10838) - Daemon: restore safe sync mode when target height drops (#10598) - Daemon: canonicalize Tor and I2P hostnames (#10638, #10704) - Daemon: fix dangling iterator in remote host checks (#10649) - Daemon: improve duplicate transaction handling in `handle_notify_new_transactions` (#10836) - Daemon: fix use-after-free in txpool prune (#10710) - ZMQ: cap aggregate receive size (#10757) - ZMQ: apply restricted-mode privacy filtering to `get_transaction_pool` (#10543) - Wallet: store multisig nonce erasure before returning signed txset (#10754) - Wallet: hardening against malicious remote nodes (#10773, #10776, #107…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.5.0",
+   "name": "Fluorine Fermi, Major Point Release 5",
+   "published_at": "2026-05-12T18:45:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.5.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.6",
+   "name": "Fluorine Fermi, Point Release 4.6",
+   "published_at": "2026-03-11T05:07:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.5",
+   "name": "Fluorine Fermi, Point Release 4.5",
+   "published_at": "2026-01-11T16:08:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.4",
+   "name": "Fluorine Fermi, Point Release 4.4",
+   "published_at": "2025-11-19T10:37:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.3",
+   "name": "Fluorine Fermi, Point Release 4.3",
+   "published_at": "2025-10-09T17:00:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.2",
+   "name": "Fluorine Fermi, Point Release 4.2",
+   "published_at": "2025-08-26T16:29:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.1",
+   "name": " Fluorine Fermi, Point Release 4.1",
+   "published_at": "2025-07-25T18:35:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.4.0",
+   "name": "Fluorine Fermi, Major Point Release 4",
+   "published_at": "2025-04-06T12:29:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.4.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.3.4",
+   "name": "Fluorine Fermi, Point Release 3.4",
+   "published_at": "2024-08-22T13:49:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.3.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.3.3",
+   "name": "Fluorine Fermi, Point Release 3.3",
+   "published_at": "2024-04-02T00:37:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.3.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.3.2",
+   "name": "Fluorine Fermi, Point Release 3.2",
+   "published_at": "2024-03-10T19:58:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.3.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.3.1",
+   "name": "Fluorine Fermi, Point Release 3.1",
+   "published_at": "2023-10-10T19:18:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.3.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.2.2",
+   "name": " Fluorine Fermi, Point Release 2.2",
+   "published_at": "2023-04-10T15:08:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.2.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.2.0",
+   "name": "Fluorine Fermi, Major Point Release 2",
+   "published_at": "2023-03-01T05:46:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.2.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.1.2",
+   "name": "Fluorine Fermi, Point Release 1.2",
+   "published_at": "2022-09-30T18:06:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.1.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.1.1",
+   "name": "Fluorine Fermi, Point Release 1.1",
+   "published_at": "2022-09-19T22:16:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.1.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.1.0",
+   "name": "Fluorine Fermi, Major Point Release 1",
+   "published_at": "2022-08-11T19:28:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18.0.0",
+   "name": "Fluorine Fermi",
+   "published_at": "2022-07-20T14:04:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.18.0.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.17.3.2",
+   "name": " Oxygen Orion, Point Release 3.2",
+   "published_at": "2022-04-29T19:17:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.3.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.17.3.0",
+   "name": "Oxygen Orion, Point Release 3.0",
+   "published_at": "2021-12-07T14:12:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.3.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.17.2.3",
+   "name": "Oxygen Orion, Point Release 2.3",
+   "published_at": "2021-09-01T16:07:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.2.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.17.2.0",
+   "name": "Oxygen Orion, Major Point Release 2",
+   "published_at": "2021-04-11T13:20:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.2.0",
+   "assets": [
+    "monero-win-x64-v0.17.2.0.zip",
+    "monero-win-x86-v0.17.2.0.zip",
+    "monero-mac-x64-v0.17.2.0.tar.bz2",
+    "monero-linux-x64-v0.17.2.0.tar.bz2"
+   ],
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.17.1.9",
+   "name": "Oxygen Orion, Point Release 1.9",
+   "published_at": "2021-01-08T12:38:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.1.9",
+   "assets": [
+    "monero-win-x64-v0.17.1.9.zip",
+    "monero-win-x86-v0.17.1.9.zip",
+    "monero-mac-x64-v0.17.1.9.tar.bz2",
+    "monero-linux-x64-v0.17.1.9.tar.bz2",
+    "monero-linux-x86-v0.17.1.9.tar.bz2"
+   ],
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.17.1.8",
+   "name": "Oxygen Orion, Point Release 1.8",
+   "published_at": "2020-12-30T22:41:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.1.8",
+   "assets": [
+    "monero-win-x64-v0.17.1.8.zip",
+    "monero-win-x86-v0.17.1.8.zip",
+    "monero-mac-x64-v0.17.1.8.tar.bz2",
+    "monero-linux-x64-v0.17.1.8.tar.bz2",
+    "monero-linux-x86-v0.17.1.8.tar.bz2"
+   ],
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.17.1.7",
+   "name": "Oxygen Orion, Point Release 1.7",
+   "published_at": "2020-12-14T19:08:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.1.7",
+   "assets": [
+    "monero-win-x64-v0.17.1.7.zip",
+    "monero-win-x86-v0.17.1.7.zip",
+    "monero-mac-x64-v0.17.1.7.tar.bz2",
+    "monero-linux-x64-v0.17.1.7.tar.bz2",
+    "monero-linux-x86-v0.17.1.7.tar.bz2"
+   ],
+   "platforms": [
+    "windows",
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.bz2",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.17.1.6",
+   "name": "Oxygen Orion, Point Release 1.6",
+   "published_at": "2020-12-08T21:04:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.1.6",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.17.1.5",
+   "name": "Oxygen Orion, Point Release 1.5",
+   "published_at": "2020-11-26T18:29:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/monero-project/monero/releases/tag/v0.17.1.5",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2020-11-26T18:29:31Z",
+ "assets_count": 19,
+ "total_downloads": 2092,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "tar.bz2",
+  "zip"
+ ],
+ "arches": [
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "tar.bz2"
+  ],
+  "macos": [
+   "tar.bz2"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86",
+   "x86_64"
+  ],
+  "macos": [
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2021-04-11T13:20:56Z",
+ "latest_release": {
+  "tag": "v0.17.2.0",
+  "name": "Oxygen Orion, Major Point Release 2",
+  "published_at": "2021-04-11T13:20:56Z",
+  "prerelease": false,
+  "url": "https://github.com/monero-project/monero/releases/tag/v0.17.2.0",
+  "assets": [
+   "monero-win-x64-v0.17.2.0.zip",
+   "monero-win-x86-v0.17.2.0.zip",
+   "monero-mac-x64-v0.17.2.0.tar.bz2",
+   "monero-linux-x64-v0.17.2.0.tar.bz2"
+  ]
+ }
+}

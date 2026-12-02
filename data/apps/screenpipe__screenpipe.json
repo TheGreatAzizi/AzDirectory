@@ -1,0 +1,511 @@
+{
+ "slug": "screenpipe-screenpipe",
+ "id": "screenpipe/screenpipe",
+ "name": "screenpipe",
+ "repo_name": "screenpipe",
+ "owner": "screenpipe",
+ "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
+ "homepage": "https://screenpipe.com",
+ "repo_url": "https://github.com/screenpipe/screenpipe",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/259178917?v=4",
+ "icon_url": "https://github.com/screenpipe.png?size=200",
+ "stars": 22638,
+ "forks": 2325,
+ "watchers": 117,
+ "open_issues": 26,
+ "language": "Rust",
+ "license": "",
+ "topics": [
+  "agents",
+  "agi",
+  "ai",
+  "ai-memory",
+  "audio-recording",
+  "computer-vision",
+  "hermes",
+  "hermes-agent",
+  "llm",
+  "local-ai",
+  "local-first",
+  "machine-learning",
+  "mcp",
+  "multimodal",
+  "openclaw",
+  "privacy",
+  "rewind",
+  "screen-recording",
+  "speech-to-text",
+  "ycombinator"
+ ],
+ "tags": [
+  "agents",
+  "agi",
+  "ai",
+  "ai-memory",
+  "audio-recording",
+  "computer-vision",
+  "hermes",
+  "hermes-agent",
+  "llm",
+  "local-ai",
+  "local-first",
+  "machine-learning",
+  "mcp",
+  "multimodal",
+  "openclaw",
+  "privacy",
+  "rewind",
+  "screen-recording",
+  "speech-to-text",
+  "ycombinator"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2024-06-19T13:23:56Z",
+ "updated_at": "2026-12-02T16:13:21Z",
+ "pushed_at": "2026-12-02T02:33:27Z",
+ "releases": [
+  {
+   "tag": "app-v2.7.190",
+   "name": "Screenpipe App v2.7.190",
+   "published_at": "2026-12-02T00:38:29Z",
+   "created_at": "2026-12-01T23:52:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.190",
+   "body": "## What's Changed * Pause Basic recording at the work domain limit by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8086 * Prioritize managed support logs and bound disk inventory (2.7.185) by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8087 * Simplify Workflows AI training consent and remove trajectory redaction collector by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8029 * fix(windows): block recording on network drives by @screenpipe-windows-development[bot] in https://github.com/screenpipe/screenpipe/pull/8090 * fix(redact): load hybrid a11y payloads in image worker, index element sealing, and route local search PII filter by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8092 * Resume pending Enterprise support log uploads by @EzraEllette in https://github.com/screenpipe/screenpipe/pull/8094 * Bump app to 2.7.189 and bundle Mastra for Workflows by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8095 * Show recorder startup across Timeline, Memory, and Workflows by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8096 * Fail over native Enterprise policy requests on transport failure…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.183",
+   "name": "Screenpipe App v2.7.183",
+   "published_at": "2026-12-01T00:39:26Z",
+   "created_at": "2026-11-30T23:59:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.183",
+   "body": "## What's Changed * Keep Windows Streaming capture moving during GPU readback by @EzraEllette in https://github.com/screenpipe/screenpipe/pull/8083 **Full Changelog**: https://github.com/screenpipe/screenpipe/compare/app-v2.7.182...app-v2.7.183",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.182",
+   "name": "Screenpipe App v2.7.182",
+   "published_at": "2026-11-30T23:20:01Z",
+   "created_at": "2026-11-30T22:06:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.182",
+   "body": "## What's Changed * fix(audio,workflows,onboarding): fix hybrid-storage speaker backfill, migrate v2.7.61 workflow-maintain, dedup AI tools shown event by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8076 * Start raw uploads on the verified recording grant by @EzraEllette in https://github.com/screenpipe/screenpipe/pull/8078 * Bump app to 2.7.179 by @EzraEllette in https://github.com/screenpipe/screenpipe/pull/8080 * Bump app to 2.7.180 with managed recording setup recovery by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8075 * Clarify the tray label for meeting HD recording by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8074 * Use the calendar account when joining Google Meet from a reminder by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8073 * Run desktop AI Search on Screenpipe Auto by @louis030195 in https://github.com/screenpipe/screenpipe/pull/8070 * Start policy-enabled raw capture before SQLite on all managed installs by @EzraEllette in https://github.com/screenpipe/screenpipe/pull/8081 * Retain the newest application log in support bundles by @EzraEllette in https://github.com/screenpipe/screenpipe/pull…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.178",
+   "name": "Screenpipe App v2.7.178",
+   "published_at": "2026-11-30T18:41:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.178",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.175",
+   "name": "Screenpipe App v2.7.175",
+   "published_at": "2026-11-27T19:35:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.175",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.173",
+   "name": "Screenpipe App v2.7.173",
+   "published_at": "2026-11-27T16:31:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.173",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.170",
+   "name": "Screenpipe App v2.7.170",
+   "published_at": "2026-11-26T21:34:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.170",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "mcp-v0.22.0",
+   "name": "MCP Server mcp-v0.22.0",
+   "published_at": "2026-11-25T01:59:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.22.0",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "mcp-v0.21.0",
+   "name": "MCP Server mcp-v0.21.0",
+   "published_at": "2026-11-24T23:59:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.21.0",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "mcp-v0.20.5",
+   "name": "MCP Server mcp-v0.20.5",
+   "published_at": "2026-11-24T02:28:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.20.5",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "app-v2.7.153",
+   "name": "Screenpipe App v2.7.153",
+   "published_at": "2026-11-23T21:52:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.153",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.145",
+   "name": "Screenpipe App v2.7.145",
+   "published_at": "2026-11-06T23:39:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.145",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.143",
+   "name": "Screenpipe App v2.7.143",
+   "published_at": "2026-11-06T16:25:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.143",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "cli-latest",
+   "name": "CLI v0.4.58",
+   "published_at": "2026-11-06T00:34:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/cli-latest",
+   "assets": [
+    "screenpipe-0.4.58-aarch64-apple-darwin.tar.gz",
+    "screenpipe-0.4.58-x86_64-apple-darwin.tar.gz",
+    "screenpipe-0.4.58-x86_64-pc-windows-msvc.zip",
+    "screenpipe-0.4.58-x86_64-unknown-linux-gnu.tar.gz"
+   ],
+   "platforms": [
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "app-v2.7.138",
+   "name": "Screenpipe App v2.7.138",
+   "published_at": "2026-11-03T19:06:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.138",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "mcp-v0.20.4",
+   "name": "MCP Server mcp-v0.20.4",
+   "published_at": "2026-11-02T19:58:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.20.4",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "app-v2.7.130",
+   "name": "Screenpipe App v2.7.130",
+   "published_at": "2026-10-28T22:03:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.130",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.129",
+   "name": "Screenpipe App v2.7.129",
+   "published_at": "2026-10-28T21:35:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.129",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.125",
+   "name": "Screenpipe App v2.7.125",
+   "published_at": "2026-10-26T19:47:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.125",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.116",
+   "name": "Screenpipe App v2.7.116",
+   "published_at": "2026-10-21T16:09:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.116",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.109",
+   "name": "Screenpipe App v2.7.109",
+   "published_at": "2026-10-14T20:32:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.109",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.107",
+   "name": "Screenpipe App v2.7.107",
+   "published_at": "2026-10-14T16:21:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.107",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.104",
+   "name": "Screenpipe App v2.7.104",
+   "published_at": "2026-10-09T23:01:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.104",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.102",
+   "name": "Screenpipe App v2.7.102",
+   "published_at": "2026-10-09T14:53:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.102",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "mcp-v0.20.3",
+   "name": "MCP Server mcp-v0.20.3",
+   "published_at": "2026-10-08T18:46:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.20.3",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "app-v2.7.97",
+   "name": "Screenpipe App v2.7.97",
+   "published_at": "2026-10-07T01:27:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.97",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.84",
+   "name": "Screenpipe App v2.7.84",
+   "published_at": "2026-10-01T16:58:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.84",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "app-v2.7.79",
+   "name": "Screenpipe App v2.7.79",
+   "published_at": "2026-09-29T18:44:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.79",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "mcp-v0.20.2",
+   "name": "MCP Server mcp-v0.20.2",
+   "published_at": "2026-09-27T19:10:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.20.2",
+   "assets": [
+    "screenpipe-cloud.zip"
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "app-v2.7.76",
+   "name": "Screenpipe App v2.7.76",
+   "published_at": "2026-09-26T20:10:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.76",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-09-26T20:10:10Z",
+ "assets_count": 10,
+ "total_downloads": 696,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "linux": [
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-25T01:59:02Z",
+ "latest_release": {
+  "tag": "mcp-v0.22.0",
+  "name": "MCP Server mcp-v0.22.0",
+  "published_at": "2026-11-25T01:59:02Z",
+  "prerelease": true,
+  "url": "https://github.com/screenpipe/screenpipe/releases/tag/mcp-v0.22.0",
+  "assets": [
+   "screenpipe-cloud.zip"
+  ]
+ }
+}

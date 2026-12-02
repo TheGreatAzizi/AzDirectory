@@ -1,0 +1,704 @@
+{
+ "slug": "itsfatduck-optimizerduck",
+ "id": "itsfatduck/optimizerDuck",
+ "name": "optimizerDuck",
+ "repo_name": "optimizerDuck",
+ "owner": "itsfatduck",
+ "description": "Free, open-source Windows optimization tool for performance, privacy, and simplicity.",
+ "homepage": "https://optimizerduck.vercel.app/",
+ "repo_url": "https://github.com/itsfatduck/optimizerDuck",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/124025976?v=4",
+ "icon_url": "https://github.com/itsfatduck.png?size=200",
+ "stars": 13798,
+ "forks": 614,
+ "watchers": 51,
+ "open_issues": 9,
+ "language": "C#",
+ "license": "",
+ "topics": [
+  "csharp",
+  "debloat",
+  "dotnet",
+  "gaming",
+  "open-source",
+  "optimization",
+  "optimizer",
+  "optimizerduck",
+  "performance",
+  "privacy",
+  "tweaker",
+  "tweaks",
+  "windows",
+  "winui"
+ ],
+ "tags": [
+  "csharp",
+  "debloat",
+  "dotnet",
+  "gaming",
+  "open-source",
+  "optimization",
+  "optimizer",
+  "optimizerduck",
+  "performance",
+  "privacy",
+  "tweaker",
+  "tweaks",
+  "windows",
+  "winui"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2025-10-31T10:44:47Z",
+ "updated_at": "2026-12-02T17:30:28Z",
+ "pushed_at": "2026-12-02T14:32:59Z",
+ "releases": [
+  {
+   "tag": "v2.29.0",
+   "name": "optimizerDuck v2.29.0 - ARM64 builds, clearer edition names, and Persian",
+   "published_at": "2026-10-07T14:36:52Z",
+   "created_at": "2026-10-07T14:05:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.29.0",
+   "body": "This release ships native ARM64 builds, labels your Windows edition more clearly on the dashboard, and adds Persian to the language list. Thank you to @NimaHp for the full translation #91. --- ### New - **ARM64 builds.** Each release now ships two files, `optimizerDuck-Windows-x64` for most PCs and `optimizerDuck-Windows-arm64` for Snapdragon and other ARM machines. Pick the one that matches your PC. Thanks to @matze19999 #90. - **The dashboard names your edition in full.** The System card used to fold everything Home-related into plain `Home`. It now reads the `EditionID` and prints it next to the family name, for example `CoreCountrySpecific (Home)`. - **Persian translation.** For the first time, the full app is available in Persian (fa-IR). Thanks to @NimaHp #91. ## New Contributors - @NimaHp made their first contribution in https://github.com/itsfatduck/optimizerDuck/pull/91 --- **Full Changelog**: https://github.com/itsfatduck/optimizerDuck/compare/v2.28.1...v2.29.0 > [!IMPORTANT] > My Discord account was banned. See the [original announcement](https://discord.com/channels/1091675679994675240/1411371865217306693/1555928019669876747) for more details",
+   "assets": [
+    {
+     "name": "optimizerDuck-Windows-arm64-2.29.0.exe",
+     "size": 82224429,
+     "downloads": 21494,
+     "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.29.0/optimizerDuck-Windows-arm64-2.29.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "optimizerDuck-Windows-x64-2.29.0.exe",
+     "size": 87389615,
+     "downloads": 174744,
+     "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.29.0/optimizerDuck-Windows-x64-2.29.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.28.1",
+   "name": "optimizerDuck v2.28.1 - Windows 10 Starts Again, True EditionID, and Native French",
+   "published_at": "2026-10-04T16:32:42Z",
+   "created_at": "2026-10-04T16:26:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.28.1",
+   "body": "This release fixes the startup crash on Windows 10, shows the real Windows edition on the dashboard, and rewrites the French translation to read natively. Thank you to **@gsyp10032** for the fix guidance #86, to **@Kevaee** and **@InsideMen0** for staying on the crash reports #50, and to **@Robocnop** for the French rewrite #89. --- ### Fixes - **The app starts on Windows 10 again.** CET shadow stacks ship enabled in .NET 9+ hosts, but CoreCLR calls `QueueUserAPC2` when shadow stacks are on, and that API only exists on Windows 11 / Server 2022. So every build died at launch on Windows 10 with `0x80131506` (\"Unknown Hard Error\"). `CETCompat` is now off, keeping the Windows 10 support the README promises. Thanks to **@gsyp10032** #86, **@Kevaee** and **@InsideMen0** #50. - **The dashboard shows the real Windows edition.** The Operating System card folded every Home-family SKU into `Home`, so `CoreCountrySpecific` (Home China) displayed as plain `Home`. It now reads the actual `EditionID` from the registry and keeps the family name next to it: `CoreCountrySpecific (Home)`. IDs it has never seen display as-is instead of `Unknown` #88. ### Improvements - **French rewritten to read nati…",
+   "assets": [
+    {
+     "name": "optimizerDuck-Windows-x64-2.28.1.exe",
+     "size": 87353789,
+     "downloads": 13967,
+     "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.28.1/optimizerDuck-Windows-x64-2.28.1.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.28.0",
+   "name": "optimizerDuck v2.28.0 - History, Native Windows APIs, and a Redesigned First Run",
+   "published_at": "2026-09-21T16:16:57Z",
+   "created_at": "2026-09-21T16:08:05Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.28.0",
+   "body": "<img width=\"1687\" height=\"1000\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1bb343d5-1e1d-46e2-969c-fc371582d618\" /> This release adds a full record of what every apply and revert did, moves the remaining shell calls to native Windows APIs, and lets you change language and theme without restarting. Thank you to **@zhymster** and **@Aa-creat** for the NumLock reports (#70, #85), and to **@Stargazed-Dreamer** for the Windows 10 white window report and the fix guidance (#71). --- ## New ### See what every apply and revert actually did * **Every optimization now keeps a record of its last run.** The record is written after an apply or a revert and survives a restart. Files live in `%LocalAppData%\\optimizerDuck\\History`. * **The chip under the risk badge** shows when the item was last applied. Click it to open the details dialog, or hover it for a short summary. * **Each step explains itself.** You can see what changed, what was already correct, what was skipped, what Windows refused, and why, in your own language. ### Documented Windows APIs instead of shell scripts * Services go through the Service Control Manager, restore points through the System Restore WMI class,…",
+   "assets": [
+    {
+     "name": "optimizerDuck-Windows-x64-2.28.0.exe",
+     "size": 87360230,
+     "downloads": 38591,
+     "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.28.0/optimizerDuck-Windows-x64-2.28.0.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.27.6",
+   "name": "optimizerDuck v2.27.6 - Better Startup Manager, New Tweaks & Fixes",
+   "published_at": "2026-08-28T14:18:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.27.6",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.27.6.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.26.2",
+   "name": "optimizerDuck v2.26.2 - Compatibility Checks, AI category, and 3 New Languages",
+   "published_at": "2026-08-12T13:30:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.26.2",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.26.2.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.25.5",
+   "name": "optimizerDuck v2.25.5 - Hotfix: Startup Crash Fix",
+   "published_at": "2026-07-16T13:37:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.25.5",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.25.5.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.25.2",
+   "name": "optimizerDuck v2.25.2 - Localization, Security & Performance Update",
+   "published_at": "2026-07-14T14:01:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.25.2",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.25.2.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.24.2",
+   "name": "optimizerDuck v2.24.2 - Turkish Support and More Ways to Customize Windows",
+   "published_at": "2026-06-23T12:50:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.24.2",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.24.2.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.23.0",
+   "name": "optimizerDuck v2.23.0 - Portuguese (BR) Support Has Arrived",
+   "published_at": "2026-06-15T14:10:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.23.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.23.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.22.4",
+   "name": "optimizerDuck v2.22.4 - Quality of Life Improvements",
+   "published_at": "2026-06-12T14:34:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.22.4",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.22.4.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.21.1",
+   "name": "optimizerDuck v2.21.1 - Japanese Language Support",
+   "published_at": "2026-06-08T13:15:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.21.1",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.21.1.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.20.0",
+   "name": "optimizerDuck v2.20.0 - Spanish Language Support 🇪🇸",
+   "published_at": "2026-06-03T12:57:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.20.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.20.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.19.1",
+   "name": "optimizerDuck v2.19.1 - Service Management Improvements & Bug Fixes",
+   "published_at": "2026-06-02T12:51:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.19.1",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.19.1.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.18.1",
+   "name": "optimizerDuck v2.18.1 - Polish Support, Smarter Dashboard Bars & Cleaner Cleanup List!",
+   "published_at": "2026-05-31T13:18:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.18.1",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.18.1.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.17.4",
+   "name": "optimizerDuck v2.17.4 - A Fresh Look and Korean support",
+   "published_at": "2026-05-30T14:56:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.17.4",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.17.4.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.16.5",
+   "name": "optimizerDuck v2.16.5 - Removed deprecated Shell Feed setting",
+   "published_at": "2026-05-28T17:24:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.16.5",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.16.5.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.16.4",
+   "name": "optimizerDuck v2.16.4 - Customize Page Overhaul & French Language Support",
+   "published_at": "2026-05-28T14:48:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.16.4",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.16.4.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.15.0",
+   "name": "optimizerDuck v2.15.0 - Russian Support and Navigation Improvements",
+   "published_at": "2026-05-25T14:12:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.15.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.15.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.14.0",
+   "name": "optimizerDuck v2.14.0 - Better Feedback, Smoother Interactions",
+   "published_at": "2026-05-24T14:00:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.14.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.14.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.13.3",
+   "name": "optimizerDuck v2.13.3 - Major Performance Improvements and Simplified Chinese Support",
+   "published_at": "2026-05-14T14:05:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.13.3",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.13.3.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.12.0",
+   "name": "optimizerDuck v2.12.0 - Introducing Feature Recommendations",
+   "published_at": "2026-05-11T04:35:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.12.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.12.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.11.3",
+   "name": "optimizerDuck v2.11.3 - Fluent Redesign & Quality Improvements",
+   "published_at": "2026-05-09T13:58:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.11.3",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.11.3.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.10.1",
+   "name": "optimizerDuck v2.10.1 - Fixed Invalid Source Paths",
+   "published_at": "2026-05-07T06:46:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.10.1",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.10.1.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.10.0",
+   "name": "optimizerDuck v2.10.0 - Stability Improvements & Cleanup Experience Update",
+   "published_at": "2026-05-01T14:13:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.10.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.10.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.1",
+   "name": "optimizerDuck v2.9.1 - Refreshed title bar look",
+   "published_at": "2026-04-08T03:19:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.9.1",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.9.1.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "optimizerDuck v2.9.0 - New Legal Agreement + Improved UI Experience",
+   "published_at": "2026-04-07T03:21:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.9.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.9.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.8.0",
+   "name": "optimizerDuck v2.8.0 - New Accessibility Optimization and Power Controls",
+   "published_at": "2026-03-23T07:17:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.8.0",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.8.0.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.9",
+   "name": "optimizerDuck v2.7.9 - Better Details Dialogs and Bloatware UX",
+   "published_at": "2026-03-20T14:13:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.7.9",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.7.9.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.6",
+   "name": "optimizerDuck v2.7.6 - Add missing \"Status\" sorting for optimizations",
+   "published_at": "2026-03-19T04:34:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.7.6",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.7.6.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.7.5",
+   "name": "optimizerDuck v2.7.5 - Improve Core Logic & Fix UX Issues",
+   "published_at": "2026-03-17T06:41:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.7.5",
+   "assets": [
+    "optimizerDuck-Windows-x64-2.7.5.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-03-17T06:41:49Z",
+ "assets_count": 31,
+ "total_downloads": 584733,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-10-07T14:36:52Z",
+ "latest_release": {
+  "tag": "v2.29.0",
+  "name": "optimizerDuck v2.29.0 - ARM64 builds, clearer edition names, and Persian",
+  "published_at": "2026-10-07T14:36:52Z",
+  "prerelease": false,
+  "url": "https://github.com/itsfatduck/optimizerDuck/releases/tag/v2.29.0",
+  "assets": [
+   {
+    "name": "optimizerDuck-Windows-arm64-2.29.0.exe",
+    "size": 82224429,
+    "downloads": 21494,
+    "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.29.0/optimizerDuck-Windows-arm64-2.29.0.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "optimizerDuck-Windows-x64-2.29.0.exe",
+    "size": 87389615,
+    "downloads": 174744,
+    "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.29.0/optimizerDuck-Windows-x64-2.29.0.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

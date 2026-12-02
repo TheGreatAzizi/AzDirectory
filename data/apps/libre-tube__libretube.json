@@ -1,0 +1,736 @@
+{
+ "slug": "libre-tube-libretube",
+ "id": "libre-tube/LibreTube",
+ "name": "LibreTube",
+ "repo_name": "LibreTube",
+ "owner": "libre-tube",
+ "description": "An alternative frontend for YouTube, for Android.",
+ "homepage": "https://libretube.dev",
+ "repo_url": "https://github.com/libre-tube/LibreTube",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/96022078?v=4",
+ "icon_url": "https://github.com/libre-tube.png?size=200",
+ "stars": 13120,
+ "forks": 727,
+ "watchers": 124,
+ "open_issues": 193,
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "topics": [
+  "android",
+  "kotlin",
+  "material-design",
+  "material-design-3-expressive",
+  "material-you",
+  "privacy",
+  "youtube"
+ ],
+ "tags": [
+  "android",
+  "kotlin",
+  "material-design",
+  "material-design-3-expressive",
+  "material-you",
+  "privacy",
+  "youtube"
+ ],
+ "category": "security",
+ "archived": false,
+ "created_at": "2021-12-09T12:31:36Z",
+ "updated_at": "2026-12-02T13:23:28Z",
+ "pushed_at": "2026-11-29T16:30:50Z",
+ "releases": [
+  {
+   "tag": "nightly",
+   "name": "LibreTube Nightly 29-11-2026",
+   "published_at": "2026-09-02T09:31:35Z",
+   "created_at": "2026-11-29T16:27:44Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/nightly",
+   "body": "LibreTube Nightly build from 29-11-2026 16:30:49 > [!NOTE] > Nightly builds include features/fixes before the official release. Therefore, they are generally less stable than normal releases. Use nightly builds at your own risk.",
+   "assets": [
+    {
+     "name": "app-debug-signed.apk",
+     "size": 21682611,
+     "downloads": 648,
+     "url": "https://github.com/libre-tube/LibreTube/releases/download/nightly/app-debug-signed.apk",
+     "kind": "metadata",
+     "format": "apk",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v32.1",
+   "name": "v32.1",
+   "published_at": "2026-08-20T20:14:35Z",
+   "created_at": "2026-08-20T20:08:24Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.1",
+   "body": "> [!NOTE] > ## Release Highlights > This release fixes the recent video playback issues and that playlists contain no videos. > > To overcome the video playback issues, we implemented YouTube's new, custom streaming protocol (called SABR). YouTube started to progressively remove support for traditional streaming protocols, so LibreTube's support for the new protocol should make video playback much more reliable. > > Apart from this, the release includes support for podcasts and courses tabs on channels, a \"resume all\" option for downloads, as well as many minor bug fixes and small improvements. ### :bug: Bug Fixes - [`a74565b`](https://github.com/libre-tube/LibreTube/commit/a74565bac4666410dc987db88c8d5bc33c66d839) - fullscreen button hidden whenever auto-fullscreen is enabled *(commit by @prefixFelix)* - [`a2b30e1`](https://github.com/libre-tube/LibreTube/commit/a2b30e17a696e0326c5686c6df3c3804beba6c9a) - database migration crashes app on Android 13 and below *(commit by @Bnyro)* - [`1f21b72`](https://github.com/libre-tube/LibreTube/commit/1f21b728fcdc4b5409c9a4ab811b2f05d592610d) - navigation bar order setting stopped working *(commit by @Bnyro)* ### :wrench: Chores - [`6a861f4`…",
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 9253519,
+     "downloads": 124721,
+     "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v32.0",
+   "name": "v32.0",
+   "published_at": "2026-08-20T13:04:30Z",
+   "created_at": "2026-08-20T12:57:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.0",
+   "body": "> [!NOTE] > ## Release Highlights > This release fixes the recent video playback issues and that playlists contain no videos. > > To overcome the video playback issues, we implemented YouTube's new, custom streaming protocol (called SABR). YouTube started to progressively remove support for traditional streaming protocols, so LibreTube's support for the new protocol should make video playback much more reliable. > > Apart from this, the release includes support for podcasts and courses tabs on channels, a \"resume all\" option for downloads, as well as many minor bug fixes and small improvements. ### :sparkles: New Features - [`dde430c`](https://github.com/libre-tube/LibreTube/commit/dde430ce844524816acf76d44480f205bdaf91d2) - use more user-friendly terms for audio tracks *(commit by @FineFindus)* - [`151098f`](https://github.com/libre-tube/LibreTube/commit/151098f052c91a3a9ddeaa4f3aa1931a7d4fc45b) - sort available audio tracks by type *(commit by @FineFindus)* - [`fca9b83`](https://github.com/libre-tube/LibreTube/commit/fca9b834f78b0ab7778101a4125bee5243eee768) - retrieve SABR streaming data from extractor *(commit by @FineFindus)* - [`1875129`](https://github.com/libre-tube/LibreT…",
+   "assets": [
+    {
+     "name": "app-release.apk",
+     "size": 9253519,
+     "downloads": 5246,
+     "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.0/app-release.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v31.4",
+   "name": "v31.4",
+   "published_at": "2026-05-28T19:55:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v31.4",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v31.3",
+   "name": "v31.3",
+   "published_at": "2026-05-23T11:25:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v31.3",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v31.2",
+   "name": "v31.2",
+   "published_at": "2026-05-15T08:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v31.2",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v31.1",
+   "name": "v31.1",
+   "published_at": "2026-04-21T15:11:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v31.1",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v31.0",
+   "name": "v31.0",
+   "published_at": "2026-04-20T20:27:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v31.0",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.30.0",
+   "name": "v0.30.0",
+   "published_at": "2026-01-28T17:06:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.30.0",
+   "assets": [
+    "app-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.29.1",
+   "name": "v0.29.1",
+   "published_at": "2025-11-09T12:27:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.29.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.29.0",
+   "name": "v0.29.0",
+   "published_at": "2025-10-26T10:46:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.29.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.28.1",
+   "name": "v0.28.1",
+   "published_at": "2025-05-07T17:22:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.28.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.28.0",
+   "name": "0.28.0",
+   "published_at": "2025-04-23T10:09:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.28.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.27.1",
+   "name": "v0.27.1",
+   "published_at": "2025-02-27T13:03:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.27.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.27.0",
+   "name": "0.27.0",
+   "published_at": "2025-01-24T19:18:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.27.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.26.0",
+   "name": "0.26.0",
+   "published_at": "2024-11-17T11:15:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.26.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.25.2",
+   "name": "0.25.2",
+   "published_at": "2024-09-05T09:34:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.25.2",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.25.1",
+   "name": "0.25.1",
+   "published_at": "2024-08-23T15:07:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.25.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.25.0",
+   "name": "0.25.0",
+   "published_at": "2024-08-23T12:18:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.25.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.24.0",
+   "name": "0.24.0",
+   "published_at": "2024-07-11T16:33:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.24.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.23.2",
+   "name": "0.23.2",
+   "published_at": "2024-05-08T19:44:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.23.2",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.23.1",
+   "name": "0.23.1",
+   "published_at": "2024-05-08T15:08:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.23.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.23.0",
+   "name": "0.23.0",
+   "published_at": "2024-05-01T16:15:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.23.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.22.2",
+   "name": "0.22.2",
+   "published_at": "2024-03-28T16:53:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.22.2",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.22.1",
+   "name": "0.22.1",
+   "published_at": "2024-03-20T19:35:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.22.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.22.0",
+   "name": "0.22.0",
+   "published_at": "2024-03-18T12:21:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.22.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.21.1",
+   "name": "0.21.1",
+   "published_at": "2024-01-07T13:18:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.21.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.21.0",
+   "name": "0.21.0",
+   "published_at": "2023-12-30T15:53:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.21.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.20.1",
+   "name": "0.20.1",
+   "published_at": "2023-11-19T08:57:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.20.1",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.20.0",
+   "name": "0.20.0",
+   "published_at": "2023-11-15T16:50:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/libre-tube/LibreTube/releases/tag/v0.20.0",
+   "assets": [
+    "app-arm64-v8a-release.apk",
+    "app-armeabi-v7a-release.apk",
+    "app-universal-release.apk",
+    "app-x86-release.apk",
+    "app-x86_64-release.apk"
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2023-11-15T16:50:53Z",
+ "assets_count": 113,
+ "total_downloads": 1101706,
+ "platforms": [
+  "android"
+ ],
+ "formats": [
+  "apk"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "universal",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm",
+   "arm64",
+   "universal",
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-08-20T20:14:35Z",
+ "latest_release": {
+  "tag": "v32.1",
+  "name": "v32.1",
+  "published_at": "2026-08-20T20:14:35Z",
+  "prerelease": false,
+  "url": "https://github.com/libre-tube/LibreTube/releases/tag/v32.1",
+  "assets": [
+   {
+    "name": "app-release.apk",
+    "size": 9253519,
+    "downloads": 124721,
+    "url": "https://github.com/libre-tube/LibreTube/releases/download/v32.1/app-release.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}
