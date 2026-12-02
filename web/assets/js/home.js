@@ -39,17 +39,25 @@
   function fillHeroStats(stats) {
     var target = document.getElementById("hero-stats");
     if (!target || !stats) return;
-    var platforms = Object.keys(stats.by_platform || {}).length;
+    var categories = stats.by_category || {};
+    // "Operating systems" is the number of distributions and appliance images
+    // that are catalogued, not the number of platform pages - those are
+    // listed in the "By operating system" tiles below.
+    var systems = categories["operating-systems"] || 0;
     var formats = Object.keys(stats.by_format || {}).length;
     var downloads = stats.total_downloads || 0;
     var rows = [
-      [stats.apps || 0, t("stat_apps", "indexed applications")],
-      [platforms, t("stat_platforms", "operating systems")],
-      [formats, t("stat_formats", "file formats")],
-      [downloads, t("stat_downloads", "recorded downloads")]
+      [stats.apps || 0, t("stat_apps", "indexed applications"), "browse.html"],
+      [systems, t("stat_systems", "operating systems indexed"), "category/operating-systems/"],
+      [formats, t("stat_formats", "file formats"), "browse.html"],
+      [downloads, t("stat_downloads", "recorded downloads"), ""]
     ];
     target.innerHTML = rows.map(function (row) {
-      return "<div class=\"panel-row\"><dt>" + window.Az.escapeHtml(String(row[1])) + "</dt><dd>" + window.Az.formatNumber(row[0]) + "</dd></div>";
+      var label = window.Az.escapeHtml(String(row[1]));
+      if (row[2]) {
+        label = '<a href="' + window.Az.escapeHtml(window.Az.base + row[2]) + '">' + label + "</a>";
+      }
+      return "<div class=\"panel-row\"><dt>" + label + "</dt><dd>" + window.Az.formatNumber(row[0]) + "</dd></div>";
     }).join("");
   }
 

@@ -83,7 +83,7 @@
     hero_cta: "Browse the index",
     hero_hint: "Press / to jump to the search field",
     stat_apps: "indexed applications",
-    stat_platforms: "operating systems",
+    stat_systems: "operating systems indexed",
     stat_formats: "file formats",
     stat_downloads: "recorded downloads",
     panel_label: "Catalogue snapshot",
