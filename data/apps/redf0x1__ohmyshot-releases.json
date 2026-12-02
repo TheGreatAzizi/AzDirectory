@@ -1,0 +1,2169 @@
+{
+ "slug": "redf0x1-ohmyshot-releases",
+ "id": "redf0x1/ohmyshot-releases",
+ "name": "ohmyshot-releases",
+ "repo_name": "ohmyshot-releases",
+ "owner": "redf0x1",
+ "description": "OhMyShot — Capture, beautify & annotate screenshots on Windows, macOS & Linux. Beautiful backgrounds, gradients, shadows, 10+ annotation tools, scrolling capture, GIF recording, templates & 19 languages. Free with auto-update.",
+ "homepage": "https://ohmyshot.app",
+ "repo_url": "https://github.com/redf0x1/ohmyshot-releases",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/94031200?v=4",
+ "icon_url": "https://github.com/redf0x1.png?size=200",
+ "stars": 79,
+ "forks": 6,
+ "watchers": 2,
+ "open_issues": 1,
+ "language": "",
+ "license": "",
+ "topics": [
+  "annotation",
+  "capture",
+  "cross-platform",
+  "design-tools",
+  "desktop-app",
+  "developer-tools",
+  "gif-recorder",
+  "image-annotation",
+  "image-editing",
+  "image-editor",
+  "linux",
+  "macos",
+  "ohmyshot",
+  "productivity",
+  "screen-capture",
+  "screenshot",
+  "screenshot-beautifier",
+  "screenshot-tool",
+  "scrolling-screenshot",
+  "windows"
+ ],
+ "tags": [
+  "annotation",
+  "capture",
+  "cross-platform",
+  "design-tools",
+  "desktop-app",
+  "developer-tools",
+  "gif-recorder",
+  "image-annotation",
+  "image-editing",
+  "image-editor",
+  "linux",
+  "macos",
+  "ohmyshot",
+  "productivity",
+  "screen-capture",
+  "screenshot",
+  "screenshot-beautifier",
+  "screenshot-tool",
+  "scrolling-screenshot",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2026-01-20T08:38:33Z",
+ "updated_at": "2026-12-01T01:55:47Z",
+ "pushed_at": "2026-10-25T14:26:34Z",
+ "releases": [
+  {
+   "tag": "v1.26.3",
+   "name": "OhMyShot v1.26.3",
+   "published_at": "2026-10-25T10:13:30Z",
+   "created_at": "2026-10-25T10:13:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.26.3",
+   "body": "## Improvements - Improved the window-hiding step after copying, without reporting a successful copy as failed if hiding the editor fails. - macOS text recognition can recover when the system recognition service fails. The offline backup currently recognizes English; normal system recognition retains its existing language support. ## Follow-up verification - The installed Windows application passed 24 copy/hide/reopen checks, including 12 after the same session had been running for more than 3.5 hours. The comparison v1.26.2 build also passed, so the original intermittent lockup was not reproduced in this environment ([#100](https://github.com/redf0x1/ohmyshot-releases/issues/100)). If it returns, please report the app version, approximate time and a fresh support trace. - Follow-up checks of the official v1.26.0 installer and installed application, and of v1.26.3, no longer reproduce the earlier Windows Security alert with updated Defender ([#97](https://github.com/redf0x1/ohmyshot-releases/issues/97)). Keep antivirus protection enabled; report any new threat alert rather than bypassing it. ## Updating Download the installer for your platform from this release or use the in-app u…",
+   "assets": [
+    {
+     "name": "OhMyShot_1.26.3_aarch64.app.tar.gz",
+     "size": 15742118,
+     "downloads": 228,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.3_aarch64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 25,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_aarch64.dmg",
+     "size": 15822660,
+     "downloads": 65,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64.dmg",
+     "size": 16348859,
+     "downloads": 40,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 22,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64.app.tar.gz",
+     "size": 16208497,
+     "downloads": 151,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.3_amd64.deb",
+     "size": 16918930,
+     "downloads": 9,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_amd64.deb.sig",
+     "size": 416,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.3-1.x86_64.rpm",
+     "size": 16919538,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot-1.26.3-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.3-1.x86_64.rpm.sig",
+     "size": 420,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot-1.26.3-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_amd64.AppImage",
+     "size": 103647736,
+     "downloads": 18,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_amd64.AppImage.sig",
+     "size": 420,
+     "downloads": 9,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64-setup.exe",
+     "size": 16381858,
+     "downloads": 68,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64-setup.exe.sig",
+     "size": 420,
+     "downloads": 8,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64_en-US.msi",
+     "size": 18296832,
+     "downloads": 8,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.3_x64_en-US.msi.sig",
+     "size": 420,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64_en-US.msi.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.json",
+     "size": 3663,
+     "downloads": 16211,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ohmyshot-latest-1.26.3.json",
+     "size": 3663,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/ohmyshot-latest-1.26.3.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.26.2",
+   "name": "OhMyShot v1.26.2",
+   "published_at": "2026-09-09T06:27:38Z",
+   "created_at": "2026-09-09T06:25:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.26.2",
+   "body": "### Fixes - Fixed rectangle and ellipse fill transparency so it matches the selected level, including fully transparent fills, while outlines remain visible.",
+   "assets": [
+    {
+     "name": "OhMyShot_1.26.2_aarch64.dmg",
+     "size": 6210787,
+     "downloads": 32,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_aarch64.app.tar.gz",
+     "size": 6128673,
+     "downloads": 78,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_aarch64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.2_aarch64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 7,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_aarch64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64.app.tar.gz",
+     "size": 6535288,
+     "downloads": 9,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64.dmg",
+     "size": 6673891,
+     "downloads": 20,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_amd64.deb",
+     "size": 16930442,
+     "downloads": 16,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_amd64.deb.sig",
+     "size": 416,
+     "downloads": 3,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.2-1.x86_64.rpm",
+     "size": 16932102,
+     "downloads": 6,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot-1.26.2-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.2-1.x86_64.rpm.sig",
+     "size": 420,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot-1.26.2-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_amd64.AppImage",
+     "size": 102963704,
+     "downloads": 23,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_amd64.AppImage.sig",
+     "size": 420,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64-setup.exe",
+     "size": 16277642,
+     "downloads": 79,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64-setup.exe.sig",
+     "size": 420,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64_en-US.msi",
+     "size": 18194432,
+     "downloads": 15,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.2_x64_en-US.msi.sig",
+     "size": 420,
+     "downloads": 3,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/OhMyShot_1.26.2_x64_en-US.msi.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.json",
+     "size": 2600,
+     "downloads": 20012,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ohmyshot-latest-1.26.2.json",
+     "size": 2600,
+     "downloads": 3,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.2/ohmyshot-latest-1.26.2.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.26.1",
+   "name": "OhMyShot v1.26.1",
+   "published_at": "2026-08-29T01:56:08Z",
+   "created_at": "2026-08-12T01:07:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.26.1",
+   "body": "### Improvements - Callout annotations can now be placed by dragging from the pointer tip to the bubble, while a click keeps the familiar automatic placement. - Rectangle and ellipse tools now provide separate fill color and opacity controls. ### Fixes - Fixed capture shortcuts sometimes needing an extra press or becoming unavailable after a picker, Quick Markup, or Copy & Close action. - Fixed long single-line text wrapping while typing and preserved edits, manual line breaks, and native input-method text when editing annotations. - Fixed horizontally resized text annotations snapping back instead of keeping their chosen width. - Fixed callouts becoming difficult to select or reposition after being released near a canvas edge.",
+   "assets": [
+    {
+     "name": "OhMyShot_1.26.1_aarch64.dmg",
+     "size": 6207948,
+     "downloads": 12,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_aarch64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_aarch64.app.tar.gz",
+     "size": 6128074,
+     "downloads": 46,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_aarch64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.1_aarch64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 7,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_aarch64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64.dmg",
+     "size": 6674446,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64.app.tar.gz",
+     "size": 6536510,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64.app.tar.gz.sig",
+     "size": 408,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64-setup.exe",
+     "size": 16284128,
+     "downloads": 31,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64-setup.exe.sig",
+     "size": 420,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64_en-US.msi",
+     "size": 18190336,
+     "downloads": 6,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_x64_en-US.msi.sig",
+     "size": 420,
+     "downloads": 2,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_x64_en-US.msi.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_amd64.deb",
+     "size": 16938838,
+     "downloads": 4,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_amd64.deb.sig",
+     "size": 416,
+     "downloads": 1,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_amd64.deb.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.1-1.x86_64.rpm",
+     "size": 16939924,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot-1.26.1-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot-1.26.1-1.x86_64.rpm.sig",
+     "size": 420,
+     "downloads": 2,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot-1.26.1-1.x86_64.rpm.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_amd64.AppImage",
+     "size": 102517240,
+     "downloads": 7,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "OhMyShot_1.26.1_amd64.AppImage.sig",
+     "size": 420,
+     "downloads": 5,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/OhMyShot_1.26.1_amd64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.json",
+     "size": 3188,
+     "downloads": 3377,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ohmyshot-latest-1.26.1.json",
+     "size": 3188,
+     "downloads": 1,
+     "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.1/ohmyshot-latest-1.26.1.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 9
+  },
+  {
+   "tag": "v1.26.0",
+   "name": "OhMyShot v1.26.0",
+   "published_at": "2026-08-12T01:07:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.26.0",
+   "assets": [
+    "OhMyShot_1.26.0_aarch64.app.tar.gz",
+    "OhMyShot_1.26.0_x64.dmg",
+    "OhMyShot_1.26.0_aarch64.dmg",
+    "OhMyShot_1.26.0_x64.app.tar.gz",
+    "OhMyShot_1.26.0_amd64.deb",
+    "OhMyShot-1.26.0-1.x86_64.rpm",
+    "OhMyShot_1.26.0_amd64.AppImage",
+    "OhMyShot_1.26.0_x64-setup.exe",
+    "OhMyShot_1.26.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.9",
+   "name": "OhMyShot v1.25.9",
+   "published_at": "2026-07-30T02:13:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.9",
+   "assets": [
+    "OhMyShot_1.25.9_amd64.deb",
+    "OhMyShot-1.25.9-1.x86_64.rpm",
+    "OhMyShot_1.25.9_amd64.AppImage",
+    "OhMyShot_1.25.9_x64.app.tar.gz",
+    "OhMyShot_1.25.9_aarch64.app.tar.gz",
+    "OhMyShot_1.25.9_aarch64.dmg",
+    "OhMyShot_1.25.9_x64.dmg",
+    "OhMyShot_1.25.9_x64-setup.exe",
+    "OhMyShot_1.25.9_x64_en-US.msi"
+   ],
+   "platforms": [
+    "linux",
+    "any",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.8",
+   "name": "OhMyShot v1.25.8",
+   "published_at": "2026-07-28T02:06:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.8",
+   "assets": [
+    "OhMyShot_1.25.8_x64.app.tar.gz",
+    "OhMyShot_1.25.8_aarch64.dmg",
+    "OhMyShot_1.25.8_aarch64.app.tar.gz",
+    "OhMyShot_1.25.8_x64.dmg",
+    "OhMyShot_1.25.8_amd64.deb",
+    "OhMyShot-1.25.8-1.x86_64.rpm",
+    "OhMyShot_1.25.8_amd64.AppImage",
+    "OhMyShot_1.25.8_x64-setup.exe",
+    "OhMyShot_1.25.8_x64_en-US.msi"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.7",
+   "name": "OhMyShot v1.25.7",
+   "published_at": "2026-07-19T04:30:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.7",
+   "assets": [
+    "OhMyShot_1.25.7_aarch64.dmg",
+    "OhMyShot_1.25.7_aarch64.app.tar.gz",
+    "OhMyShot_1.25.7_x64.app.tar.gz",
+    "OhMyShot_1.25.7_x64.dmg",
+    "OhMyShot_1.25.7_amd64.deb",
+    "OhMyShot-1.25.7-1.x86_64.rpm",
+    "OhMyShot_1.25.7_amd64.AppImage",
+    "OhMyShot_1.25.7_x64-setup.exe",
+    "OhMyShot_1.25.7_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.6",
+   "name": "OhMyShot v1.25.6",
+   "published_at": "2026-07-13T07:16:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.6",
+   "assets": [
+    "OhMyShot_1.25.6_aarch64.dmg",
+    "OhMyShot_1.25.6_x64.app.tar.gz",
+    "OhMyShot_1.25.6_aarch64.app.tar.gz",
+    "OhMyShot_1.25.6_x64.dmg",
+    "OhMyShot_1.25.6_amd64.deb",
+    "OhMyShot-1.25.6-1.x86_64.rpm",
+    "OhMyShot_1.25.6_amd64.AppImage",
+    "OhMyShot_1.25.6_x64-setup.exe",
+    "OhMyShot_1.25.6_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.5",
+   "name": "OhMyShot v1.25.5",
+   "published_at": "2026-06-28T08:30:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.5",
+   "assets": [
+    "OhMyShot_1.25.5_x64.dmg",
+    "OhMyShot_1.25.5_aarch64.dmg",
+    "OhMyShot_1.25.5_aarch64.app.tar.gz",
+    "OhMyShot_1.25.5_x64.app.tar.gz",
+    "OhMyShot_1.25.5_amd64.deb",
+    "OhMyShot-1.25.5-1.x86_64.rpm",
+    "OhMyShot_1.25.5_amd64.AppImage",
+    "OhMyShot_1.25.5_x64-setup.exe",
+    "OhMyShot_1.25.5_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.4",
+   "name": "OhMyShot v1.25.4",
+   "published_at": "2026-06-18T05:34:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.4",
+   "assets": [
+    "OhMyShot_1.25.4_aarch64.dmg",
+    "OhMyShot_1.25.4_x64.app.tar.gz",
+    "OhMyShot_1.25.4_aarch64.app.tar.gz",
+    "OhMyShot_1.25.4_x64.dmg",
+    "OhMyShot_1.25.4_amd64.deb",
+    "OhMyShot-1.25.4-1.x86_64.rpm",
+    "OhMyShot_1.25.4_amd64.AppImage",
+    "OhMyShot_1.25.4_x64-setup.exe",
+    "OhMyShot_1.25.4_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.2",
+   "name": "OhMyShot v1.25.2",
+   "published_at": "2026-06-16T13:34:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.2",
+   "assets": [
+    "OhMyShot_1.25.2_x64.dmg",
+    "OhMyShot_1.25.2_aarch64.dmg",
+    "OhMyShot_1.25.2_aarch64.app.tar.gz",
+    "OhMyShot_1.25.2_x64.app.tar.gz",
+    "OhMyShot_1.25.2_amd64.deb",
+    "OhMyShot-1.25.2-1.x86_64.rpm",
+    "OhMyShot_1.25.2_amd64.AppImage",
+    "OhMyShot_1.25.2_x64-setup.exe",
+    "OhMyShot_1.25.2_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.1",
+   "name": "OhMyShot v1.25.1",
+   "published_at": "2026-06-16T11:04:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.1",
+   "assets": [
+    "OhMyShot_1.25.1_aarch64.dmg",
+    "OhMyShot_1.25.1_aarch64.app.tar.gz",
+    "OhMyShot_1.25.1_x64.dmg",
+    "OhMyShot_1.25.1_x64.app.tar.gz",
+    "OhMyShot_1.25.1_amd64.deb",
+    "OhMyShot-1.25.1-1.x86_64.rpm",
+    "OhMyShot_1.25.1_amd64.AppImage",
+    "OhMyShot_1.25.1_x64-setup.exe",
+    "OhMyShot_1.25.1_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.25.0",
+   "name": "OhMyShot v1.25.0",
+   "published_at": "2026-06-16T05:39:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.25.0",
+   "assets": [
+    "OhMyShot_1.25.0_aarch64.dmg",
+    "OhMyShot_1.25.0_x64.dmg",
+    "OhMyShot_1.25.0_aarch64.app.tar.gz",
+    "OhMyShot_1.25.0_x64.app.tar.gz",
+    "OhMyShot_1.25.0_amd64.deb",
+    "OhMyShot-1.25.0-1.x86_64.rpm",
+    "OhMyShot_1.25.0_amd64.AppImage",
+    "OhMyShot_1.25.0_x64-setup.exe",
+    "OhMyShot_1.25.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.24.0",
+   "name": "OhMyShot v1.24.0",
+   "published_at": "2026-05-07T13:07:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.24.0",
+   "assets": [
+    "OhMyShot_1.24.0_aarch64.dmg",
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_1.24.0_x64.dmg",
+    "OhMyShot_1.24.0_x64.app.tar.gz",
+    "OhMyShot_1.24.0_amd64.deb",
+    "OhMyShot-1.24.0-1.x86_64.rpm",
+    "OhMyShot_1.24.0_amd64.AppImage",
+    "OhMyShot_1.24.0_x64-setup.exe",
+    "OhMyShot_1.24.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.23.0",
+   "name": "OhMyShot v1.23.0",
+   "published_at": "2026-04-08T01:35:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.23.0",
+   "assets": [
+    "OhMyShot_1.23.0_aarch64.dmg",
+    "OhMyShot_1.23.0_x64.dmg",
+    "OhMyShot_x64.app.tar.gz",
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_1.23.0_amd64.deb",
+    "OhMyShot-1.23.0-1.x86_64.rpm",
+    "OhMyShot_1.23.0_amd64.AppImage",
+    "OhMyShot_1.23.0_x64-setup.exe",
+    "OhMyShot_1.23.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.22.0",
+   "name": "OhMyShot v1.22.0",
+   "published_at": "2026-04-07T02:43:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.22.0",
+   "assets": [
+    "OhMyShot_1.22.0_aarch64.dmg",
+    "OhMyShot_1.22.0_x64.dmg",
+    "OhMyShot_x64.app.tar.gz",
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_1.22.0_x64-setup.exe",
+    "OhMyShot_1.22.0_x64_en-US.msi",
+    "OhMyShot_1.22.0_amd64.deb",
+    "OhMyShot-1.22.0-1.x86_64.rpm",
+    "OhMyShot_1.22.0_amd64.AppImage"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.21.0",
+   "name": "OhMyShot v1.21.0",
+   "published_at": "2026-04-03T11:27:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.21.0",
+   "assets": [
+    "OhMyShot_1.21.0_aarch64.dmg",
+    "OhMyShot_1.21.0_x64.dmg",
+    "OhMyShot_1.21.0_amd64.deb",
+    "OhMyShot-1.21.0-1.x86_64.rpm",
+    "OhMyShot_1.21.0_amd64.AppImage",
+    "OhMyShot_1.21.0_x64-setup.exe",
+    "OhMyShot_1.21.0_x64_en-US.msi",
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_x64.app.tar.gz"
+   ],
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.20.0",
+   "name": "OhMyShot v1.20.0",
+   "published_at": "2026-03-23T23:20:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.20.0",
+   "assets": [
+    "OhMyShot_1.20.0_x64.dmg",
+    "OhMyShot_1.20.0_aarch64.dmg",
+    "OhMyShot_1.20.0_amd64.deb",
+    "OhMyShot-1.20.0-1.x86_64.rpm",
+    "OhMyShot_1.20.0_amd64.AppImage",
+    "OhMyShot_1.20.0_x64-setup.exe",
+    "OhMyShot_1.20.0_x64_en-US.msi",
+    "OhMyShot_x64.app.tar.gz",
+    "OhMyShot.app.tar.gz"
+   ],
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.19.1",
+   "name": "OhMyShot v1.19.1",
+   "published_at": "2026-03-07T12:20:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.19.1",
+   "assets": [
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_1.19.1_aarch64.dmg",
+    "OhMyShot_1.19.1_x64.dmg",
+    "OhMyShot_x64.app.tar.gz",
+    "OhMyShot_1.19.1_amd64.deb",
+    "OhMyShot-1.19.1-1.x86_64.rpm",
+    "OhMyShot_1.19.1_amd64.AppImage",
+    "OhMyShot_1.19.1_x64-setup.exe",
+    "OhMyShot_1.19.1_x64_en-US.msi"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.19.0",
+   "name": "OhMyShot v1.19.0",
+   "published_at": "2026-03-07T00:22:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.19.0",
+   "assets": [
+    "OhMyShot.app.tar.gz",
+    "OhMyShot_1.19.0_amd64.deb",
+    "OhMyShot-1.19.0-1.x86_64.rpm",
+    "OhMyShot_1.19.0_amd64.AppImage",
+    "OhMyShot_1.19.0_x64-setup.exe",
+    "OhMyShot_1.19.0_x64_en-US.msi",
+    "OhMyShot_1.19.0_aarch64.dmg",
+    "OhMyShot_1.19.0_x64.dmg",
+    "OhMyShot_x64.app.tar.gz"
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows",
+    "macos"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.18.0",
+   "name": "OhMyShot v1.18.0",
+   "published_at": "2026-03-04T02:53:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.18.0",
+   "assets": [
+    "OhMyShot_1.18.0_aarch64.app.tar.gz",
+    "OhMyShot_1.18.0_x64.app.tar.gz",
+    "OhMyShot_1.18.0_aarch64.dmg",
+    "OhMyShot_1.18.0_x64.dmg",
+    "OhMyShot_1.18.0_x64-setup.exe",
+    "OhMyShot_1.18.0_x64_en-US.msi",
+    "OhMyShot_1.18.0_amd64.deb",
+    "OhMyShot-1.18.0-1.x86_64.rpm",
+    "OhMyShot_1.18.0_amd64.AppImage"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.17.0",
+   "name": "OhMyShot v1.17.0",
+   "published_at": "2026-02-27T14:51:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.17.0",
+   "assets": [
+    "OhMyShot_1.17.0_aarch64.app.tar.gz",
+    "OhMyShot_1.17.0_x64.dmg",
+    "OhMyShot_1.17.0_aarch64.dmg",
+    "OhMyShot_1.17.0_x64.app.tar.gz",
+    "OhMyShot_1.17.0_x64-setup.exe",
+    "OhMyShot_1.17.0_x64_en-US.msi",
+    "OhMyShot_1.17.0_amd64.deb",
+    "OhMyShot_1.17.0_amd64.AppImage",
+    "OhMyShot-1.17.0-1.x86_64.rpm"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.14.0",
+   "name": "OhMyShot v1.14.0",
+   "published_at": "2026-02-25T23:49:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.14.0",
+   "assets": [
+    "OhMyShot_1.14.0_aarch64.dmg",
+    "OhMyShot_1.14.0_aarch64.app.tar.gz",
+    "OhMyShot_1.14.0_x64.dmg",
+    "OhMyShot_1.14.0_x64.app.tar.gz",
+    "OhMyShot_1.14.0_x64-setup.exe",
+    "OhMyShot_1.14.0_x64_en-US.msi",
+    "OhMyShot_1.14.0_amd64.deb",
+    "OhMyShot-1.14.0-1.x86_64.rpm",
+    "OhMyShot_1.14.0_amd64.AppImage"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.13.0",
+   "name": "OhMyShot v1.13.0",
+   "published_at": "2026-02-24T22:52:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.13.0",
+   "assets": [
+    "OhMyShot_1.13.0_aarch64.dmg",
+    "OhMyShot_1.13.0_x64.app.tar.gz",
+    "OhMyShot_1.13.0_aarch64.app.tar.gz",
+    "OhMyShot_1.13.0_x64.dmg",
+    "OhMyShot_1.13.0_x64-setup.exe",
+    "OhMyShot_1.13.0_x64_en-US.msi",
+    "OhMyShot_1.13.0_amd64.deb",
+    "OhMyShot-1.13.0-1.x86_64.rpm",
+    "OhMyShot_1.13.0_amd64.AppImage"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.12.1",
+   "name": "OhMyShot v1.12.1",
+   "published_at": "2026-02-23T17:08:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.12.1",
+   "assets": [
+    "OhMyShot_1.12.1_x64.dmg",
+    "OhMyShot_1.12.1_aarch64.dmg",
+    "OhMyShot_1.12.1_x64.app.tar.gz",
+    "OhMyShot_1.12.1_aarch64.app.tar.gz",
+    "OhMyShot_1.12.1_x64_en-US.msi",
+    "OhMyShot_1.12.1_x64-setup.exe",
+    "OhMyShot_1.12.1_amd64.AppImage",
+    "OhMyShot-1.12.1-1.x86_64.rpm",
+    "OhMyShot_1.12.1_amd64.deb"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.12.0",
+   "name": "OhMyShot v1.12.0",
+   "published_at": "2026-02-23T14:43:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.12.0",
+   "assets": [
+    "OhMyShot_1.12.0_aarch64.app.tar.gz",
+    "OhMyShot_1.12.0_x64.app.tar.gz",
+    "OhMyShot_1.12.0_aarch64.dmg",
+    "OhMyShot_1.12.0_x64.dmg",
+    "OhMyShot_1.12.0_amd64.deb",
+    "OhMyShot-1.12.0-1.x86_64.rpm",
+    "OhMyShot_1.12.0_amd64.AppImage",
+    "OhMyShot_1.12.0_x64-setup.exe",
+    "OhMyShot_1.12.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "any",
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.11.1",
+   "name": "OhMyShot v1.11.1",
+   "published_at": "2026-02-20T12:50:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.11.1",
+   "assets": [
+    "OhMyShot_1.11.1_aarch64.dmg",
+    "OhMyShot_1.11.1_aarch64.app.tar.gz",
+    "OhMyShot_1.11.1_x64.app.tar.gz",
+    "OhMyShot_1.11.1_x64.dmg",
+    "OhMyShot_1.11.1_amd64.deb",
+    "OhMyShot-1.11.1-1.x86_64.rpm",
+    "OhMyShot_1.11.1_amd64.AppImage",
+    "OhMyShot_1.11.1_x64-setup.exe",
+    "OhMyShot_1.11.1_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.11.0",
+   "name": "OhMyShot v1.11.0",
+   "published_at": "2026-02-17T09:35:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.11.0",
+   "assets": [
+    "OhMyShot_1.11.0_aarch64.dmg",
+    "OhMyShot_1.11.0_x64.dmg",
+    "OhMyShot_1.11.0_x64.app.tar.gz",
+    "OhMyShot_1.11.0_aarch64.app.tar.gz",
+    "OhMyShot_1.11.0_x64-setup.exe",
+    "OhMyShot_1.11.0_x64_en-US.msi",
+    "OhMyShot_1.11.0_amd64.AppImage",
+    "OhMyShot_1.11.0_amd64.deb",
+    "OhMyShot-1.11.0-1.x86_64.rpm"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "OhMyShot v1.10.0",
+   "published_at": "2026-02-13T11:19:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.10.0",
+   "assets": [
+    "OhMyShot_1.10.0_aarch64.dmg",
+    "OhMyShot_1.10.0_x64.dmg",
+    "OhMyShot_1.10.0_x64.app.tar.gz",
+    "OhMyShot_1.10.0_aarch64.app.tar.gz",
+    "OhMyShot_1.10.0_amd64.deb",
+    "OhMyShot-1.10.0-1.x86_64.rpm",
+    "OhMyShot_1.10.0_amd64.AppImage",
+    "OhMyShot_1.10.0_x64-setup.exe",
+    "OhMyShot_1.10.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "OhMyShot v1.9.0",
+   "published_at": "2026-02-11T12:49:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/redf0x1/ohmyshot-releases/releases/tag/v1.9.0",
+   "assets": [
+    "OhMyShot_1.9.0_aarch64.dmg",
+    "OhMyShot_1.9.0_x64.dmg",
+    "OhMyShot_1.9.0_aarch64.app.tar.gz",
+    "OhMyShot_1.9.0_x64.app.tar.gz",
+    "OhMyShot_1.9.0_amd64.AppImage",
+    "OhMyShot_1.9.0_amd64.deb",
+    "OhMyShot-1.9.0-1.x86_64.rpm",
+    "OhMyShot_1.9.0_x64_en-US.msi",
+    "OhMyShot_1.9.0_x64-setup.exe"
+   ],
+   "platforms": [
+    "macos",
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-02-11T12:49:52Z",
+ "assets_count": 270,
+ "total_downloads": 4938,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "msi",
+  "rpm",
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe",
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-10-25T10:13:30Z",
+ "latest_release": {
+  "tag": "v1.26.3",
+  "name": "OhMyShot v1.26.3",
+  "published_at": "2026-10-25T10:13:30Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "OhMyShot_1.26.3_aarch64.app.tar.gz",
+    "size": 15742118,
+    "downloads": 228,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.app.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "OhMyShot_1.26.3_aarch64.app.tar.gz.sig",
+    "size": 408,
+    "downloads": 25,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.app.tar.gz.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_aarch64.dmg",
+    "size": 15822660,
+    "downloads": 65,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_aarch64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64.dmg",
+    "size": 16348859,
+    "downloads": 40,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64.app.tar.gz.sig",
+    "size": 408,
+    "downloads": 22,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.app.tar.gz.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64.app.tar.gz",
+    "size": 16208497,
+    "downloads": 151,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64.app.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "OhMyShot_1.26.3_amd64.deb",
+    "size": 16918930,
+    "downloads": 9,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_amd64.deb.sig",
+    "size": 416,
+    "downloads": 5,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.deb.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot-1.26.3-1.x86_64.rpm",
+    "size": 16919538,
+    "downloads": 4,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot-1.26.3-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot-1.26.3-1.x86_64.rpm.sig",
+    "size": 420,
+    "downloads": 5,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot-1.26.3-1.x86_64.rpm.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_amd64.AppImage",
+    "size": 103647736,
+    "downloads": 18,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_amd64.AppImage.sig",
+    "size": 420,
+    "downloads": 9,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_amd64.AppImage.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64-setup.exe",
+    "size": 16381858,
+    "downloads": 68,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64-setup.exe.sig",
+    "size": 420,
+    "downloads": 8,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64-setup.exe.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64_en-US.msi",
+    "size": 18296832,
+    "downloads": 8,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64_en-US.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "OhMyShot_1.26.3_x64_en-US.msi.sig",
+    "size": 420,
+    "downloads": 4,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/OhMyShot_1.26.3_x64_en-US.msi.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "latest.json",
+    "size": 3663,
+    "downloads": 16211,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/latest.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ohmyshot-latest-1.26.3.json",
+    "size": 3663,
+    "downloads": 5,
+    "url": "https://github.com/redf0x1/ohmyshot-releases/releases/download/v1.26.3/ohmyshot-latest-1.26.3.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

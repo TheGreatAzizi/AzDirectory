@@ -1,0 +1,1526 @@
+{
+ "slug": "sanxchep-licasa",
+ "id": "sanxchep/licasa",
+ "name": "licasa",
+ "repo_name": "licasa",
+ "owner": "sanxchep",
+ "description": "Open-source image viewer and editor for Linux. View HEIC, AVIF, JPEG XL, RAW previews, and Motion Photos in fullscreen or floating windows.",
+ "homepage": "",
+ "repo_url": "https://github.com/sanxchep/licasa",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/32956082?v=4",
+ "icon_url": "https://github.com/sanxchep.png?size=200",
+ "stars": 153,
+ "forks": 3,
+ "watchers": 2,
+ "open_issues": 2,
+ "language": "C++",
+ "license": "BSD-2-Clause",
+ "topics": [
+  "avif",
+  "fast-image-processing",
+  "fast-image-resizing",
+  "fast-image-viewer",
+  "heic",
+  "image-editor",
+  "image-viewer",
+  "jpeg-xl",
+  "large-image-preview",
+  "large-image-viewer",
+  "linux",
+  "ubuntu"
+ ],
+ "tags": [
+  "avif",
+  "fast-image-processing",
+  "fast-image-resizing",
+  "fast-image-viewer",
+  "heic",
+  "image-editor",
+  "image-viewer",
+  "jpeg-xl",
+  "large-image-preview",
+  "large-image-viewer",
+  "linux",
+  "ubuntu"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-09-27T20:39:10Z",
+ "updated_at": "2026-11-24T14:43:33Z",
+ "pushed_at": "2026-11-22T18:18:22Z",
+ "releases": [
+  {
+   "tag": "v0.9.8",
+   "name": "Licasa v0.9.8",
+   "published_at": "2026-11-22T17:40:58Z",
+   "created_at": "2026-11-22T16:31:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.9.8",
+   "body": "# Licasa 0.9.8 release notes ## Image opening and decoding - Improved repeated file opens by forwarding eligible requests to the running viewer before initializing the Qt GUI. Executable identity checks also use faster SHA-256 verification where OpenSSL is available. - Improved first previews of large TIFF and BigTIFF images by sampling the data needed for the preview. The full-detail decoder still loads the complete image. - Reduced temporary allocations when the bundled SVG renderer opens SVG or SVGZ files containing embedded Base64 images. - Fixed XBM decoding in the AppImage when a hexadecimal token spans two reads. ## Viewer and settings - Added a **Show GNOME top bar** setting on GNOME Wayland. Turn it on to use the fullscreen viewer layout in a maximized window and adjust background opacity. The opacity control explains when native Wayland fullscreen prevents adjustment. - Fixed manually typed destinations in Qt fallback save and export dialogs. - Shortened the **Background process** description in English and Swedish. ## Packaging - Fixed AppImage root permissions so a regular user can start the mounted application. Added checks for archive permissions and the pinned runti…",
+   "assets": [
+    {
+     "name": "install-licasa-appimage.sh",
+     "size": 30385,
+     "downloads": 14,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/install-licasa-appimage.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install-licasa-appimage.sh.sha256",
+     "size": 93,
+     "downloads": 8,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/install-licasa-appimage.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.8-x86_64.AppImage",
+     "size": 63769080,
+     "downloads": 51,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/Licasa-0.9.8-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.8-x86_64.AppImage.sha256",
+     "size": 95,
+     "downloads": 8,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/Licasa-0.9.8-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst",
+     "size": 68138568,
+     "downloads": 9,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst.sha256",
+     "size": 109,
+     "downloads": 6,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.8-1.fc44.x86_64.rpm",
+     "size": 54170214,
+     "downloads": 6,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1.fc44.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.8-1.fc44.x86_64.rpm.sha256",
+     "size": 106,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1.fc44.x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-lifecycle.hook",
+     "size": 352,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-lifecycle.hook",
+     "kind": "metadata",
+     "format": "hook",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa.install",
+     "size": 28412,
+     "downloads": 4,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa.install",
+     "kind": "metadata",
+     "format": "install",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.8-1+deb13_amd64.deb",
+     "size": 6492224,
+     "downloads": 17,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1%2Bdeb13_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.8-1+deb13_amd64.deb.sha256",
+     "size": 97,
+     "downloads": 3,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1%2Bdeb13_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.8-1_amd64.deb",
+     "size": 8822744,
+     "downloads": 20,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.8-1_amd64.deb.sha256",
+     "size": 91,
+     "downloads": 6,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "native_lifecycle.py",
+     "size": 27209,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/native_lifecycle.py",
+     "kind": "metadata",
+     "format": "py",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD",
+     "size": 2580,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sha256",
+     "size": 75,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sources.sha256",
+     "size": 255,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD.sources.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.9.7",
+   "name": "Licasa v0.9.7",
+   "published_at": "2026-11-06T09:35:12Z",
+   "created_at": "2026-11-05T23:27:14Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.9.7",
+   "body": "# Licasa 0.9.7 release notes ## Swedish localization - Added Swedish translations for the interface, file dialogs and error messages. Choose English, Swedish or the system language in **Settings → Language**. Changes take effect without restarting. - Thanks to Daniel Nylander (@yeager) for contributing the Swedish translation in his first Licasa pull request. [PR #7](https://github.com/sanxchep/licasa/pull/7) ## Keyboard shortcuts - Added a keyboard shortcuts window, available with **F1** or from **Settings → Keyboard shortcuts**, with grouped actions and clear arrow-key labels. The list includes **F11** for toggling fullscreen, a follow-up to keyboard accessibility feedback from a Debian 13/MATE user. [Issue #3](https://github.com/sanxchep/licasa/issues/3#issuecomment-6410838929) - Added keyboard navigation and screen-reader descriptions for shortcut help. Closing help restores focus and the Settings scroll position. - Preserved unfinished numeric edits while shortcut help is open and blocked background viewer actions until it closes. - Updated Swedish translations for the shortcut interface. ## Image opening - Improved first-open startup by compiling shared QML JavaScript during…",
+   "assets": [
+    {
+     "name": "install-licasa-appimage.sh",
+     "size": 30385,
+     "downloads": 12,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/install-licasa-appimage.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install-licasa-appimage.sh.sha256",
+     "size": 93,
+     "downloads": 3,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/install-licasa-appimage.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.7-x86_64.AppImage",
+     "size": 63425016,
+     "downloads": 92,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/Licasa-0.9.7-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.7-x86_64.AppImage.sha256",
+     "size": 95,
+     "downloads": 25,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/Licasa-0.9.7-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.7-1-x86_64.pkg.tar.zst",
+     "size": 67662089,
+     "downloads": 12,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa-appimage-0.9.7-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "licasa-appimage-0.9.7-1-x86_64.pkg.tar.zst.sha256",
+     "size": 109,
+     "downloads": 7,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa-appimage-0.9.7-1-x86_64.pkg.tar.zst.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.7-1.fc44.x86_64.rpm",
+     "size": 53993115,
+     "downloads": 21,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa-appimage-0.9.7-1.fc44.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.7-1.fc44.x86_64.rpm.sha256",
+     "size": 106,
+     "downloads": 3,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa-appimage-0.9.7-1.fc44.x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-lifecycle.hook",
+     "size": 352,
+     "downloads": 4,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa-lifecycle.hook",
+     "kind": "metadata",
+     "format": "hook",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa.install",
+     "size": 28412,
+     "downloads": 10,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa.install",
+     "kind": "metadata",
+     "format": "install",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7-1+deb13_amd64.deb",
+     "size": 6481812,
+     "downloads": 11,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7-1%2Bdeb13_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7-1+deb13_amd64.deb.sha256",
+     "size": 97,
+     "downloads": 3,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7-1%2Bdeb13_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7-1_amd64.deb",
+     "size": 8810026,
+     "downloads": 7,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7-1_amd64.deb.sha256",
+     "size": 91,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7-1_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7_amd64.snap",
+     "size": 76857344,
+     "downloads": 4,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7_amd64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.7_amd64.snap.sha256",
+     "size": 90,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/licasa_0.9.7_amd64.snap.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "native_lifecycle.py",
+     "size": 27209,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/native_lifecycle.py",
+     "kind": "metadata",
+     "format": "py",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD",
+     "size": 2580,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/PKGBUILD",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sha256",
+     "size": 75,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/PKGBUILD.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sources.sha256",
+     "size": 255,
+     "downloads": 0,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.7/PKGBUILD.sources.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.9.6",
+   "name": "Licasa v0.9.6",
+   "published_at": "2026-11-02T09:49:04Z",
+   "created_at": "2026-11-01T23:40:29Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.9.6",
+   "body": "# Licasa 0.9.6 release notes Licasa 0.9.6 improves opening performance for large images and fixes large HEIC files that failed to load in 0.9.5. ## Faster opening - Deferred loading of the Editor and fullscreen Settings panels until needed, reducing startup work before the first image. - Added reuse of admitted full-resolution decodes during the preview-to-full transition, avoiding repeated reads and decoding across several formats. - Added early dimension reading for eligible SVG files without parsing the complete document, plus reuse of the rendered full image during the preview-to-full transition. - Added an optional bounded decompression path for large SVGZ files while retaining Qt's SVG parser and renderer. Unsupported envelopes, failed checksums and files outside the limits use the original reader. - Added direct decoding of supported XPM palettes and reuse of the full raster. Other XPM inputs use the Qt fallback. - Eliminated duplicate WebP decoding and unnecessary pixel-layout conversion for opaque images. - Reduced JPEG 2000 preview/full contention and improved pixel packing. Final image quality is preserved. A near-size HEIC thumbnail may be enlarged by up to 1% per axis…",
+   "assets": [
+    {
+     "name": "install-licasa-appimage.sh",
+     "size": 30406,
+     "downloads": 3,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/install-licasa-appimage.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "install-licasa-appimage.sh.sha256",
+     "size": 93,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/install-licasa-appimage.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.6-x86_64.AppImage",
+     "size": 95627768,
+     "downloads": 27,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/Licasa-0.9.6-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Licasa-0.9.6-x86_64.AppImage.sha256",
+     "size": 95,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/Licasa-0.9.6-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.6-1-x86_64.pkg.tar.zst",
+     "size": 101636037,
+     "downloads": 5,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa-appimage-0.9.6-1-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "licasa-appimage-0.9.6-1-x86_64.pkg.tar.zst.sha256",
+     "size": 109,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa-appimage-0.9.6-1-x86_64.pkg.tar.zst.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.6-1.fc44.x86_64.rpm",
+     "size": 83597560,
+     "downloads": 6,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa-appimage-0.9.6-1.fc44.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa-appimage-0.9.6-1.fc44.x86_64.rpm.sha256",
+     "size": 106,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa-appimage-0.9.6-1.fc44.x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa-lifecycle.hook",
+     "size": 352,
+     "downloads": 0,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa-lifecycle.hook",
+     "kind": "metadata",
+     "format": "hook",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa.install",
+     "size": 28329,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa.install",
+     "kind": "metadata",
+     "format": "install",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6-1+deb13_amd64.deb",
+     "size": 6374388,
+     "downloads": 5,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6-1%2Bdeb13_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6-1+deb13_amd64.deb.sha256",
+     "size": 97,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6-1%2Bdeb13_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6-1_amd64.deb",
+     "size": 8727534,
+     "downloads": 11,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6-1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6-1_amd64.deb.sha256",
+     "size": 91,
+     "downloads": 5,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6-1_amd64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6_amd64.snap",
+     "size": 76742656,
+     "downloads": 2,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6_amd64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "licasa_0.9.6_amd64.snap.sha256",
+     "size": 90,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/licasa_0.9.6_amd64.snap.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "native_lifecycle.py",
+     "size": 27126,
+     "downloads": 0,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/native_lifecycle.py",
+     "kind": "metadata",
+     "format": "py",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD",
+     "size": 2580,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/PKGBUILD",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sha256",
+     "size": 75,
+     "downloads": 1,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/PKGBUILD.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "PKGBUILD.sources.sha256",
+     "size": 255,
+     "downloads": 0,
+     "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.6/PKGBUILD.sources.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v0.9.5",
+   "name": "Licasa v0.9.5",
+   "published_at": "2026-10-30T15:27:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.9.5",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.9.5-x86_64.AppImage",
+    "licasa-appimage-0.9.5-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.9.5-1.fc44.x86_64.rpm",
+    "licasa_0.9.5-1+deb13_amd64.deb",
+    "licasa_0.9.5-1_amd64.deb",
+    "licasa_0.9.5_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "Licasa v0.9.0",
+   "published_at": "2026-10-27T16:58:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.9.0",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.9.0-x86_64.AppImage",
+    "licasa-appimage-0.9.0-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.9.0-1.fc44.x86_64.rpm",
+    "licasa_0.9.0-1+deb13_amd64.deb",
+    "licasa_0.9.0-1_amd64.deb",
+    "licasa_0.9.0_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.1",
+   "name": "Licasa v0.8.1",
+   "published_at": "2026-10-26T06:02:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.8.1",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.8.1-x86_64.AppImage",
+    "licasa-appimage-0.8.1-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.8.1-1.fc44.x86_64.rpm",
+    "licasa_0.8.1-1+deb13_amd64.deb",
+    "licasa_0.8.1-1_amd64.deb",
+    "licasa_0.8.1_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "Licasa v0.8.0",
+   "published_at": "2026-10-25T15:03:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.8.0",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.8.0-x86_64.AppImage",
+    "licasa-appimage-0.8.0-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.8.0-1.fc44.x86_64.rpm",
+    "licasa_0.8.0-1_amd64.deb",
+    "licasa_0.8.0_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "Licasa v0.7.1",
+   "published_at": "2026-10-24T17:31:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.7.1",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.7.1-x86_64.AppImage",
+    "licasa-appimage-0.7.1-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.7.1-1.fc44.x86_64.rpm",
+    "licasa_0.7.1-1_amd64.deb",
+    "licasa_0.7.1_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "Licasa v0.7.0",
+   "published_at": "2026-10-24T12:49:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.7.0",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.7.0-x86_64.AppImage",
+    "licasa-appimage-0.7.0-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.7.0-1.fc44.x86_64.rpm",
+    "licasa_0.7.0-1_amd64.deb",
+    "licasa_0.7.0_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.6.0",
+   "name": "Licasa v0.6.0",
+   "published_at": "2026-10-20T09:46:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.6.0",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.6.0-x86_64.AppImage",
+    "licasa-appimage-0.6.0-1-x86_64.pkg.tar.zst",
+    "licasa-appimage-0.6.0-1.fc44.x86_64.rpm",
+    "licasa_0.6.0-1_amd64.deb",
+    "licasa_0.6.0_amd64.snap"
+   ],
+   "platforms": [
+    "linux",
+    "any"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "sh",
+    "snap",
+    "tar.zst"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.5.1",
+   "name": "Licasa v0.5.1",
+   "published_at": "2026-10-16T22:45:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.5.1",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.5.1-x86_64.AppImage",
+    "licasa_0.5.1-1_amd64.deb",
+    "licasa_0.5.1_amd64.snap"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "sh",
+    "snap"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.5.0",
+   "name": "Licasa v0.5.0",
+   "published_at": "2026-10-16T21:47:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.5.0",
+   "assets": [
+    "install-licasa-appimage.sh",
+    "Licasa-0.5.0-x86_64.AppImage",
+    "licasa_0.5.0-1_amd64.deb",
+    "licasa_0.5.0_amd64.snap"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "sh",
+    "snap"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "Licasa v0.3.0",
+   "published_at": "2026-10-06T13:48:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.3.0",
+   "assets": [
+    "licasa_0.3.0-1_amd64.deb"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.2.6",
+   "name": "Licasa v0.2.6",
+   "published_at": "2026-10-03T11:22:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.2.6",
+   "assets": [
+    "licasa_0.2.6-1_amd64.deb"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "Licasa v0.2.1",
+   "published_at": "2026-10-01T18:46:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.2.1",
+   "assets": [
+    "licasa_0.2.1-1_amd64.deb"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.1.1",
+   "name": "Licasa v0.1.1",
+   "published_at": "2026-09-29T03:34:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.1.1",
+   "assets": [
+    "licasa_0.1.1-1_amd64.deb"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "Licasa v0.1.0",
+   "published_at": "2026-09-28T00:08:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sanxchep/licasa/releases/tag/v0.1.0",
+   "assets": [
+    "licasa_0.1.0-1_amd64.deb"
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  }
+ ],
+ "releases_count": 17,
+ "first_release_at": "2026-09-28T00:08:23Z",
+ "assets_count": 78,
+ "total_downloads": 1167,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "rpm",
+  "sh",
+  "snap",
+  "tar.zst"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.zst"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm",
+   "sh",
+   "snap"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86_64"
+  ],
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-22T17:40:58Z",
+ "latest_release": {
+  "tag": "v0.9.8",
+  "name": "Licasa v0.9.8",
+  "published_at": "2026-11-22T17:40:58Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "install-licasa-appimage.sh",
+    "size": 30385,
+    "downloads": 14,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/install-licasa-appimage.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "install-licasa-appimage.sh.sha256",
+    "size": 93,
+    "downloads": 8,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/install-licasa-appimage.sh.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Licasa-0.9.8-x86_64.AppImage",
+    "size": 63769080,
+    "downloads": 51,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/Licasa-0.9.8-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Licasa-0.9.8-x86_64.AppImage.sha256",
+    "size": 95,
+    "downloads": 8,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/Licasa-0.9.8-x86_64.AppImage.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst",
+    "size": 68138568,
+    "downloads": 9,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst.sha256",
+    "size": 109,
+    "downloads": 6,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1-x86_64.pkg.tar.zst.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa-appimage-0.9.8-1.fc44.x86_64.rpm",
+    "size": 54170214,
+    "downloads": 6,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1.fc44.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "licasa-appimage-0.9.8-1.fc44.x86_64.rpm.sha256",
+    "size": 106,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-appimage-0.9.8-1.fc44.x86_64.rpm.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa-lifecycle.hook",
+    "size": 352,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa-lifecycle.hook",
+    "kind": "metadata",
+    "format": "hook",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa.install",
+    "size": 28412,
+    "downloads": 4,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa.install",
+    "kind": "metadata",
+    "format": "install",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa_0.9.8-1+deb13_amd64.deb",
+    "size": 6492224,
+    "downloads": 17,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1%2Bdeb13_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "licasa_0.9.8-1+deb13_amd64.deb.sha256",
+    "size": 97,
+    "downloads": 3,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1%2Bdeb13_amd64.deb.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "licasa_0.9.8-1_amd64.deb",
+    "size": 8822744,
+    "downloads": 20,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "licasa_0.9.8-1_amd64.deb.sha256",
+    "size": 91,
+    "downloads": 6,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/licasa_0.9.8-1_amd64.deb.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "native_lifecycle.py",
+    "size": 27209,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/native_lifecycle.py",
+    "kind": "metadata",
+    "format": "py",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "PKGBUILD",
+    "size": 2580,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "PKGBUILD.sha256",
+    "size": 75,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "PKGBUILD.sources.sha256",
+    "size": 255,
+    "downloads": 2,
+    "url": "https://github.com/sanxchep/licasa/releases/download/v0.9.8/PKGBUILD.sources.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

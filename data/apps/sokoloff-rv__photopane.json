@@ -1,0 +1,602 @@
+{
+ "slug": "sokoloff-rv-photopane",
+ "id": "sokoloff-rv/photopane",
+ "name": "photopane",
+ "repo_name": "photopane",
+ "owner": "sokoloff-rv",
+ "description": "Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouching & AI upscaling, and zero bloat.",
+ "homepage": "https://photopane.net",
+ "repo_url": "https://github.com/sokoloff-rv/photopane",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/47023990?v=4",
+ "icon_url": "https://github.com/sokoloff-rv.png?size=200",
+ "stars": 62,
+ "forks": 3,
+ "watchers": 0,
+ "open_issues": 2,
+ "language": "TypeScript",
+ "license": "AGPL-3.0",
+ "topics": [
+  "cross-platform",
+  "desktop-app",
+  "image-editor",
+  "offline",
+  "offline-ai",
+  "photo-editor",
+  "photo-editor-free",
+  "psd",
+  "retouching",
+  "tauri",
+  "tauri-app",
+  "typescript",
+  "webgl2"
+ ],
+ "tags": [
+  "cross-platform",
+  "desktop-app",
+  "image-editor",
+  "offline",
+  "offline-ai",
+  "photo-editor",
+  "photo-editor-free",
+  "psd",
+  "retouching",
+  "tauri",
+  "tauri-app",
+  "typescript",
+  "webgl2"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-11-22T13:08:42Z",
+ "updated_at": "2026-12-02T07:15:04Z",
+ "pushed_at": "2026-11-29T17:36:34Z",
+ "releases": [
+  {
+   "tag": "v0.8.1",
+   "name": "PhotoPane v0.8.1",
+   "published_at": "2026-11-29T18:00:31Z",
+   "created_at": "2026-11-29T17:36:00Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sokoloff-rv/photopane/releases/tag/v0.8.1",
+   "body": "A maintenance release of **PhotoPane** adding in-app license and third-party notices and updating file type and color profile naming. ### Changed - **License and third-party notices.** **Help → About** now shows the copyright and GNU AGPL v3.0 notice with links to read the full license text and third-party open-source licenses directly inside the app. Both `LICENSE` and `THIRD_PARTY_NOTICES.txt` are now included in the desktop bundles. - **File type and color profile naming.** Updated PSD file type labels to **PSD Document** / **PSD — with layers**, renamed the embedded wide-gamut ICC profile description to **Compatible with Adobe RGB (1998)**, and added trademark notices to the README. ### Downloads | System | File | | --- | --- | | Windows 10 / 11 | `...-setup.exe` (installer) or `.msi` | | macOS 11+ (Apple Silicon & Intel) | `.dmg` | | Linux | `.deb`, `.rpm`, or `.AppImage` | > **First launch note:** The builds are not commercially code-signed yet. > - **Windows:** If SmartScreen appears, click **More info → Run anyway** (once). > - **macOS:** Open **System Settings → Privacy & Security** and click **Open Anyway** next to PhotoPane (once).",
+   "assets": [
+    {
+     "name": "PhotoPane-0.8.1-1.x86_64.rpm",
+     "size": 9677167,
+     "downloads": 15,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane-0.8.1-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.1_amd64.AppImage",
+     "size": 88009208,
+     "downloads": 120,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.1_amd64.deb",
+     "size": 9672112,
+     "downloads": 47,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.1_universal.dmg",
+     "size": 18429446,
+     "downloads": 64,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.1_x64-setup.exe",
+     "size": 8648406,
+     "downloads": 236,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.1_x64_en-US.msi",
+     "size": 9793536,
+     "downloads": 374,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.8.0",
+   "name": "PhotoPane v0.8.0",
+   "published_at": "2026-11-29T09:14:57Z",
+   "created_at": "2026-11-29T08:22:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sokoloff-rv/photopane/releases/tag/v0.8.0",
+   "body": "Local AI models for background removal, subject selection, and photographic upscaling in **PhotoPane**, along with redesigned AI Settings. ### Added - **Local background removal and subject selection.** **Remove Background (AI)** and **Select Subject (AI)** now run directly on your device — no API key or internet connection needed once downloaded. Choose between **BiRefNet Lite** (118 MB, cleaner edges and hair) and **IS-Net** (42 MB, lighter and faster on CPU), or keep using Stability AI. Each tool remembers your last choice. - **Local RealPLKSR upscaler.** Alongside Real-ESRGAN (5 MB), **Upscale (AI)** now includes local **RealPLKSR** (28 MB each for 2× and 4×) for sharper textures and cleaner photographic detail. - **Background worker with WebGPU and cancellation.** All local AI models run in a dedicated background worker with WebGPU acceleration (falling back to CPU when unavailable), keeping the interface responsive and allowing operations to be canceled mid-run. - **Tabbed AI Settings with model management.** **AI Settings** is now split into **Local Models** and **Cloud Services**. See which models are cached, pre-download or remove individual models with live progress, che…",
+   "assets": [
+    {
+     "name": "PhotoPane-0.8.0-1.x86_64.rpm",
+     "size": 9640049,
+     "downloads": 5,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane-0.8.0-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.0_amd64.AppImage",
+     "size": 87968248,
+     "downloads": 22,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane_0.8.0_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.0_amd64.deb",
+     "size": 9634538,
+     "downloads": 9,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane_0.8.0_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.0_universal.dmg",
+     "size": 18364777,
+     "downloads": 13,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane_0.8.0_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.0_x64-setup.exe",
+     "size": 8613092,
+     "downloads": 43,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane_0.8.0_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.8.0_x64_en-US.msi",
+     "size": 9752576,
+     "downloads": 85,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.0/PhotoPane_0.8.0_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.1",
+   "name": "PhotoPane v0.7.1",
+   "published_at": "2026-11-27T19:27:04Z",
+   "created_at": "2026-11-27T19:15:20Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/sokoloff-rv/photopane/releases/tag/v0.7.1",
+   "body": "A small fix release of **PhotoPane**. ### Fixed - **Upscale keeps your zoom level.** After a 2× or 4× upscale the view stays at the same zoom (a picture at 100 % stays at 100 %) and keeps the same spot in the middle, instead of refitting the window — which blew small pictures up to several hundred percent. Undoing or redoing the upscale keeps the zoom too. ### Downloads | System | File | | --- | --- | | Windows 10 / 11 | `...-setup.exe` (installer) or `.msi` | | macOS 11+ (Apple Silicon & Intel) | `.dmg` | | Linux | `.deb`, `.rpm`, or `.AppImage` | > **First launch note:** The builds are not commercially code-signed yet. > - **Windows:** If SmartScreen appears, click **More info → Run anyway** (once). > - **macOS:** Open **System Settings → Privacy & Security** and click **Open Anyway** next to PhotoPane (once).",
+   "assets": [
+    {
+     "name": "PhotoPane-0.7.1-1.x86_64.rpm",
+     "size": 9635156,
+     "downloads": 1,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane-0.7.1-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.7.1_amd64.AppImage",
+     "size": 87964152,
+     "downloads": 1,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane_0.7.1_amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.7.1_amd64.deb",
+     "size": 9629936,
+     "downloads": 1,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane_0.7.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.7.1_universal.dmg",
+     "size": 18356121,
+     "downloads": 3,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane_0.7.1_universal.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "universal"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.7.1_x64-setup.exe",
+     "size": 8606502,
+     "downloads": 2,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane_0.7.1_x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PhotoPane_0.7.1_x64_en-US.msi",
+     "size": 9752576,
+     "downloads": 3,
+     "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.7.1/PhotoPane_0.7.1_x64_en-US.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v0.7.0",
+   "name": "PhotoPane v0.7.0",
+   "published_at": "2026-11-27T18:46:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/sokoloff-rv/photopane/releases/tag/v0.7.0",
+   "assets": [
+    "PhotoPane-0.7.0-1.x86_64.rpm",
+    "PhotoPane_0.7.0_amd64.AppImage",
+    "PhotoPane_0.7.0_amd64.deb",
+    "PhotoPane_0.7.0_universal.dmg",
+    "PhotoPane_0.7.0_x64-setup.exe",
+    "PhotoPane_0.7.0_x64_en-US.msi"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "rpm"
+   ],
+   "asset_count": 6
+  }
+ ],
+ "releases_count": 4,
+ "first_release_at": "2026-11-27T18:46:35Z",
+ "assets_count": 24,
+ "total_downloads": 1051,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "msi",
+  "rpm"
+ ],
+ "arches": [
+  "universal",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe",
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "universal"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-29T18:00:31Z",
+ "latest_release": {
+  "tag": "v0.8.1",
+  "name": "PhotoPane v0.8.1",
+  "published_at": "2026-11-29T18:00:31Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "PhotoPane-0.8.1-1.x86_64.rpm",
+    "size": 9677167,
+    "downloads": 15,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane-0.8.1-1.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PhotoPane_0.8.1_amd64.AppImage",
+    "size": 88009208,
+    "downloads": 120,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PhotoPane_0.8.1_amd64.deb",
+    "size": 9672112,
+    "downloads": 47,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PhotoPane_0.8.1_universal.dmg",
+    "size": 18429446,
+    "downloads": 64,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_universal.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "universal"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PhotoPane_0.8.1_x64-setup.exe",
+    "size": 8648406,
+    "downloads": 236,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PhotoPane_0.8.1_x64_en-US.msi",
+    "size": 9793536,
+    "downloads": 374,
+    "url": "https://github.com/sokoloff-rv/photopane/releases/download/v0.8.1/PhotoPane_0.8.1_x64_en-US.msi",
+    "kind": "installer",
+    "format": "msi",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

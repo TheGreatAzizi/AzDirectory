@@ -1,0 +1,1236 @@
+{
+ "slug": "scumble-app-scumble",
+ "id": "scumble-app/scumble",
+ "name": "scumble",
+ "repo_name": "scumble",
+ "owner": "scumble-app",
+ "description": "Free, open-source desktop editor for AI inpainting: select, prompt, get a colour-matched layer. FLUX 3 Image, FLUX.2, GPT Image, Nano Banana, Seedream and Qwen through your API key or your own ComfyUI. Layers, PSD export, MCP.",
+ "homepage": "https://scumble-app.github.io/scumble/",
+ "repo_url": "https://github.com/scumble-app/scumble",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/359112077?v=4",
+ "icon_url": "https://github.com/scumble-app.png?size=200",
+ "stars": 188,
+ "forks": 14,
+ "watchers": 3,
+ "open_issues": 2,
+ "language": "JavaScript",
+ "license": "GPL-3.0",
+ "topics": [
+  "ai-art",
+  "ai-image-editing",
+  "ai-inpainting",
+  "comfyui",
+  "desktop-app",
+  "electron",
+  "flux",
+  "flux3",
+  "generative-ai",
+  "image-editing",
+  "image-editor",
+  "image-generation",
+  "inpainting",
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "outpainting",
+  "psd",
+  "stable-diffusion"
+ ],
+ "tags": [
+  "ai-art",
+  "ai-image-editing",
+  "ai-inpainting",
+  "comfyui",
+  "desktop-app",
+  "electron",
+  "flux",
+  "flux3",
+  "generative-ai",
+  "image-editing",
+  "image-editor",
+  "image-generation",
+  "inpainting",
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "outpainting",
+  "psd",
+  "stable-diffusion"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-09-07T20:38:30Z",
+ "updated_at": "2026-11-26T18:02:57Z",
+ "pushed_at": "2026-11-24T13:28:34Z",
+ "releases": [
+  {
+   "tag": "v0.1.60",
+   "name": "Scumble 0.1.60: the rest of the code review, a clean Distort and Warp, and no freezes on very large pictures",
+   "published_at": "2026-11-24T13:19:03Z",
+   "created_at": "2026-11-24T06:25:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.60",
+   "body": "### Get Scumble | Package | Download | Size | Notes | | --- | --- | --- | --- | | **Microsoft Store** (Windows) | [Scumble in the Store](https://apps.microsoft.com/detail/9NDBTNNMXF2R) or `winget install scumble` | – | Signed by Microsoft and updated by the Store; a new version can reach the Store a few days after GitHub (Microsoft's certification). | | **Windows installer** | [Scumble-Setup-0.1.60.exe](https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-Setup-0.1.60.exe) | 124 MB | Updates itself; not code-signed yet, so SmartScreen asks once. | | **Windows portable** | [Scumble-0.1.60-portable-win-x64.zip](https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-0.1.60-portable-win-x64.zip) | 175 MB | No install: unpack and start `Scumble.exe`; keeps its data in a folder beside it and does not update itself. | | **Linux AppImage** | [scumble-0.1.60.AppImage](https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.AppImage) | 152 MB | Early build made by CI, not tested by the author yet. | | **Linux .deb** | [scumble-0.1.60.deb](https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.deb) | 120 M…",
+   "assets": [
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "downloads": 103,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 346,
+     "downloads": 181,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-0.1.60-portable-win-x64.zip",
+     "size": 183500192,
+     "downloads": 162,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-0.1.60-portable-win-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "scumble-0.1.60.AppImage",
+     "size": 159824547,
+     "downloads": 36,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.60.deb",
+     "size": 125900472,
+     "downloads": 23,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.60.mcpb",
+     "size": 84579,
+     "downloads": 48,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.mcpb",
+     "kind": "metadata",
+     "format": "mcpb",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.60.exe",
+     "size": 130141767,
+     "downloads": 131,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-Setup-0.1.60.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.60.exe.blockmap",
+     "size": 137380,
+     "downloads": 11,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-Setup-0.1.60.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.59",
+   "name": "Scumble 0.1.59: templates, Approve everything and a hundred steps for the assistant",
+   "published_at": "2026-11-20T10:23:56Z",
+   "created_at": "2026-11-20T10:12:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.59",
+   "body": "### Get Scumble | Package | Download | Size | Notes | | --- | --- | --- | --- | | **Microsoft Store** (Windows) | [Scumble in the Store](https://apps.microsoft.com/detail/9NDBTNNMXF2R) or `winget install scumble` | – | Signed by Microsoft and updated by the Store; a new version can reach the Store a few days after GitHub (Microsoft's certification). | | **Windows installer** | [Scumble-Setup-0.1.59.exe](https://github.com/DenRakEiw/scumble/releases/download/v0.1.59/Scumble-Setup-0.1.59.exe) | 124 MB | Updates itself; not code-signed yet, so SmartScreen asks once. | | **Windows portable** | [Scumble-0.1.59-portable-win-x64.zip](https://github.com/DenRakEiw/scumble/releases/download/v0.1.59/Scumble-0.1.59-portable-win-x64.zip) | 175 MB | No install: unpack and start `Scumble.exe`; keeps its data in a folder beside it and does not update itself. | | **Linux AppImage** | [scumble-0.1.59.AppImage](https://github.com/DenRakEiw/scumble/releases/download/v0.1.59/scumble-0.1.59.AppImage) | 152 MB | Early build made by CI, not tested by the author yet. | | **Linux .deb** | [scumble-0.1.59.deb](https://github.com/DenRakEiw/scumble/releases/download/v0.1.59/scumble-0.1.59.deb) | 120 MB | Earl…",
+   "assets": [
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "downloads": 17,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 346,
+     "downloads": 78,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-0.1.59-portable-win-x64.zip",
+     "size": 183472417,
+     "downloads": 59,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/Scumble-0.1.59-portable-win-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "scumble-0.1.59.AppImage",
+     "size": 159807974,
+     "downloads": 39,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/scumble-0.1.59.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.59.deb",
+     "size": 126020672,
+     "downloads": 23,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/scumble-0.1.59.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.59.mcpb",
+     "size": 84587,
+     "downloads": 28,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/scumble-0.1.59.mcpb",
+     "kind": "metadata",
+     "format": "mcpb",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.59.exe",
+     "size": 130122118,
+     "downloads": 44,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/Scumble-Setup-0.1.59.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.59.exe.blockmap",
+     "size": 137223,
+     "downloads": 8,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.59/Scumble-Setup-0.1.59.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.58",
+   "name": "Scumble 0.1.58: paint that stays on its surface, and helper jobs that end when ComfyUI is gone",
+   "published_at": "2026-11-18T11:22:55Z",
+   "created_at": "2026-11-18T11:02:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.58",
+   "body": "### Get Scumble | Package | Download | Size | Notes | | --- | --- | --- | --- | | **Microsoft Store** (Windows) | [Scumble in the Store](https://apps.microsoft.com/detail/9NDBTNNMXF2R) or `winget install scumble` | – | Signed by Microsoft and updated by the Store; a new version can reach the Store a few days after GitHub (Microsoft's certification). | | **Windows installer** | [Scumble-Setup-0.1.58.exe](https://github.com/DenRakEiw/scumble/releases/download/v0.1.58/Scumble-Setup-0.1.58.exe) | 124 MB | Updates itself; not code-signed yet, so SmartScreen asks once. | | **Windows portable** | [Scumble-0.1.58-portable-win-x64.zip](https://github.com/DenRakEiw/scumble/releases/download/v0.1.58/Scumble-0.1.58-portable-win-x64.zip) | 175 MB | No install: unpack and start `Scumble.exe`; keeps its data in a folder beside it and does not update itself. | | **Linux AppImage** | [scumble-0.1.58.AppImage](https://github.com/DenRakEiw/scumble/releases/download/v0.1.58/scumble-0.1.58.AppImage) | 152 MB | Early build made by CI, not tested by the author yet. | | **Linux .deb** | [scumble-0.1.58.deb](https://github.com/DenRakEiw/scumble/releases/download/v0.1.58/scumble-0.1.58.deb) | 120 MB | Earl…",
+   "assets": [
+    {
+     "name": "latest-linux.yml",
+     "size": 518,
+     "downloads": 6,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/latest-linux.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "latest.yml",
+     "size": 346,
+     "downloads": 41,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/latest.yml",
+     "kind": "metadata",
+     "format": "yml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-0.1.58-portable-win-x64.zip",
+     "size": 183461943,
+     "downloads": 22,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/Scumble-0.1.58-portable-win-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "scumble-0.1.58.AppImage",
+     "size": 159779599,
+     "downloads": 16,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/scumble-0.1.58.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.58.deb",
+     "size": 126012048,
+     "downloads": 6,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/scumble-0.1.58.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "scumble-0.1.58.mcpb",
+     "size": 84587,
+     "downloads": 20,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/scumble-0.1.58.mcpb",
+     "kind": "metadata",
+     "format": "mcpb",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.58.exe",
+     "size": 130111582,
+     "downloads": 28,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/Scumble-Setup-0.1.58.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Scumble-Setup-0.1.58.exe.blockmap",
+     "size": 137603,
+     "downloads": 11,
+     "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.58/Scumble-Setup-0.1.58.exe.blockmap",
+     "kind": "metadata",
+     "format": "blockmap",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.57",
+   "name": "Scumble 0.1.57: outpainting in one step, layers that name themselves, and one Ctrl+Z per result",
+   "published_at": "2026-11-16T13:52:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.57",
+   "assets": [
+    "Scumble-0.1.57-portable-win-x64.zip",
+    "scumble-0.1.57.AppImage",
+    "scumble-0.1.57.deb",
+    "Scumble-Setup-0.1.57.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.56",
+   "name": "Scumble 0.1.56: Deep paint, paint that takes the picture's own light",
+   "published_at": "2026-11-15T08:12:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.56",
+   "assets": [
+    "Scumble-0.1.56-portable-win-x64.zip",
+    "scumble-0.1.56.AppImage",
+    "scumble-0.1.56.deb",
+    "Scumble-Setup-0.1.56.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.55",
+   "name": "Scumble 0.1.55: new work in a tab of its own, recipes that remember, and faster ORA files",
+   "published_at": "2026-11-12T07:34:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.55",
+   "assets": [
+    "Scumble-0.1.55-portable-win-x64.zip",
+    "scumble-0.1.55.AppImage",
+    "scumble-0.1.55.deb",
+    "Scumble-Setup-0.1.55.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.54",
+   "name": "Scumble 0.1.54: large files open in a fraction of the time, and MiniMax-H3-Image",
+   "published_at": "2026-11-10T17:29:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.54",
+   "assets": [
+    "Scumble-0.1.54-portable-win-x64.zip",
+    "scumble-0.1.54.AppImage",
+    "scumble-0.1.54.deb",
+    "Scumble-Setup-0.1.54.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.53",
+   "name": "Scumble 0.1.53: each area on its own, Krea 3 Edit, and SAM2 off the main thread",
+   "published_at": "2026-11-09T11:59:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.53",
+   "assets": [
+    "Scumble-0.1.53-portable-win-x64.zip",
+    "scumble-0.1.53.AppImage",
+    "scumble-0.1.53.deb",
+    "Scumble-Setup-0.1.53.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.52",
+   "name": "Scumble 0.1.52: green screen keying on your ComfyUI, and LoRAs",
+   "published_at": "2026-11-07T04:07:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.52",
+   "assets": [
+    "Scumble-0.1.52-portable-win-x64.zip",
+    "scumble-0.1.52.AppImage",
+    "scumble-0.1.52.deb",
+    "Scumble-Setup-0.1.52.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.51",
+   "name": "Scumble 0.1.51: large exports save again, and two new skins",
+   "published_at": "2026-10-24T01:44:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.51",
+   "assets": [
+    "Scumble-0.1.51-portable-win-x64.zip",
+    "scumble-0.1.51.AppImage",
+    "scumble-0.1.51.deb",
+    "Scumble-Setup-0.1.51.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.50",
+   "name": "Scumble 0.1.50: MOSS-Image with boxes and the FLUX 3 Klein upsampler",
+   "published_at": "2026-10-22T12:46:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.50",
+   "assets": [
+    "Scumble-0.1.50-portable-win-x64.zip",
+    "scumble-0.1.50.AppImage",
+    "scumble-0.1.50.deb",
+    "Scumble-Setup-0.1.50.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.49",
+   "name": "Scumble 0.1.49: Comfy's SDK and FLUX 3 Klein on your ComfyUI",
+   "published_at": "2026-10-19T14:10:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.49",
+   "assets": [
+    "Scumble-0.1.49-portable-win-x64.zip",
+    "scumble-0.1.49.AppImage",
+    "scumble-0.1.49.deb",
+    "Scumble-Setup-0.1.49.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.48",
+   "name": "Scumble 0.1.48: status and feedback",
+   "published_at": "2026-10-14T09:14:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.48",
+   "assets": [
+    "Scumble-0.1.48-portable-win-x64.zip",
+    "scumble-0.1.48.AppImage",
+    "scumble-0.1.48.deb",
+    "Scumble-Setup-0.1.48.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.47",
+   "name": "Scumble 0.1.47: relight with virtual lights",
+   "published_at": "2026-10-13T08:30:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.47",
+   "assets": [
+    "Scumble-0.1.47-portable-win-x64.zip",
+    "scumble-0.1.47.AppImage",
+    "scumble-0.1.47.deb",
+    "Scumble-Setup-0.1.47.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.46",
+   "name": "Scumble 0.1.46: seventeen blend modes, lens blur, New with a model",
+   "published_at": "2026-10-11T12:03:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.46",
+   "assets": [
+    "Scumble-0.1.46-portable-win-x64.zip",
+    "scumble-0.1.46.AppImage",
+    "scumble-0.1.46.deb",
+    "Scumble-Setup-0.1.46.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.45",
+   "name": "Scumble 0.1.45: colour grading, HSL, effects, haze and dehaze, a Claude Desktop extension",
+   "published_at": "2026-10-10T08:38:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.45",
+   "assets": [
+    "Scumble-0.1.45-portable-win-x64.zip",
+    "scumble-0.1.45.AppImage",
+    "scumble-0.1.45.deb",
+    "Scumble-Setup-0.1.45.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.44",
+   "name": "Scumble 0.1.44: depth maps, range selections, filter limits",
+   "published_at": "2026-10-09T10:07:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.44",
+   "assets": [
+    "Scumble-0.1.44-portable-win-x64.zip",
+    "scumble-0.1.44.AppImage",
+    "scumble-0.1.44.deb",
+    "Scumble-Setup-0.1.44.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.43",
+   "name": "Scumble 0.1.43: Nano Banana 2.1, a tidier Settings dialog, fixes",
+   "published_at": "2026-10-07T20:27:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.43",
+   "assets": [
+    "Scumble-0.1.43-portable-win-x64.zip",
+    "scumble-0.1.43.AppImage",
+    "scumble-0.1.43.deb",
+    "Scumble-Setup-0.1.43.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.42",
+   "name": "Scumble 0.1.42: Realism Pass, RTX upscaling, a portable zip",
+   "published_at": "2026-10-05T01:29:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.42",
+   "assets": [
+    "Scumble-0.1.42-portable-win-x64.zip",
+    "scumble-0.1.42.AppImage",
+    "scumble-0.1.42.deb",
+    "Scumble-Setup-0.1.42.exe"
+   ],
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.1.41",
+   "name": "Scumble 0.1.41: ComfyUI inside Scumble, recipes for Comfy Cloud",
+   "published_at": "2026-10-03T21:56:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.41",
+   "assets": [
+    "scumble-0.1.41.AppImage",
+    "scumble-0.1.41.deb",
+    "Scumble-Setup-0.1.41.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.40",
+   "name": "Scumble 0.1.40: A fix for Comfy Cloud",
+   "published_at": "2026-10-03T20:03:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.40",
+   "assets": [
+    "scumble-0.1.40.AppImage",
+    "scumble-0.1.40.deb",
+    "Scumble-Setup-0.1.40.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.39",
+   "name": "Scumble 0.1.39: Boxes for Ideogram 4, FLUX 3 on fal, Oxen.ai and WaveSpeed",
+   "published_at": "2026-10-03T10:42:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.39",
+   "assets": [
+    "scumble-0.1.39.AppImage",
+    "scumble-0.1.39.deb",
+    "Scumble-Setup-0.1.39.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.38",
+   "name": "Scumble 0.1.38: An update question, FLUX 3 on OpenRouter and Comfy Router",
+   "published_at": "2026-10-03T07:55:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.38",
+   "assets": [
+    "scumble-0.1.38.AppImage",
+    "scumble-0.1.38.deb",
+    "Scumble-Setup-0.1.38.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.37",
+   "name": "Scumble 0.1.37: Boxes for FLUX 3, Ideogram 4.5",
+   "published_at": "2026-10-02T19:42:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.37",
+   "assets": [
+    "scumble-0.1.37.AppImage",
+    "scumble-0.1.37.deb",
+    "Scumble-Setup-0.1.37.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.36",
+   "name": "Scumble 0.1.36: FLUX 3 Image",
+   "published_at": "2026-10-01T20:38:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.36",
+   "assets": [
+    "scumble-0.1.36.AppImage",
+    "scumble-0.1.36.deb",
+    "Scumble-Setup-0.1.36.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.35",
+   "name": "Scumble 0.1.35",
+   "published_at": "2026-09-30T22:02:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.35",
+   "assets": [
+    "scumble-0.1.35.AppImage",
+    "scumble-0.1.35.deb",
+    "Scumble-Setup-0.1.35.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.34",
+   "name": "Scumble 0.1.34",
+   "published_at": "2026-09-29T19:42:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.34",
+   "assets": [
+    "scumble-0.1.34.AppImage",
+    "scumble-0.1.34.deb",
+    "Scumble-Setup-0.1.34.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.33",
+   "name": "Scumble 0.1.33",
+   "published_at": "2026-09-29T10:14:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.33",
+   "assets": [
+    "scumble-0.1.33.AppImage",
+    "scumble-0.1.33.deb",
+    "Scumble-Setup-0.1.33.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.32",
+   "name": "Scumble 0.1.32",
+   "published_at": "2026-09-28T21:26:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.32",
+   "assets": [
+    "scumble-0.1.32.AppImage",
+    "scumble-0.1.32.deb",
+    "Scumble-Setup-0.1.32.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.1.31",
+   "name": "Scumble 0.1.31",
+   "published_at": "2026-09-27T15:10:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/scumble-app/scumble/releases/tag/v0.1.31",
+   "assets": [
+    "scumble-0.1.31.AppImage",
+    "scumble-0.1.31.deb",
+    "Scumble-Setup-0.1.31.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe"
+   ],
+   "asset_count": 3
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-09-27T15:10:27Z",
+ "assets_count": 109,
+ "total_downloads": 2670,
+ "platforms": [
+  "windows",
+  "linux"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "exe",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2026-11-24T13:19:03Z",
+ "latest_release": {
+  "tag": "v0.1.60",
+  "name": "Scumble 0.1.60: the rest of the code review, a clean Distort and Warp, and no freezes on very large pictures",
+  "published_at": "2026-11-24T13:19:03Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "latest-linux.yml",
+    "size": 518,
+    "downloads": 103,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/latest-linux.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "latest.yml",
+    "size": 346,
+    "downloads": 181,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/latest.yml",
+    "kind": "metadata",
+    "format": "yml",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Scumble-0.1.60-portable-win-x64.zip",
+    "size": 183500192,
+    "downloads": 162,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-0.1.60-portable-win-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "scumble-0.1.60.AppImage",
+    "size": 159824547,
+    "downloads": 36,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "scumble-0.1.60.deb",
+    "size": 125900472,
+    "downloads": 23,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "scumble-0.1.60.mcpb",
+    "size": 84579,
+    "downloads": 48,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/scumble-0.1.60.mcpb",
+    "kind": "metadata",
+    "format": "mcpb",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Scumble-Setup-0.1.60.exe",
+    "size": 130141767,
+    "downloads": 131,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-Setup-0.1.60.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Scumble-Setup-0.1.60.exe.blockmap",
+    "size": 137380,
+    "downloads": 11,
+    "url": "https://github.com/scumble-app/scumble/releases/download/v0.1.60/Scumble-Setup-0.1.60.exe.blockmap",
+    "kind": "metadata",
+    "format": "blockmap",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

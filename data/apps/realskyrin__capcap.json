@@ -1,0 +1,885 @@
+{
+ "slug": "realskyrin-capcap",
+ "id": "realskyrin/capcap",
+ "name": "capcap",
+ "repo_name": "capcap",
+ "owner": "realskyrin",
+ "description": "⌘⌘ - A lightweight, native macOS screenshot tool that lives in your menu bar. Double-tap ⌘ Command to capture any region of your screen — instantly copied to clipboard, or annotate first with pen and mosaic tools.",
+ "homepage": "https://capcap.skyrin.fun",
+ "repo_url": "https://github.com/realskyrin/capcap",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/16552732?v=4",
+ "icon_url": "https://github.com/realskyrin.png?size=200",
+ "stars": 1145,
+ "forks": 98,
+ "watchers": 4,
+ "open_issues": 38,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "annotation",
+  "appkit",
+  "color-picker",
+  "image-editor",
+  "image-upload",
+  "macos",
+  "menu-bar",
+  "menu-bar-app",
+  "ocr",
+  "open-source",
+  "productivity",
+  "screen-capture",
+  "screen-capturekit",
+  "screen-recording",
+  "screenshot",
+  "screenshot-tool",
+  "scrolling-screenshot",
+  "swift",
+  "translation"
+ ],
+ "tags": [
+  "annotation",
+  "appkit",
+  "color-picker",
+  "image-editor",
+  "image-upload",
+  "macos",
+  "menu-bar",
+  "menu-bar-app",
+  "ocr",
+  "open-source",
+  "productivity",
+  "screen-capture",
+  "screen-capturekit",
+  "screen-recording",
+  "screenshot",
+  "screenshot-tool",
+  "scrolling-screenshot",
+  "swift",
+  "translation"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-03-19T02:00:12Z",
+ "updated_at": "2026-12-01T21:00:20Z",
+ "pushed_at": "2026-11-30T16:38:28Z",
+ "releases": [
+  {
+   "tag": "release-v1.7.27",
+   "name": "v1.7.27",
+   "published_at": "2026-11-24T08:36:06Z",
+   "created_at": "2026-11-24T08:26:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.27",
+   "body": "### Added - Add continuous scrolling and ScrollSnap-based stitching and recovery for long screenshots (87429f5, b34e5dd) ### Fixed - Fix automatic scrolling stutter, premature stops, page-bottom overscroll, and frame sampling pauses (8baf123, fc35f1d) - Restore keyboard response after completing a scrolling screenshot (650f740) ### Changed - Update the long screenshot toolbar icon (b8b43c4) - Document the scroll matcher and ScrollSnap source (62f637d)",
+   "assets": [
+    {
+     "name": "capcap-1.7.27-macos.dmg",
+     "size": 9047279,
+     "downloads": 355,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.27-macos.dmg.sha256",
+     "size": 90,
+     "downloads": 21,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.27-macos.zip",
+     "size": 7414191,
+     "downloads": 524,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capcap-1.7.27-macos.zip.sha256",
+     "size": 90,
+     "downloads": 228,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.26",
+   "name": "v1.7.26",
+   "published_at": "2026-11-23T08:35:22Z",
+   "created_at": "2026-11-23T08:24:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.26",
+   "body": "### Added - Add configurable custom HTTP image hosting (b40450e) - Add adjustable Spotlight background brightness (fe8d2c1) ### Fixed - Detect system app panels and protect popup captures (4d3f990) - End the Command double-tap shortcut after switching apps (6b39340) - Keep scrolling screenshots stitching past videos (4911502) - Preserve the original-quality clipboard PNG in history (348d9f9) - Restore source-app focus without raising its other windows (1fafcdc) ### Changed - Localize the automatic translation language (bc8588d) - Stop tracking generated promotional assets under `output/` (79e988f)",
+   "assets": [
+    {
+     "name": "capcap-1.7.26-macos.dmg",
+     "size": 7950226,
+     "downloads": 82,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.26/capcap-1.7.26-macos.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.26-macos.dmg.sha256",
+     "size": 90,
+     "downloads": 2,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.26/capcap-1.7.26-macos.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.26-macos.zip",
+     "size": 7368973,
+     "downloads": 184,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.26/capcap-1.7.26-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capcap-1.7.26-macos.zip.sha256",
+     "size": 90,
+     "downloads": 52,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.26/capcap-1.7.26-macos.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.25",
+   "name": "v1.7.25",
+   "published_at": "2026-11-09T04:39:35Z",
+   "created_at": "2026-11-09T04:31:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.25",
+   "body": "### Changed - Resolve SwiftPM product paths when assembling release bundles (bf574bb)",
+   "assets": [
+    {
+     "name": "capcap-1.7.25-macos.dmg",
+     "size": 7810164,
+     "downloads": 527,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.25/capcap-1.7.25-macos.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.25-macos.dmg.sha256",
+     "size": 90,
+     "downloads": 22,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.25/capcap-1.7.25-macos.dmg.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "capcap-1.7.25-macos.zip",
+     "size": 7238507,
+     "downloads": 647,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.25/capcap-1.7.25-macos.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "capcap-1.7.25-macos.zip.sha256",
+     "size": 90,
+     "downloads": 307,
+     "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.25/capcap-1.7.25-macos.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.23",
+   "name": "v1.7.23",
+   "published_at": "2026-10-30T05:05:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.23",
+   "assets": [
+    "capcap-1.7.23-macos.dmg",
+    "capcap-1.7.23-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.22",
+   "name": "v1.7.22",
+   "published_at": "2026-10-16T09:37:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.22",
+   "assets": [
+    "capcap-1.7.22-macos.dmg",
+    "capcap-1.7.22-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.21",
+   "name": "v1.7.21",
+   "published_at": "2026-10-15T13:04:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.21",
+   "assets": [
+    "capcap-1.7.21-macos.dmg",
+    "capcap-1.7.21-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.20",
+   "name": "v1.7.20",
+   "published_at": "2026-10-15T07:06:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.20",
+   "assets": [
+    "capcap-1.7.20-macos.dmg",
+    "capcap-1.7.20-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.19",
+   "name": "v1.7.19",
+   "published_at": "2026-10-11T03:37:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.19",
+   "assets": [
+    "capcap-1.7.19-macos.dmg",
+    "capcap-1.7.19-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.17",
+   "name": "v1.7.17",
+   "published_at": "2026-09-28T13:21:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.17",
+   "assets": [
+    "capcap-1.7.17-macos.dmg",
+    "capcap-1.7.17-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.16",
+   "name": "v1.7.16",
+   "published_at": "2026-09-20T23:34:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.16",
+   "assets": [
+    "capcap-1.7.16-macos.dmg",
+    "capcap-1.7.16-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.15",
+   "name": "v1.7.15",
+   "published_at": "2026-09-18T04:02:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.15",
+   "assets": [
+    "capcap-1.7.15-macos.dmg",
+    "capcap-1.7.15-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.14",
+   "name": "v1.7.14",
+   "published_at": "2026-09-15T07:37:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.14",
+   "assets": [
+    "capcap-1.7.14-macos.dmg",
+    "capcap-1.7.14-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.13",
+   "name": "v1.7.13",
+   "published_at": "2026-09-08T14:49:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.13",
+   "assets": [
+    "capcap-1.7.13-macos.dmg",
+    "capcap-1.7.13-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.12",
+   "name": "v1.7.12",
+   "published_at": "2026-09-05T05:22:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.12",
+   "assets": [
+    "capcap-1.7.12-macos.dmg",
+    "capcap-1.7.12-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.11",
+   "name": "v1.7.11",
+   "published_at": "2026-08-30T12:01:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.11",
+   "assets": [
+    "capcap-1.7.11-macos.dmg",
+    "capcap-1.7.11-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.10",
+   "name": "v1.7.10",
+   "published_at": "2026-08-29T07:01:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.10",
+   "assets": [
+    "capcap-1.7.10-macos.dmg",
+    "capcap-1.7.10-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.9",
+   "name": "v1.7.9",
+   "published_at": "2026-08-22T11:28:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.9",
+   "assets": [
+    "capcap-1.7.9-macos.dmg",
+    "capcap-1.7.9-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.8",
+   "name": "v1.7.8",
+   "published_at": "2026-08-21T06:41:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.8",
+   "assets": [
+    "capcap-1.7.8-macos.dmg",
+    "capcap-1.7.8-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.7",
+   "name": "v1.7.7",
+   "published_at": "2026-08-21T00:10:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.7",
+   "assets": [
+    "capcap-1.7.7-macos.dmg",
+    "capcap-1.7.7-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.6",
+   "name": "v1.7.6",
+   "published_at": "2026-08-12T23:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.6",
+   "assets": [
+    "capcap-1.7.6-macos.dmg",
+    "capcap-1.7.6-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.5",
+   "name": "v1.7.5",
+   "published_at": "2026-08-10T13:15:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.5",
+   "assets": [
+    "capcap-1.7.5-macos.dmg",
+    "capcap-1.7.5-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.4",
+   "name": "v1.7.4",
+   "published_at": "2026-08-07T12:33:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.4",
+   "assets": [
+    "capcap-1.7.4-macos.dmg",
+    "capcap-1.7.4-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.3",
+   "name": "v1.7.3",
+   "published_at": "2026-08-04T08:21:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.3",
+   "assets": [
+    "capcap-1.7.3-macos.dmg",
+    "capcap-1.7.3-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.7.1",
+   "name": "v1.7.1",
+   "published_at": "2026-08-03T11:59:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.7.1",
+   "assets": [
+    "capcap-1.7.1-macos.dmg",
+    "capcap-1.7.1-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.22",
+   "name": "v1.6.22",
+   "published_at": "2026-08-01T09:04:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.22",
+   "assets": [
+    "capcap-1.6.22-macos.dmg",
+    "capcap-1.6.22-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.21",
+   "name": "v1.6.21",
+   "published_at": "2026-08-01T04:05:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.21",
+   "assets": [
+    "capcap-1.6.21-macos.dmg",
+    "capcap-1.6.21-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.20",
+   "name": "v1.6.20",
+   "published_at": "2026-07-31T09:36:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.20",
+   "assets": [
+    "capcap-1.6.20-macos.dmg",
+    "capcap-1.6.20-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.19",
+   "name": "v1.6.19",
+   "published_at": "2026-07-30T03:34:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.19",
+   "assets": [
+    "capcap-1.6.19-macos.dmg",
+    "capcap-1.6.19-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.18",
+   "name": "v1.6.18",
+   "published_at": "2026-07-29T02:11:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.18",
+   "assets": [
+    "capcap-1.6.18-macos.dmg",
+    "capcap-1.6.18-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "release-v1.6.17",
+   "name": "v1.6.17",
+   "published_at": "2026-07-26T08:45:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/realskyrin/capcap/releases/tag/release-v1.6.17",
+   "assets": [
+    "capcap-1.6.17-macos.dmg",
+    "capcap-1.6.17-macos.zip"
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-07-26T08:45:27Z",
+ "assets_count": 60,
+ "total_downloads": 11837,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-24T08:36:06Z",
+ "latest_release": {
+  "tag": "release-v1.7.27",
+  "name": "v1.7.27",
+  "published_at": "2026-11-24T08:36:06Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "capcap-1.7.27-macos.dmg",
+    "size": 9047279,
+    "downloads": 355,
+    "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "capcap-1.7.27-macos.dmg.sha256",
+    "size": 90,
+    "downloads": 21,
+    "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.dmg.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "capcap-1.7.27-macos.zip",
+    "size": 7414191,
+    "downloads": 524,
+    "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "capcap-1.7.27-macos.zip.sha256",
+    "size": 90,
+    "downloads": 228,
+    "url": "https://github.com/realskyrin/capcap/releases/download/release-v1.7.27/capcap-1.7.27-macos.zip.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}

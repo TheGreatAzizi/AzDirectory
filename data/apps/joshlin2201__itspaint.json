@@ -1,0 +1,696 @@
+{
+ "slug": "joshlin2201-itspaint",
+ "id": "joshlin2201/itspaint",
+ "name": "itspaint",
+ "repo_name": "itspaint",
+ "owner": "joshlin2201",
+ "description": "MS Paint for the Mac. Mark up screenshots or paint from scratch. The drawing engine ships as PaintKit, a UI-free Swift package with no dependencies that supports macOS 12 and iOS 15 and later.",
+ "homepage": "https://itspaintmac.com/",
+ "repo_url": "https://github.com/joshlin2201/itspaint",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/171561901?v=4",
+ "icon_url": "https://github.com/joshlin2201.png?size=200",
+ "stars": 76,
+ "forks": 7,
+ "watchers": 3,
+ "open_issues": 11,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "appkit",
+  "drawing",
+  "good-first-issue",
+  "help-wanted",
+  "image-editor",
+  "image-processing",
+  "ios",
+  "mac-app",
+  "macos",
+  "markup",
+  "ms-paint",
+  "mspaint",
+  "paint",
+  "paint-app",
+  "pixel-art",
+  "screenshot-annotation",
+  "swift",
+  "swift-package",
+  "swift-package-manager",
+  "swiftpm"
+ ],
+ "tags": [
+  "appkit",
+  "drawing",
+  "good-first-issue",
+  "help-wanted",
+  "image-editor",
+  "image-processing",
+  "ios",
+  "mac-app",
+  "macos",
+  "markup",
+  "ms-paint",
+  "mspaint",
+  "paint",
+  "paint-app",
+  "pixel-art",
+  "screenshot-annotation",
+  "swift",
+  "swift-package",
+  "swift-package-manager",
+  "swiftpm"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-07-29T06:11:12Z",
+ "updated_at": "2026-11-29T00:42:26Z",
+ "pushed_at": "2026-11-25T01:45:05Z",
+ "releases": [
+  {
+   "tag": "v0.25.0",
+   "name": "ItsPaint 0.25.0",
+   "published_at": "2026-11-24T08:00:22Z",
+   "created_at": "2026-11-24T07:30:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.25.0",
+   "body": "ItsPaint `0.25.0` for macOS 14 or later. Built from `v0.25.0` by GitHub Actions. ## Install 1. Download the `.dmg`, open it, drag **ItsPaint** to Applications. 2. Open it. The build is signed with a Developer ID and notarised by Apple, so Gatekeeper lets it through with no extra steps. Verify your download against `checksums.txt`. Full notes are in [CHANGELOG.md](https://github.com/joshlin2201/itspaint/blob/v0.25.0/CHANGELOG.md). It ships often while it is in beta, so **Watch ▸ Custom ▸ Releases** is the quietest way to hear about the next build. ## What's Changed * docs: TESTING.md opens with 596 tests, not 561 by @joshlin2201 in https://github.com/joshlin2201/itspaint/pull/59 * Notarise with the App Store Connect API key by @joshlin2201 in https://github.com/joshlin2201/itspaint/pull/58 * docs: 3.75 MB and from: 0.24.0, after the release by @joshlin2201 in https://github.com/joshlin2201/itspaint/pull/60 * README: say what CI and the tests check, and drop the SPI data-race line by @joshlin2201 in https://github.com/joshlin2201/itspaint/pull/61 * Give Print something to print, so Cmd-P stops freezing the app by @bill-p811 in https://github.com/joshlin2201/itspaint/pull/65 * Stop f…",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 172,
+     "downloads": 5,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.25.0.dmg",
+     "size": 3794468,
+     "downloads": 215,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/ItsPaint-0.25.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.25.0.zip",
+     "size": 3230782,
+     "downloads": 5,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/ItsPaint-0.25.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.24.0",
+   "name": "ItsPaint 0.24.0",
+   "published_at": "2026-10-14T01:23:11Z",
+   "created_at": "2026-10-13T19:04:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.24.0",
+   "body": "ItsPaint `0.24.0` for macOS 14 or later. Built from `v0.24.0` by GitHub Actions. ## What's new - **Text stays editable.** Click a text box with the Text tool, or double-click it with the Select tool, and it opens again with the caret where you clicked. Highlight a word to retype it or give it its own font, size, colour, bold, italic or underline. ⌘T opens the Fonts panel. - **Saved as `.itspaint`, it's still editable next time.** PNG, JPEG and the other image formats flatten it, as before. Painting over a box turns that box into pixels and leaves the others editable, and ⌘Z brings it back. ## Install 1. Download the `.dmg`, open it, drag **ItsPaint** to Applications. 2. Open it. The build is signed with a Developer ID and notarised by Apple, so Gatekeeper lets it through with no extra steps. Verify your download against `checksums.txt`. Full notes are in [CHANGELOG.md](https://github.com/joshlin2201/itspaint/blob/v0.24.0/CHANGELOG.md). It ships often while it is in beta, so **Watch ▸ Custom ▸ Releases** is the quietest way to hear about the next build. ## What's Changed * docs: 3.54 MB and from: 0.23.0, after the release by @joshlin2201 in https://github.com/joshlin2201/itspaint/p…",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 172,
+     "downloads": 13,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.24.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.24.0.dmg",
+     "size": 3752821,
+     "downloads": 248,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.24.0/ItsPaint-0.24.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.24.0.zip",
+     "size": 3200009,
+     "downloads": 15,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.24.0/ItsPaint-0.24.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.23.0",
+   "name": "ItsPaint 0.23.0",
+   "published_at": "2026-09-25T08:20:57Z",
+   "created_at": "2026-09-25T08:10:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.23.0",
+   "body": "ItsPaint `0.23.0` for macOS 14 or later. Built from `v0.23.0` by GitHub Actions. ## What's new - **Take a screenshot straight into ItsPaint.** File ▸ New from Screenshot, the Dock menu, or ⌃⌥⌘4 from any app once it's switched on in Settings brings up the macOS crosshair. Drag a region or press Space for a window, and the shot opens ready to mark up. macOS asks for Screen Recording the first time. - **Faster on big images.** Drawing no longer copies the whole picture every stroke, pinch zoom stays smooth, a pasted image resizes instantly until you let go, a long smooth line previews in about 2 ms instead of 30, and Remove Background is about six times quicker. - **Fixes.** A paste still floating is saved with the document instead of lost on close. ⌘I is Italic again while typing. A large default canvas size no longer stops the app at launch. An unfinished polygon no longer swallows the next command, and ⌘Z reaches every step. ## Install 1. Download the `.dmg`, open it, drag **ItsPaint** to Applications. 2. Open it. The build is signed with a Developer ID and notarised by Apple, so Gatekeeper lets it through with no extra steps. Verify your download against `checksums.txt`. Full not…",
+   "assets": [
+    {
+     "name": "checksums.txt",
+     "size": 172,
+     "downloads": 6,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.23.0/checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.23.0.dmg",
+     "size": 3541408,
+     "downloads": 78,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.23.0/ItsPaint-0.23.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ItsPaint-0.23.0.zip",
+     "size": 3000384,
+     "downloads": 6,
+     "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.23.0/ItsPaint-0.23.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.22.0",
+   "name": "ItsPaint 0.22.0",
+   "published_at": "2026-09-21T00:49:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.22.0",
+   "assets": [
+    "ItsPaint-0.22.0.dmg",
+    "ItsPaint-0.22.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.21.0",
+   "name": "ItsPaint 0.21.0",
+   "published_at": "2026-09-04T11:44:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.21.0",
+   "assets": [
+    "ItsPaint-0.21.0.dmg",
+    "ItsPaint-0.21.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.20.0",
+   "name": "ItsPaint 0.20.0",
+   "published_at": "2026-09-01T23:19:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.20.0",
+   "assets": [
+    "ItsPaint-0.20.0.dmg",
+    "ItsPaint-0.20.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.19.0",
+   "name": "ItsPaint 0.19.0",
+   "published_at": "2026-08-26T08:08:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.19.0",
+   "assets": [
+    "ItsPaint-0.19.0.dmg",
+    "ItsPaint-0.19.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.18.0",
+   "name": "ItsPaint 0.18.0",
+   "published_at": "2026-08-26T05:41:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.18.0",
+   "assets": [
+    "ItsPaint-0.18.0.dmg",
+    "ItsPaint-0.18.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.17.0",
+   "name": "ItsPaint 0.17.0",
+   "published_at": "2026-08-22T09:42:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.17.0",
+   "assets": [
+    "ItsPaint-0.17.0.dmg",
+    "ItsPaint-0.17.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.16.4",
+   "name": "ItsPaint 0.16.4",
+   "published_at": "2026-08-21T12:13:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.16.4",
+   "assets": [
+    "ItsPaint-0.16.4.dmg",
+    "ItsPaint-0.16.4.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.16.3",
+   "name": "ItsPaint 0.16.3",
+   "published_at": "2026-08-14T00:39:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.16.3",
+   "assets": [
+    "ItsPaint-0.16.3.dmg",
+    "ItsPaint-0.16.3.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.16.1",
+   "name": "ItsPaint 0.16.1",
+   "published_at": "2026-08-13T10:03:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.16.1",
+   "assets": [
+    "ItsPaint-0.16.1.dmg",
+    "ItsPaint-0.16.1.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.16.0",
+   "name": "ItsPaint 0.16.0",
+   "published_at": "2026-08-13T05:58:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.16.0",
+   "assets": [
+    "ItsPaint-0.16.0.dmg",
+    "ItsPaint-0.16.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.15.1",
+   "name": "ItsPaint 0.15.1",
+   "published_at": "2026-08-12T23:05:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.15.1",
+   "assets": [
+    "ItsPaint-0.15.1.dmg",
+    "ItsPaint-0.15.1.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.15.0",
+   "name": "ItsPaint 0.15.0",
+   "published_at": "2026-08-12T22:42:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.15.0",
+   "assets": [
+    "ItsPaint-0.15.0.dmg",
+    "ItsPaint-0.15.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.14.1",
+   "name": "ItsPaint 0.14.1",
+   "published_at": "2026-08-11T18:23:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.14.1",
+   "assets": [
+    "ItsPaint-0.14.1.dmg",
+    "ItsPaint-0.14.1.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.13.1",
+   "name": "ItsPaint 0.13.1",
+   "published_at": "2026-08-08T13:46:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.13.1",
+   "assets": [
+    "ItsPaint-0.13.1.dmg",
+    "ItsPaint-0.13.1.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.13.0",
+   "name": "ItsPaint 0.13.0",
+   "published_at": "2026-08-08T03:28:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.13.0",
+   "assets": [
+    "ItsPaint-0.13.0.dmg",
+    "ItsPaint-0.13.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.12.0",
+   "name": "ItsPaint 0.12.0",
+   "published_at": "2026-08-06T20:29:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.12.0",
+   "assets": [
+    "ItsPaint-0.12.0.dmg",
+    "ItsPaint-0.12.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.11.0",
+   "name": "ItsPaint 0.11.0",
+   "published_at": "2026-07-30T01:42:49Z",
+   "prerelease": true,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.11.0",
+   "assets": [
+    "ItsPaint-0.11.0.dmg",
+    "ItsPaint-0.11.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "ItsPaint 0.10.0",
+   "published_at": "2026-07-29T07:30:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/joshlin2201/itspaint/releases/tag/v0.10.0",
+   "assets": [
+    "ItsPaint-0.10.0.dmg",
+    "ItsPaint-0.10.0.zip"
+   ],
+   "platforms": [
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "dmg",
+    "zip"
+   ],
+   "asset_count": 2
+  }
+ ],
+ "releases_count": 21,
+ "first_release_at": "2026-07-29T07:30:33Z",
+ "assets_count": 42,
+ "total_downloads": 968,
+ "platforms": [
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-11-24T08:00:22Z",
+ "latest_release": {
+  "tag": "v0.25.0",
+  "name": "ItsPaint 0.25.0",
+  "published_at": "2026-11-24T08:00:22Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "checksums.txt",
+    "size": 172,
+    "downloads": 5,
+    "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ItsPaint-0.25.0.dmg",
+    "size": 3794468,
+    "downloads": 215,
+    "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/ItsPaint-0.25.0.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ItsPaint-0.25.0.zip",
+    "size": 3230782,
+    "downloads": 5,
+    "url": "https://github.com/joshlin2201/itspaint/releases/download/v0.25.0/ItsPaint-0.25.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ }
+}

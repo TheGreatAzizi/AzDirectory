@@ -1,0 +1,518 @@
+{
+ "slug": "jimmydaddy-react-native-image-marker",
+ "id": "JimmyDaddy/react-native-image-marker",
+ "name": "react-native-image-marker",
+ "repo_name": "react-native-image-marker",
+ "owner": "JimmyDaddy",
+ "description": "React Native image watermarking for iOS, Android, and Web — text, logos, tiled layers, batch Recipes, invisible traces, and an optional interaction editor.",
+ "homepage": "https://image-marker.corerobin.com",
+ "repo_url": "https://github.com/JimmyDaddy/react-native-image-marker",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/16460813?v=4",
+ "icon_url": "https://github.com/JimmyDaddy.png?size=200",
+ "stars": 369,
+ "forks": 119,
+ "watchers": 3,
+ "open_issues": 26,
+ "language": "TypeScript",
+ "license": "MIT",
+ "topics": [
+  "android",
+  "batch-processing",
+  "c2pa",
+  "expo",
+  "icon-watermark",
+  "image",
+  "image-editor",
+  "image-processing",
+  "invisible-watermark",
+  "ios",
+  "mark",
+  "photo",
+  "react-native",
+  "react-native-new-architecture",
+  "reactnative",
+  "text",
+  "typescript",
+  "watermark"
+ ],
+ "tags": [
+  "android",
+  "batch-processing",
+  "c2pa",
+  "expo",
+  "icon-watermark",
+  "image",
+  "image-editor",
+  "image-processing",
+  "invisible-watermark",
+  "ios",
+  "mark",
+  "photo",
+  "react-native",
+  "react-native-new-architecture",
+  "reactnative",
+  "text",
+  "typescript",
+  "watermark"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2017-03-04T16:33:14Z",
+ "updated_at": "2026-11-19T20:22:09Z",
+ "pushed_at": "2026-11-16T01:35:58Z",
+ "releases": [
+  {
+   "tag": "web-v0.1.0",
+   "name": "Web SDK 0.1.0",
+   "published_at": "2026-08-31T11:20:18Z",
+   "created_at": "2026-08-31T11:01:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/web-v0.1.0",
+   "body": "First standalone browser SDK release. - Install without React, React Native, Node native modules, or a Node sidecar. The only runtime dependency is `@image-marker/recipe`. - Public ESM/CJS entries: `@image-marker/web`, `/headless`, and `/editor-adapter`; bundled detector Worker at `/worker`. - Reuses the existing watermark, Recipe, locator, and editor algorithms. Legacy package names, peers, APIs, and native selection stay unchanged. - Adds scoped resource ownership, host execution injection, cancellation acknowledgement, and cleanup/isolation contracts. Synchronous DOM Canvas work still requires host isolation for immediate termination. - Includes File/Blob input, Recipe Blob output, headless editing/undo-redo, Web preview/export adapter, and a minimal Vite example. ```sh npm install @image-marker/web@0.1.0 ``` See [the Web SDK guide](https://image-marker.corerobin.com/guides/web-sdk/) and [the minimal example](https://github.com/JimmyDaddy/react-native-image-marker/tree/web-v0.1.0/examples/web-sdk). Verified with a real clean tarball consumer, strict TypeScript (`skipLibCheck: false`), CJS and ESM, Vite production build, restrictive CSP/offline Worker loading, and browser render…",
+   "assets": [
+    {
+     "name": "image-marker-web-0.1.0.tgz",
+     "size": 110486,
+     "downloads": 3,
+     "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/image-marker-web-0.1.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "web-v0.1.0-SHA256SUMS.txt",
+     "size": 93,
+     "downloads": 0,
+     "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/web-v0.1.0-SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "web-v0.1.0-verification.json",
+     "size": 3213,
+     "downloads": 0,
+     "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/web-v0.1.0-verification.json",
+     "kind": "checksum",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "Release 2.1.1",
+   "published_at": "2026-08-20T12:22:26Z",
+   "created_at": "2026-08-20T12:21:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.1.1",
+   "body": "Fix Android 16 KB page-size compatibility by emitting 0x4000-aligned native libraries for all supported ABIs and enforcing the alignment in CI. Fixes #409.",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "cli-v0.1.0",
+   "name": "CLI 0.1.0",
+   "published_at": "2026-07-30T13:41:10Z",
+   "created_at": "2026-07-30T12:55:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/cli-v0.1.0",
+   "body": "CLI 0.1.0 exposes the shared Image Marker toolchain to local workflows, CI, and content pipelines. Commands: - `image-marker init` - `image-marker validate` - `image-marker migrate` - `image-marker apply` / `render` - `image-marker batch` - `image-marker inspect` - `image-marker embed` / `detect` The CLI supports stdin/stdout, structured JSON output, atomic writes, stable exit codes, and delegates rendering to `@image-marker/node` with the shared Recipe v2 format.",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "node-v0.1.0",
+   "name": "Node Renderer 0.1.0",
+   "published_at": "2026-07-30T13:29:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/node-v0.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "editor-v0.3.0",
+   "name": "Editor 0.3.0",
+   "published_at": "2026-07-30T13:27:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/editor-v0.3.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "Core 2.1.0",
+   "published_at": "2026-07-30T13:23:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "recipe-v0.1.0",
+   "name": "Recipe 0.1.0",
+   "published_at": "2026-07-30T12:55:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/recipe-v0.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "editor-v0.1.0",
+   "name": "React Native Image Marker Editor 0.1.0",
+   "published_at": "2026-07-29T09:36:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/editor-v0.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "editor-v0.0.3",
+   "name": "Editor 0.0.3",
+   "published_at": "2026-07-29T03:09:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/editor-v0.0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "editor-v0.0.2",
+   "name": "Editor 0.0.2",
+   "published_at": "2026-07-28T16:30:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/editor-v0.0.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "editor-v0.0.1",
+   "name": "Editor 0.0.1",
+   "published_at": "2026-07-28T05:42:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/editor-v0.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "Core 2.0.0",
+   "published_at": "2026-07-28T05:28:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.0.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.0-rc.1",
+   "name": "Core 2.0.0 RC 1",
+   "published_at": "2026-07-28T05:25:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.0.0-rc.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.0-beta.1",
+   "name": "Core 2.0.0 Beta 1",
+   "published_at": "2026-07-28T05:23:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.0.0-beta.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.0-alpha.2",
+   "name": "Core 2.0.0 Alpha 2",
+   "published_at": "2026-07-28T05:21:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.0.0-alpha.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.0-alpha.1",
+   "name": "Core 2.0.0 Alpha 1",
+   "published_at": "2026-07-28T05:08:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v2.0.0-alpha.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.12.0",
+   "name": "v1.12.0",
+   "published_at": "2026-07-20T03:24:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.12.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.11.0",
+   "name": "v1.11.0",
+   "published_at": "2026-07-19T12:37:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.11.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.10.1",
+   "name": "v1.10.1",
+   "published_at": "2026-07-19T08:53:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.10.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "v1.10.0",
+   "published_at": "2026-07-19T02:33:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.10.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "v1.9.0",
+   "published_at": "2026-07-18T18:51:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.9.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "Release 1.8.0",
+   "published_at": "2026-07-18T16:17:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.8.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "Release 1.7.0",
+   "published_at": "2026-07-18T11:29:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.7.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "Release 1.6.0",
+   "published_at": "2026-07-18T05:53:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.6.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "Release 1.5.0",
+   "published_at": "2026-07-18T01:18:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.5.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.4.3",
+   "name": "Release 1.4.3",
+   "published_at": "2026-07-14T14:18:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.4.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.4.2",
+   "name": "Release 1.4.2",
+   "published_at": "2026-07-11T07:32:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.4.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.4.1",
+   "name": "v1.4.1",
+   "published_at": "2026-07-01T09:52:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.4.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.4.0",
+   "name": "v1.4.0",
+   "published_at": "2026-07-01T07:05:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.4.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.3.0",
+   "name": "v1.3.0",
+   "published_at": "2026-07-01T02:15:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/tag/v1.3.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2026-07-01T02:15:54Z",
+ "assets_count": 1,
+ "total_downloads": 3,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tgz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tgz"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2026-08-31T11:20:18Z",
+ "latest_release": {
+  "tag": "web-v0.1.0",
+  "name": "Web SDK 0.1.0",
+  "published_at": "2026-08-31T11:20:18Z",
+  "prerelease": false,
+  "url": "",
+  "assets": [
+   {
+    "name": "image-marker-web-0.1.0.tgz",
+    "size": 110486,
+    "downloads": 3,
+    "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/image-marker-web-0.1.0.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "web-v0.1.0-SHA256SUMS.txt",
+    "size": 93,
+    "downloads": 0,
+    "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/web-v0.1.0-SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "web-v0.1.0-verification.json",
+    "size": 3213,
+    "downloads": 0,
+    "url": "https://github.com/JimmyDaddy/react-native-image-marker/releases/download/web-v0.1.0/web-v0.1.0-verification.json",
+    "kind": "checksum",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ }
+}
