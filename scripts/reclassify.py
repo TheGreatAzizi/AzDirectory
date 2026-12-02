@@ -23,12 +23,9 @@ from azdir.catalog import (  # noqa: E402
     FULL_ASSET_RELEASES,
     compact_record,
     data_file_name,
-    pretty_name,
-    trim_release,
 )
 from azdir.classify import (  # noqa: E402
     PLATFORM_LABELS,
-    KIND_SCRIPT,
     classify_asset,
 )
 from azdir.config import APPS_DATA_DIR, CATALOG_FILE, CATEGORIES_FILE, META_FILE, SEEDS_FILE, STATS_FILE  # noqa: E402
@@ -75,15 +72,18 @@ def asset_summary(names: list[str], context: str) -> dict[str, Any]:
     return {"platforms": platforms, "formats": formats, "asset_count": len(formats)}
 
 
-def sums_from_releases(releases: list[dict[str, Any]]) -> tuple[int, int]:
+def stored_binary_sums(releases: list[dict[str, Any]]) -> tuple[int, int]:
     """(binary assets, downloads) that the stored asset dictionaries provide.
 
     Releases older than ``FULL_ASSET_RELEASES`` only keep file names, so their
-    counters cannot be recomputed - they are carried over unchanged.
+    counters cannot be recomputed - they are carried over unchanged.  The
+    difference between the old account and these sums is exactly the part of
+    the record that used to live in trimmed releases, which still has to be
+    preserved.
     """
     binary = 0
     downloads = 0
-    for release in releases[:FULL_ASSET_RELEASES]:
+    for release in releases:
         for asset in release.get("assets", []):
             if isinstance(asset, dict) and asset.get("is_binary"):
                 binary += 1
@@ -171,16 +171,21 @@ def reclassify_record(record: dict[str, Any], original: dict[str, Any] | None = 
                         platform_arches[platform].append(arch)
 
     record["assets_count"] = binary_count + trimmed_binary
-    # Trimmed releases keep no download counters, so their contribution is
-    # carried over from the previous record: only the newest releases are
-    # recomputed, and a rule change can only ever add binaries there.
-    before_full_binary, before_full_downloads = sums_from_releases(original.get("releases", []))
-    previous_total = int(original.get("total_downloads") or 0)
-    previous_count = int(original.get("assets_count") or 0)
-    previous_trimmed_assets = max(0, previous_count - before_full_binary)
-    previous_trimmed_downloads = max(0, previous_total - before_full_downloads)
-    record["assets_count"] = binary_count + max(trimmed_binary, previous_trimmed_assets)
-    record["total_downloads"] = total_downloads + previous_trimmed_downloads
+    # Downloads can only be recounted for the releases that still store their
+    # asset dictionaries.  Trimmed releases (file names only) contributed a
+    # number the scan computed from the full release list, so that part is
+    # carried over - but only when the record actually has trimmed releases,
+    # otherwise every stored asset is already counted twice.
+    trimmed_releases = any(
+        release.get("assets") and not isinstance(release["assets"][0], dict)
+        for release in ordered
+    )
+    if trimmed_releases:
+        _before_binary, before_downloads = stored_binary_sums(original.get("releases", []))
+        carried = max(0, int(original.get("total_downloads") or 0) - before_downloads)
+    else:
+        carried = 0
+    record["total_downloads"] = total_downloads + carried
     record["platforms"] = sorted(platforms, key=lambda p: list(PLATFORM_LABELS).index(p) if p in PLATFORM_LABELS else 99)
     record["formats"] = sorted(formats)
     record["arches"] = sorted(arches)
