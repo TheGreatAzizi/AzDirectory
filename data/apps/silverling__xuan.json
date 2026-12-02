@@ -1,0 +1,946 @@
+{
+ "slug": "silverling-xuan",
+ "id": "silverling/xuan",
+ "name": "xuan",
+ "repo_name": "xuan",
+ "owner": "silverling",
+ "description": "An image editor for Linux and Windows, inspired by Compositor and ported from it.",
+ "homepage": "",
+ "repo_url": "https://github.com/silverling/xuan",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/36693973?v=4",
+ "icon_url": "https://github.com/silverling.png?size=200",
+ "stars": 83,
+ "forks": 5,
+ "watchers": 2,
+ "open_issues": 3,
+ "language": "Rust",
+ "license": "MIT",
+ "topics": [
+  "egui",
+  "image-editor",
+  "linux",
+  "photoshop",
+  "rust",
+  "wayland",
+  "wgpu",
+  "windows"
+ ],
+ "tags": [
+  "egui",
+  "image-editor",
+  "linux",
+  "photoshop",
+  "rust",
+  "wayland",
+  "wgpu",
+  "windows"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2026-09-19T16:20:22Z",
+ "updated_at": "2026-11-28T10:59:23Z",
+ "pushed_at": "2026-09-30T09:57:36Z",
+ "releases_count": 7,
+ "assets_count": 31,
+ "total_downloads": 616,
+ "platforms": [
+  "windows",
+  "linux"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.3.0",
+  "name": "v0.3.0",
+  "published_at": "2026-09-30T10:23:07Z",
+  "prerelease": false,
+  "url": "https://github.com/silverling/xuan/releases/tag/v0.3.0",
+  "assets": [
+   {
+    "name": "xuan-0.3.0-linux-x86_64.deb",
+    "size": 12112120,
+    "downloads": 26,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-linux-x86_64.deb.sha256",
+    "size": 94,
+    "downloads": 6,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.deb.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-linux-x86_64.rpm",
+    "size": 16799395,
+    "downloads": 11,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-linux-x86_64.rpm.sha256",
+    "size": 94,
+    "downloads": 0,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.rpm.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-linux-x86_64.tar.gz",
+    "size": 16875756,
+    "downloads": 97,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "xuan-0.3.0-linux-x86_64.tar.gz.sha256",
+    "size": 97,
+    "downloads": 1,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.tar.gz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-source.tar.gz",
+    "size": 10912233,
+    "downloads": 16,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-source.tar.gz",
+    "kind": "source",
+    "format": "tar.gz",
+    "platforms": [
+     "source"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "source archive"
+    ]
+   },
+   {
+    "name": "xuan-0.3.0-source.tar.gz.sha256",
+    "size": 91,
+    "downloads": 9,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-source.tar.gz.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-windows-x86_64.zip",
+    "size": 13932960,
+    "downloads": 215,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-windows-x86_64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "xuan-0.3.0-windows-x86_64.zip.sha256",
+    "size": 96,
+    "downloads": 55,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-windows-x86_64.zip.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-x86_64.AppImage",
+    "size": 19147256,
+    "downloads": 78,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "xuan-0.3.0-x86_64.AppImage.sha256",
+    "size": 93,
+    "downloads": 20,
+    "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-x86_64.AppImage.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-09-19T18:00:09Z",
+ "last_release_at": "2026-09-30T10:23:07Z",
+ "releases": [
+  {
+   "tag": "v0.3.0",
+   "name": "v0.3.0",
+   "published_at": "2026-09-30T10:23:07Z",
+   "created_at": "2026-09-30T09:57:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.3.0",
+   "body": "### &nbsp;&nbsp;&nbsp;🚀 Features - Add Chinese support and language settings &nbsp;-&nbsp; by @silverling [<samp>(d6b81)</samp>](https://github.com/silverling/xuan/commit/d6b8103) - Add RAW negative conversion workflow &nbsp;-&nbsp; by @silverling [<samp>(7448c)</samp>](https://github.com/silverling/xuan/commit/7448c9f) - **raw**: - Support Fujifilm RAF and Sony ARW &nbsp;-&nbsp; by @silverling [<samp>(28a3b)</samp>](https://github.com/silverling/xuan/commit/28a3b24) - Add quarter-turn rotation in Develop &nbsp;-&nbsp; by @silverling [<samp>(5e5d0)</samp>](https://github.com/silverling/xuan/commit/5e5d085) ### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes - **ci**: Verify stored AppImage permissions &nbsp;-&nbsp; by @silverling [<samp>(5bbab)</samp>](https://github.com/silverling/xuan/commit/5bbab4c) ##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/silverling/xuan/compare/v0.2.3...v0.3.0)",
+   "assets": [
+    {
+     "name": "xuan-0.3.0-linux-x86_64.deb",
+     "size": 12112120,
+     "downloads": 26,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-linux-x86_64.deb.sha256",
+     "size": 94,
+     "downloads": 6,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-linux-x86_64.rpm",
+     "size": 16799395,
+     "downloads": 11,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-linux-x86_64.rpm.sha256",
+     "size": 94,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-linux-x86_64.tar.gz",
+     "size": 16875756,
+     "downloads": 97,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.3.0-linux-x86_64.tar.gz.sha256",
+     "size": 97,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-linux-x86_64.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-source.tar.gz",
+     "size": 10912233,
+     "downloads": 16,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-source.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "xuan-0.3.0-source.tar.gz.sha256",
+     "size": 91,
+     "downloads": 9,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-source.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-windows-x86_64.zip",
+     "size": 13932960,
+     "downloads": 215,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.3.0-windows-x86_64.zip.sha256",
+     "size": 96,
+     "downloads": 55,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-windows-x86_64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-x86_64.AppImage",
+     "size": 19147256,
+     "downloads": 78,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.3.0-x86_64.AppImage.sha256",
+     "size": 93,
+     "downloads": 20,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.3.0/xuan-0.3.0-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.2.3",
+   "name": "v0.2.3",
+   "published_at": "2026-09-28T12:45:59Z",
+   "created_at": "2026-09-28T12:18:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.2.3",
+   "body": "### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes - **gpu**: Clear compositor textures reliably on older Mesa &nbsp;-&nbsp; by @silverling [<samp>(ba8e4)</samp>](https://github.com/silverling/xuan/commit/ba8e421) - **packaging**: Support older glibc in Linux releases &nbsp;-&nbsp; by @silverling [<samp>(12a3f)</samp>](https://github.com/silverling/xuan/commit/12a3f5c) ##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/silverling/xuan/compare/v0.2.2...v0.2.3)",
+   "assets": [
+    {
+     "name": "xuan-0.2.3-linux-x86_64.deb",
+     "size": 10406060,
+     "downloads": 3,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-linux-x86_64.deb.sha256",
+     "size": 94,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-linux-x86_64.rpm",
+     "size": 14536389,
+     "downloads": 3,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-linux-x86_64.rpm.sha256",
+     "size": 94,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-linux-x86_64.tar.gz",
+     "size": 14601030,
+     "downloads": 7,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.2.3-linux-x86_64.tar.gz.sha256",
+     "size": 97,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-linux-x86_64.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-source.tar.gz",
+     "size": 8747230,
+     "downloads": 9,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-source.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "xuan-0.2.3-source.tar.gz.sha256",
+     "size": 91,
+     "downloads": 7,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-source.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-windows-x86_64.zip",
+     "size": 11657564,
+     "downloads": 20,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.2.3-windows-x86_64.zip.sha256",
+     "size": 96,
+     "downloads": 3,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-windows-x86_64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-x86_64.AppImage",
+     "size": 17033720,
+     "downloads": 15,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.3-x86_64.AppImage.sha256",
+     "size": 93,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.3/xuan-0.2.3-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "v0.2.2",
+   "published_at": "2026-09-23T17:30:05Z",
+   "created_at": "2026-09-23T17:01:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.2.2",
+   "body": "### &nbsp;&nbsp;&nbsp;🚀 Features - Add filter layer button to layer panel footer &nbsp;-&nbsp; by @silverling [<samp>(b8063)</samp>](https://github.com/silverling/xuan/commit/b80636f) - **raw**: Add Canon CR2 CR3 and CRW support &nbsp;-&nbsp; by @silverling [<samp>(992b1)</samp>](https://github.com/silverling/xuan/commit/992b19b) - **ui**: Use SVG icons for tools and layer controls &nbsp;-&nbsp; by @silverling [<samp>(fc616)</samp>](https://github.com/silverling/xuan/commit/fc61654) ### &nbsp;&nbsp;&nbsp;🐞 Bug Fixes - Keep status bar zoom label at a fixed width &nbsp;-&nbsp; by @silverling [<samp>(6ccfb)</samp>](https://github.com/silverling/xuan/commit/6ccfb40) - **canvas**: Align pixel grid with full-resolution previews &nbsp;-&nbsp; by @silverling [<samp>(4cc8c)</samp>](https://github.com/silverling/xuan/commit/4cc8c9c) - **raw**: Improve comparison pan and zoom gestures &nbsp;-&nbsp; by @silverling [<samp>(4e344)</samp>](https://github.com/silverling/xuan/commit/4e34416) - **ui**: Remove redundant layer thumbnail border &nbsp;-&nbsp; by @silverling [<samp>(18757)</samp>](https://github.com/silverling/xuan/commit/18757fd) ### &nbsp;&nbsp;&nbsp;🏎 Performance - **filters**: Keep…",
+   "assets": [
+    {
+     "name": "xuan-0.2.2-linux-x86_64.AppImage",
+     "size": 15501816,
+     "downloads": 17,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.AppImage.sha256",
+     "size": 99,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.deb",
+     "size": 10405912,
+     "downloads": 2,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.deb.sha256",
+     "size": 94,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.rpm",
+     "size": 14535713,
+     "downloads": 5,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.rpm.sha256",
+     "size": 94,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.rpm.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.tar.gz",
+     "size": 14599230,
+     "downloads": 13,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.2.2-linux-x86_64.tar.gz.sha256",
+     "size": 97,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-linux-x86_64.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-source.tar.gz",
+     "size": 8749173,
+     "downloads": 1,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-source.tar.gz",
+     "kind": "source",
+     "format": "tar.gz",
+     "platforms": [
+      "source"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "source archive"
+     ]
+    },
+    {
+     "name": "xuan-0.2.2-source.tar.gz.sha256",
+     "size": 91,
+     "downloads": 0,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-source.tar.gz.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "xuan-0.2.2-windows-x86_64.zip",
+     "size": 11659063,
+     "downloads": 19,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-windows-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "xuan-0.2.2-windows-x86_64.zip.sha256",
+     "size": 96,
+     "downloads": 4,
+     "url": "https://github.com/silverling/xuan/releases/download/v0.2.2/xuan-0.2.2-windows-x86_64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "v0.2.1",
+   "published_at": "2026-09-23T06:30:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.2.1",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "xuan-0.2.1-linux-x86_64.AppImage",
+    "xuan-0.2.1-linux-x86_64.deb",
+    "xuan-0.2.1-linux-x86_64.rpm",
+    "xuan-0.2.1-linux-x86_64.tar.gz",
+    "xuan-0.2.1-windows-x86_64.zip"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "v0.2.0",
+   "published_at": "2026-09-23T04:35:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.2.0",
+   "platforms": [
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "xuan-0.2.0-linux-x86_64.AppImage",
+    "xuan-0.2.0-linux-x86_64.deb",
+    "xuan-0.2.0-linux-x86_64.rpm",
+    "xuan-0.2.0-linux-x86_64.tar.gz",
+    "xuan-0.2.0-windows-x86_64.zip"
+   ]
+  },
+  {
+   "tag": "v0.1.1",
+   "name": "v0.1.1",
+   "published_at": "2026-09-20T03:59:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.1.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "xuan-0.1.1-linux-x86_64.deb",
+    "xuan-0.1.1-linux-x86_64.rpm",
+    "xuan-0.1.1-linux-x86_64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.1.0",
+   "name": "v0.1.0",
+   "published_at": "2026-09-19T18:00:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/silverling/xuan/releases/tag/v0.1.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "xuan-0.1.0-linux-x86_64.deb",
+    "xuan-0.1.0-linux-x86_64.rpm",
+    "xuan-0.1.0-linux-x86_64.tar.gz"
+   ]
+  }
+ ]
+}
