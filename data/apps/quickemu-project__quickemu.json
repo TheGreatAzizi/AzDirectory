@@ -1,0 +1,695 @@
+{
+ "slug": "quickemu-project-quickemu",
+ "id": "quickemu-project/quickemu",
+ "name": "quickemu",
+ "repo_name": "quickemu",
+ "owner": "quickemu-project",
+ "description": "Quickly create and run optimised Windows, macOS and Linux virtual machines",
+ "homepage": "https://quickemu.wimpys.world/",
+ "repo_url": "https://github.com/quickemu-project/quickemu",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/94315903?v=4",
+ "icon_url": "https://github.com/quickemu-project.png?size=200",
+ "stars": 16842,
+ "forks": 771,
+ "watchers": 81,
+ "open_issues": 79,
+ "language": "Shell",
+ "license": "MIT",
+ "topics": [
+  "9p",
+  "efi",
+  "hackintosh",
+  "hacktoberfest",
+  "kvm",
+  "linux",
+  "macos",
+  "qemu",
+  "spice",
+  "tpm",
+  "virgl",
+  "virglrenderer",
+  "virtio",
+  "virtualization",
+  "windows"
+ ],
+ "tags": [
+  "9p",
+  "efi",
+  "hackintosh",
+  "hacktoberfest",
+  "kvm",
+  "linux",
+  "macos",
+  "qemu",
+  "spice",
+  "tpm",
+  "virgl",
+  "virglrenderer",
+  "virtio",
+  "virtualization",
+  "windows"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2020-03-15T23:11:47Z",
+ "updated_at": "2026-12-02T19:29:49Z",
+ "pushed_at": "2026-12-02T04:11:15Z",
+ "releases_count": 30,
+ "assets_count": 12,
+ "total_downloads": 24748,
+ "platforms": [
+  "linux",
+  "android",
+  "any"
+ ],
+ "formats": [
+  "apk",
+  "deb",
+  "rpm",
+  "tar.zst"
+ ],
+ "arches": [
+  "any"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "any": [
+   "tar.zst"
+  ],
+  "linux": [
+   "deb",
+   "rpm"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "any"
+  ],
+  "any": [
+   "any"
+  ],
+  "linux": [
+   "any"
+  ]
+ },
+ "latest_release": {
+  "tag": "4.9.10",
+  "name": "4.9.10",
+  "published_at": "2026-11-29T18:03:33Z",
+  "prerelease": false,
+  "url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.10",
+  "assets": [
+   {
+    "name": "quickemu-4.9.10-1-any.pkg.tar.zst",
+    "size": 90025,
+    "downloads": 14,
+    "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu-4.9.10-1-any.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "quickemu-4.9.10-1.noarch.rpm",
+    "size": 87839,
+    "downloads": 10,
+    "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu-4.9.10-1.noarch.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "quickemu_4.9.10_all.deb",
+    "size": 86908,
+    "downloads": 49,
+    "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "quickemu_4.9.10_checksums.txt",
+    "size": 378,
+    "downloads": 10,
+    "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "quickemu_4.9.10_noarch.apk",
+    "size": 91692,
+    "downloads": 59,
+    "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_noarch.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-11-08T00:51:52Z",
+ "last_release_at": "2026-11-29T18:03:33Z",
+ "releases": [
+  {
+   "tag": "4.9.10",
+   "name": "4.9.10",
+   "published_at": "2026-11-29T18:03:33Z",
+   "created_at": "2026-11-29T18:02:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.10",
+   "body": "## What's Changed * chore: update flake.lock by @github-actions[bot] in https://github.com/quickemu-project/quickemu/pull/1873 * fix(quickget): arm64 support for Fedora editions by @FelicianoTech in https://github.com/quickemu-project/quickemu/pull/1872 * fix: Use correct paths for Secure Boot OVMF_VARS on NixOS hosts by @alexhaydock in https://github.com/quickemu-project/quickemu/pull/1879 * build(deps): bump actions/upload-artifact from 6 to 7 by @dependabot[bot] in https://github.com/quickemu-project/quickemu/pull/1883 * chore: Remove Tails from legacy boot list by @alexhaydock in https://github.com/quickemu-project/quickemu/pull/1887 * chore: update flake.lock by @github-actions[bot] in https://github.com/quickemu-project/quickemu/pull/1881 * build(deps): bump crazy-max/ghaction-import-gpg from 6 to 7 by @dependabot[bot] in https://github.com/quickemu-project/quickemu/pull/1884 * build(deps): bump actions/download-artifact from 7 to 8 by @dependabot[bot] in https://github.com/quickemu-project/quickemu/pull/1885 * docs(quickemu): update ArchWiki link by @Arusekk in https://github.com/quickemu-project/quickemu/pull/1880 * build(deps): bump DeterminateSystems/nix-installer-action…",
+   "assets": [
+    {
+     "name": "quickemu-4.9.10-1-any.pkg.tar.zst",
+     "size": 90025,
+     "downloads": 14,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu-4.9.10-1-any.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "quickemu-4.9.10-1.noarch.rpm",
+     "size": 87839,
+     "downloads": 10,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu-4.9.10-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "quickemu_4.9.10_all.deb",
+     "size": 86908,
+     "downloads": 49,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "quickemu_4.9.10_checksums.txt",
+     "size": 378,
+     "downloads": 10,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "quickemu_4.9.10_noarch.apk",
+     "size": 91692,
+     "downloads": 59,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.10/quickemu_4.9.10_noarch.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "apk",
+    "deb",
+    "rpm",
+    "tar.zst"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "4.9.9",
+   "name": "4.9.9",
+   "published_at": "2026-02-10T13:30:37Z",
+   "created_at": "2026-02-10T13:28:37Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.9",
+   "body": "# Quickemu 4.9.9 Release Notes ## Cross Architecture Support Full ARM64 (aarch64) guest support - quickemu now supports running ARM64 virtual machines on both x86_64 and ARM64 hosts. The host architecture is automatically detected, and you can override it with the `--arch` flag when downloading OS images. - Architecture-aware filenames and output for downloaded images - Per-distro architecture validation - quickget only lists architectures each OS actually supports - `--check-all-arch` flag to test both amd64 and arm64 downloads for a given OS - Correct architecture selection for Fedora and Ubuntu Server ISOs - ARM64 support for Debian with proper edition validation ## Performance Improvements Significant disk I/O and emulation performance enhancements: - Improved qcow2 disk performance - enables TRIM/discard and detect-zeroes, reducing disk space usage and improving SSD longevity - TCG translation cache tuning - larger cache with multithreaded TCG for faster emulation when KVM is unavailable - Better disk I/O defaults - optimised cache and async I/O settings for improved throughput ## SPICE Improvements Enhanced SPICE display support, particularly beneficial for Windows guests: -…",
+   "assets": [
+    {
+     "name": "quickemu_4.9.9-1_all.deb",
+     "size": 72344,
+     "downloads": 6313,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.9/quickemu_4.9.9-1_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.9.8",
+   "name": "4.9.8",
+   "published_at": "2026-01-24T00:18:57Z",
+   "created_at": "2026-01-24T00:17:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.8",
+   "body": "## What's Changed * chore: regenerate docs to align with current release by @philclifford in https://github.com/quickemu-project/quickemu/pull/1544 * fix(windows): Fix the download of the Chinese Windows ISO. by @debuggerx01 in https://github.com/quickemu-project/quickemu/pull/1540 * fix(siduction): Update to Shine_on+ by @zen0bit in https://github.com/quickemu-project/quickemu/pull/1549 * fix(macos): Correct version user receives from quickget; add sequoia by @debuggerx01 in https://github.com/quickemu-project/quickemu/pull/1550 * feat: Linux Mint 22.1 support by @hyperpuncher in https://github.com/quickemu-project/quickemu/pull/1563 * fix: Check for PipeWire as well as PulseAudio before falling back to ALSA by @alexhaydock in https://github.com/quickemu-project/quickemu/pull/1565 * fix: Disregard curl configuration by @lj3954 in https://github.com/quickemu-project/quickemu/pull/1571 * docs: Fix typo in README.md by @gvelasq in https://github.com/quickemu-project/quickemu/pull/1568 * fix: Allow non-v24 arcolinux releases by @lj3954 in https://github.com/quickemu-project/quickemu/pull/1575 * fix: Correctly throw errors when an invalid option is passed by @lj3954 in https://github.…",
+   "assets": [
+    {
+     "name": "quickemu_4.9.8-1_all.deb",
+     "size": 62316,
+     "downloads": 574,
+     "url": "https://github.com/quickemu-project/quickemu/releases/download/4.9.8/quickemu_4.9.8-1_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "4.9.7",
+   "name": "4.9.7",
+   "published_at": "2024-12-30T12:33:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.7",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.7-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9.6",
+   "name": "4.9.6",
+   "published_at": "2024-07-04T15:44:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.6-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9.5",
+   "name": "4.9.5",
+   "published_at": "2024-06-25T12:23:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.5-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9.4",
+   "name": "4.9.4",
+   "published_at": "2024-05-09T20:57:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.4-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9.3",
+   "name": "4.9.3",
+   "published_at": "2024-05-09T16:32:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.3-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9.2",
+   "name": "4.9.2",
+   "published_at": "2023-12-10T23:18:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.9.1",
+   "name": "4.9.1",
+   "published_at": "2023-11-10T14:53:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "quickemu_4.9.1-1_all.deb"
+   ]
+  },
+  {
+   "tag": "4.9",
+   "name": "4.9",
+   "published_at": "2023-10-19T10:20:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.8",
+   "name": "4.8",
+   "published_at": "2023-06-14T11:40:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.7",
+   "name": "4.7",
+   "published_at": "2023-04-26T10:59:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.6",
+   "name": "4.6",
+   "published_at": "2023-02-04T00:31:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.5",
+   "name": "4.5",
+   "published_at": "2022-12-11T20:54:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.4",
+   "name": "4.4",
+   "published_at": "2022-10-21T07:50:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.3",
+   "name": "4.3",
+   "published_at": "2022-09-22T08:20:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.2",
+   "name": "4.2",
+   "published_at": "2022-09-21T22:33:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.1",
+   "name": "4.1",
+   "published_at": "2022-08-19T23:00:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "4.0",
+   "name": "4.0",
+   "published_at": "2022-08-01T10:23:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.16",
+   "name": "3.16",
+   "published_at": "2022-07-29T10:46:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.16",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.15",
+   "name": "3.15",
+   "published_at": "2022-04-22T08:54:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.15",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.14",
+   "name": "3.14 🥧",
+   "published_at": "2022-03-11T16:18:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.14",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.13",
+   "name": "3.13",
+   "published_at": "2022-02-24T22:59:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.13",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.12",
+   "name": "3.12",
+   "published_at": "2022-02-22T12:08:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.12",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "3.11",
+   "name": "3.11 (WfW Edition 🪟)",
+   "published_at": "2021-12-08T10:58:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/3.11",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.4",
+   "name": "2.3.4",
+   "published_at": "2021-12-06T11:52:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/2.3.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.3",
+   "name": "2.3.3",
+   "published_at": "2021-12-03T11:36:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/2.3.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.2",
+   "name": "2.3.2",
+   "published_at": "2021-11-14T10:24:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/2.3.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "2.3.1",
+   "name": "2.3.1",
+   "published_at": "2021-11-08T00:51:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/quickemu-project/quickemu/releases/tag/2.3.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

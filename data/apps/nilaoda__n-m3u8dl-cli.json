@@ -1,0 +1,816 @@
+{
+ "slug": "nilaoda-n-m3u8dl-cli",
+ "id": "nilaoda/N_m3u8DL-CLI",
+ "name": "N m3u8DL-CLI",
+ "repo_name": "N_m3u8DL-CLI",
+ "owner": "nilaoda",
+ "description": "[.NET] m3u8 downloader 开源的命令行m3u8/HLS/dash下载器，支持普通AES-128-CBC解密，多线程，自定义请求头等. 支持简体中文,繁体中文和英文. English Supported.",
+ "homepage": "https://nilaoda.github.io/N_m3u8DL-CLI/",
+ "repo_url": "https://github.com/nilaoda/N_m3u8DL-CLI",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/20772925?v=4",
+ "icon_url": "https://github.com/nilaoda.png?size=200",
+ "stars": 16167,
+ "forks": 2275,
+ "watchers": 199,
+ "open_issues": 256,
+ "language": "C#",
+ "license": "MIT",
+ "topics": [
+  "command-line",
+  "downloader",
+  "m3u8",
+  "m3u8-downloader",
+  "m3u8-parser",
+  "m3u8dl-cli",
+  "windows"
+ ],
+ "tags": [
+  "command-line",
+  "downloader",
+  "m3u8",
+  "m3u8-downloader",
+  "m3u8-parser",
+  "m3u8dl-cli",
+  "windows"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2019-04-18T13:43:49Z",
+ "updated_at": "2026-12-02T18:58:55Z",
+ "pushed_at": "2023-06-03T09:30:55Z",
+ "releases_count": 30,
+ "assets_count": 65,
+ "total_downloads": 1287091,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "3.0.2",
+  "name": "N_m3u8DL-CLI_v3.0.2",
+  "published_at": "2022-07-11T16:23:02Z",
+  "prerelease": false,
+  "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/3.0.2",
+  "assets": [
+   {
+    "name": "N_m3u8DL-CLI-SimpleG.exe",
+    "size": 123392,
+    "downloads": 116898,
+    "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI-SimpleG.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "N_m3u8DL-CLI_v3.0.2.exe",
+    "size": 1411072,
+    "downloads": 246009,
+    "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI_v3.0.2.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG.zip",
+    "size": 6846809,
+    "downloads": 456426,
+    "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2020-02-18T07:19:31Z",
+ "last_release_at": "2022-07-11T16:23:02Z",
+ "releases": [
+  {
+   "tag": "3.0.2",
+   "name": "N_m3u8DL-CLI_v3.0.2",
+   "published_at": "2022-07-11T16:23:02Z",
+   "created_at": "2022-07-11T16:21:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/3.0.2",
+   "body": "下载器更新： * 修正m3u8dl协议 转义符问题 https://github.com/nilaoda/N_m3u8DL-CLI/pull/698 * 优化对`#EXT-X-BYTERANGE`的处理 * 支持ChaCha20解密（感谢渔滒指点） **由于沉重的历史包袱，此版本后如果没有重大问题将不会有新功能引入，请等待全新开发的跨平台下载器** --- SimpleG更新： * 当Key文件路径恰好为32或34位时，HEX转Base64异常导致闪退的问题",
+   "assets": [
+    {
+     "name": "N_m3u8DL-CLI-SimpleG.exe",
+     "size": 123392,
+     "downloads": 116898,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI-SimpleG.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "N_m3u8DL-CLI_v3.0.2.exe",
+     "size": 1411072,
+     "downloads": 246009,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI_v3.0.2.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG.zip",
+     "size": 6846809,
+     "downloads": 456426,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.2/N_m3u8DL-CLI_v3.0.2_with_ffmpeg_and_SimpleG.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "3.0.1",
+   "name": "N_m3u8DL-CLI_v3.0.1",
+   "published_at": "2022-05-26T12:20:02Z",
+   "created_at": "2022-05-26T12:18:05Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/3.0.1",
+   "body": "* 修复`m3u8dl://`调用bug",
+   "assets": [
+    {
+     "name": "N_m3u8DL-CLI_v3.0.1.exe",
+     "size": 1402368,
+     "downloads": 31425,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.1/N_m3u8DL-CLI_v3.0.1.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "N_m3u8DL-CLI_v3.0.1_with_ffmpeg_and_SimpleG.zip",
+     "size": 6843327,
+     "downloads": 27444,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.1/N_m3u8DL-CLI_v3.0.1_with_ffmpeg_and_SimpleG.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "3.0.0",
+   "name": "N_m3u8DL-CLI_v3.0.0",
+   "published_at": "2022-05-24T07:32:57Z",
+   "created_at": "2022-05-24T07:24:22Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/3.0.0",
+   "body": "下载器更新： * 新增支持对`m3u8dl://`协议的绑定 * 新的命令行解析机制 * 支持`socks5://`代理 * 处理`#EXTINF`在`#EXT-X-KEY`上方的情况 * 处理BMP Header * 处理外部程序调用无法获取控制台宽度问题 * 其他优化 --- SimpleG更新： * 支持`socks5://`代理",
+   "assets": [
+    {
+     "name": "N_m3u8DL-CLI-SimpleG.exe",
+     "size": 123392,
+     "downloads": 1270,
+     "url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/download/3.0.0/N_m3u8DL-CLI-SimpleG.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.9.9",
+   "name": "N_m3u8DL-CLI_v2.9.9",
+   "published_at": "2021-11-23T07:30:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.9.exe",
+    "N_m3u8DL-CLI_v2.9.9_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.8",
+   "name": "N_m3u8DL-CLI_v2.9.8",
+   "published_at": "2021-11-20T02:26:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.8.exe",
+    "N_m3u8DL-CLI_v2.9.8_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.7",
+   "name": "N_m3u8DL-CLI_v2.9.7",
+   "published_at": "2021-03-25T15:14:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.7.exe",
+    "N_m3u8DL-CLI_v2.9.7_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.6",
+   "name": "N_m3u8DL-CLI_v2.9.6",
+   "published_at": "2021-03-04T05:09:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.6",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.6.exe",
+    "N_m3u8DL-CLI_v2.9.6_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.5",
+   "name": "N_m3u8DL-CLI_v2.9.5",
+   "published_at": "2021-02-01T15:00:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.5.exe",
+    "N_m3u8DL-CLI_v2.9.5_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.4",
+   "name": "N_m3u8DL-CLI_v2.9.4",
+   "published_at": "2021-01-24T09:03:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "N_m3u8DL-CLI-SimpleG.exe",
+    "N_m3u8DL-CLI_v2.9.4.exe",
+    "N_m3u8DL-CLI_v2.9.4_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.3",
+   "name": "N_m3u8DL-CLI_v2.9.3",
+   "published_at": "2021-01-18T12:39:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.3.exe",
+    "N_m3u8DL-CLI_v2.9.3_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.2",
+   "name": "N_m3u8DL-CLI_v2.9.2",
+   "published_at": "2021-01-17T18:00:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.2.exe",
+    "N_m3u8DL-CLI_v2.9.2_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.1",
+   "name": "N_m3u8DL-CLI_v2.9.1",
+   "published_at": "2020-12-29T15:22:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.1.exe",
+    "N_m3u8DL-CLI_v2.9.1_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.9.0",
+   "name": "N_m3u8DL-CLI_v2.9.0",
+   "published_at": "2020-12-06T13:34:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.9.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.9.0.exe",
+    "N_m3u8DL-CLI_v2.9.0_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.9",
+   "name": "N_m3u8DL-CLI_v2.8.9",
+   "published_at": "2020-12-02T12:44:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.9.exe",
+    "N_m3u8DL-CLI_v2.8.9_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.8",
+   "name": "N_m3u8DL-CLI_v2.8.8",
+   "published_at": "2020-11-26T13:10:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.8",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.8.exe",
+    "N_m3u8DL-CLI_v2.8.8_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.7",
+   "name": "N_m3u8DL-CLI_v2.8.7",
+   "published_at": "2020-11-25T13:20:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.7",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.7.exe",
+    "N_m3u8DL-CLI_v2.8.7_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.6",
+   "name": "N_m3u8DL-CLI_v2.8.6",
+   "published_at": "2020-11-25T09:36:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.6",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.6.exe",
+    "N_m3u8DL-CLI_v2.8.6_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.5",
+   "name": "N_m3u8DL-CLI_v2.8.5",
+   "published_at": "2020-11-25T06:17:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.5.exe",
+    "N_m3u8DL-CLI_v2.8.5_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.4",
+   "name": "N_m3u8DL-CLI_v2.8.4",
+   "published_at": "2020-11-23T14:01:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.4.exe",
+    "N_m3u8DL-CLI_v2.8.4_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.3",
+   "name": "N_m3u8DL-CLI_v2.8.3",
+   "published_at": "2020-11-22T15:17:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.3.exe",
+    "N_m3u8DL-CLI_v2.8.3_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.2",
+   "name": "N_m3u8DL-CLI_v2.8.2",
+   "published_at": "2020-11-22T10:50:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.8.2.exe",
+    "N_m3u8DL-CLI_v2.8.2_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.8.1",
+   "name": "N_m3u8DL-CLI_v2.8.1",
+   "published_at": "2020-11-21T11:46:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.8.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "N_m3u8DL-CLI-SimpleG.exe",
+    "N_m3u8DL-CLI_v2.8.1.exe",
+    "N_m3u8DL-CLI_v2.8.1_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.7.5",
+   "name": "N_m3u8DL-CLI_v2.7.5",
+   "published_at": "2020-10-14T14:19:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.7.5",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.7.5.exe",
+    "N_m3u8DL-CLI_v2.7.5_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.7.4",
+   "name": "N_m3u8DL-CLI_v2.7.4",
+   "published_at": "2020-09-20T05:43:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.7.4",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.7.4.exe",
+    "N_m3u8DL-CLI_v2.7.4_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.7.3",
+   "name": "N_m3u8DL-CLI_v2.7.3",
+   "published_at": "2020-09-14T13:54:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.7.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.7.3.exe",
+    "N_m3u8DL-CLI_v2.7.3_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.7.2",
+   "name": "N_m3u8DL-CLI_v2.7.2",
+   "published_at": "2020-08-09T13:03:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.7.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "N_m3u8DL-CLI-SimpleG.exe",
+    "N_m3u8DL-CLI_v2.7.2.exe",
+    "N_m3u8DL-CLI_v2.7.2_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.7.1",
+   "name": "N_m3u8DL-CLI_v2.7.1",
+   "published_at": "2020-07-19T01:28:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.7.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "N_m3u8DL-CLI-SimpleG.exe",
+    "N_m3u8DL-CLI_v2.7.1.exe",
+    "N_m3u8DL-CLI_v2.7.1_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.6.3",
+   "name": "N_m3u8DL-CLI_v2.6.3",
+   "published_at": "2020-04-17T14:51:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.6.3",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "N_m3u8DL-CLI-SimpleG.exe",
+    "N_m3u8DL-CLI_v2.6.3.exe",
+    "N_m3u8DL-CLI_v2.6.3_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.6.0",
+   "name": "N_m3u8DL-CLI_v2.6.0",
+   "published_at": "2020-03-11T10:00:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.6.0",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.6.0.exe",
+    "N_m3u8DL-CLI_v2.6.0_with_ffmpeg_and_SimpleG.zip"
+   ]
+  },
+  {
+   "tag": "2.4.9",
+   "name": "N_m3u8DL-CLI_v2.4.9",
+   "published_at": "2020-02-18T07:19:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nilaoda/N_m3u8DL-CLI/releases/tag/2.4.9",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "N_m3u8DL-CLI_v2.4.9.exe",
+    "N_m3u8DL-CLI_v2.4.9_with_ffmpeg_and_SimpleG.zip"
+   ]
+  }
+ ]
+}

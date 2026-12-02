@@ -1,0 +1,809 @@
+{
+ "slug": "translucenttb-translucenttb",
+ "id": "TranslucentTB/TranslucentTB",
+ "name": "TranslucentTB",
+ "repo_name": "TranslucentTB",
+ "owner": "TranslucentTB",
+ "description": "A lightweight utility that makes the Windows taskbar translucent/transparent.",
+ "homepage": "https://translucenttb.github.io",
+ "repo_url": "https://github.com/TranslucentTB/TranslucentTB",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/25557326?v=4",
+ "icon_url": "https://github.com/TranslucentTB.png?size=200",
+ "stars": 21058,
+ "forks": 1298,
+ "watchers": 232,
+ "open_issues": 321,
+ "language": "C++",
+ "license": "GPL-3.0",
+ "topics": [
+  "acrylic",
+  "aero",
+  "blur",
+  "customization",
+  "discord",
+  "fluent-design",
+  "gitter",
+  "taskbar",
+  "undocumented",
+  "windows",
+  "windows-10"
+ ],
+ "tags": [
+  "acrylic",
+  "aero",
+  "blur",
+  "customization",
+  "discord",
+  "fluent-design",
+  "gitter",
+  "taskbar",
+  "undocumented",
+  "windows",
+  "windows-10"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2017-01-10T00:53:17Z",
+ "updated_at": "2026-12-02T20:27:32Z",
+ "pushed_at": "2026-11-30T19:56:30Z",
+ "releases_count": 21,
+ "assets_count": 63,
+ "total_downloads": 57499615,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "7z",
+  "appx",
+  "exe",
+  "msix",
+  "msixbundle",
+  "zip"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "7z",
+   "zip"
+  ],
+  "windows": [
+   "appx",
+   "exe",
+   "msix",
+   "msixbundle"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "2026.4",
+  "name": "2026.4",
+  "published_at": "2026-11-25T22:28:37Z",
+  "prerelease": false,
+  "url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2026.4",
+  "assets": [
+   {
+    "name": "bundle.msixbundle",
+    "size": 4271517,
+    "downloads": 424383,
+    "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/bundle.msixbundle",
+    "kind": "installer",
+    "format": "msixbundle",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "TranslucentTB-portable-arm64.zip",
+    "size": 1769770,
+    "downloads": 1312,
+    "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "TranslucentTB-portable-x64.zip",
+    "size": 1814061,
+    "downloads": 12680,
+    "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "TranslucentTB.appinstaller",
+    "size": 2563,
+    "downloads": 5626,
+    "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller",
+    "kind": "metadata",
+    "format": "appinstaller",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2017-01-11T01:57:59Z",
+ "last_release_at": "2026-11-25T22:28:37Z",
+ "releases": [
+  {
+   "tag": "2026.4",
+   "name": "2026.4",
+   "published_at": "2026-11-25T22:28:37Z",
+   "created_at": "2026-11-24T22:17:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2026.4",
+   "body": "Starting with this release, the Store listing in English will be named \"TranslucentTB - Taskbar Customization Tool\" for SEO purposes. Other languages keep just \"TranslucentTB\" # New features - Added a hidden option to disable Explorer crash detection (I don't recommend setting this option, the detection exists for a reason). # Bug fixes - Fix white squares on the taskbar (finally!) - Fix taskbar detection in build 26300.10075 (and related Insider builds) - Prevent the Windows auto-hide taskbar from dismissing while the context menu is open - Fix property changed handlers getting leaked in the TAP - Fix the battery saver mode not applying on Windows 11 when battery saver was engaged while the battery level was over 20% (thanks @snowice824!) - Avoid termination if TAP times out, which should reduce the number of cases where startup errors are being seen (thanks @minerva32!) ------ As always, you can download this release from the [Microsoft Store](https://www.microsoft.com/store/apps/9PF4KZ2VN4W9), or by [downloading and opening the `TranslucentTB.appinstaller` file below](https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller). Additional…",
+   "assets": [
+    {
+     "name": "bundle.msixbundle",
+     "size": 4271517,
+     "downloads": 424383,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/bundle.msixbundle",
+     "kind": "installer",
+     "format": "msixbundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TranslucentTB-portable-arm64.zip",
+     "size": 1769770,
+     "downloads": 1312,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB-portable-x64.zip",
+     "size": 1814061,
+     "downloads": 12680,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB-portable-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB.appinstaller",
+     "size": 2563,
+     "downloads": 5626,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.4/TranslucentTB.appinstaller",
+     "kind": "metadata",
+     "format": "appinstaller",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "2026.2",
+   "name": "2026.2",
+   "published_at": "2026-08-31T21:01:53Z",
+   "created_at": "2026-08-31T06:12:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2026.2",
+   "body": "# New features - Add CTRL+ALT+SHIFT+F1 shortcut to reset dynamic state (thanks to @Wahid7852) # Bug fixes - Make the app more resilient against re-entrency, reducing crashes. - Fix bugs where the app would not be able to update the taskbar on certain monitors. - Watch for package updates in the TAP - Avoid ExplorerHooks in modern XAML taskbar - Fix a few resource leaks in the TAP - Fix the application not closing if you had a window previously interrupt shutdown ------ As always, you can download this release from the [Microsoft Store](https://www.microsoft.com/store/apps/9PF4KZ2VN4W9), or by [downloading and opening the `TranslucentTB.appinstaller` file below](https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB.appinstaller). Additionally, Windows 11 users can download the portable version by [downloading `TranslucentTB-portable-x64.zip`](https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB-portable-x64.zip).",
+   "assets": [
+    {
+     "name": "bundle.msixbundle",
+     "size": 4173869,
+     "downloads": 4706178,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/bundle.msixbundle",
+     "kind": "installer",
+     "format": "msixbundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TranslucentTB-portable-arm64.zip",
+     "size": 1725478,
+     "downloads": 15200,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB-portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB-portable-x64.zip",
+     "size": 1769775,
+     "downloads": 111342,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB-portable-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB.appinstaller",
+     "size": 2563,
+     "downloads": 99021,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.2/TranslucentTB.appinstaller",
+     "kind": "metadata",
+     "format": "appinstaller",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "2026.1",
+   "name": "2026.1",
+   "published_at": "2026-03-07T21:55:09Z",
+   "created_at": "2026-03-07T00:39:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2026.1",
+   "body": "# Bug fixes - Use a thread for initial XAML diagnostics initialization, to hopefully solve time out issues - Make MultitaskingViewVisibilitySink agile to hopefully reduce issues with desktop switching and Win-Tab - Add functionality to allow killing Explorer when the package gets uninstalled, which should solve issues when the app is immediately reinstalled after being uninstalled - Fix compatibility issues with application that fake a taskbar # Various improvements/changes - Support taskbar preview via window messages ------ As always, you can download this release from the [Microsoft Store](https://www.microsoft.com/store/apps/9PF4KZ2VN4W9), or by [downloading and opening the `TranslucentTB.appinstaller` file below](https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/TranslucentTB.appinstaller). Additionally, Windows 11 users can download the portable version by [downloading `TranslucentTB-portable-x64.zip`](https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/TranslucentTB-portable-x64.zip).",
+   "assets": [
+    {
+     "name": "bundle.msixbundle",
+     "size": 4164807,
+     "downloads": 5213485,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/bundle.msixbundle",
+     "kind": "installer",
+     "format": "msixbundle",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "TranslucentTB-portable-arm64.zip",
+     "size": 1721903,
+     "downloads": 93396,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/TranslucentTB-portable-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB-portable-x64.zip",
+     "size": 1765676,
+     "downloads": 127950,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/TranslucentTB-portable-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "TranslucentTB.appinstaller",
+     "size": 2563,
+     "downloads": 123776,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/TranslucentTB.appinstaller",
+     "kind": "metadata",
+     "format": "appinstaller",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "winui-arm64.appx",
+     "size": 5051909,
+     "downloads": 3792,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/winui-arm64.appx",
+     "kind": "installer",
+     "format": "appx",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "winui-x64.appx",
+     "size": 4932370,
+     "downloads": 47343,
+     "url": "https://github.com/TranslucentTB/TranslucentTB/releases/download/2026.1/winui-x64.appx",
+     "kind": "installer",
+     "format": "appx",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "appx",
+    "msixbundle",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "2025.1",
+   "name": "2025.1",
+   "published_at": "2025-04-24T21:09:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2025.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "bundle.msixbundle",
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip"
+   ]
+  },
+  {
+   "tag": "2024.4",
+   "name": "2024.4",
+   "published_at": "2024-12-12T22:56:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2024.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip"
+   ]
+  },
+  {
+   "tag": "2024.3",
+   "name": "2024.3",
+   "published_at": "2024-12-12T22:20:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2024.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msixbundle",
+    "appx"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "bundle.msixbundle",
+    "vclibs-desktop-arm64.appx",
+    "vclibs-desktop-x64.appx",
+    "vclibs-uwp-arm64.appx",
+    "vclibs-uwp-x64.appx"
+   ]
+  },
+  {
+   "tag": "2024.1",
+   "name": "2024.1",
+   "published_at": "2024-03-04T09:22:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2024.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip",
+    "appx"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "bundle.msixbundle",
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip",
+    "winui-arm64.appx",
+    "winui-x64.appx"
+   ]
+  },
+  {
+   "tag": "2023.2",
+   "name": "2023.2",
+   "published_at": "2023-11-27T18:42:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2023.2",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "bundle.msixbundle",
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip"
+   ]
+  },
+  {
+   "tag": "2023.1",
+   "name": "2023.1",
+   "published_at": "2023-07-10T04:20:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2023.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip",
+    "appx"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "bundle.msixbundle",
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip",
+    "winui-arm64.appx",
+    "winui-x64.appx"
+   ]
+  },
+  {
+   "tag": "2022.1",
+   "name": "2022.1",
+   "published_at": "2022-12-01T00:11:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2022.1",
+   "platforms": [
+    "windows",
+    "any"
+   ],
+   "formats": [
+    "msixbundle",
+    "zip",
+    "appx"
+   ],
+   "asset_count": 9,
+   "assets": [
+    "bundle.msixbundle",
+    "TranslucentTB-portable-arm64.zip",
+    "TranslucentTB-portable-x64.zip",
+    "vclibs-desktop-arm64.appx",
+    "vclibs-desktop-x64.appx",
+    "vclibs-uwp-arm64.appx",
+    "vclibs-uwp-x64.appx",
+    "winui-arm64.appx",
+    "winui-x64.appx"
+   ]
+  },
+  {
+   "tag": "2021.5",
+   "name": "2021.5",
+   "published_at": "2021-10-08T03:25:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2021.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msixbundle",
+    "appx"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "bundle.msixbundle",
+    "winui-arm64.appx",
+    "winui-x64.appx"
+   ]
+  },
+  {
+   "tag": "2021.4",
+   "name": "Version 5",
+   "published_at": "2021-09-02T23:17:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2021.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msixbundle",
+    "appx"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "bundle.msixbundle",
+    "vclibs-desktop-arm64.appx",
+    "vclibs-desktop-x64.appx",
+    "vclibs-uwp-arm64.appx",
+    "vclibs-uwp-x64.appx"
+   ]
+  },
+  {
+   "tag": "2020.2",
+   "name": "Version 4 hotfix 5",
+   "published_at": "2020-07-21T22:04:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2020.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "msix",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "TranslucentTB-package.msix",
+    "TranslucentTB-setup.exe",
+    "vclibs.msix"
+   ]
+  },
+  {
+   "tag": "2020.1",
+   "name": "Version 4 hotfix 4",
+   "published_at": "2020-02-09T04:29:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2020.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TranslucentTB-setup.exe"
+   ]
+  },
+  {
+   "tag": "2019.2",
+   "name": "Version 4 hotfix 3",
+   "published_at": "2019-07-28T20:01:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2019.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TranslucentTB-setup.exe"
+   ]
+  },
+  {
+   "tag": "2019.1",
+   "name": "Version 4 hotfix 2",
+   "published_at": "2019-07-08T04:51:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2019.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TranslucentTB-setup.exe"
+   ]
+  },
+  {
+   "tag": "2018.2",
+   "name": "Version 4 hotfix",
+   "published_at": "2018-08-28T22:24:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2018.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TranslucentTB-setup.exe"
+   ]
+  },
+  {
+   "tag": "2018.1",
+   "name": "A New Code",
+   "published_at": "2018-08-23T16:20:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2018.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "TranslucentTB-setup.exe"
+   ]
+  },
+  {
+   "tag": "2017.3",
+   "name": "The Taskbars Awaken",
+   "published_at": "2017-06-05T23:14:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2017.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TranslucentTB.2017.3.7z",
+    "TranslucentTB.2017.3.zip"
+   ]
+  },
+  {
+   "tag": "2017.2",
+   "name": "Return of the Monitors",
+   "published_at": "2017-01-12T16:07:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2017.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "7z",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "TranslucentTB.2017.2.7z",
+    "TranslucentTB.2017.2.zip"
+   ]
+  },
+  {
+   "tag": "2017.1",
+   "name": "The beginning!",
+   "published_at": "2017-01-11T01:57:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/TranslucentTB/TranslucentTB/releases/tag/2017.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

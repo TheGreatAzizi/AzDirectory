@@ -1,0 +1,365 @@
+{
+ "slug": "winsiderss-systeminformer",
+ "id": "winsiderss/systeminformer",
+ "name": "systeminformer",
+ "repo_name": "systeminformer",
+ "owner": "winsiderss",
+ "description": "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com",
+ "homepage": "https://systeminformer.com",
+ "repo_url": "https://github.com/winsiderss/systeminformer",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/105516054?v=4",
+ "icon_url": "https://github.com/winsiderss.png?size=200",
+ "stars": 16641,
+ "forks": 1843,
+ "watchers": 283,
+ "open_issues": 318,
+ "language": "C",
+ "license": "MIT",
+ "topics": [
+  "administrator",
+  "benchmarking",
+  "debugger",
+  "monitor",
+  "monitor-performance",
+  "monitoring",
+  "performance",
+  "performance-monitoring",
+  "performance-tuning",
+  "process-manager",
+  "process-monitor",
+  "processhacker",
+  "profiling",
+  "realtime",
+  "security",
+  "system-monitor",
+  "systeminformer",
+  "task-manager",
+  "windows"
+ ],
+ "tags": [
+  "administrator",
+  "benchmarking",
+  "debugger",
+  "monitor",
+  "monitor-performance",
+  "monitoring",
+  "performance",
+  "performance-monitoring",
+  "performance-tuning",
+  "process-manager",
+  "process-monitor",
+  "processhacker",
+  "profiling",
+  "realtime",
+  "security",
+  "system-monitor",
+  "systeminformer",
+  "task-manager",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2016-02-01T08:10:21Z",
+ "updated_at": "2026-12-02T18:16:19Z",
+ "pushed_at": "2026-12-02T06:32:22Z",
+ "releases_count": 6,
+ "assets_count": 15,
+ "total_downloads": 8059884,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v4.0.26241.138",
+  "name": "4.0.26241.138",
+  "published_at": "2026-08-29T01:54:13Z",
+  "prerelease": false,
+  "url": "https://github.com/winsiderss/systeminformer/releases/tag/v4.0.26241.138",
+  "assets": [
+   {
+    "name": "systeminformer-4.0.26241.138-bin.zip",
+    "size": 22089103,
+    "downloads": 35876,
+    "url": "https://github.com/winsiderss/systeminformer/releases/download/v4.0.26241.138/systeminformer-4.0.26241.138-bin.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "systeminformer-4.0.26241.138-release-setup.exe",
+    "size": 30354960,
+    "downloads": 147014,
+    "url": "https://github.com/winsiderss/systeminformer/releases/download/v4.0.26241.138/systeminformer-4.0.26241.138-release-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2016-02-01T10:14:44Z",
+ "last_release_at": "2026-08-29T01:54:13Z",
+ "releases": [
+  {
+   "tag": "v4.0.26241.138",
+   "name": "4.0.26241.138",
+   "published_at": "2026-08-29T01:54:13Z",
+   "created_at": "2026-08-29T00:34:47Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v4.0.26241.138",
+   "body": "# System Informer 4.0 The first 4.0 release: a new kernel/user transport, a Process Monitor, Hybrid Analysis integration, a JSON settings store, a rewritten installer, and a year of fixes across the app, driver, plugins, and phnt headers. ## Highlights - Process Monitor (Tools menu): a driver-backed live log of process, thread, image, registry, file, handle and silo events with filtering, access-mask decoding, and configurable look-back. - Hybrid Analysis integration (OnlineChecks): System Informer can now automatically check running processes and loaded images against Hybrid Analysis, showing verdicts directly in the process and module lists via a new Hybrid Analysis column. Unknown files can optionally be submitted for analysis. Results are cached locally so repeated lookups are free, and scanning is opt-in with per-service API keys, path exclusions, and rate handling built in. - Ring-buffer informer transport in the kernel driver: large shared-memory ring instead of per-message port round-trips, with rate limiting and per-client statistics; informer callbacks run at APC/DPC level where possible. - New installer: modern wizard with dark mode, DPI scaling, uninstaller, shortcut p…",
+   "assets": [
+    {
+     "name": "systeminformer-4.0.26241.138-bin.zip",
+     "size": 22089103,
+     "downloads": 35876,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v4.0.26241.138/systeminformer-4.0.26241.138-bin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "systeminformer-4.0.26241.138-release-setup.exe",
+     "size": 30354960,
+     "downloads": 147014,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v4.0.26241.138/systeminformer-4.0.26241.138-release-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.2.25011.2103",
+   "name": "3.2.25011.2103",
+   "published_at": "2025-05-14T22:39:52Z",
+   "created_at": "2025-05-14T19:22:10Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v3.2.25011.2103",
+   "body": "## What's Changed * New Name, Icons, UI by @winsiderss * New ARM64 support by @jxy-s * New kernel driver by @jxy-s * New Dark Theme support [Experimental] by @dmex * Add highlighting for Pico processes (Windows subsystem for linux) by @dmex in https://github.com/winsiderss/systeminformer/pull/57 * [peview] Add PE entrypoint address by @dmex in https://github.com/winsiderss/systeminformer/pull/33 * [peview] CFG property page for PE Viewer by @lucasg in https://github.com/winsiderss/systeminformer/pull/101 * [peview] New PE Viewer UI by @dmex in https://github.com/winsiderss/systeminformer/pull/102 * Use separate columns for network IP address and hostname by @dmex in https://github.com/winsiderss/systeminformer/pull/104 * [peview] Add loadconfig most recent members by @lucasg in https://github.com/winsiderss/systeminformer/pull/123 * Show CFG Bitmap regions in process memory view by @lucasg in https://github.com/winsiderss/systeminformer/pull/124 * [peview] List exports by ordinal as well as by name by @lucasg in https://github.com/winsiderss/systeminformer/pull/125 * Add CFG Bitmap support for wow64 processes by @lucasg in https://github.com/winsiderss/systeminformer/pull/134 * Ad…",
+   "assets": [
+    {
+     "name": "systeminformer-3.2.25011-release-bin.zip",
+     "size": 22995090,
+     "downloads": 66156,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v3.2.25011.2103/systeminformer-3.2.25011-release-bin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "systeminformer-3.2.25011-release-setup.exe",
+     "size": 23750192,
+     "downloads": 408365,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v3.2.25011.2103/systeminformer-3.2.25011-release-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.39",
+   "name": "2.39",
+   "published_at": "2016-03-29T01:41:57Z",
+   "created_at": "2016-03-29T01:38:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v2.39",
+   "body": "- HIGHLIGHTS: - Improved compatibility with security and anti-cheat software - Added ability to edit process environment variables - Fixed .NET process detection - OTHER CHANGES: - Improved tooltip information for dllhost.exe - Removed Terminator - Updated DotNetTools plugin: - Fixed .NET assembly tab performance issues - Added extra .NET memory counters to the .NET performance tab - Added \"Show sizes in bytes\" checkbox to the .NET performance tab - Added right-click menu to the .NET assembly tab - Updated ExtendedTools plugin: - Fixed \"No process\" disk event bug - Updated HardwareDevices plugin: - Fixed incorrect drive letters - Fixed drive letter and panel clipping issue",
+   "assets": [
+    {
+     "name": "processhacker-2.39-bin.zip",
+     "size": 3392412,
+     "downloads": 1279737,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v2.39/processhacker-2.39-bin.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "processhacker-2.39-sdk.zip",
+     "size": 4943237,
+     "downloads": 4862,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v2.39/processhacker-2.39-sdk.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "processhacker-2.39-setup.exe",
+     "size": 2267848,
+     "downloads": 5503306,
+     "url": "https://github.com/winsiderss/systeminformer/releases/download/v2.39/processhacker-2.39-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.38",
+   "name": "2.38",
+   "published_at": "2016-02-26T10:47:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v2.38",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "processhacker-2.38-bin.zip",
+    "processhacker-2.38-sdk.zip",
+    "processhacker-2.38-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.37",
+   "name": "2.37",
+   "published_at": "2016-02-02T13:06:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v2.37",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "processhacker-2.37-bin.zip",
+    "processhacker-2.37-sdk.zip",
+    "processhacker-2.37-setup.exe"
+   ]
+  },
+  {
+   "tag": "v2.36",
+   "name": "2.36",
+   "published_at": "2016-02-01T10:14:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/winsiderss/systeminformer/releases/tag/v2.36",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "zip",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "processhacker-2.36-bin.zip",
+    "processhacker-2.36-setup.exe"
+   ]
+  }
+ ]
+}

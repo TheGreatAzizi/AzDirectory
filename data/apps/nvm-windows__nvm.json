@@ -1,0 +1,931 @@
+{
+ "slug": "nvm-windows-nvm",
+ "id": "nvm-windows/nvm",
+ "name": "nvm",
+ "repo_name": "nvm",
+ "owner": "nvm-windows",
+ "description": "The Node.js version manager for Windows.",
+ "homepage": "https://nvm-windows.com",
+ "repo_url": "https://github.com/nvm-windows/nvm",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/269576176?v=4",
+ "icon_url": "https://github.com/nvm-windows.png?size=200",
+ "stars": 48293,
+ "forks": 3897,
+ "watchers": 462,
+ "open_issues": 1,
+ "language": "Inno Setup",
+ "license": "MIT",
+ "topics": [
+  "install",
+  "node",
+  "node-js",
+  "nodejs",
+  "nvm",
+  "version-manager",
+  "windows"
+ ],
+ "tags": [
+  "install",
+  "node",
+  "node-js",
+  "nodejs",
+  "nvm",
+  "version-manager",
+  "windows"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2014-09-20T16:37:28Z",
+ "updated_at": "2026-12-02T19:39:28Z",
+ "pushed_at": "2026-12-02T01:13:49Z",
+ "releases_count": 30,
+ "assets_count": 120,
+ "total_downloads": 6904517,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v2.1.0-beta.17",
+  "name": "v2.1.0-beta.17",
+  "published_at": "2026-11-24T17:20:31Z",
+  "prerelease": true,
+  "url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.17",
+  "assets": [
+   {
+    "name": "nvm-2.1.0-beta.17-arm64-setup.exe",
+    "size": 10300728,
+    "downloads": 1542,
+    "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-arm64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nvm-2.1.0-beta.17-arm64-sync.exe",
+    "size": 15078184,
+    "downloads": 2422,
+    "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-arm64-sync.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nvm-2.1.0-beta.17-x64-setup.exe",
+    "size": 11267608,
+    "downloads": 7678,
+    "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-x64-setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "nvm-2.1.0-beta.17-x64-sync.exe",
+    "size": 16315176,
+    "downloads": 390777,
+    "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-x64-sync.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-09-01T06:22:09Z",
+ "last_release_at": "2026-11-24T17:20:31Z",
+ "releases": [
+  {
+   "tag": "v2.1.0-beta.17",
+   "name": "v2.1.0-beta.17",
+   "published_at": "2026-11-24T17:20:31Z",
+   "created_at": "2026-11-24T16:55:13Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.17",
+   "body": "## Summary Resolve shim links across physical disks. # NVM for Windows v2.1.0-beta.17 Authenticode-signed community build from `cli/src/manifest.json` version `2.1.0-beta.17`. Architectures: amd64, arm64. Program root: per-user LocalAppData (unsupported outside that root may log NVM4101). Org Program Files / MSI / Intune: use NVM for Windows Certified Builds. Assets per arch: Inno Setup installer (`*-setup.exe`) and prebuilt `sync.exe` (`*-sync.exe`) for public `-DownloadSync` builds. Prerelease stamp applied at build time via the Community Release workflow (manifest base left unchanged in git). ## Commits ### nvm-windows/nvm * [`9dbaa65`](https://github.com/nvm-windows/nvm/commit/9dbaa65125e275ccca4b03e75c19b27506e0624f) chore: pin common/sync for fixed DataRoot (Corey Butler) * [`a05c9f8`](https://github.com/nvm-windows/nvm/commit/a05c9f8929e5b6eb0482821b7361ee43ed7ffa17) chore: pin cli/shim for reshim DataRoot + link-mode install (Corey Butler) * [`7f02e95`](https://github.com/nvm-windows/nvm/commit/7f02e959d774660f5c9b8cc413477cfa10bfbaf2) chore: pin shim for Zig switch syntax fix (Corey Butler) ### nvm-windows/cli * [`4bc57c2`](https://github.com/nvm-windows/cli/commit/4bc57c…",
+   "assets": [
+    {
+     "name": "nvm-2.1.0-beta.17-arm64-setup.exe",
+     "size": 10300728,
+     "downloads": 1542,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.17-arm64-sync.exe",
+     "size": 15078184,
+     "downloads": 2422,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-arm64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.17-x64-setup.exe",
+     "size": 11267608,
+     "downloads": 7678,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.17-x64-sync.exe",
+     "size": 16315176,
+     "downloads": 390777,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.17/nvm-2.1.0-beta.17-x64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.1.0-beta.15",
+   "name": "v2.1.0-beta.15",
+   "published_at": "2026-11-23T19:12:33Z",
+   "created_at": "2026-11-23T18:59:50Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.15",
+   "body": "## Summary Support installations across different hard disks. # NVM for Windows v2.1.0-beta.15 Authenticode-signed community build from `cli/src/manifest.json` version `2.1.0-beta.15`. Architectures: amd64, arm64. Program root: per-user LocalAppData (unsupported outside that root may log NVM4101). Org Program Files / MSI / Intune: use NVM for Windows Certified Builds. Assets per arch: Inno Setup installer (`*-setup.exe`) and prebuilt `sync.exe` (`*-sync.exe`) for public `-DownloadSync` builds. Prerelease stamp applied at build time via the Community Release workflow (manifest base left unchanged in git). ## Commits ### nvm-windows/nvm * [`84cc873`](https://github.com/nvm-windows/nvm/commit/84cc873fbe55a328e1f7b7b7dca9ff680ff88859) chore: pin common/cli for RequireActivationSymlinks (#1565) (Corey Butler) * [`9c4169b`](https://github.com/nvm-windows/nvm/commit/9c4169b61b7f0fe3c8be9618a6b55b21b1055e55) fix(installer): harden NVM4105 migration timeouts and logs (#1567) (Corey Butler) * [`0911e8e`](https://github.com/nvm-windows/nvm/commit/0911e8e422000f63a440a306aed99503be985d77) fix(release): clarify VirusTotal report link labels (#1569) (Corey Butler) * [`54b19cb`](https://github.c…",
+   "assets": [
+    {
+     "name": "nvm-2.1.0-beta.15-arm64-setup.exe",
+     "size": 10282392,
+     "downloads": 353,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.15/nvm-2.1.0-beta.15-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.15-arm64-sync.exe",
+     "size": 15078184,
+     "downloads": 1102,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.15/nvm-2.1.0-beta.15-arm64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.15-x64-setup.exe",
+     "size": 11254520,
+     "downloads": 1837,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.15/nvm-2.1.0-beta.15-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.15-x64-sync.exe",
+     "size": 16315176,
+     "downloads": 268044,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.15/nvm-2.1.0-beta.15-x64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.1.0-beta.14",
+   "name": "v2.1.0-beta.14",
+   "published_at": "2026-11-16T18:55:19Z",
+   "created_at": "2026-11-16T18:09:31Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.14",
+   "body": "## Summary Adds support for Node.js alpha releases # NVM for Windows v2.1.0-beta.14 Authenticode-signed community build from `cli/src/manifest.json` version `2.1.0-beta.14`. Architectures: amd64, arm64. Program root: per-user LocalAppData (unsupported outside that root may log NVM4101). Org Program Files / MSI / Intune: use NVM for Windows Certified Builds. Assets per arch: Inno Setup installer (`*-setup.exe`) and prebuilt `sync.exe` (`*-sync.exe`) for public `-DownloadSync` builds. Prerelease stamp applied at build time via the Community Release workflow (manifest base left unchanged in git). ## Commits ### nvm-windows/nvm * [`ef771dc`](https://github.com/nvm-windows/nvm/commit/ef771dcc29442251fd2f07edf59f3d19b49dde1c) chore: pin sync for single-download self-update (Corey Butler) * [`9c238a5`](https://github.com/nvm-windows/nvm/commit/9c238a58d921efc26578df92896161a374f138de) Merge pull request #1559 from nvm-windows/chore/pin-sync-one-download (Corey Butler) * [`1cf1e02`](https://github.com/nvm-windows/nvm/commit/1cf1e025000bd2ca0ed35ddde39859fe8ae710ba) chore: pin cli for exact prerelease uninstall matching (#1562) (Corey Butler) * [`16c9038`](https://github.com/nvm-windows/nv…",
+   "assets": [
+    {
+     "name": "nvm-2.1.0-beta.14-arm64-setup.exe",
+     "size": 10278480,
+     "downloads": 1362,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.14/nvm-2.1.0-beta.14-arm64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.14-arm64-sync.exe",
+     "size": 15077672,
+     "downloads": 2713,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.14/nvm-2.1.0-beta.14-arm64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.14-x64-setup.exe",
+     "size": 11250328,
+     "downloads": 7015,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.14/nvm-2.1.0-beta.14-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "nvm-2.1.0-beta.14-x64-sync.exe",
+     "size": 16314664,
+     "downloads": 508374,
+     "url": "https://github.com/nvm-windows/nvm/releases/download/v2.1.0-beta.14/nvm-2.1.0-beta.14-x64-sync.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v2.1.0-beta.13",
+   "name": "v2.1.0-beta.13",
+   "published_at": "2026-11-11T07:51:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.13",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.13-arm64-setup.exe",
+    "nvm-2.1.0-beta.13-arm64-sync.exe",
+    "nvm-2.1.0-beta.13-x64-setup.exe",
+    "nvm-2.1.0-beta.13-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.12",
+   "name": "v2.1.0-beta.12",
+   "published_at": "2026-11-06T21:21:39Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.12",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.12-arm64-setup.exe",
+    "nvm-2.1.0-beta.12-arm64-sync.exe",
+    "nvm-2.1.0-beta.12-x64-setup.exe",
+    "nvm-2.1.0-beta.12-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.11",
+   "name": "v2.1.0-beta.11",
+   "published_at": "2026-11-06T18:45:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.11",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.11-arm64-setup.exe",
+    "nvm-2.1.0-beta.11-arm64-sync.exe",
+    "nvm-2.1.0-beta.11-x64-setup.exe",
+    "nvm-2.1.0-beta.11-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.10",
+   "name": "v2.1.0-beta.10",
+   "published_at": "2026-11-05T18:59:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.10",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.10-arm64-setup.exe",
+    "nvm-2.1.0-beta.10-arm64-sync.exe",
+    "nvm-2.1.0-beta.10-x64-setup.exe",
+    "nvm-2.1.0-beta.10-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.9",
+   "name": "v2.1.0-beta.9",
+   "published_at": "2026-11-02T05:50:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.9",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.9-arm64-setup.exe",
+    "nvm-2.1.0-beta.9-arm64-sync.exe",
+    "nvm-2.1.0-beta.9-x64-setup.exe",
+    "nvm-2.1.0-beta.9-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.8",
+   "name": "v2.1.0-beta.8",
+   "published_at": "2026-11-02T05:10:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.8",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.8-arm64-setup.exe",
+    "nvm-2.1.0-beta.8-arm64-sync.exe",
+    "nvm-2.1.0-beta.8-x64-setup.exe",
+    "nvm-2.1.0-beta.8-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.7",
+   "name": "v2.1.0-beta.7",
+   "published_at": "2026-10-31T19:37:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.7",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.7-arm64-setup.exe",
+    "nvm-2.1.0-beta.7-arm64-sync.exe",
+    "nvm-2.1.0-beta.7-x64-setup.exe",
+    "nvm-2.1.0-beta.7-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.6",
+   "name": "v2.1.0-beta.6",
+   "published_at": "2026-10-29T19:09:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.6-arm64-setup.exe",
+    "nvm-2.1.0-beta.6-arm64-sync.exe",
+    "nvm-2.1.0-beta.6-x64-setup.exe",
+    "nvm-2.1.0-beta.6-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.4",
+   "name": "v2.1.0-beta.4",
+   "published_at": "2026-10-24T06:27:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.4-arm64-setup.exe",
+    "nvm-2.1.0-beta.4-arm64-sync.exe",
+    "nvm-2.1.0-beta.4-x64-setup.exe",
+    "nvm-2.1.0-beta.4-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.3",
+   "name": "v2.1.0-beta.3",
+   "published_at": "2026-10-23T18:50:14Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.3-arm64-setup.exe",
+    "nvm-2.1.0-beta.3-arm64-sync.exe",
+    "nvm-2.1.0-beta.3-x64-setup.exe",
+    "nvm-2.1.0-beta.3-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.2",
+   "name": "v2.1.0-beta.2",
+   "published_at": "2026-10-23T02:16:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.2-arm64-setup.exe",
+    "nvm-2.1.0-beta.2-arm64-sync.exe",
+    "nvm-2.1.0-beta.2-x64-setup.exe",
+    "nvm-2.1.0-beta.2-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.0-beta.1",
+   "name": "v2.1.0-beta.1",
+   "published_at": "2026-10-21T20:46:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.1.0-beta.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.1.0-beta.1-arm64-setup.exe",
+    "nvm-2.1.0-beta.1-arm64-sync.exe",
+    "nvm-2.1.0-beta.1-x64-setup.exe",
+    "nvm-2.1.0-beta.1-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-hotfix.6",
+   "name": "v2.0.1-hotfix.6",
+   "published_at": "2026-10-17T19:48:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-hotfix.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-hotfix.6-arm64-setup.exe",
+    "nvm-2.0.1-hotfix.6-arm64-sync.exe",
+    "nvm-2.0.1-hotfix.6-x64-setup.exe",
+    "nvm-2.0.1-hotfix.6-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-hotfix.4",
+   "name": "v2.0.1-hotfix.4",
+   "published_at": "2026-10-15T19:51:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-hotfix.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-hotfix.4-arm64-setup.exe",
+    "nvm-2.0.1-hotfix.4-arm64-sync.exe",
+    "nvm-2.0.1-hotfix.4-x64-setup.exe",
+    "nvm-2.0.1-hotfix.4-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-hotfix.3",
+   "name": "v2.0.1-hotfix.3",
+   "published_at": "2026-10-13T20:22:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-hotfix.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-hotfix.3-arm64-setup.exe",
+    "nvm-2.0.1-hotfix.3-arm64-sync.exe",
+    "nvm-2.0.1-hotfix.3-x64-setup.exe",
+    "nvm-2.0.1-hotfix.3-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.2-beta.3",
+   "name": "v2.0.2-beta.3",
+   "published_at": "2026-10-12T06:11:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.2-beta.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.2-beta.3-arm64-setup.exe",
+    "nvm-2.0.2-beta.3-arm64-sync.exe",
+    "nvm-2.0.2-beta.3-x64-setup.exe",
+    "nvm-2.0.2-beta.3-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.2-beta.2",
+   "name": "v2.0.2-beta.2",
+   "published_at": "2026-10-08T20:41:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.2-beta.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.2-beta.2-arm64-setup.exe",
+    "nvm-2.0.2-beta.2-arm64-sync.exe",
+    "nvm-2.0.2-beta.2-x64-setup.exe",
+    "nvm-2.0.2-beta.2-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.2-beta.1",
+   "name": "v2.0.2-beta.1",
+   "published_at": "2026-10-06T00:25:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.2-beta.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.2-beta.1-arm64-setup.exe",
+    "nvm-2.0.2-beta.1-arm64-sync.exe",
+    "nvm-2.0.2-beta.1-x64-setup.exe",
+    "nvm-2.0.2-beta.1-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "v2.0.1",
+   "published_at": "2026-10-02T20:34:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-arm64-setup.exe",
+    "nvm-2.0.1-arm64-sync.exe",
+    "nvm-2.0.1-x64-setup.exe",
+    "nvm-2.0.1-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.4",
+   "name": "v2.0.1-beta.4",
+   "published_at": "2026-09-27T19:24:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-beta.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-beta.4-arm64-setup.exe",
+    "nvm-2.0.1-beta.4-arm64-sync.exe",
+    "nvm-2.0.1-beta.4-x64-setup.exe",
+    "nvm-2.0.1-beta.4-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.3",
+   "name": "v2.0.1-beta.3",
+   "published_at": "2026-09-25T20:46:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-beta.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-beta.3-arm64-setup.exe",
+    "nvm-2.0.1-beta.3-arm64-sync.exe",
+    "nvm-2.0.1-beta.3-x64-setup.exe",
+    "nvm-2.0.1-beta.3-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.2",
+   "name": "v2.0.1-beta.2",
+   "published_at": "2026-09-24T00:40:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-beta.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-beta.2-arm64-setup.exe",
+    "nvm-2.0.1-beta.2-arm64-sync.exe",
+    "nvm-2.0.1-beta.2-x64-setup.exe",
+    "nvm-2.0.1-beta.2-x64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.1",
+   "name": "v2.0.1-beta.1",
+   "published_at": "2026-09-22T19:59:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-beta.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-beta.1-amd64-setup.exe",
+    "nvm-2.0.1-beta.1-amd64-sync.exe",
+    "nvm-2.0.1-beta.1-arm64-setup.exe",
+    "nvm-2.0.1-beta.1-arm64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-hotfix.2",
+   "name": "v2.0.1-hotfix.2",
+   "published_at": "2026-09-16T02:11:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-hotfix.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-hotfix.2-amd64-setup.exe",
+    "nvm-2.0.1-hotfix.2-amd64-sync.exe",
+    "nvm-2.0.1-hotfix.2-arm64-setup.exe",
+    "nvm-2.0.1-hotfix.2-arm64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.1-hotfix.1",
+   "name": "v2.0.1-hotfix.1",
+   "published_at": "2026-09-04T05:33:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.1-hotfix.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.1-hotfix.1-amd64-setup.exe",
+    "nvm-2.0.1-hotfix.1-amd64-sync.exe",
+    "nvm-2.0.1-hotfix.1-arm64-setup.exe",
+    "nvm-2.0.1-hotfix.1-arm64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "published_at": "2026-09-02T02:03:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.0-amd64-setup.exe",
+    "nvm-2.0.0-amd64-sync.exe",
+    "nvm-2.0.0-arm64-setup.exe",
+    "nvm-2.0.0-arm64-sync.exe"
+   ]
+  },
+  {
+   "tag": "v2.0.0-rc.3",
+   "name": "v2.0.0-rc.3",
+   "published_at": "2026-09-01T06:22:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/nvm-windows/nvm/releases/tag/v2.0.0-rc.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "nvm-2.0.0-rc.3-amd64-setup.exe",
+    "nvm-2.0.0-rc.3-amd64-sync.exe",
+    "nvm-2.0.0-rc.3-arm64-setup.exe",
+    "nvm-2.0.0-rc.3-arm64-sync.exe"
+   ]
+  }
+ ]
+}

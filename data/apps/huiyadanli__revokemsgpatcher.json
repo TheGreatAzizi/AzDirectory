@@ -1,0 +1,524 @@
+{
+ "slug": "huiyadanli-revokemsgpatcher",
+ "id": "huiyadanli/RevokeMsgPatcher",
+ "name": "RevokeMsgPatcher",
+ "repo_name": "RevokeMsgPatcher",
+ "owner": "huiyadanli",
+ "description": ":trollface: A hex editor for WeChat/QQ/TIM - PC版微信/QQ/TIM防撤回补丁（我已经看到了，撤回也没用了）",
+ "homepage": "",
+ "repo_url": "https://github.com/huiyadanli/RevokeMsgPatcher",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/15783049?v=4",
+ "icon_url": "https://github.com/huiyadanli.png?size=200",
+ "stars": 39507,
+ "forks": 4127,
+ "watchers": 277,
+ "open_issues": 61,
+ "language": "C#",
+ "license": "GPL-3.0",
+ "topics": [
+  "hex-editor",
+  "patch",
+  "pc",
+  "qq",
+  "revoke",
+  "revokemsg",
+  "tim",
+  "tool",
+  "wechat",
+  "windows"
+ ],
+ "tags": [
+  "hex-editor",
+  "patch",
+  "pc",
+  "qq",
+  "revoke",
+  "revokemsg",
+  "tim",
+  "tool",
+  "wechat",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2019-07-21T15:12:52Z",
+ "updated_at": "2026-12-02T17:37:22Z",
+ "pushed_at": "2026-11-17T06:18:04Z",
+ "releases_count": 22,
+ "assets_count": 22,
+ "total_downloads": 1789718,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.2",
+  "name": "2.2 QQNT 支持私聊防撤回",
+  "published_at": "2026-11-08T18:24:18Z",
+  "prerelease": false,
+  "url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/2.2",
+  "assets": [
+   {
+    "name": "RevokeMsgPatcher.v2.2.zip",
+    "size": 49194,
+    "downloads": 33646,
+    "url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/download/2.2/RevokeMsgPatcher.v2.2.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2019-07-22T14:11:38Z",
+ "last_release_at": "2026-11-08T18:24:18Z",
+ "releases": [
+  {
+   "tag": "2.2",
+   "name": "2.2 QQNT 支持私聊防撤回",
+   "published_at": "2026-11-08T18:24:18Z",
+   "created_at": "2026-11-08T18:10:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/2.2",
+   "body": "作为一个年更软件，突然发现 2026 年还没有更新，实属惭愧。 本来还可以继续在 2.1 版本继续做特征更新的，但是还是觉的刷下存在感比较好。 <img width=\"180\" height=\"426\" alt=\"1D2812193952C40D79AA7BC1DB8B4152\" src=\"https://github.com/user-attachments/assets/93837156-8740-42a7-b80f-de4add600011\" /> * 更新微信 3.9 最后一个32位版本（3.9.12.56）的适配（虽然它不用点手段已经启动不了），顺便删除历史所有老微信 3.x x64 版本的特征 * **更新 QQNT 防撤回，支持私聊/群聊防撤回**。测试 `9.9.36-53644`、`9.9.37-54395`（20261119最新版）可用（AI还是太好用了） * 删除 QQ轻聊、TIM 选项，清理了大量无用的历史版本特征。清理了早期 LiteLoaderQQNT 残留代码。（有特殊需求的可以下旧版本） * 优化补丁匹配：降低大文件扫描时的内存占用，减少重复扫描，优化通配符匹配，并修复文件边界处理和“已安装补丁”状态判断。 * 微信 4.2 无更新，当前测试依旧是支持的 * 体积再次回归到了 50kb 不到的大小（古董 .NET Framework 的优势就要充分利用） <img width=\"680\" height=\"490\" alt=\"image\" src=\"https://github.com/user-attachments/assets/50882bdf-4393-443c-bd50-0dd9cbb7b857\" />",
+   "assets": [
+    {
+     "name": "RevokeMsgPatcher.v2.2.zip",
+     "size": 49194,
+     "downloads": 33646,
+     "url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/download/2.2/RevokeMsgPatcher.v2.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.1",
+   "name": "2.1 新的QQNT防撤回方案",
+   "published_at": "2025-08-03T17:38:39Z",
+   "created_at": "2025-08-03T17:17:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/2.1",
+   "body": "* 由于部分场景下存在封号/警告/下线的问题 #864，移除 LiteLoaderQQNT 的安装程序 * 历史用户请使用 2.0 版本还原QQ，或者直接使用新版QQ覆盖安装！ * 新增QQNT防撤回方案（**无撤回提示、只支持群聊**），方法来自@MliKiowa。也可以直接使用有撤回提示的 https://github.com/NapNeko/NTQQAntiRecall * **如果安装补丁后启动QQ时候弹出更新窗口，请更新到最新版本后，重新安装补丁** <img width=\"600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9203157e-8f9e-480b-9ace-154f9be15f32\" /> （上面的版本号不是QQNT的版本号哦）",
+   "assets": [
+    {
+     "name": "RevokeMsgPatcher.v2.1.zip",
+     "size": 386582,
+     "downloads": 300735,
+     "url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/download/2.1/RevokeMsgPatcher.v2.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.0",
+   "name": "2.0 支持 微信4.0测试版",
+   "published_at": "2024-11-06T16:43:03Z",
+   "created_at": "2024-11-06T16:33:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/2.0",
+   "body": "支持 微信4.0测试版 防撤回（不带撤回提示） #832 方法由 @zetaloop 提供！ ![image](https://github.com/user-attachments/assets/c03a7fb8-4286-4e21-b39f-cf75f01106af) 其他： * 修复了对 LiteLoaderQQNT 与其插件自动更新时，无法对代理地址正常测速的问题 * 包内内置了最新的 LiteLoaderQQNT 和插件",
+   "assets": [
+    {
+     "name": "RevokeMsgPatcher.v2.0.zip",
+     "size": 3794722,
+     "downloads": 185604,
+     "url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/download/2.0/RevokeMsgPatcher.v2.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "1.9",
+   "name": "1.9",
+   "published_at": "2024-09-28T17:55:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.9.zip"
+   ]
+  },
+  {
+   "tag": "1.8",
+   "name": "1.8",
+   "published_at": "2024-06-15T11:01:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.8.1.zip"
+   ]
+  },
+  {
+   "tag": "1.7",
+   "name": "1.7",
+   "published_at": "2023-10-23T17:12:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.7.zip"
+   ]
+  },
+  {
+   "tag": "1.6",
+   "name": "1.6",
+   "published_at": "2022-08-06T12:10:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.6.zip"
+   ]
+  },
+  {
+   "tag": "1.5",
+   "name": "1.5",
+   "published_at": "2022-05-25T17:50:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.5.fix1.zip"
+   ]
+  },
+  {
+   "tag": "1.4",
+   "name": "1.4",
+   "published_at": "2022-05-15T03:18:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.4.fix2.zip"
+   ]
+  },
+  {
+   "tag": "1.3",
+   "name": "1.3",
+   "published_at": "2022-03-25T14:46:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.3.zip"
+   ]
+  },
+  {
+   "tag": "1.2",
+   "name": "1.2",
+   "published_at": "2022-01-22T15:03:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.2.zip"
+   ]
+  },
+  {
+   "tag": "1.1",
+   "name": "1.1",
+   "published_at": "2021-08-01T09:48:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.1.zip"
+   ]
+  },
+  {
+   "tag": "1.0",
+   "name": "1.0",
+   "published_at": "2021-06-06T08:14:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v1.0.zip"
+   ]
+  },
+  {
+   "tag": "0.9",
+   "name": "0.9",
+   "published_at": "2020-07-25T05:09:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.9.zip"
+   ]
+  },
+  {
+   "tag": "0.8",
+   "name": "0.8",
+   "published_at": "2020-01-10T18:50:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.8.zip"
+   ]
+  },
+  {
+   "tag": "0.7",
+   "name": "0.7",
+   "published_at": "2020-01-04T19:09:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.7.zip"
+   ]
+  },
+  {
+   "tag": "0.6",
+   "name": "0.6",
+   "published_at": "2019-11-03T09:12:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.6.zip"
+   ]
+  },
+  {
+   "tag": "0.5",
+   "name": "0.5",
+   "published_at": "2019-10-14T17:05:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.5.zip"
+   ]
+  },
+  {
+   "tag": "0.4",
+   "name": "0.4",
+   "published_at": "2019-08-03T11:42:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.4.zip"
+   ]
+  },
+  {
+   "tag": "0.3",
+   "name": "0.3",
+   "published_at": "2019-07-31T15:05:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.3.zip"
+   ]
+  },
+  {
+   "tag": "0.2",
+   "name": "0.2",
+   "published_at": "2019-07-23T15:33:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.2.zip"
+   ]
+  },
+  {
+   "tag": "0.1",
+   "name": "0.1",
+   "published_at": "2019-07-22T14:11:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/huiyadanli/RevokeMsgPatcher/releases/tag/0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "RevokeMsgPatcher.v0.1.zip"
+   ]
+  }
+ ]
+}
