@@ -1,0 +1,612 @@
+{
+ "slug": "snownico0722-papertodo",
+ "id": "snownico0722/PaperTodo",
+ "name": "PaperTodo",
+ "repo_name": "PaperTodo",
+ "owner": "snownico0722",
+ "description": "A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。",
+ "homepage": "",
+ "repo_url": "https://github.com/snownico0722/PaperTodo",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/36026283?v=4",
+ "icon_url": "https://github.com/snownico0722.png?size=200",
+ "stars": 2878,
+ "forks": 149,
+ "watchers": 7,
+ "open_issues": 40,
+ "language": "C#",
+ "license": "",
+ "topics": [
+  "avalonedit",
+  "csharp",
+  "desktop",
+  "markdown",
+  "minimalist",
+  "note-taking",
+  "notes",
+  "productivity",
+  "sticky-notes",
+  "todo",
+  "windows",
+  "wpf"
+ ],
+ "tags": [
+  "avalonedit",
+  "csharp",
+  "desktop",
+  "markdown",
+  "minimalist",
+  "note-taking",
+  "notes",
+  "productivity",
+  "sticky-notes",
+  "todo",
+  "windows",
+  "wpf"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2026-05-27T04:28:22Z",
+ "updated_at": "2026-12-02T02:19:01Z",
+ "pushed_at": "2026-11-28T19:23:38Z",
+ "releases_count": 21,
+ "assets_count": 44,
+ "total_downloads": 45692,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v4.0.0-beta2",
+  "name": "PaperTodo v4.0.0-beta2",
+  "published_at": "2026-11-18T09:15:15Z",
+  "prerelease": true,
+  "url": "https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta2",
+  "assets": [
+   {
+    "name": "PaperTodo-v4.0.0-beta2-win-x64-no-runtime.exe",
+    "size": 17892870,
+    "downloads": 109,
+    "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta2/PaperTodo-v4.0.0-beta2-win-x64-no-runtime.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "PaperTodo-v4.0.0-beta2-win-x64-self-contained.exe",
+    "size": 80583434,
+    "downloads": 324,
+    "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta2/PaperTodo-v4.0.0-beta2-win-x64-self-contained.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-06-02T21:12:15Z",
+ "last_release_at": "2026-11-18T09:15:15Z",
+ "releases": [
+  {
+   "tag": "v4.0.0-beta2",
+   "name": "PaperTodo v4.0.0-beta2",
+   "published_at": "2026-11-18T09:15:15Z",
+   "created_at": "2026-11-18T09:10:54Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta2",
+   "body": "这是一个测试版，可能存在很多问题、bug。 This is a beta version; it may contain many issues and bugs. <details> <summary>简体中文更新日志</summary> #### 多工作区 - **多工作区管理与切换**：支持最多创建 5 个独立工作区，各工作区的纸片、图片与插件状态独立存储。 - **独立管理与设置跟随**：可在「工作区与数据」中新建、重命名或删除副工作区；副工作区默认继承主工作区的软件设置。 - **多入口快速切换**：支持从顶栏快捷按钮、右键菜单及托盘工作区一键切换或新建工作区。 - **跨工作区移动纸片**：右键选择「移动到」，即可将单张纸片连同正文、图片及所属插件数据直接迁入目标工作区。 #### 数据安全系统 - **数据异常恢复保护**：建立完善的备份和自动恢复系统，降低数据丢失可能性。 - **多级备份找回**：数据无法正常读取时，会自动尝试从本地备份恢复，或引导选用最近有效的历史备份。 - **遗漏工作区自动找回**：恢复较旧的主配置文件后，会自动扫描并按原编号找回本地数据或备份仍有效的副工作区；无法识别的旧数据也会妥善保留，新建工作区时不会将其覆盖。 - **自动梯度备份**：启动后每 10 分钟检查一次，在 `PaperTodo-backups/` 目录下自动保留最多 4 份不同时间跨度（约 10 分钟、6 小时、3 天、1 个月）的历史备份压缩包，可供手动恢复。 #### 边缘预览与胶囊 - **胶囊自由队列**：开启后可将单颗边缘胶囊拖出独立成组，支持按住 `Ctrl` 或拖动各组主胶囊搬移整组。 - **自然动画层级**：拖动胶囊时其他胶囊会从后方让开，不会挡住手里拖着的胶囊；使用主胶囊收起或展开队列时，成员胶囊从主胶囊下方平滑进出。 - **主胶囊整队跨屏拖拽**：横向拖动主胶囊，即可将整列胶囊平滑移至屏幕另一侧或其他显示器，无需逐个拖动。 - **平滑让位与落点虚影**：拖拽排序、插入或合并胶囊时，相邻胶囊自动平滑让位，并实时显示落点预览虚影。 - **边缘预览防误触优化**：拖完胶囊松手后，鼠标稍微停稳才会弹出预览卡片，移向他处时不会再误触发刚移动的胶囊。 - **纸片缩放性能优化**：重构默认纸片渲染机制，改用预计算阴影，大幅提升边缘缩放流畅度并降低资源占用。 - 统一收紧待办与笔记悬停预览卡片的最大高度（320 DIP），内容较少时仍按实际高度自适应。 - 「常规 → 高级」新增精简主胶囊样式，仅显示箭头、不再显示队列数量。 #### 待办与 Markdown - **待办多行输入与折叠**： `Shift+Enter` 在单条待办内换行（`Enter` 仍为新建下一条）；超过四行的待办可点击左侧箭头折叠为两行预览，搜索命中折叠内容…",
+   "assets": [
+    {
+     "name": "PaperTodo-v4.0.0-beta2-win-x64-no-runtime.exe",
+     "size": 17892870,
+     "downloads": 109,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta2/PaperTodo-v4.0.0-beta2-win-x64-no-runtime.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PaperTodo-v4.0.0-beta2-win-x64-self-contained.exe",
+     "size": 80583434,
+     "downloads": 324,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta2/PaperTodo-v4.0.0-beta2-win-x64-self-contained.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.40",
+   "name": "PaperTodo v3.40",
+   "published_at": "2026-10-20T15:48:13Z",
+   "created_at": "2026-10-20T12:02:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.40",
+   "body": "**纸片与胶囊** - **快捷关闭纸片**：展开的纸片支持 Ctrl+W 或标题栏中键关闭。 - **「主胶囊缩短」选项**：高级设置新增该选项（默认关闭），开启后主胶囊仅显示展开/收起箭头并缩窄宽度。 - 开启“再次点击收回”后，关联待办的纸片也可通过再次点击关联的图标再次点击隐藏。 - 关闭普通胶囊、贴边胶囊或主胶囊后，仍保留各队列已调好的高度，仅在恢复默认设置时重置。 - 从胶囊展开纸片时先激活窗口；若展开途中切到其他程序，动画结束不再抢回焦点，原最大化纸片会在下次激活时恢复。 **待办与笔记** - **浏览态拖入文字**：浏览状态的笔记支持直接拖入普通文字，并支持撤销。 - **大列表显隐提速**：全部显示/隐藏时不再重建整个待办列表，保留当前输入框焦点、选区和撤销记录，减少长列表卡顿。 - 外部打开笔记时，若所选后缀无关联应用，自动回退使用记事本打开。 - 粘贴待办超条数/字数上限，或笔记输入达上限时的自动截断会弹出上限提示。 - 修复笔记右键“粘贴”无法插入图片内容的问题。 - 修复复制粘贴透明图片出现黑底、或全透明图片变不透明的问题。 **系统与数据安全** - **数据保存可靠性增强**：优化保存逻辑，降低强制关机情况下丢失文件的风险；降低备份更新频率并在更新前校验可用性。 - **多屏开机位置保护**：开机副屏未就绪时先短暂等待再开放操作，避免纸片和胶囊被提前拉回主屏覆盖原坐标。 - 开机自启动状态与 Windows「启动应用」实时同步。 - 修改 PowerShell 版本或窗口显示偏好时，不再中断运行中的常驻脚本；仅在明确关闭常驻模式时结束进程。 - 优化退出速度：正常退出时并行停止运行中的脚本并清理临时文件，减少退出等待。 **bug修复和优化** - 修复关闭“展开时保留边缘胶囊”后，纸片展开位置和大小无法记住的问题。 - 修复跨显示器、跨不同缩放比例（DPI）屏幕恢复纸片时，位置错误或尺寸偏差的问题。 - 优化当管理员权限的全屏程序在前台时，纸片和胶囊可能无法退到其后方避让的问题。 - 修复开启“已完成自动置底”后，长列表中勾选待办可能导致滚动条跳到底部或重置其他输入框光标的问题。 - 优化编辑纸片标题时，Ctrl+Z / Ctrl+Y 会撤销恢复标题内容，而不是正文。 - 修复切换“标准 / 柔和 / 隐藏”缩放把手设置后，角落点阵未立即刷新的问题。 下载: - 完整版（含 .NET 运行库）：PaperTodo-v3.40-win-x64-self-contained.exe - 精简版（需自行安装 .NET 运行库）：PaperTodo-v3.40-win-x64-no-runtime.exe - Windows 7 SP1 x64 Best Effort（含 .NET 运行库）：PaperTodo-v3.40-win…",
+   "assets": [
+    {
+     "name": "PaperTodo-v3.40-win-x64-no-runtime.exe",
+     "size": 2432123,
+     "downloads": 2532,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v3.40/PaperTodo-v3.40-win-x64-no-runtime.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PaperTodo-v3.40-win-x64-self-contained.exe",
+     "size": 71357792,
+     "downloads": 6021,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v3.40/PaperTodo-v3.40-win-x64-self-contained.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe",
+     "size": 71346111,
+     "downloads": 507,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v3.40/PaperTodo-v3.40-win7BestEffort-win-x64-self-contained.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v4.0.0-beta1",
+   "name": "PaperTodo v4.0.0-beta1",
+   "published_at": "2026-09-15T22:29:21Z",
+   "created_at": "2026-09-15T23:59:33Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta1",
+   "body": "这是一个测试版，可能存在很多问题、bug。 This is a beta version; it may contain many issues and bugs. <details> <summary>简体中文更新日志</summary> #### 边缘预览与胶囊 - **边缘实时预览**：鼠标悬停在边缘胶囊即可浏览和操作内容，无需打开完整纸片即可即时浏览内容。 - **待办实时预览**：实时显示简化待办列表，支持直接浏览、勾选完成或撤销，点击卡片背景可直接呼出完整纸片；关联或快启操作使用更稳定的独立点击区域。 - **笔记实时预览**：支持 6000 字符，且同步笔记 Markdown 完整渲染。 - **流畅接续与意图预测**：内置可调节的鼠标移动意图预测，在胶囊间连续浏览时减少误切换； 可开启“浏览时优先向下展开”，开启后向下切换时，只要目标卡片仍能完整显示，就优先向下展开，而不是补位。 - **重复点击胶囊优化**：展开纸片仍明显可见时，再次点击对应边缘胶囊会将其收回；如果纸片被其他窗口明显遮挡，则优先带回前台而不是在看不见的位置折叠。 - **边缘胶囊收缩优化**：截短的标题现在可在悬停时滑动展开到完整长度，移开后自动收回，并支持完全隐藏或不限长度显示。。 - 待办与笔记胶囊的图标和标题对齐。 - 隐藏关闭按钮不留空位。 - 主胶囊精简，仅显示数字。 #### 插件系统与桌面微应用 - **便签微应用容器**：笔记纸可按需切换为独立的桌面微应用（如专注番茄钟、拟物时钟、复盘池或系统监控面板）；设置中新增独立「插件」管理中心，数据安全隔离保存在 `plugins/data/` 目录下（10 MB / 20 MB 限制）。 - **Web / Native 双模运行时架构**： - **Web 插件**：基于 WebView2，使用前端标准栈（HTML/CSS/JS）编写，无需编译开箱即用。 - **Native 插件**：基于 .NET 10 + WPF 原生开发，支持完全自绘的高性能桌面交互。 - **全方位宿主开放能力**： - **专属胶囊与悬停 Mini 视图**：插件可自定义折叠胶囊形态（支持图标、文本、动态进度条/环或纯 WPF 自绘图形），并可为边缘悬停提供专属的轻量迷你卡片； - **待办深度联动**：插件可向待办项注册右侧操作图标与右键菜单项； - **顶栏与按键**：插件可在纸片顶栏添加操作按钮与状态标签，支持注册专属全局快捷键，并可声明独占接管 `Esc` 键与正文右键菜单； - **纸片菜单与轻量弹窗**：插件可添加纸片右键文字入口，读取有权限的笔记图片，并从按钮或菜单点击处打开失焦自动关闭的小界面； - **国际化支持**：插件清单支持多语言本地化配置，随系统语言自动适配。 - 安全性：不设人为安全沙箱，非官方插件仅建议…",
+   "assets": [
+    {
+     "name": "PaperTodo-v4.0.0-beta1-win-x64-no-runtime.exe",
+     "size": 17092608,
+     "downloads": 290,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta1/PaperTodo-v4.0.0-beta1-win-x64-no-runtime.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "PaperTodo-v4.0.0-beta1-win-x64-self-contained.exe",
+     "size": 80251090,
+     "downloads": 508,
+     "url": "https://github.com/snownico0722/PaperTodo/releases/download/v4.0.0-beta1/PaperTodo-v4.0.0-beta1-win-x64-self-contained.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.31",
+   "name": "PaperTodo v3.31",
+   "published_at": "2026-08-30T17:28:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.31",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "PaperTodo-v3.31-win-x64-no-runtime.exe",
+    "PaperTodo-v3.31-win-x64-self-contained.exe",
+    "PaperTodo-v3.31-win7BestEffort-win-x64-self-contained.exe"
+   ]
+  },
+  {
+   "tag": "v3.3",
+   "name": "PaperTodo v3.3",
+   "published_at": "2026-08-23T12:43:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.3",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.3-win-x64-no-runtime.exe",
+    "PaperTodo-v3.3-win-x64-self-contained.exe"
+   ]
+  },
+  {
+   "tag": "v3.2.1",
+   "name": "PaperTodo v3.2.1",
+   "published_at": "2026-08-05T05:16:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.2.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.2.1-win-x64-no-runtime.exe",
+    "PaperTodo-v3.2.1-win-x64-self-contained.exe"
+   ]
+  },
+  {
+   "tag": "v3.2",
+   "name": "PaperTodo v3.2",
+   "published_at": "2026-08-04T00:16:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.2-win-x64-no-runtime.exe",
+    "PaperTodo-v3.2-win-x64-self-contained.exe"
+   ]
+  },
+  {
+   "tag": "v3.1",
+   "name": "PaperTodo v3.1",
+   "published_at": "2026-07-24T19:11:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.1-win-x64-no-runtime.exe",
+    "PaperTodo-v3.1-win-x64-self-contained.exe"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "PaperTodo v3.0.1",
+   "published_at": "2026-07-21T08:10:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.0.1-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v3.0.1-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v3.0",
+   "name": "PaperTodo v3.0",
+   "published_at": "2026-07-20T14:46:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v3.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v3.0-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v3.0-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.2",
+   "name": "PaperTodo v2.2",
+   "published_at": "2026-07-03T22:37:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.2-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.2-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "PaperTodo v2.1.2",
+   "published_at": "2026-06-30T20:57:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.1.2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.1.2-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.1.2-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "PaperTodo v2.1.1",
+   "published_at": "2026-06-30T19:10:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.1.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.1.1-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.1.1-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.1",
+   "name": "PaperTodo v2.1",
+   "published_at": "2026-06-27T22:00:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.1-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.1-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.1rc2",
+   "name": "PaperTodo v2.1rc2",
+   "published_at": "2026-06-25T11:22:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.1rc2",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.1-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.1-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.1rc1",
+   "name": "PaperTodo v2.1rc1",
+   "published_at": "2026-06-23T21:45:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.1rc1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.1-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.1-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.0",
+   "name": "PaperTodo v2.0",
+   "published_at": "2026-06-19T20:55:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.0-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.0-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v2.0rc",
+   "name": "PaperTodo v2.0rc",
+   "published_at": "2026-06-14T22:05:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v2.0rc",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v2.0-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v2.0-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v1.6",
+   "name": "PaperTodo v1.6",
+   "published_at": "2026-06-04T10:05:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v1.6",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v1.6-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v1.6-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v1.5",
+   "name": "PaperTodo v1.5",
+   "published_at": "2026-06-03T21:01:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v1.5",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v1.5-win-x64-no-runtime-uncompressed.exe",
+    "PaperTodo-v1.5-win-x64-self-contained-compressed.exe"
+   ]
+  },
+  {
+   "tag": "v1.4",
+   "name": "PaperTodo v1.4",
+   "published_at": "2026-06-02T21:12:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/snownico0722/PaperTodo/releases/tag/v1.4",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "PaperTodo-v1.4-win-x64-no-runtime.exe",
+    "PaperTodo-v1.4-win-x64-self-contained-compressed.exe"
+   ]
+  }
+ ]
+}
