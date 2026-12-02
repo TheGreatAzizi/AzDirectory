@@ -1,0 +1,246 @@
+{
+ "slug": "voylinsgamedevjourney-gozen",
+ "id": "VoylinsGamedevJourney/gozen",
+ "name": "gozen",
+ "repo_name": "gozen",
+ "owner": "VoylinsGamedevJourney",
+ "description": "This project moved to https://codeberg.org/gozen/gozen. The minimalistic video editor made with Godot.",
+ "homepage": "https://gozen.voylin.com",
+ "repo_url": "https://github.com/VoylinsGamedevJourney/gozen",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/153502793?v=4",
+ "icon_url": "https://github.com/VoylinsGamedevJourney.png?size=200",
+ "stars": 485,
+ "forks": 42,
+ "watchers": 16,
+ "open_issues": 8,
+ "language": "GDScript",
+ "license": "GPL-3.0",
+ "topics": [
+  "editor",
+  "godot",
+  "video",
+  "video-editor"
+ ],
+ "tags": [
+  "editor",
+  "godot",
+  "video",
+  "video-editor"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2023-05-20T22:51:34Z",
+ "updated_at": "2026-11-30T00:40:49Z",
+ "pushed_at": "2026-12-01T22:28:40Z",
+ "releases_count": 9,
+ "assets_count": 3,
+ "total_downloads": 141,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "appimage",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "appimage"
+  ],
+  "macos": [
+   "zip"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.12-alpha",
+  "name": "v0.12-alpha",
+  "published_at": "2026-08-10T05:06:09Z",
+  "prerelease": false,
+  "url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.12-alpha",
+  "assets": [
+   {
+    "name": "gozen-v0.12-alpha-x86_64.AppImage",
+    "size": 50113016,
+    "downloads": 38,
+    "url": "https://github.com/VoylinsGamedevJourney/gozen/releases/download/v0.12-alpha/gozen-v0.12-alpha-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "GoZen_MacOS_v0.12-alpha.zip",
+    "size": 90856520,
+    "downloads": 35,
+    "url": "https://github.com/VoylinsGamedevJourney/gozen/releases/download/v0.12-alpha/GoZen_MacOS_v0.12-alpha.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "GoZen_Windows_v0.12-alpha.zip",
+    "size": 107580628,
+    "downloads": 68,
+    "url": "https://github.com/VoylinsGamedevJourney/gozen/releases/download/v0.12-alpha/GoZen_Windows_v0.12-alpha.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2026-08-10T05:06:09Z",
+ "last_release_at": "2026-08-10T05:06:09Z",
+ "releases": [
+  {
+   "tag": "v1.0",
+   "name": "v1.0",
+   "published_at": "2026-11-30T08:29:36Z",
+   "created_at": "2026-11-30T06:36:56Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v1.0",
+   "body": "# Version 1.0! Nearly 4 years, and GoZen has finally reached version 1.0 but this is just the beginning in a way. GoZen will keep seeing updates to improve the UI/UX, get more necessary features and separate modules, but I'll stick to my goal of having a minimal video editor without too many bells and whistles. The minimum should be there, and the extra's are for separately available modules (of which some will be created by the community, some will be maintained by me and will be labeled as \"official modules\"). We've come a long way, it's been a great (and sometimes quite stressful) journey and I'm looking forward to what's coming next. ^^ ## Steam version released! With this v1.0 release, the Steam build is now also live so get it here: [GoZen on Steam](https://store.steampowered.com/app/4070440/GoZen/) ## Changelog - **Added:** - Track lock button; - Undo/Redo history popup; - Shortcuts for playback speed control; - **Fixes:** - Ripple delete and replace audio toggle (#95 by @ZachAR3); - Render error handling and audio only codecs (#98 by @ZachAR3); - Matrix check data manager errors tooltip index and null che by @ZachAR3cks (#102); - Settings search shortcut binding and first…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.21-beta",
+   "name": "v0.21-beta",
+   "published_at": "2026-11-28T07:33:27Z",
+   "created_at": "2026-11-28T06:28:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.21-beta",
+   "body": "# The last beta release! It's a small last beta release, but with some very important changes. The module system got a \"rename\". Modules which extend the editor are now called ... Modules, that didn't change but the previously called PCK modules are now called \"Scenes\". This makes a lot more sense and makes it more clear when talking about the modular system in GoZen. They extensions now also changed, scenes have `*.gzscene` and modules `*.gzmodule`. Simple and clear right? This does give some breaking changes for people who have made their own modules and pck's, but at the end of the changelog there's a guide about how to upgrade. This update has seen a lot of progress in the modular system, all things which I've had partly worked on before and didn't finish ... and a TON of renaming stuff. Besides that the most noticeable improvement is the playback quality for sped-up clips due to better forward seeking performance. ;) ## Stress With the actual v1.0 release being this close, I've been getting barely any sleep and even though I'm sick right now, I keep trying to get as much work done as possible on GoZen. But I'm starting to feel too much pain in my right arm again (stress relat…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.19-beta",
+   "name": "v0.19-beta",
+   "published_at": "2026-11-04T05:38:41Z",
+   "created_at": "2026-11-03T22:38:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.19-beta",
+   "body": "# Boost in performance Yeah, kinda close to release to have a big performance boost, but AV1 was apparently causing memory issues which made me investigate it more deeply. Now we have a memory cleanup happening after rendering which helps out a lot, but we also switched to dav1d for AV1 decoding which has made AV1 video file editing actually usable without proxies. Performance is so much better for those files now and it also shows in the rendering numbers. A short number showcase: ## Before 1 decoding thread - 7.5GB - 10:48 minutes; 10 decoding threads - 13GB - 4:51 minutes; ## After 1 decoding thread - 6.2GB - 5:08 minutes; 10 decoding threads - 10GB - 2:38 minutes; Those numbers are from a BIG video editing project with around 40 video files (over half AV1). More news on that video will be shared later on Discord. ;) ## Steam release Wishlist update: Sitting at 214 right now! ^^ We're very close to the release on Steam and it has been difficult, on one hand due to the long reviewing process on Steam, and second of all due to my own stupidity of not checking the previous build to see if it fixed the issues it was having for Steam. ## Changelog ***57*** changed files with ***712*…",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v0.18-beta",
+   "name": "v0.18-beta",
+   "published_at": "2026-10-26T05:56:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.18-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.17-beta",
+   "name": "v0.17-beta",
+   "published_at": "2026-10-23T00:24:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.17-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.16-beta",
+   "name": "v0.16-beta",
+   "published_at": "2026-10-13T09:45:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.16-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.15-beta",
+   "name": "v0.15-beta",
+   "published_at": "2026-09-30T21:58:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.15-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.14-beta",
+   "name": "v0.14-beta",
+   "published_at": "2026-09-30T21:57:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.14-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.12-alpha",
+   "name": "v0.12-alpha",
+   "published_at": "2026-08-10T05:06:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v0.12-alpha",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "zip"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "gozen-v0.12-alpha-x86_64.AppImage",
+    "GoZen_MacOS_v0.12-alpha.zip",
+    "GoZen_Windows_v0.12-alpha.zip"
+   ]
+  }
+ ]
+}

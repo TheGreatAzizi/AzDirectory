@@ -1,0 +1,774 @@
+{
+ "slug": "ozmartian-vidcutter",
+ "id": "ozmartian/vidcutter",
+ "name": "vidcutter",
+ "repo_name": "vidcutter",
+ "owner": "ozmartian",
+ "description": "A modern yet simple multi-platform video cutter and joiner.",
+ "homepage": "",
+ "repo_url": "https://github.com/ozmartian/vidcutter",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/4241227?v=4",
+ "icon_url": "https://github.com/ozmartian.png?size=200",
+ "stars": 2002,
+ "forks": 153,
+ "watchers": 43,
+ "open_issues": 299,
+ "language": "Python",
+ "license": "GPL-3.0",
+ "topics": [
+  "appimage",
+  "arch-linux",
+  "cross-platform",
+  "cython",
+  "ffmpeg",
+  "linux",
+  "macos",
+  "mpv",
+  "opengl",
+  "pyqt5",
+  "python3",
+  "qt5-gui",
+  "ubuntu",
+  "video-editor",
+  "windows"
+ ],
+ "tags": [
+  "appimage",
+  "arch-linux",
+  "cross-platform",
+  "cython",
+  "ffmpeg",
+  "linux",
+  "macos",
+  "mpv",
+  "opengl",
+  "pyqt5",
+  "python3",
+  "qt5-gui",
+  "ubuntu",
+  "video-editor",
+  "windows"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2016-08-31T19:04:10Z",
+ "updated_at": "2026-11-30T22:46:25Z",
+ "pushed_at": "2026-10-23T05:11:17Z",
+ "releases_count": 16,
+ "assets_count": 57,
+ "total_downloads": 694323,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "dmg",
+  "exe",
+  "flatpak",
+  "flatpakref",
+  "rpm",
+  "snap",
+  "tar.xz"
+ ],
+ "arches": [
+  "any",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.xz"
+  ],
+  "linux": [
+   "appimage",
+   "flatpak",
+   "flatpakref",
+   "rpm",
+   "snap"
+  ],
+  "macos": [
+   "dmg"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "x86_64"
+  ],
+  "linux": [
+   "any",
+   "x86",
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "6.0.5.1",
+  "name": "v6.0.5.1",
+  "published_at": "2021-06-16T07:40:06Z",
+  "prerelease": false,
+  "url": "https://github.com/ozmartian/vidcutter/releases/tag/6.0.5.1",
+  "assets": [
+   {
+    "name": "VidCutter-6.0.5.1-macOS.dmg",
+    "size": 102251925,
+    "downloads": 12336,
+    "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-macOS.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "VidCutter-6.0.5.1-setup-win64.exe",
+    "size": 183704872,
+    "downloads": 219278,
+    "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "VidCutter-6.0.5.1-x86_64.AppImage",
+    "size": 158535656,
+    "downloads": 23322,
+    "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-x86_64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2016-12-17T12:21:06Z",
+ "last_release_at": "2021-06-16T07:40:06Z",
+ "releases": [
+  {
+   "tag": "6.0.5.1",
+   "name": "v6.0.5.1",
+   "published_at": "2021-06-16T07:40:06Z",
+   "created_at": "2021-06-16T07:18:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/6.0.5.1",
+   "body": "* Flatpak for Linux @ https://flathub.org/apps/details/com.ozmartians.VidCutter * Snap for Linux @ https://snapcraft.io/vidcutter * AppImage for Linux @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-x86_64.AppImage * Windows installer @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe * macOS installer *(for Catalina and below; Big Sur is unstable until further notice)* @ https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-macOS.dmg * Ubuntu PPA @ ppa:ozmartian/apps **NOTES:** * Switch to new libmpv Render API. * Windows and macOS installers updated with latest libraries and OS versions. No longer supporting 32-bit (x86) Windows.",
+   "assets": [
+    {
+     "name": "VidCutter-6.0.5.1-macOS.dmg",
+     "size": 102251925,
+     "downloads": 12336,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.5.1-setup-win64.exe",
+     "size": 183704872,
+     "downloads": 219278,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-setup-win64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.5.1-x86_64.AppImage",
+     "size": 158535656,
+     "downloads": 23322,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.5.1/VidCutter-6.0.5.1-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "6.0.0",
+   "name": "v6.0.0",
+   "published_at": "2018-08-18T07:45:26Z",
+   "created_at": "2018-08-18T07:44:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/6.0.0",
+   "body": "* MAJOR FEATURE: video filters menu option added to app menu accessed via right-click or the bottom-right menu button. the first filter available is BLACKDETECT which automatically creates clips in your clip index based around black scene changes that are detected. selecting the filter once a media file has been loaded will prompt for a black scene minimum duration in seconds, allowing you to tweak the black frame sensitivity to reduce or increase the amount of scenes detected. this is mainly useful for skipping commercials (e.g. comskip) or auto-detecting scene transitions. more filters will be added in future updates. * MAJOR FEATURE: automatic chapters created per clip in your list. enabled by default and can be toggled via Settings -> General and a new toggle button in the left hand side group of the UI buttons. * MAJOR FEATURE: chapter names can be edited from their default set values via new edit chapter option when right-clicking on a clip in your list. all clip will default to \"Chapter <x>\" as their default text which is what a media center or half-decent player will display in menu and you are able to skip directly to each clip point using standard previous/next buttons (…",
+   "assets": [
+    {
+     "name": "VidCutter-6.0.0-setup-win32.exe",
+     "size": 61114968,
+     "downloads": 68825,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.0-setup-win32.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.0-setup-win64.exe",
+     "size": 69678000,
+     "downloads": 150945,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.0-setup-win64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.0-x64.AppImage",
+     "size": 149112904,
+     "downloads": 14897,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.0-x64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.0-x64.snap",
+     "size": 192475136,
+     "downloads": 2183,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.0-x64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.0.flatpakref",
+     "size": 4011,
+     "downloads": 955,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.0.flatpakref",
+     "kind": "package",
+     "format": "flatpakref",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-6.0.2-macOS.dmg",
+     "size": 63275535,
+     "downloads": 9486,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/6.0.0/VidCutter-6.0.2-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "flatpakref",
+    "snap"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "5.5.0",
+   "name": "v5.5.0",
+   "published_at": "2018-02-07T06:14:47Z",
+   "created_at": "2018-02-07T06:09:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/5.5.0",
+   "body": "* Flatpak single-file bundle added. Flathub repo hosting coming soon... * Recently added home-made portable Linux x64 binary installer package: [VidCutter-5.5.0-x64.tar.xz](https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-x64.tar.xz) * This includes an installer script to be run from a terminal as root, allowing you to choose an install path. VidCutter will then be installed along with the very latest releases of all required dependencies prepackaged. Its my attempt to offer a portable Linux package that is lite, only featuring specifically what is needed to run excluding all the extra \"meat\" added on by existing portable frameworks. PyQt5, Python3 and python code itself will be noticeably missing from the installation folder as this was built using Riverbank Software's [pyqtdeploy](https://www.riverbankcomputing.com/software/pyqtdeploy/intro) tool which compiles Python3, PyQt5 libs and all app code/extensions into a C++ Qt5 binary. So this is experimental, please lodge an issue if you run into any problems. ---- * BUGFIX RELEASE 1 - fixes selected region on slider and SmartCut breakages on various h264 based source media * The most requested feature…",
+   "assets": [
+    {
+     "name": "VidCutter-5.5.0-macOS.dmg",
+     "size": 54857729,
+     "downloads": 1801,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-setup-win32.exe",
+     "size": 55658016,
+     "downloads": 10861,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-setup-win32.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-setup-win64.exe",
+     "size": 61017568,
+     "downloads": 24655,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-setup-win64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-x64.AppImage",
+     "size": 172472568,
+     "downloads": 1696,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-x64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-x64.flatpak",
+     "size": 45398080,
+     "downloads": 580,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-x64.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-x64.snap",
+     "size": 183427072,
+     "downloads": 471,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-x64.snap",
+     "kind": "package",
+     "format": "snap",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "VidCutter-5.5.0-x64.tar.xz",
+     "size": 51236220,
+     "downloads": 2967,
+     "url": "https://github.com/ozmartian/vidcutter/releases/download/5.5.0/VidCutter-5.5.0-x64.tar.xz",
+     "kind": "archive",
+     "format": "tar.xz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe",
+    "flatpak",
+    "snap",
+    "tar.xz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "5.0.5",
+   "name": "v5.0.5",
+   "published_at": "2017-12-03T08:28:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/5.0.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "VidCutter-5.0.5-i386.AppImage",
+    "VidCutter-5.0.5-macOS.dmg",
+    "VidCutter-5.0.5-setup-win32.exe",
+    "VidCutter-5.0.5-setup-win64.exe",
+    "VidCutter-5.0.5-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "5.0.0",
+   "name": "v5.0.0",
+   "published_at": "2017-11-15T18:09:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/5.0.0",
+   "platforms": [
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "appimage"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-5.0.0-macOS.dmg",
+    "VidCutter-5.0.0-setup-win32.exe",
+    "VidCutter-5.0.0-setup-win64.exe",
+    "VidCutter-5.0.0-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "4.0.0",
+   "name": "v4.0.0",
+   "published_at": "2017-08-11T17:53:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/4.0.0",
+   "platforms": [
+    "macos",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "dmg",
+    "exe",
+    "appimage"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-4.0.0-macOS.dmg",
+    "VidCutter-4.0.0-setup-win32.exe",
+    "VidCutter-4.0.0-setup-win64.exe",
+    "VidCutter-4.0.0-x64.AppImage"
+   ]
+  },
+  {
+   "tag": "3.5.0",
+   "name": "v3.5.0",
+   "published_at": "2017-05-29T02:26:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/3.5.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-3.5.0-linux-x64.AppImage",
+    "VidCutter-3.5.0-macOS.dmg",
+    "VidCutter-3.5.0-setup-win32.exe",
+    "VidCutter-3.5.0-setup-win64.exe"
+   ]
+  },
+  {
+   "tag": "3.2.0",
+   "name": "v3.2.0",
+   "published_at": "2017-05-11T13:43:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/3.2.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-3.2.0-linux-x64.AppImage",
+    "VidCutter-3.2.0-macOS.dmg",
+    "VidCutter-3.2.0-setup-x64.exe",
+    "VidCutter-3.2.0-setup-x86.exe"
+   ]
+  },
+  {
+   "tag": "3.0.0",
+   "name": "v3.0.0",
+   "published_at": "2017-03-03T18:02:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/3.0.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "rpm",
+    "exe"
+   ],
+   "asset_count": 5,
+   "assets": [
+    "VidCutter-3.0.0-linux-x64.AppImage",
+    "VidCutter-3.0.0-macOS.dmg",
+    "vidcutter-3.0.1-1.fc25.noarch.rpm",
+    "VidCutter-3.0.1-setup-x64.exe",
+    "VidCutter-3.0.1-setup-x86.exe"
+   ]
+  },
+  {
+   "tag": "2.6.5",
+   "name": "2.6.5",
+   "published_at": "2017-02-03T08:32:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.6.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-2.6.5-linux-x64.AppImage",
+    "VidCutter-2.6.5-macOS.dmg",
+    "VidCutter-2.6.5-windows-x64.exe",
+    "VidCutter-2.6.5-windows-x86.exe"
+   ]
+  },
+  {
+   "tag": "2.5.0",
+   "name": "2.5.0",
+   "published_at": "2017-01-25T20:45:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.5.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "VidCutter-2.5.0-linux-x64.AppImage",
+    "VidCutter-2.5.0-macOS.dmg",
+    "VidCutter-2.5.0-windows-x64.exe",
+    "VidCutter-2.5.0-windows-x86.exe"
+   ]
+  },
+  {
+   "tag": "2.2.5",
+   "name": "2.2.5",
+   "published_at": "2017-01-25T20:41:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.2.5",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "VidCutter-2.2.5-macOS.dmg",
+    "VidCutter-2.2.5-setup-x64.exe",
+    "VidCutter-2.2.5-setup-x86.exe"
+   ]
+  },
+  {
+   "tag": "2.2.0",
+   "name": "2.2.0",
+   "published_at": "2017-01-11T18:40:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.2.0",
+   "platforms": [
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "VidCutter-2.2.0-macOS.dmg",
+    "VidCutter-2.2.0-setup-x64.exe",
+    "VidCutter-2.2.0-setup-x86.exe"
+   ]
+  },
+  {
+   "tag": "2.0.1",
+   "name": "2.0.1",
+   "published_at": "2017-01-11T03:50:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.0.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "VidCutter-2.0.1-setup-x64.exe"
+   ]
+  },
+  {
+   "tag": "2.0.0",
+   "name": "2.0.0",
+   "published_at": "2016-12-31T07:15:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/2.0.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.8.0",
+   "name": "1.8.0",
+   "published_at": "2016-12-17T12:21:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/ozmartian/vidcutter/releases/tag/1.8.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

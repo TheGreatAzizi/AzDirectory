@@ -1,0 +1,344 @@
+{
+ "slug": "beatapi-beatdesign",
+ "id": "BeatAPI/BeatDesign",
+ "name": "BeatDesign",
+ "repo_name": "BeatDesign",
+ "owner": "BeatAPI",
+ "description": "Local-first AI canvas and timeline. Any MCP agent. Open-source alternative to Higgsfield.",
+ "homepage": "https://beatapi.io/design",
+ "repo_url": "https://github.com/BeatAPI/BeatDesign",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/305982459?v=4",
+ "icon_url": "https://github.com/BeatAPI.png?size=200",
+ "stars": 389,
+ "forks": 56,
+ "watchers": 4,
+ "open_issues": 2,
+ "language": "TypeScript",
+ "license": "Apache-2.0",
+ "topics": [
+  "ai-canvas",
+  "ai-image-generation",
+  "ai-video-generation",
+  "beatapi",
+  "canvas",
+  "generative-ai",
+  "image-generation",
+  "local-first",
+  "mcp",
+  "mcp-server",
+  "open-source",
+  "react",
+  "video-editor",
+  "video-generation"
+ ],
+ "tags": [
+  "ai-canvas",
+  "ai-image-generation",
+  "ai-video-generation",
+  "beatapi",
+  "canvas",
+  "generative-ai",
+  "image-generation",
+  "local-first",
+  "mcp",
+  "mcp-server",
+  "open-source",
+  "react",
+  "video-editor",
+  "video-generation"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-08-20T13:03:21Z",
+ "updated_at": "2026-12-01T21:57:29Z",
+ "pushed_at": "2026-11-04T09:18:38Z",
+ "releases_count": 5,
+ "assets_count": 7,
+ "total_downloads": 227,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tgz",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tgz",
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.2.5",
+  "name": "BeatDesign v0.2.5 — Project settings and community improvements",
+  "published_at": "2026-10-21T18:13:21Z",
+  "prerelease": false,
+  "url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.5",
+  "assets": [
+   {
+    "name": "beatapi-beatdesign-workbuddy-0.2.5.tgz",
+    "size": 2908322,
+    "downloads": 59,
+    "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/beatapi-beatdesign-workbuddy-0.2.5.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "beatdesign-workbuddy-connector-v0.2.5.zip",
+    "size": 4565,
+    "downloads": 53,
+    "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/beatdesign-workbuddy-connector-v0.2.5.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 213,
+    "downloads": 20,
+    "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-08-30T15:03:43Z",
+ "last_release_at": "2026-10-21T18:13:21Z",
+ "releases": [
+  {
+   "tag": "v0.2.5",
+   "name": "BeatDesign v0.2.5 — Project settings and community improvements",
+   "published_at": "2026-10-21T18:13:21Z",
+   "created_at": "2026-10-21T18:07:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.5",
+   "body": "BeatDesign v0.2.5 adds project settings and persistent covers, improves generation selection and project creation, and fixes MCP audio export. It brings together community contributions from JaysonAlbert and liupingsong89-creator with additional persistence and dependency hardening. ### Added - Project settings from project cards and workspace headers: names, short descriptions, explicit image covers, automatic image/video-poster fallback, and the revision-checked `bdesign_project_update` MCP tool (30 tools total). Community contribution: #28. ### Fixed - Create a project directly after choosing Canvas or Studio, preserving entry parameters and retrying in the chosen workspace without duplicate clicks (#22). - Align Canvas previews and Take selection with the latest usable successful generation, while preserving explicit selections and pinned timeline Assets (#26). - Preserve timeline clip gains in MCP audio exports and limit overlapping peaks without makeup gain (#24). - Commit project settings and idempotency receipts atomically; retain edits and show errors when header renames conflict. - Keep Canvas controls and keyboard shortcuts inactive until editor and saved-project initia…",
+   "assets": [
+    {
+     "name": "beatapi-beatdesign-workbuddy-0.2.5.tgz",
+     "size": 2908322,
+     "downloads": 59,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/beatapi-beatdesign-workbuddy-0.2.5.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "beatdesign-workbuddy-connector-v0.2.5.zip",
+     "size": 4565,
+     "downloads": 53,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/beatdesign-workbuddy-connector-v0.2.5.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 213,
+     "downloads": 20,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.5/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.2.4",
+   "name": "BeatDesign v0.2.4",
+   "published_at": "2026-09-23T03:18:02Z",
+   "created_at": "2026-09-23T03:00:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.4",
+   "body": "## BeatDesign v0.2.4 This release updates the local-first BeatDesign workspace and its WorkBuddy runtime. - Canvas and Editor writes now share revision-checked incremental commands with clearer conflict handling and faster visibility of Agent changes. - Studio, Canvas, Editor redo, and MCP use the same asset-first generation precheck and submission path. - Local SQLite uses WAL and a busy timeout to better handle concurrent UI and MCP activity. - First-time visitors to unprefixed workspace links are routed by their browser language. Explicit language links and saved choices take priority. Chinese project entry points use familiar names for the creative surfaces. - The WorkBuddy Connector package adds clearer Chinese examples and onboarding guidance. Local imports, project work, and browser MP4 export remain usable without a BeatAPI key. Remote generation and analysis require the user's own provider credentials and confirmation. The WorkBuddy marketplace update is a separate review and publication step; this GitHub Release alone does not update the market listing.",
+   "assets": [
+    {
+     "name": "beatapi-beatdesign-workbuddy-0.2.4.tgz",
+     "size": 2915059,
+     "downloads": 26,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.4/beatapi-beatdesign-workbuddy-0.2.4.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "beatdesign-workbuddy-connector-v0.2.4.zip",
+     "size": 4274,
+     "downloads": 43,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.4/beatdesign-workbuddy-connector-v0.2.4.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tgz",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.2.2",
+   "name": "BeatDesign v0.2.2",
+   "published_at": "2026-09-03T10:11:11Z",
+   "created_at": "2026-09-03T10:10:40Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.2",
+   "body": "## Highlights - Expanded the shared local workspace to 26 MCP tools, including SRT caption import/upsert, timeline caption support, burned-in caption export, video frame extraction, and tail-frame continuation workflows. - Added a repository-native Claude Code plugin and marketplace package with BeatDesign MCP and workspace guidance. - Added a WorkBuddy MCP + Skill connector submission package, including metadata, examples, and icon. - Updated the Codex plugin package and all host metadata to v0.2.2. - Added `pnpm dev:agent` to run the visual BeatDesign app and loopback HTTP MCP endpoint together, while safely reusing an already-running app. ## Release assets - `beatdesign-codex-plugin-v0.2.2.zip` - `beatdesign-claude-code-plugin-v0.2.2.zip` - `beatdesign-workbuddy-connector-v0.2.2.zip` These are install/submission packages. Claude community-directory and WorkBuddy marketplace review have not been submitted or approved yet. ## Verification - Clean install, database schema setup, production build, and typecheck passed. - 342 automated tests passed. - i18n parity passed: 591 English / 591 Chinese keys. - Both stdio and loopback HTTP MCP handshakes passed with all 26 tools. - Product…",
+   "assets": [
+    {
+     "name": "beatdesign-claude-code-plugin-v0.2.2.zip",
+     "size": 3908,
+     "downloads": 16,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.2/beatdesign-claude-code-plugin-v0.2.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "beatdesign-codex-plugin-v0.2.2.zip",
+     "size": 6232,
+     "downloads": 16,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.2/beatdesign-codex-plugin-v0.2.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "beatdesign-workbuddy-connector-v0.2.2.zip",
+     "size": 4400,
+     "downloads": 14,
+     "url": "https://github.com/BeatAPI/BeatDesign/releases/download/v0.2.2/beatdesign-workbuddy-connector-v0.2.2.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v0.2.1",
+   "name": "BeatDesign v0.2.1",
+   "published_at": "2026-08-30T15:55:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "BeatDesign v0.2.0",
+   "published_at": "2026-08-30T15:03:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/BeatAPI/BeatDesign/releases/tag/v0.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}

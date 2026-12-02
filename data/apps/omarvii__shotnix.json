@@ -1,0 +1,668 @@
+{
+ "slug": "omarvii-shotnix",
+ "id": "OMARVII/Shotnix",
+ "name": "Shotnix",
+ "repo_name": "Shotnix",
+ "owner": "OMARVII",
+ "description": "Free, open-source screenshot tool, screen recorder, and video editor for Mac. Auto-zoom, smooth cursor, captions, OCR, scrolling capture, and annotations. Native, private, no account.",
+ "homepage": "https://shotnix.com",
+ "repo_url": "https://github.com/OMARVII/Shotnix",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/34339883?v=4",
+ "icon_url": "https://github.com/OMARVII.png?size=200",
+ "stars": 176,
+ "forks": 10,
+ "watchers": 2,
+ "open_issues": 10,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "annotation",
+  "mac",
+  "macos",
+  "macos-app",
+  "menu-bar-app",
+  "menu-bar-apps",
+  "ocr",
+  "open-source",
+  "productivity",
+  "screen-capture",
+  "screen-recorder",
+  "screen-recording",
+  "screencast",
+  "screenshot",
+  "screenshot-tool",
+  "screenshot-utility",
+  "swift",
+  "swift-package-manager",
+  "swiftui",
+  "video-editor"
+ ],
+ "tags": [
+  "annotation",
+  "mac",
+  "macos",
+  "macos-app",
+  "menu-bar-app",
+  "menu-bar-apps",
+  "ocr",
+  "open-source",
+  "productivity",
+  "screen-capture",
+  "screen-recorder",
+  "screen-recording",
+  "screencast",
+  "screenshot",
+  "screenshot-tool",
+  "screenshot-utility",
+  "swift",
+  "swift-package-manager",
+  "swiftui",
+  "video-editor"
+ ],
+ "category": "productivity",
+ "archived": false,
+ "created_at": "2026-04-05T12:46:25Z",
+ "updated_at": "2026-12-01T20:16:39Z",
+ "pushed_at": "2026-11-30T00:48:31Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 4081,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.34.1-beta",
+  "name": "Shotnix v0.34.1-beta",
+  "published_at": "2026-11-30T00:48:31Z",
+  "prerelease": false,
+  "url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.34.1-beta",
+  "assets": [
+   {
+    "name": "Shotnix-v0.34.1-beta-macOS.dmg",
+    "size": 12309099,
+    "downloads": 320,
+    "url": "https://github.com/OMARVII/Shotnix/releases/download/v0.34.1-beta/Shotnix-v0.34.1-beta-macOS.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-09-19T11:18:56Z",
+ "last_release_at": "2026-11-30T00:48:31Z",
+ "releases": [
+  {
+   "tag": "v0.34.1-beta",
+   "name": "Shotnix v0.34.1-beta",
+   "published_at": "2026-11-30T00:48:31Z",
+   "created_at": "2026-11-30T00:02:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.34.1-beta",
+   "body": "### Changed - **The picture's fades are in the clip panel, next to the sound's.** Selecting a clip showed \"Fade in\" and \"Fade out\" for its sound only, and the fade to black for the picture sat in the Style tab, so it looked like there was none. Now a Picture section above Sound offers what fits each end of the clip: Fade in from black where the clip starts the video, Fade out to black where it ends it, and the transition into the clip before or after it (Hard cut, Dissolve or Dip to black) where there's a cut. A recording you haven't cut shows both fades right there. These are the same settings as in the Style tab, now called Fades and transitions. The clip's own sound fades are called Sound fade in and Sound fade out, and read Off when they are.",
+   "assets": [
+    {
+     "name": "Shotnix-v0.34.1-beta-macOS.dmg",
+     "size": 12309099,
+     "downloads": 320,
+     "url": "https://github.com/OMARVII/Shotnix/releases/download/v0.34.1-beta/Shotnix-v0.34.1-beta-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.34.0-beta",
+   "name": "Shotnix v0.34.0-beta",
+   "published_at": "2026-11-29T22:42:10Z",
+   "created_at": "2026-11-29T22:37:15Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.34.0-beta",
+   "body": "### Added - **Export several videos in one go.** Export Several Videos… opens a window for exporting recordings you've already edited, all with the same settings: under Tools in the menu, or in the File menu while the video editor is open. Add recordings or whole folders (subfolders too), pick the resolution, frame rate, quality and encoding, choose the folder, and press Start Export. Shotnix exports them one after another, each with its own edit, exactly as its editor would, and names them as an export from the editor (\"Lesson 1 (edited).mp4\"). When a video with that name is already in the folder, Shotnix keeps both (the new one gets a number), replaces it, or skips it, as you choose; Skip also picks up a run you stopped earlier. A recording never opened in the editor has no edit and is skipped: a folder's are left out of the list, and one you add on its own says so, with a button that opens it in the editor. Captions, subtitle files and the separate sound files follow your last export from the editor. Your Mac stays awake until the last video is done, the window can be closed in the meantime, and quitting finishes the video in progress and leaves the rest.",
+   "assets": [
+    {
+     "name": "Shotnix-v0.34.0-beta-macOS.dmg",
+     "size": 12300523,
+     "downloads": 17,
+     "url": "https://github.com/OMARVII/Shotnix/releases/download/v0.34.0-beta/Shotnix-v0.34.0-beta-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.33.3-beta",
+   "name": "Shotnix v0.33.3-beta",
+   "published_at": "2026-11-29T08:03:08Z",
+   "created_at": "2026-11-28T22:44:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.33.3-beta",
+   "body": "### Changed - **Shotnix only warns about macOS's screenshot shortcuts when the keys really clash.** It used to report a conflict whenever the macOS shortcuts were on, whatever keys Shotnix had. Give Shotnix other keys and you can keep both sets: no prompt when it starts, and the menu's Health section stays green. macOS's copy-to-clipboard shortcuts (⌃⌘⇧3 and ⌃⌘⇧4) never counted as a clash with ⌘⇧3 and ⌘⇧4, and no longer raise one. - **The shortcut prompt is a choice, with a way to keep both.** It names the keys Shotnix and macOS share and offers two answers. \"Disable Apple Shortcuts\" gives the keys to Shotnix. \"Change Shotnix Shortcuts\" opens Settings on the Shortcuts tab and leaves macOS alone; the middle button used to send you to System Settings. The Welcome window offers the same two. - **Settings > Shortcuts shows which keys are shared.** A notice at the top names them, and each field that sits on shared keys carries a mark that goes the moment it gets other keys. The notice goes with the last one. \"Restore Apple Shortcuts\" is greyed out while there is nothing to restore. - **\"Fix\" in the menu's Health section asks first.** One click used to turn the macOS shortcuts off witho…",
+   "assets": [
+    {
+     "name": "Shotnix-v0.33.3-beta-macOS.dmg",
+     "size": 12143014,
+     "downloads": 151,
+     "url": "https://github.com/OMARVII/Shotnix/releases/download/v0.33.3-beta/Shotnix-v0.33.3-beta-macOS.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.33.2-beta",
+   "name": "Shotnix v0.33.2-beta",
+   "published_at": "2026-11-22T12:09:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.33.2-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.33.2-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.33.1-beta",
+   "name": "Shotnix v0.33.1-beta",
+   "published_at": "2026-11-22T09:01:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.33.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.33.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.33.0-beta",
+   "name": "Shotnix v0.33.0-beta",
+   "published_at": "2026-11-20T22:44:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.33.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.33.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.32.0-beta",
+   "name": "Shotnix v0.32.0-beta",
+   "published_at": "2026-11-20T17:25:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.32.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.32.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.31.1-beta",
+   "name": "Shotnix v0.31.1-beta",
+   "published_at": "2026-11-15T09:34:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.31.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.31.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.31.0-beta",
+   "name": "Shotnix v0.31.0-beta",
+   "published_at": "2026-11-13T17:20:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.31.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.31.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.30.0-beta",
+   "name": "Shotnix v0.30.0-beta",
+   "published_at": "2026-11-07T11:43:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.30.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.30.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.29.0-beta",
+   "name": "Shotnix v0.29.0-beta",
+   "published_at": "2026-11-06T20:43:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.29.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.29.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.28.0-beta",
+   "name": "Shotnix v0.28.0-beta",
+   "published_at": "2026-10-30T17:48:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.28.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.28.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.27.3-beta",
+   "name": "Shotnix v0.27.3-beta",
+   "published_at": "2026-10-28T19:34:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.27.3-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.27.3-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.27.2-beta",
+   "name": "Shotnix v0.27.2-beta",
+   "published_at": "2026-10-20T17:48:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.27.2-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.27.2-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.27.1-beta",
+   "name": "Shotnix v0.27.1-beta",
+   "published_at": "2026-10-15T21:03:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.27.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.27.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.27.0-beta",
+   "name": "Shotnix v0.27.0-beta",
+   "published_at": "2026-10-11T21:39:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.27.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.27.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.5-beta",
+   "name": "Shotnix v0.26.5-beta",
+   "published_at": "2026-10-10T22:35:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.5-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.5-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.4-beta",
+   "name": "Shotnix v0.26.4-beta",
+   "published_at": "2026-10-10T22:12:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.4-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.4-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.3-beta",
+   "name": "Shotnix v0.26.3-beta",
+   "published_at": "2026-10-04T12:51:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.3-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.3-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.2-beta",
+   "name": "Shotnix v0.26.2-beta",
+   "published_at": "2026-09-27T18:10:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.2-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.2-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.1-beta",
+   "name": "Shotnix v0.26.1-beta",
+   "published_at": "2026-09-27T17:19:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.26.0-beta",
+   "name": "Shotnix v0.26.0-beta",
+   "published_at": "2026-09-27T13:16:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.26.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.26.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.25.0-beta",
+   "name": "Shotnix v0.25.0-beta",
+   "published_at": "2026-09-27T10:16:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.25.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.25.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.24.1-beta",
+   "name": "Shotnix v0.24.1-beta",
+   "published_at": "2026-09-26T18:21:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.24.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.24.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.24.0-beta",
+   "name": "Shotnix v0.24.0-beta",
+   "published_at": "2026-09-26T17:45:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.24.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.24.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.23.1-beta",
+   "name": "Shotnix v0.23.1-beta",
+   "published_at": "2026-09-26T11:47:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.23.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.23.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.23.0-beta",
+   "name": "Shotnix v0.23.0-beta",
+   "published_at": "2026-09-26T07:21:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.23.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.23.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.22.0-beta",
+   "name": "Shotnix v0.22.0-beta",
+   "published_at": "2026-09-19T19:13:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.22.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.22.0-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.21.1-beta",
+   "name": "Shotnix v0.21.1-beta",
+   "published_at": "2026-09-19T18:42:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.21.1-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.21.1-beta-macOS.dmg"
+   ]
+  },
+  {
+   "tag": "v0.21.0-beta",
+   "name": "Shotnix v0.21.0-beta",
+   "published_at": "2026-09-19T11:18:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/OMARVII/Shotnix/releases/tag/v0.21.0-beta",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Shotnix-v0.21.0-beta-macOS.dmg"
+   ]
+  }
+ ]
+}

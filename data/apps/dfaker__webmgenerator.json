@@ -1,0 +1,643 @@
+{
+ "slug": "dfaker-webmgenerator",
+ "id": "dfaker/WebmGenerator",
+ "name": "WebmGenerator",
+ "repo_name": "WebmGenerator",
+ "owner": "dfaker",
+ "description": "UI and Automation to cut, filter and join high quality webms, mp4s or gifs.",
+ "homepage": "",
+ "repo_url": "https://github.com/dfaker/WebmGenerator",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/35278260?v=4",
+ "icon_url": "https://github.com/dfaker.png?size=200",
+ "stars": 598,
+ "forks": 38,
+ "watchers": 10,
+ "open_issues": 16,
+ "language": "Python",
+ "license": "MPL-2.0",
+ "topics": [
+  "transition-effects",
+  "video",
+  "video-clip",
+  "video-cliper",
+  "video-editing",
+  "video-editor",
+  "video-processing",
+  "webm"
+ ],
+ "tags": [
+  "transition-effects",
+  "video",
+  "video-clip",
+  "video-cliper",
+  "video-editing",
+  "video-editor",
+  "video-processing",
+  "webm"
+ ],
+ "category": "video",
+ "archived": false,
+ "created_at": "2020-04-21T19:31:39Z",
+ "updated_at": "2026-11-23T22:22:48Z",
+ "pushed_at": "2024-08-06T13:56:44Z",
+ "releases_count": 30,
+ "assets_count": 29,
+ "total_downloads": 10129,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v3.41.1",
+  "name": "Version 3.41.1 - Windows build Latest",
+  "published_at": "2024-03-16T14:19:26Z",
+  "prerelease": false,
+  "url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.41.1",
+  "assets": [
+   {
+    "name": "WebmGenerator-win64-v3.41.1.zip",
+    "size": 182410830,
+    "downloads": 4553,
+    "url": "https://github.com/dfaker/WebmGenerator/releases/download/v3.41.1/WebmGenerator-win64-v3.41.1.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2022-03-12T17:55:38Z",
+ "last_release_at": "2024-03-16T14:19:26Z",
+ "releases": [
+  {
+   "tag": "v3.42.0",
+   "name": "Version 3.42.0 - Windows build - Webm Quality Bug",
+   "published_at": "2024-08-05T09:09:05Z",
+   "created_at": "2024-08-05T08:54:08Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.42.0",
+   "body": "- Fix for background_color option being removed in libmpv - Add retry count to ytdlp downloads - Switch to new `-flags +psnr` param for psnr requests - Add support for gifski if binary is present - Allow multiple comma delimited ranges to be supplied as text ranges - Add new `Clip Reencode` for direct reencoding of ranges without filtering step.",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v3.41.1",
+   "name": "Version 3.41.1 - Windows build Latest",
+   "published_at": "2024-03-16T14:19:26Z",
+   "created_at": "2024-03-18T13:13:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.41.1",
+   "body": "![image](https://github.com/dfaker/WebmGenerator/assets/35278260/fc901852-b771-44e2-83f4-27b979dea947) - Add isEnvencSupported tests to skip gpu encode when selected but not possible. - Update Audio spectrum rendering style to use spectrograms. - Add new encoding mode \"Full Source Reencode\" re-encodes whole file without filters or clipping. - Allow encode stage filters to be extended. - Add option to shift all keyframe values at once. - Add new shortcuts for keyframe mode. - Add mousewheel seek to merge tab previews. - Add \"sketch lines\" mode to filter tab video preview. - Add option to drag from completed clip on merged tab to copy single encode. - Add option to drag from clip preview on merge tab to copy filename. - Add option to drag from \"Encode\" button on merge tab to copy all encoded files at once. - Add button to \"Add all clips in Creation order\" on merge tab. - \"Find matching sounds\" option (requires cv2-contrib) - Option to load yt-dlp credentails from ytdlpCreds.json in format: ``` { \"username\":\"XXXX\", \"password\":\"XXXX\", \"twofactor\":\"XXXX\", \"browserCookies\":\"chrome\" } ``` - Bugfix for in-progress encodes being cleared.",
+   "assets": [
+    {
+     "name": "WebmGenerator-win64-v3.41.1.zip",
+     "size": 182410830,
+     "downloads": 4553,
+     "url": "https://github.com/dfaker/WebmGenerator/releases/download/v3.41.1/WebmGenerator-win64-v3.41.1.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.40.0",
+   "name": "Version 3.40.0 - Windows build Latest",
+   "published_at": "2023-08-05T22:00:06Z",
+   "created_at": "2023-08-05T21:50:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.40.0",
+   "body": "![image](https://github.com/dfaker/WebmGenerator/assets/35278260/237395d7-b210-4275-8319-d55fd61ecb8f) - fix typo in thumbnail cache checking - add corner-text-filename preset to drawtext filter.",
+   "assets": [
+    {
+     "name": "WebmGenerator-win64-v3.40.0.zip",
+     "size": 181795009,
+     "downloads": 1095,
+     "url": "https://github.com/dfaker/WebmGenerator/releases/download/v3.40.0/WebmGenerator-win64-v3.40.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.39.0",
+   "name": "Version 3.39.0 - Windows build",
+   "published_at": "2023-07-23T14:36:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.39.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.39.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.37.0",
+   "name": "Version 3.37.0 - Windows build",
+   "published_at": "2023-06-23T02:08:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.37.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.37.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.36.0",
+   "name": "Version 3.36.0 - Windows build Latest Latest",
+   "published_at": "2023-02-25T18:58:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.36.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.36.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.35.0",
+   "name": "Version 3.35.0 - Windows build Latest Latest",
+   "published_at": "2023-02-18T23:34:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.35.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.35.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.34.0",
+   "name": "Version 3.34.0 b - Windows build Latest",
+   "published_at": "2023-01-16T03:13:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.34.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.34.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.33.0",
+   "name": "Version 3.33.0 - Windows build Latest",
+   "published_at": "2023-01-13T15:12:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.33.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.33.0.zip"
+   ]
+  },
+  {
+   "tag": "3.32.1",
+   "name": "Version 3.32.1 - Windows build Latest",
+   "published_at": "2023-01-11T02:47:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/3.32.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.32.1.zip"
+   ]
+  },
+  {
+   "tag": "v3.32.0",
+   "name": "Version 3.32.0 - Windows build",
+   "published_at": "2023-01-11T01:03:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.32.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.32.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.31.0",
+   "name": "Version 3.31.0 - Windows build",
+   "published_at": "2022-08-28T19:42:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.31.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.31.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.30.0",
+   "name": "Version 3.30.0 - Windows build",
+   "published_at": "2022-08-11T00:21:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.30.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.30.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.29.0",
+   "name": "Version 3.29.0  - Windows build",
+   "published_at": "2022-07-29T14:21:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.29.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.29.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.28.0",
+   "name": "Version 3.28.0 - Windows Build",
+   "published_at": "2022-07-17T22:05:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.28.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.28.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.27.0",
+   "name": "Version 3.27.0 - Windows Build",
+   "published_at": "2022-07-13T21:29:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.27.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.27.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.26.0",
+   "name": "Version 3.26.0 - Windows Build",
+   "published_at": "2022-07-12T17:41:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.26.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.26.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.25.0",
+   "name": "Version 3.25.0 - Windows Build",
+   "published_at": "2022-07-09T04:40:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.25.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.25.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.24.1",
+   "name": "Version 3.24.1 - Windows Build",
+   "published_at": "2022-05-30T23:25:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.24.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.24.1.zip"
+   ]
+  },
+  {
+   "tag": "3.24.0",
+   "name": "Version 3.24.0 - Windows Build ",
+   "published_at": "2022-05-30T15:03:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/3.24.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.24.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.23.0",
+   "name": "Version 3.23.0 - Windows Build ",
+   "published_at": "2022-05-23T22:29:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.23.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.23.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.22.0",
+   "name": "Version 3.22.0 - Windows Build ",
+   "published_at": "2022-05-21T14:35:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.22.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.22.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.21.0",
+   "name": "Version 3.21.0 - Windows Build",
+   "published_at": "2022-05-18T03:45:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.21.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.21.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.20.0",
+   "name": "Version 3.20.0 - Windows Build",
+   "published_at": "2022-05-08T19:10:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.20.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.20.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.19.0",
+   "name": "Version 3.19.0 - Windows Build",
+   "published_at": "2022-05-04T07:17:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.19.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.19.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.18.0",
+   "name": "Version 3.18.0 - Windows Build",
+   "published_at": "2022-04-19T14:44:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.18.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.18.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.17.0",
+   "name": "Version 3.17.0 - Windows Build",
+   "published_at": "2022-04-13T01:39:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.17.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.17.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.16.1",
+   "name": "Version 3.16.1 - Windows Build",
+   "published_at": "2022-04-12T00:10:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.16.1",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.16.1.zip"
+   ]
+  },
+  {
+   "tag": "v3.16.0",
+   "name": "Version 3.16.0 - Windows Build ",
+   "published_at": "2022-04-07T21:12:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.16.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.16.0.zip"
+   ]
+  },
+  {
+   "tag": "v3.15.0",
+   "name": "Version 3.15.0 - Windows Build",
+   "published_at": "2022-03-12T17:55:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dfaker/WebmGenerator/releases/tag/v3.15.0",
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "WebmGenerator-win64-v3.15.0.zip"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "slug": "lulzsun-replays",
+ "id": "lulzsun/RePlays",
+ "name": "RePlays",
+ "repo_name": "RePlays",
+ "owner": "lulzsun",
+ "description": "Open-source game recording management software",
+ "homepage": "",
+ "repo_url": "https://github.com/lulzsun/RePlays",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/28168454?v=4",
+ "icon_url": "https://github.com/lulzsun.png?size=200",
+ "stars": 262,
+ "forks": 27,
+ "watchers": 6,
+ "open_issues": 26,
+ "language": "C#",
+ "license": "GPL-3.0",
+ "topics": [
+  "dvr",
+  "game-dvr",
+  "game-recording-software",
+  "libobs",
+  "obs",
+  "recording-app",
+  "recording-software",
+  "video-editor"
+ ],
+ "tags": [
+  "dvr",
+  "game-dvr",
+  "game-recording-software",
+  "libobs",
+  "obs",
+  "recording-app",
+  "recording-software",
+  "video-editor"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2021-08-06T02:03:24Z",
+ "updated_at": "2026-12-01T23:58:57Z",
+ "pushed_at": "2026-09-24T12:39:46Z",
+ "releases_count": 8,
+ "assets_count": 23,
+ "total_downloads": 9221,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "nupkg",
+  "zip"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "nupkg"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "libobs",
+  "name": "LibObs builds",
+  "published_at": "2026-09-05T22:19:26Z",
+  "prerelease": true,
+  "url": "https://github.com/lulzsun/RePlays/releases/tag/libobs",
+  "assets": [
+   {
+    "name": "libobs-32.0.2-6226caff5cfa-windows-x64.zip",
+    "size": 32390265,
+    "downloads": 3,
+    "url": "https://github.com/lulzsun/RePlays/releases/download/libobs/libobs-32.0.2-6226caff5cfa-windows-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-12-19T08:50:21Z",
+ "last_release_at": "2026-09-05T22:19:26Z",
+ "releases": [
+  {
+   "tag": "libobs",
+   "name": "LibObs builds",
+   "published_at": "2026-09-05T22:19:26Z",
+   "created_at": "2026-09-03T21:10:48Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/libobs",
+   "body": "Builds of libobs made by build-libobs.cmd, one per version of that script. RePlays builds download the one matching their script from here instead of building libobs themselves. To debug RePlays locally, extract the newest zip into obs-studio-build/obs-studio-<version>/build/rundir/Release/bin/64bit (see the Development wiki page).",
+   "assets": [
+    {
+     "name": "libobs-32.0.2-6226caff5cfa-windows-x64.zip",
+     "size": 32390265,
+     "downloads": 3,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/libobs/libobs-32.0.2-6226caff5cfa-windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "nightly",
+   "name": "Nightly RePlays v1.3.86",
+   "published_at": "2024-03-29T23:37:33Z",
+   "created_at": "2026-09-24T03:58:24Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/nightly",
+   "body": "Nightly release, built with the latest and potentially breaking changes, test at your own risk. ## What's Changed * feat: Improved storage UI by @Segergren in https://github.com/lulzsun/RePlays/pull/184 * feat: Small UI changes by @Segergren in https://github.com/lulzsun/RePlays/pull/185 * Added error message on CreateDirectory errors by @Segergren in https://github.com/lulzsun/RePlays/pull/187 * Update videos on directory change by @Segergren in https://github.com/lulzsun/RePlays/pull/188 * feat: Restart function on update modal by @Segergren in https://github.com/lulzsun/RePlays/pull/189 * fix: Application path on update by @Segergren in https://github.com/lulzsun/RePlays/pull/191 * Refactor DropDownMenu by @Segergren in https://github.com/lulzsun/RePlays/pull/190 * fix: Games on the whitelist are being saved under the name \"Whitelist Mode\" by @R-NK in https://github.com/lulzsun/RePlays/pull/195 * fix: #197 Renamed non NTFS-compliant characters in filenames by @sshcrack in https://github.com/lulzsun/RePlays/pull/198 * fix(app): #154 Fixed Window Size when restoring window by @sshcrack in https://github.com/lulzsun/RePlays/pull/196 * fix: Skip recording for non-matched games in w…",
+   "assets": [
+    {
+     "name": "RELEASES",
+     "size": 154,
+     "downloads": 3,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "releases.win.json",
+     "size": 726,
+     "downloads": 1654,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/releases.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "RePlays-1.3.86-delta.nupkg",
+     "size": 332615,
+     "downloads": 24,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RePlays-1.3.86-delta.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RePlays-1.3.86-full.nupkg",
+     "size": 96837165,
+     "downloads": 7,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RePlays-1.3.86-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RePlaysSetup-1.3.83.exe",
+     "size": 101300653,
+     "downloads": 58,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RePlaysSetup-1.3.83.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "RePlaysSetup-1.3.85.exe",
+     "size": 101335578,
+     "downloads": 3,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RePlaysSetup-1.3.85.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "RePlaysSetup-1.3.86.exe",
+     "size": 101335597,
+     "downloads": 231,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/nightly/RePlaysSetup-1.3.86.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "1.3.0",
+   "name": "RePlays v1.3.0",
+   "published_at": "2024-03-29T23:33:19Z",
+   "created_at": "2024-03-18T03:01:35Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.3.0",
+   "body": "# Change Logs To quickly summarize this release: * Update on dependencies * Add basic Linux support (requires building it yourself) * Numerous UI/UX improvements and adjustments * Internationalization Support * Fix a number of recording related bugs * Refactored Keybinds system <details><summary>Contributed Pull Requests</summary><p> * PUBG latest update fix by @Segergren in https://github.com/lulzsun/RePlays/pull/106 * Fix: \"Custom\" isn't selected in Capture settings #63 by @R-NK in https://github.com/lulzsun/RePlays/pull/110 * feat: Add custom uploader by @IceToast in https://github.com/lulzsun/RePlays/pull/99 * fix/feat: Blacklisted game fix & nonGameDetections cache by @Segergren in https://github.com/lulzsun/RePlays/pull/111 * Updated OBS to 29.1.1 by @Segergren in https://github.com/lulzsun/RePlays/pull/117 * Update README.md by @Segergren in https://github.com/lulzsun/RePlays/pull/115 * Merge branch 'photino' into main by @lulzsun in https://github.com/lulzsun/RePlays/pull/119 * feat: Added NVIDIA Noise Removal integration by @Segergren in https://github.com/lulzsun/RePlays/pull/123 * Added update progress by @Segergren in https://github.com/lulzsun/RePlays/pull/127 * Impro…",
+   "assets": [
+    {
+     "name": "RELEASES",
+     "size": 836,
+     "downloads": 214349,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/1.3.0/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "RePlays-1.3.0-delta.nupkg",
+     "size": 161795328,
+     "downloads": 632,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/1.3.0/RePlays-1.3.0-delta.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RePlays-1.3.0-full.nupkg",
+     "size": 161795330,
+     "downloads": 322,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/1.3.0/RePlays-1.3.0-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "RePlaysSetup.exe",
+     "size": 162030338,
+     "downloads": 4777,
+     "url": "https://github.com/lulzsun/RePlays/releases/download/1.3.0/RePlaysSetup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "nupkg"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "1.2.1",
+   "name": "RePlays v1.2.1",
+   "published_at": "2023-04-09T19:55:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.2.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "nupkg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "RePlays-1.2.1-delta.nupkg",
+    "RePlays-1.2.1-full.nupkg",
+    "RePlaysSetup.exe"
+   ]
+  },
+  {
+   "tag": "1.2.0",
+   "name": "RePlays v1.2.0",
+   "published_at": "2023-04-09T09:44:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.2.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "nupkg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "RePlays-1.2.0-delta.nupkg",
+    "RePlays-1.2.0-full.nupkg",
+    "RePlaysSetup.exe"
+   ]
+  },
+  {
+   "tag": "1.1.0",
+   "name": "RePlays v1.1.0",
+   "published_at": "2022-11-09T22:58:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.1.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "nupkg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "RePlays-1.1.0-delta.nupkg",
+    "RePlays-1.1.0-full.nupkg",
+    "Setup.exe"
+   ]
+  },
+  {
+   "tag": "1.0.1",
+   "name": "RePlays v1.0.1",
+   "published_at": "2022-01-10T05:45:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.0.1",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "nupkg",
+    "exe"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "RePlays-1.0.1-delta.nupkg",
+    "RePlays-1.0.1-full.nupkg",
+    "Setup.exe"
+   ]
+  },
+  {
+   "tag": "1.0.0",
+   "name": "RePlays v1.0.0",
+   "published_at": "2021-12-19T08:50:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/lulzsun/RePlays/releases/tag/1.0.0",
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "nupkg",
+    "exe"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "RePlays-1.0.0-full.nupkg",
+    "Setup.exe"
+   ]
+  }
+ ]
+}

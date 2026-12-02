@@ -1,0 +1,1088 @@
+{
+ "slug": "segergren-segra",
+ "id": "Segergren/Segra",
+ "name": "Segra",
+ "repo_name": "Segra",
+ "owner": "Segergren",
+ "description": "Record and clip your games. Open-source, built on OBS. Replay buffer, clip editor and auto highlights for CS2, Valorant, Overwatch, League, R6, Wardogs and more.",
+ "homepage": "https://Segra.tv",
+ "repo_url": "https://github.com/Segergren/Segra",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/58270063?v=4",
+ "icon_url": "https://github.com/Segergren.png?size=200",
+ "stars": 279,
+ "forks": 30,
+ "watchers": 3,
+ "open_issues": 6,
+ "language": "C#",
+ "license": "GPL-2.0",
+ "topics": [
+  "dvr",
+  "game-recording",
+  "game-recording-software",
+  "obs",
+  "recording-software",
+  "video-editor"
+ ],
+ "tags": [
+  "dvr",
+  "game-recording",
+  "game-recording-software",
+  "obs",
+  "recording-software",
+  "video-editor"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2024-11-09T17:05:30Z",
+ "updated_at": "2026-12-01T19:53:14Z",
+ "pushed_at": "2026-11-30T22:10:09Z",
+ "releases_count": 30,
+ "assets_count": 90,
+ "total_downloads": 6414,
+ "platforms": [
+  "windows",
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "flatpak",
+  "nupkg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "nupkg"
+  ],
+  "linux": [
+   "flatpak"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.0.2",
+  "name": "Release v2.0.2",
+  "published_at": "2026-11-30T22:10:39Z",
+  "prerelease": false,
+  "url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2",
+  "assets": [
+   {
+    "name": "assets.win.json",
+    "size": 123,
+    "downloads": 1,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/assets.win.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "RELEASES",
+    "size": 75,
+    "downloads": 2,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/RELEASES",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "releases.win.json",
+    "size": 244,
+    "downloads": 2472,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/releases.win.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Segra-2.0.2-full.nupkg",
+    "size": 80353186,
+    "downloads": 735,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra-2.0.2-full.nupkg",
+    "kind": "package",
+    "format": "nupkg",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "Segra-win-Setup.exe",
+    "size": 88230584,
+    "downloads": 86,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra-win-Setup.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Segra.flatpak",
+    "size": 95807552,
+    "downloads": 3,
+    "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra.flatpak",
+    "kind": "package",
+    "format": "flatpak",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-10-31T16:06:33Z",
+ "last_release_at": "2026-11-30T22:10:39Z",
+ "releases": [
+  {
+   "tag": "v2.0.2",
+   "name": "Release v2.0.2",
+   "published_at": "2026-11-30T22:10:39Z",
+   "created_at": "2026-11-30T21:56:33Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2",
+   "body": "* **Discord:** Added Discord Rich Presence, disabled by default. * **Updates:** Added an update check every 4 hours. * **Settings:** Added an option under Updates to stop release notes from opening after Segra updates. * **Bookmarks:** Improved kill and death bookmarks in WARDOGS and Deadlock. * **Recording:** Changed Automatic display selection to use the primary display. * **Recording:** Fixed display recording capturing the wrong monitor on some multi-monitor setups. * **Recording:** Fixed black display recordings on laptops where the screen is connected to a different GPU than the one Segra uses. * **Clips:** Fixed clips missing an audio track when two audio devices had the same name. * **Library:** Improved the live session card to show its thumbnail faster. * **Performance:** Improved general video handling performance. * **UI:** Fixed dialogs closing when another dialog opened. * **Upload:** Fixed links to videos deleted from segra.tv not being removed when Segra starts minimized.",
+   "assets": [
+    {
+     "name": "assets.win.json",
+     "size": 123,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/assets.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "RELEASES",
+     "size": 75,
+     "downloads": 2,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "releases.win.json",
+     "size": 244,
+     "downloads": 2472,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/releases.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Segra-2.0.2-full.nupkg",
+     "size": 80353186,
+     "downloads": 735,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra-2.0.2-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "Segra-win-Setup.exe",
+     "size": 88230584,
+     "downloads": 86,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra-win-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Segra.flatpak",
+     "size": 95807552,
+     "downloads": 3,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2/Segra.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "flatpak",
+    "nupkg"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.2-beta.5",
+   "name": "Release v2.0.2-beta.5",
+   "published_at": "2026-11-30T22:04:35Z",
+   "created_at": "2026-11-30T21:56:33Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2-beta.5",
+   "body": "* **Settings:** Added an option under Updates to stop release notes from opening after Segra updates.",
+   "assets": [
+    {
+     "name": "assets.win.json",
+     "size": 130,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/assets.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "RELEASES",
+     "size": 82,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "releases.win.json",
+     "size": 258,
+     "downloads": 218,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/releases.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Segra-2.0.2-beta.5-full.nupkg",
+     "size": 80353251,
+     "downloads": 2,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/Segra-2.0.2-beta.5-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "Segra-win-Setup.exe",
+     "size": 88230600,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/Segra-win-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Segra.flatpak",
+     "size": 95421880,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.5/Segra.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "flatpak",
+    "nupkg"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.2-beta.4",
+   "name": "Release v2.0.2-beta.4",
+   "published_at": "2026-11-30T20:18:50Z",
+   "created_at": "2026-11-30T20:11:24Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2-beta.4",
+   "body": "* **Recording:** Fixed display recordings still being black on laptops where the screen is connected to a different GPU than the one Segra uses. * **Performance:** Improved general video handling performance. * **Upload:** Fixed links to videos deleted from segra.tv not being removed when Segra starts minimized.",
+   "assets": [
+    {
+     "name": "assets.win.json",
+     "size": 130,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/assets.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "RELEASES",
+     "size": 82,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/RELEASES",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "releases.win.json",
+     "size": 258,
+     "downloads": 236,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/releases.win.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Segra-2.0.2-beta.4-full.nupkg",
+     "size": 80352180,
+     "downloads": 15,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/Segra-2.0.2-beta.4-full.nupkg",
+     "kind": "package",
+     "format": "nupkg",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "Segra-win-Setup.exe",
+     "size": 88229544,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/Segra-win-Setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Segra.flatpak",
+     "size": 95466208,
+     "downloads": 1,
+     "url": "https://github.com/Segergren/Segra/releases/download/v2.0.2-beta.4/Segra.flatpak",
+     "kind": "package",
+     "format": "flatpak",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "flatpak",
+    "nupkg"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.0.2-beta.3",
+   "name": "Release v2.0.2-beta.3",
+   "published_at": "2026-11-29T20:01:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2-beta.3",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.2-beta.3-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.2-beta.2",
+   "name": "Release v2.0.2-beta.2",
+   "published_at": "2026-11-29T00:18:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2-beta.2",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.2-beta.2-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.2-beta.1",
+   "name": "Release v2.0.2-beta.1",
+   "published_at": "2026-11-28T20:51:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.2-beta.1",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.2-beta.1-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "Release v2.0.1",
+   "published_at": "2026-11-28T16:41:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.1",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.1-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.4",
+   "name": "Release v2.0.1-beta.4",
+   "published_at": "2026-11-28T15:46:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.1-beta.4",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.1-beta.4-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.3",
+   "name": "Release v2.0.1-beta.3",
+   "published_at": "2026-11-28T00:36:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.1-beta.3",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.1-beta.3-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.2",
+   "name": "Release v2.0.1-beta.2",
+   "published_at": "2026-11-28T00:21:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.1-beta.2",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.1-beta.2-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.1-beta.1",
+   "name": "Release v2.0.1-beta.1",
+   "published_at": "2026-11-27T23:02:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.1-beta.1",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.1-beta.1-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "Release v2.0.0",
+   "published_at": "2026-11-25T21:19:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.14",
+   "name": "Release v2.0.0-beta.14",
+   "published_at": "2026-11-25T20:49:49Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.14",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.14-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.13",
+   "name": "Release v2.0.0-beta.13",
+   "published_at": "2026-11-22T23:23:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.13",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.13-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.12",
+   "name": "Release v2.0.0-beta.12",
+   "published_at": "2026-11-22T23:10:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.12",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.12-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.11",
+   "name": "Release v2.0.0-beta.11",
+   "published_at": "2026-11-22T14:27:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.11",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.11-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.10",
+   "name": "Release v2.0.0-beta.10",
+   "published_at": "2026-11-17T21:59:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.10",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.10-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.9",
+   "name": "Release v2.0.0-beta.9",
+   "published_at": "2026-11-14T20:18:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.9",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.9-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.8",
+   "name": "Release v2.0.0-beta.8",
+   "published_at": "2026-11-14T17:34:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.8",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.8-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.7",
+   "name": "Release v2.0.0-beta.7",
+   "published_at": "2026-11-11T23:23:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.7",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.7-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.6",
+   "name": "Release v2.0.0-beta.6",
+   "published_at": "2026-11-11T21:25:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.6",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.6-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.4",
+   "name": "Release v2.0.0-beta.4",
+   "published_at": "2026-11-10T20:52:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.4",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.4-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.3",
+   "name": "Release v2.0.0-beta.3",
+   "published_at": "2026-11-10T19:13:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.3",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.3-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.2",
+   "name": "Release v2.0.0-beta.2",
+   "published_at": "2026-11-09T23:00:19Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.2",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.2-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v2.0.0-beta.1",
+   "name": "Release v2.0.0-beta.1",
+   "published_at": "2026-11-07T21:08:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v2.0.0-beta.1",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-2.0.0-beta.1-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v1.9.8",
+   "name": "Release v1.9.8",
+   "published_at": "2026-11-07T16:06:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v1.9.8",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-1.9.8-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v1.9.8-beta.2",
+   "name": "Release v1.9.8-beta.2",
+   "published_at": "2026-11-07T15:58:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v1.9.8-beta.2",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-1.9.8-beta.2-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v1.9.8-beta.1",
+   "name": "Release v1.9.8-beta.1",
+   "published_at": "2026-11-04T23:27:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v1.9.8-beta.1",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-1.9.8-beta.1-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v1.9.7",
+   "name": "Release v1.9.7",
+   "published_at": "2026-10-31T17:12:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v1.9.7",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-1.9.7-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  },
+  {
+   "tag": "v1.9.7-beta.3",
+   "name": "Release v1.9.7-beta.3",
+   "published_at": "2026-10-31T16:06:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/Segergren/Segra/releases/tag/v1.9.7-beta.3",
+   "platforms": [
+    "any",
+    "windows",
+    "linux"
+   ],
+   "formats": [
+    "nupkg",
+    "exe",
+    "flatpak"
+   ],
+   "asset_count": 3,
+   "assets": [
+    "Segra-1.9.7-beta.3-full.nupkg",
+    "Segra-win-Setup.exe",
+    "Segra.flatpak"
+   ]
+  }
+ ]
+}
