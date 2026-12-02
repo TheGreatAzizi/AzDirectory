@@ -7,7 +7,8 @@
     format: { source: "by_format", label: "formatLabel" },
     category: { source: "by_category", label: "categoryLabel" },
     arch: { source: "by_arch", label: "plainLabel" },
-    language: { source: "by_language", label: "plainLabel" }
+    language: { source: "by_language", label: "plainLabel" },
+    license: { source: "by_license", label: "plainLabel" }
   };
 
   function resolveLabel(kind, value) {
@@ -92,6 +93,31 @@
     });
   }
 
+  function renderActivity(data) {
+    var target = document.getElementById("activity-chart");
+    if (!target) return;
+    var months = (data && data.months) || [];
+    if (!months.length) {
+      target.innerHTML = '<p class="empty">No release activity recorded yet.</p>';
+      return;
+    }
+    var maximum = 0;
+    months.forEach(function (month) { maximum = Math.max(maximum, month.releases || 0); });
+    var bars = months.map(function (month) {
+      var count = month.releases || 0;
+      var percent = maximum ? Math.round(count / maximum * 100) : 0;
+      var title = month.label + ": " + count + " release" + (count === 1 ? "" : "s") +
+        " from " + (month.apps || 0) + " application" + (month.apps === 1 ? "" : "s");
+      return '<div class="activity-col" title="' + window.Az.escapeHtml(title) + '">' +
+        '<span class="activity-value">' + (count ? formatNumber(count) : "") + "</span>" +
+        '<span class="activity-track"><span class="activity-bar" style="height:' + percent + '%"></span></span>' +
+        '<span class="activity-month">' + window.Az.escapeHtml(month.short || month.label) + "</span></div>";
+    }).join("");
+    target.innerHTML =
+      '<div class="activity-bars" role="img" aria-label="Indexed releases per month over the last twelve months">' + bars + "</div>" +
+      '<p class="activity-note">' + formatNumber(data.total || 0) + " indexed releases in the last twelve months.</p>";
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     window.Az.loadStats().then(function (stats) {
       renderSummary(stats);
@@ -100,6 +126,10 @@
     }).catch(function () {
       var body = document.getElementById("ledger-body");
       if (body) body.innerHTML = '<tr><td colspan="3" class="empty">Could not load the statistics.</td></tr>';
+    });
+    window.Az.loadJSON("data/activity.json").then(renderActivity).catch(function () {
+      var chart = document.getElementById("activity-chart");
+      if (chart) chart.innerHTML = '<p class="empty">Could not load the release activity.</p>';
     });
   });
 })();

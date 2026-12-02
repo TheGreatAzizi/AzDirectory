@@ -36,8 +36,13 @@ PAGE_META: dict[str, dict[str, Any]] = {
     },
     "browse": {
         "title": f"Browse the catalogue - {SITE_NAME}",
-        "description": "Search every application published on GitHub Releases and filter it by operating system, file format, category, architecture or language.",
+        "description": "Search every application published on GitHub Releases and filter it by operating system, file format, category, architecture, licence or language.",
         "path": "browse.html",
+    },
+    "releases": {
+        "title": f"Latest releases - {SITE_NAME}",
+        "description": "The newest release of every application in the AzDirectory catalogue, newest first, with an Atom feed for release watchers.",
+        "path": "releases.html",
     },
     "about": {
         "title": f"About - {SITE_NAME}",
@@ -138,6 +143,7 @@ def render_templates(
 <meta name="description" content="{values["description"]}">
 <meta name="author" content="{SITE_AUTHOR}">
 <link rel="canonical" href="{values["canonical"]}">
+<link rel="alternate" type="application/atom+xml" title="{SITE_NAME} - latest releases" href="{base}releases.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{values["title"]}">
 <meta property="og:description" content="{values["description"]}">

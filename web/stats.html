@@ -4,7 +4,7 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / Stats</p>
     <h1>Catalogue statistics</h1>
-    <p class="lead">What the database contains right now, and how it splits across operating systems, formats, categories and architectures.</p>
+    <p class="lead">What the database contains right now, and how it splits across operating systems, formats, categories, architectures, languages and licences.</p>
   </div>
 </section>
 
@@ -29,6 +29,7 @@
       <button class="ledger-tab" role="tab" aria-selected="false" data-dim="category">Category</button>
       <button class="ledger-tab" role="tab" aria-selected="false" data-dim="arch">Architecture</button>
       <button class="ledger-tab" role="tab" aria-selected="false" data-dim="language">Language</button>
+      <button class="ledger-tab" role="tab" aria-selected="false" data-dim="license">Licence</button>
     </div>
 
     <div class="table-wrap ledger-wrap">
@@ -41,6 +42,14 @@
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<section class="container section">
+  <h2>Release activity</h2>
+  <p class="section-lead">Indexed releases per month over the last twelve months. Each release is counted once, at the date GitHub published it.</p>
+  <div id="activity-chart">
+    <p class="loading">Loading the release activity...</p>
   </div>
 </section>
 

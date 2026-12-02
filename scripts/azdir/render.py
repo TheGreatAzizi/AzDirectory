@@ -23,8 +23,11 @@ import html
 import json
 import shutil
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
+from urllib.parse import quote
+from xml.sax.saxutils import escape as xml_escape
 
 from .classify import ARCH_LABELS, KIND_LABELS, PLATFORM_LABELS, format_label
 from .config import (
@@ -43,7 +46,7 @@ from .config import (
     STATS_FILE,
     UPSTREAM_REPO,
 )
-from .util import clip, human_size, iso_now, load_yaml, read_json, write_text
+from .util import clip, human_size, iso_now, load_yaml, read_json, write_json, write_text
 
 PLATFORM_ORDER = ["windows", "linux", "macos", "android", "ios", "bsd", "java", "web", "source"]
 
@@ -78,6 +81,21 @@ FORMAT_BLURB = {
     "tar.gz": "Compressed archives, the most common way to ship Linux binaries.",
     "zip": "ZIP archives, often used for portable Windows builds.",
 }
+
+#: Inline star mark used on cards and application pages.  A drawn mark keeps
+#: the catalogue free of emoji glyphs that render differently per platform.
+STAR_ICON = (
+    '<svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" '
+    'aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 '
+    '.7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" '
+    'stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>'
+)
+
+MONTH_NAMES = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+]
+MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 FORMAT_GROUP = {
     "exe": "windows",
@@ -135,6 +153,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="description" content="{description}">
 <meta name="author" content="{author}">
 <link rel="canonical" href="{canonical}">
+<link rel="alternate" type="application/atom+xml" title="{site_name} - latest releases" href="{base}releases.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
@@ -171,11 +190,16 @@ HEADER = """<header class="site-header">
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label:menu"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
     <nav id="site-nav" class="site-nav">
       <a href="{base}browse.html" data-i18n="browse">Browse</a>
+      <a href="{base}releases.html" data-i18n="releases_nav">Releases</a>
       <a href="{base}stats.html" data-i18n="stats">Stats</a>
       <a href="{base}about.html" data-i18n="about">About</a>
-      <a href="{base}contribute.html" data-i18n="contribute">Contribute</a>
       <a href="{upstream}" rel="noopener" target="_blank" class="btn btn-ghost">GitHub</a>
     </nav>
+    <button class="cmdk-trigger" type="button" data-cmdk-open aria-label="Search the catalogue" aria-haspopup="dialog">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.4"/><path d="M10.3 10.3L14 14" stroke-linecap="round"/></svg>
+      <span class="cmdk-trigger-label">Search</span>
+      <kbd>Ctrl K</kbd>
+    </button>
   </div>
 </header>"""
 
@@ -189,6 +213,7 @@ FOOTER = """<footer class="site-footer">
       <h4 data-i18n="explore">Explore</h4>
       <ul>
         <li><a href="{base}browse.html" data-i18n="browse">Browse</a></li>
+        <li><a href="{base}releases.html" data-i18n="releases_nav">Releases</a></li>
         <li><a href="{base}browse.html?os=windows">Windows</a></li>
         <li><a href="{base}browse.html?os=linux">Linux</a></li>
         <li><a href="{base}browse.html?os=macos">macOS</a></li>
@@ -209,7 +234,9 @@ FOOTER = """<footer class="site-footer">
       <h4 data-i18n="data">Data</h4>
       <ul>
         <li><a href="{base}data/catalog.json">catalog.json</a></li>
+        <li><a href="{base}data/releases.json">releases.json</a></li>
         <li><a href="{base}data/stats.json">stats.json</a></li>
+        <li><a href="{base}releases.xml">Atom feed</a></li>
         <li><a href="{base}sitemap.xml">sitemap.xml</a></li>
       </ul>
       <p class="muted small">Updated {updated}</p>
@@ -269,7 +296,13 @@ def render_page(
 # --------------------------------------------------------------------------- #
 
 
-def monogram_mark(name: str, size: int = 76) -> str:
+def monogram_mark(
+    name: str,
+    size: int = 76,
+    *,
+    class_name: str = "app-icon",
+    decorative: bool = False,
+) -> str:
     """A project monogram taken from the first letter of the name.
 
     The catalogue deliberately does not render the GitHub owner avatar as the
@@ -280,15 +313,40 @@ def monogram_mark(name: str, size: int = 76) -> str:
         if character.isalnum():
             letter = character.upper()
             break
+    a11y = (
+        'aria-hidden="true" focusable="false"'
+        if decorative
+        else f'role="img" aria-label="{esc(str(name or "application"))}"'
+    )
     return (
-        f'<svg class="app-icon" viewBox="0 0 24 24" width="{size}" height="{size}" '
-        f'role="img" aria-label="{esc(str(name or "application"))}">'
+        f'<svg class="{esc(class_name)}" viewBox="0 0 24 24" width="{size}" height="{size}" '
+        f'{a11y}>'
         f'<rect x="1" y="1" width="22" height="22" rx="6" fill="var(--color-canvas-inset)" '
         f'stroke="currentColor" stroke-width="1.1"/>'
         f'<text x="12" y="16.4" text-anchor="middle" '
         f'font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
         f'font-size="12" font-weight="700" fill="currentColor">{esc(letter)}</text></svg>'
     )
+
+
+def app_card_html(record: dict[str, Any]) -> str:
+    """A compact application card, used for the "similar applications" rail."""
+    platforms = "".join(platform_badge(p) for p in record.get("platforms", [])[:4])
+    license_name = record.get("license") or ""
+    return f"""<a class="app-card" href="../../app/{esc(record.get('slug', ''))}/">
+  {monogram_mark(record.get('name', ''), 42, class_name='app-mono', decorative=True)}
+  <div class="app-body">
+    <h3>{esc(record.get('name', ''))}</h3>
+    <p class="app-owner">{esc(record.get('id', ''))}</p>
+    <p class="app-desc">{esc(record.get('description', ''))}</p>
+    <div class="badges">{platforms}</div>
+    <div class="app-meta">
+      <span class="meta-stars">{STAR_ICON}{record.get('stars', 0):,}</span>
+      <span>{esc(record.get('language') or '-')}</span>
+      {f'<span>{esc(license_name)}</span>' if license_name else ''}
+    </div>
+  </div>
+</a>"""
 
 
 def platform_badge(platform: str) -> str:
@@ -314,11 +372,62 @@ def asset_row(asset: dict[str, Any]) -> str:
         <td>{esc(arches) or '-'}</td>
         <td class="num">{esc(size)}</td>
         <td class="num">{downloads:,}</td>
-        <td><a class="btn btn-small" href="{esc(url)}" rel="noopener" target="_blank" download>Download</a></td>
+        <td class="asset-actions"><a class="btn btn-small" href="{esc(url)}" rel="noopener" target="_blank" download>Download</a><button class="btn btn-small btn-ghost copy-btn" type="button" data-copy="{esc(url)}" aria-label="Copy download link">Copy</button></td>
       </tr>"""
 
 
-def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: str = "") -> str:
+def release_cadence(releases: list[dict[str, Any]], months: int = 12) -> list[dict[str, Any]]:
+    """Count indexed releases per calendar month over the last ``months``."""
+    today = datetime.now(timezone.utc)
+    buckets: list[dict[str, Any]] = []
+    index: dict[str, dict[str, Any]] = {}
+    for offset in range(months - 1, -1, -1):
+        year = today.year
+        month = today.month - offset
+        while month <= 0:
+            month += 12
+            year -= 1
+        key = f"{year:04d}-{month:02d}"
+        bucket = {"key": key, "label": f"{MONTH_SHORT[month - 1]} {year}", "count": 0}
+        buckets.append(bucket)
+        index[key] = bucket
+    for release in releases:
+        key = str(release.get("published_at") or "")[:7]
+        if key in index:
+            index[key]["count"] += 1
+    return buckets
+
+
+def cadence_html(releases: list[dict[str, Any]]) -> str:
+    buckets = release_cadence(releases)
+    total = sum(bucket["count"] for bucket in buckets)
+    if not total:
+        return '<p class="muted">No indexed releases in the last twelve months.</p>'
+    maximum = max(bucket["count"] for bucket in buckets) or 1
+    bars = []
+    for bucket in buckets:
+        percent = round(bucket["count"] / maximum * 100)
+        bars.append(
+            f'<span class="cadence-bar" title="{esc(bucket["label"])}: '
+            f'{bucket["count"]} release{"s" if bucket["count"] != 1 else ""}">'
+            f'<span style="height:{percent}%"></span></span>'
+        )
+    return f"""<div class="cadence">
+      <div class="cadence-chart" role="img" aria-label="Indexed releases per month over the last twelve months">
+        {''.join(bars)}
+      </div>
+      <div class="cadence-axis"><span>{esc(buckets[0]['label'])}</span><span>{esc(buckets[-1]['label'])}</span></div>
+      <p class="muted small">{total} indexed release{'s' if total != 1 else ''} in the last twelve months.</p>
+    </div>"""
+
+
+def render_app_page(
+    record: dict[str, Any],
+    *,
+    base: str = "../../",
+    updated: str = "",
+    similar: list[dict[str, Any]] | None = None,
+) -> str:
     """Render the detail page of one application."""
     slug = record["slug"]
     platforms = record.get("platforms", [])
@@ -429,6 +538,16 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
     forks = record.get("forks", 0)
     license_name = record.get("license") or "Unknown"
     language = record.get("language") or "-"
+    correction_url = (
+        f"{UPSTREAM_REPO}/issues/new?title="
+        + quote(f"Correction: {record.get('name', '')} ({slug})", safe="")
+        + "&body="
+        + quote(
+            f"Application page: {SITE_URL}/app/{slug}/\n"
+            f"Repository: {repo_url}\n\nWhat is wrong?\n",
+            safe="",
+        )
+    )
 
     json_ld = {
         "@context": "https://schema.org",
@@ -444,12 +563,26 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
         "applicationSubCategory": ", ".join(format_label(f) for f in formats),
         "author": {"@type": "Organization", "name": owner},
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": max(1, min(5, 1 + stars // 20000)),
-            "ratingCount": max(1, stars),
+        "softwareVersion": latest.get("tag", ""),
+        "dateModified": record.get("last_release_at", ""),
+        # GitHub stars are a real interaction counter.  The catalogue does not
+        # invent a star rating, because that would be a fabricated review score.
+        "interactionStatistic": {
+            "@type": "InteractionCounter",
+            "interactionType": "https://schema.org/LikeAction",
+            "userInteractionCount": stars,
         },
     }
+
+    similar_html = ""
+    if similar:
+        cards = "".join(app_card_html(item) for item in similar)
+        similar_html = f"""
+<section class="container section">
+  <h2>Similar applications</h2>
+  <p class="section-lead">Projects in the same category, ranked by shared tags and stars.</p>
+  <div class="app-grid">{cards}</div>
+</section>"""
 
     body = f"""
 <section class="app-hero">
@@ -462,7 +595,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
       <p class="app-description">{esc(record.get('description', '') or 'No description provided.')}</p>
       <div class="badges">{platform_html}{format_html}</div>
       <div class="app-stats">
-        <span><span class="meta-with-icon"><svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>{stars:,} stars</span></span><span>{forks:,} forks</span><span>{esc(language)}</span><span>{esc(license_name)}</span>
+        <span><span class="meta-with-icon">{STAR_ICON}{stars:,} stars</span></span><span>{forks:,} forks</span><span>{esc(language)}</span><span>{esc(license_name)}</span>
       </div>
     </div>
     <div class="app-hero-actions">
@@ -489,7 +622,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
   <h2 data-i18n="latest_assets">Latest release assets</h2>
   <div class="table-wrap">
     <table class="data-table">
-      <thead><tr><th>File</th><th>Platform</th><th>Architecture</th><th class="num">Size</th><th class="num">Downloads</th><th></th></tr></thead>
+      <thead><tr><th>File</th><th>Platform</th><th>Architecture</th><th class="num">Size</th><th class="num">Downloads</th><th>Get</th></tr></thead>
       <tbody>
 {asset_table}
       </tbody>
@@ -510,6 +643,12 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
 </section>
 
 <section class="container section">
+  <h2>Release cadence</h2>
+  <p class="section-lead">How often this project published an indexed release over the last twelve months.</p>
+  {cadence_html(releases)}
+</section>
+
+<section class="container section">
   <h2 data-i18n="about_project">About this project</h2>
   <div class="grid-2">
     <div class="card">
@@ -519,6 +658,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
         <li><a href="{esc(repo_url)}/releases" rel="noopener" target="_blank">All releases on GitHub</a></li>
         <li><a href="{esc(repo_url)}/issues" rel="noopener" target="_blank">Issues</a></li>
         <li><a href="{esc(repo_url)}/blob/main/LICENSE" rel="noopener" target="_blank">License</a></li>
+        <li><a href="{esc(correction_url)}" rel="noopener" target="_blank">Report a correction</a></li>
       </ul>
     </div>
     <div class="card">
@@ -536,6 +676,7 @@ def render_app_page(record: dict[str, Any], *, base: str = "../../", updated: st
   </div>
   {f'<div class="tags">{tag_html}</div>' if tag_html else ''}
 </section>
+{similar_html}
 
 <script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
 """
@@ -605,6 +746,157 @@ def render_listing_page(
 
 
 # --------------------------------------------------------------------------- #
+# Cross-catalogue data
+# --------------------------------------------------------------------------- #
+
+
+def build_release_feed(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """The newest release of every application, newest first.
+
+    Only binary assets count: a tag without a downloadable file is not a
+    release a visitor can use.
+    """
+    items: list[dict[str, Any]] = []
+    for record in records:
+        latest = record.get("latest_release") or {}
+        assets = [
+            asset for asset in latest.get("assets", [])
+            if isinstance(asset, dict) and asset.get("is_binary")
+        ]
+        if not assets:
+            continue
+        platforms: list[str] = []
+        formats: list[str] = []
+        for asset in assets:
+            for platform in asset.get("platforms", []):
+                if platform not in platforms:
+                    platforms.append(platform)
+            file_format = asset.get("format", "")
+            if file_format and file_format not in formats:
+                formats.append(file_format)
+        platforms.sort(key=lambda p: PLATFORM_ORDER.index(p) if p in PLATFORM_ORDER else 99)
+        items.append({
+            "slug": record["slug"],
+            "name": record.get("name", ""),
+            "id": record.get("id", ""),
+            "category": record.get("category", "other"),
+            "tag": latest.get("tag") or latest.get("name") or "",
+            "published_at": latest.get("published_at") or "",
+            "url": latest.get("url") or (record.get("repo_url", "") + "/releases"),
+            "prerelease": bool(latest.get("prerelease")),
+            "assets": len(assets),
+            "platforms": platforms,
+            "formats": formats,
+        })
+    items.sort(key=lambda item: item.get("published_at") or "", reverse=True)
+    return items
+
+
+def build_release_activity(records: list[dict[str, Any]], months: int = 12) -> dict[str, Any]:
+    """Indexed releases per calendar month, for the statistics page."""
+    today = datetime.now(timezone.utc)
+    buckets: list[dict[str, Any]] = []
+    index: dict[str, dict[str, Any]] = {}
+    for offset in range(months - 1, -1, -1):
+        year = today.year
+        month = today.month - offset
+        while month <= 0:
+            month += 12
+            year -= 1
+        key = f"{year:04d}-{month:02d}"
+        bucket = {
+            "key": key,
+            "label": f"{MONTH_SHORT[month - 1]} {year}",
+            "short": MONTH_SHORT[month - 1],
+            "releases": 0,
+            "apps": 0,
+        }
+        buckets.append(bucket)
+        index[key] = bucket
+    apps: dict[str, set[str]] = {key: set() for key in index}
+    for record in records:
+        slug = record.get("slug", "")
+        for release in record.get("releases", []):
+            key = str(release.get("published_at") or "")[:7]
+            if key in index:
+                index[key]["releases"] += 1
+                apps[key].add(slug)
+    for key, bucket in index.items():
+        bucket["apps"] = len(apps[key])
+    return {
+        "generated_at": iso_now(),
+        "months": buckets,
+        "total": sum(bucket["releases"] for bucket in buckets),
+        "applications": len(records),
+    }
+
+
+def render_atom_feed(items: list[dict[str, Any]], updated_at: str) -> str:
+    entries: list[str] = []
+    for item in items[:60]:
+        page_url = f"{SITE_URL}/app/{item['slug']}/"
+        platforms = ", ".join(PLATFORM_LABELS.get(p, p) for p in item.get("platforms", []))
+        summary = (
+            f"{item['name']} published {item['tag'] or 'a new release'}"
+            + (f" for {platforms}" if platforms else "")
+            + f" ({item['assets']} downloadable file{'s' if item['assets'] != 1 else ''})."
+        )
+        entries.append(
+            f"""  <entry>
+    <title>{xml_escape((item['name'] + ' ' + item['tag']).strip())}</title>
+    <link rel="alternate" type="text/html" href="{xml_escape(page_url)}"/>
+    <link rel="related" href="{xml_escape(item['url'])}"/>
+    <id>{xml_escape(page_url)}#{xml_escape(item['tag'] or item['published_at'])}</id>
+    <updated>{xml_escape(item['published_at'] or updated_at)}</updated>
+    <summary>{xml_escape(summary)}</summary>
+  </entry>"""
+        )
+    feed_updated = items[0]["published_at"] if items else updated_at
+    body = "\n".join(entries)
+    return f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{xml_escape(SITE_NAME)} - latest releases</title>
+  <subtitle>{xml_escape(SITE_DESCRIPTION)}</subtitle>
+  <link rel="self" type="application/atom+xml" href="{xml_escape(SITE_URL + '/releases.xml')}"/>
+  <link rel="alternate" type="text/html" href="{xml_escape(SITE_URL + '/releases.html')}"/>
+  <id>{xml_escape(SITE_URL + '/releases.xml')}</id>
+  <updated>{xml_escape(feed_updated)}</updated>
+  <author><name>{xml_escape(SITE_AUTHOR)}</name></author>
+{body}
+</feed>
+"""
+
+
+def pick_similar(
+    record: dict[str, Any],
+    pool: list[dict[str, Any]],
+    fallback: list[dict[str, Any]],
+    limit: int = 3,
+) -> list[dict[str, Any]]:
+    """Same-category neighbours, ranked by shared tags, language and stars."""
+    tags = set(record.get("tags") or [])
+    language = record.get("language") or ""
+    scored: list[tuple[int, int, dict[str, Any]]] = []
+    for peer in pool:
+        if peer.get("slug") == record.get("slug"):
+            continue
+        shared = len(tags & set(peer.get("tags") or []))
+        same_language = 1 if language and peer.get("language") == language else 0
+        scored.append((shared * 10 + same_language * 3, int(peer.get("stars") or 0), peer))
+    scored.sort(key=lambda item: (-item[0], -item[1]))
+    chosen = [item[2] for item in scored[:limit]]
+    if len(chosen) < limit:
+        used = {item.get("slug") for item in chosen} | {record.get("slug")}
+        extra = sorted(
+            (peer for peer in fallback if peer.get("slug") not in used),
+            key=lambda peer: int(peer.get("stars") or 0),
+            reverse=True,
+        )
+        chosen.extend(extra[: limit - len(chosen)])
+    return chosen
+
+
+# --------------------------------------------------------------------------- #
 # Build
 # --------------------------------------------------------------------------- #
 
@@ -658,6 +950,12 @@ def build_site(
     for path in sorted((data_dir / "apps").glob("*.json")):
         shutil.copy2(path, target_apps / path.name)
 
+    # ---- cross-catalogue feeds ------------------------------------------- #
+    release_items = build_release_feed(records)
+    activity = build_release_activity(records)
+    write_json(target_data / "releases.json", release_items)
+    write_json(target_data / "activity.json", activity)
+
     # ---- application pages ----------------------------------------------- #
     if clean:
         for folder in ("app", "os", "format", "category"):
@@ -665,8 +963,18 @@ def build_site(
             if path.exists():
                 shutil.rmtree(path)
 
+    by_category_records: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for record in records:
-        page = render_app_page(record, base="../../", updated=updated_at)
+        by_category_records[record.get("category", "other")].append(record)
+
+    for record in records:
+        pool = by_category_records.get(record.get("category", "other"), [])
+        page = render_app_page(
+            record,
+            base="../../",
+            updated=updated_at,
+            similar=pick_similar(record, pool, records),
+        )
         write_text(site_dir / "app" / record["slug"] / "index.html", page)
 
     # ---- platform listing pages ------------------------------------------ #
@@ -725,6 +1033,8 @@ def build_site(
 
     # ---- sitemap ---------------------------------------------------------- #
     sitemap_urls: list[tuple[str, str]] = [(f"{SITE_URL}/", "daily")]
+    for static_page in ("browse.html", "releases.html", "stats.html", "about.html", "api.html", "contribute.html", "policy.html"):
+        sitemap_urls.append((f"{SITE_URL}/{static_page}", "weekly"))
     for record in records:
         sitemap_urls.append((f"{SITE_URL}/app/{record['slug']}/", "weekly"))
     for platform in by_platform:
@@ -739,6 +1049,13 @@ def build_site(
         sitemap_lines.append(f"  <url><loc>{esc(url)}</loc><changefreq>{changefreq}</changefreq></url>")
     sitemap_lines.append("</urlset>")
     write_text(site_dir / "sitemap.xml", "\n".join(sitemap_lines) + "\n")
+
+    # ---- feeds and crawler hints ----------------------------------------- #
+    write_text(site_dir / "releases.xml", render_atom_feed(release_items, updated_at))
+    write_text(
+        site_dir / "robots.txt",
+        "User-agent: *\nAllow: /\n" f"Sitemap: {SITE_URL}/sitemap.xml\n",
+    )
 
     # ---- hand written pages ---------------------------------------------- #
     if web_dir.exists():

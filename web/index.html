@@ -13,7 +13,8 @@
                placeholder="Search applications, formats, platforms..." data-i18n-placeholder="search_placeholder"
                aria-label="Search">
         <p class="hint"><span data-i18n="hero_hint">Press / to jump to the search field</span> &middot;
-          <a href="browse.html" data-i18n="hero_cta">Browse the index</a></p>
+          <a href="browse.html" data-i18n="hero_cta">Browse the index</a> &middot;
+          <a href="browse.html" data-random-app data-i18n="random_app">Random application</a></p>
       </div>
     </div>
 
@@ -46,9 +47,14 @@
 </section>
 
 <section class="container section">
-  <h2 data-i18n="recently_updated">Recently updated</h2>
-  <p class="section-lead" data-i18n="recent_lead">The projects that shipped a new release most recently.</p>
-  <div class="app-grid" id="recent-apps"></div>
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="latest_releases">Latest releases</h2>
+      <p class="section-lead" data-i18n="latest_lead">The newest version of every catalogued project, newest first.</p>
+    </div>
+    <a class="btn btn-ghost" href="releases.html" data-i18n="all_releases">All releases</a>
+  </div>
+  <ol class="release-feed release-feed-compact" id="latest-releases"></ol>
 </section>
 
 <section class="container section">

@@ -1,0 +1,52 @@
+<!--include:header-->
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">AzDirectory</a> / Releases</p>
+    <h1 data-i18n="latest_releases">Latest releases</h1>
+    <p class="lead">The newest release of every catalogued project, newest first. Each entry links to the application page and to the release itself.</p>
+    <p class="feed-link"><a href="releases.xml" type="application/atom+xml" data-i18n="subscribe_atom">Subscribe with Atom</a> <span class="muted" data-i18n="feed_note">&middot; one entry per release, no account required</span></p>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="browser-toolbar">
+    <input type="search" id="release-search" autocomplete="off" placeholder="Search applications or version tags..." aria-label="Search releases" data-i18n-placeholder="search_releases">
+    <select id="release-platform" aria-label="Filter by operating system">
+      <option value="">All platforms</option>
+    </select>
+    <select id="release-kind" aria-label="Filter by release type">
+      <option value="">All releases</option>
+      <option value="stable">Stable only</option>
+      <option value="prerelease">Pre-releases only</option>
+    </select>
+    <span class="result-count" id="release-count" role="status" aria-live="polite"></span>
+  </div>
+
+  <ol class="release-feed" id="release-feed">
+    <li class="loading">Loading the release feed...</li>
+  </ol>
+
+  <div class="listing-more">
+    <button class="btn" id="release-more" type="button" data-i18n="load_more_releases" hidden>Load more releases</button>
+  </div>
+</section>
+
+<section class="container section">
+  <div class="prose">
+    <h2>What this feed contains</h2>
+    <p>
+      Every application in the catalogue contributes its newest release, provided that release has at
+      least one downloadable file. Tags without assets, checksums and source-only releases are skipped.
+      The list is rebuilt together with the catalogue, so it reflects the state of the last scan rather
+      than a live GitHub query.
+    </p>
+    <p>
+      Pre-releases are marked and can be filtered out. The same data is available as
+      <a href="data/releases.json">JSON</a> and as an <a href="releases.xml">Atom feed</a>.
+    </p>
+  </div>
+</section>
+
+<!--include:footer-->
+<!--scripts:releases.js-->

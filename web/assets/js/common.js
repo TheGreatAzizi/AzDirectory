@@ -4,6 +4,7 @@
 
   var base = (window.AZDIR && window.AZDIR.base) || document.body.getAttribute("data-base") || "";
   var catalogPromise = null;
+  var releasesPromise = null;
 
   function assetUrl(path) {
     return base + path;
@@ -30,12 +31,22 @@
     return loadJSON("data/stats.json");
   }
 
+  function loadReleases() {
+    if (!releasesPromise) {
+      releasesPromise = loadJSON("data/releases.json").catch(function (error) {
+        releasesPromise = null;
+        throw error;
+      });
+    }
+    return releasesPromise;
+  }
+
   /* HTML entities are built from char codes so this file stays readable. */
-  var ENT_AMP = String.fromCharCode(38, 38);      /* &#38; */
-  var ENT_LT = String.fromCharCode(38, 60);       /* &#60; */
-  var ENT_GT = String.fromCharCode(38, 62);       /* &#62; */
-  var ENT_QUOT = String.fromCharCode(38, 34);     /* &#34; */
-  var ENT_APOS = String.fromCharCode(38, 39);     /* ' */
+  var ENT_AMP = String.fromCharCode(38, 97, 109, 112, 59);       /* & */
+  var ENT_LT = String.fromCharCode(38, 108, 116, 59);           /* < */
+  var ENT_GT = String.fromCharCode(38, 103, 116, 59);           /* > */
+  var ENT_QUOT = String.fromCharCode(38, 35, 51, 52, 59);       /* &#34; */
+  var ENT_APOS = String.fromCharCode(38, 35, 51, 57, 59);       /* ' */
   var ENT_MAP = { "&": ENT_AMP, "<": ENT_LT, ">": ENT_GT, "\"": ENT_QUOT, "'": ENT_APOS };
 
   function escapeHtml(value) {
@@ -100,6 +111,38 @@
       'font-size="12" font-weight="700" fill="currentColor">' + escapeHtml(letter) + "</text></svg>";
   }
 
+  var MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  function pad2(value) {
+    return (value < 10 ? "0" : "") + value;
+  }
+
+  function releaseRow(item, compact) {
+    var href = base + "app/" + encodeURIComponent(item.slug) + "/";
+    var date = item.published_at ? new Date(item.published_at) : null;
+    var valid = date && !isNaN(date.getTime());
+    var day = valid ? pad2(date.getUTCDate()) : "--";
+    var month = valid ? MONTHS_SHORT[date.getUTCMonth()] : "";
+    var meta = Number(item.assets || 0) + " file" + (Number(item.assets) === 1 ? "" : "s");
+    return '<li class="release-row' + (compact ? " is-compact" : "") + '">' +
+      '<time class="release-date" datetime="' + escapeHtml(item.published_at || "") + '">' +
+        '<span class="release-day">' + day + "</span>" +
+        '<span class="release-date-month">' + month + "</span>" +
+      "</time>" +
+      '<span class="release-mark" aria-hidden="true">' + monogram(item.name) + "</span>" +
+      '<div class="release-body">' +
+        '<div class="release-head">' +
+          '<a class="release-app" href="' + href + '">' + escapeHtml(item.name) + "</a>" +
+          (item.tag ? '<span class="release-tag">' + escapeHtml(item.tag) + "</span>" : "") +
+          (item.prerelease ? '<span class="badge badge-pre">pre-release</span>' : "") +
+        "</div>" +
+        '<p class="release-meta">' + escapeHtml(item.id) + " \u00b7 " + meta + "</p>" +
+        '<div class="badges">' + badges(item.platforms, 4) + formatBadges(item.formats, 2) + "</div>" +
+      "</div>" +
+      '<a class="btn btn-small release-download" href="' + escapeHtml(item.url) + '" rel="noopener" target="_blank">Release</a>' +
+    "</li>";
+  }
+
   function appCard(app) {
     var description = app.description || "";
     return "" +
@@ -135,6 +178,262 @@
       clearTimeout(timer);
       timer = setTimeout(function () { fn.apply(self, args); }, delay || 180);
     };
+  }
+
+  /* ------------------------------------------------------ command palette */
+
+  function setupCommandPalette() {
+    var trigger = document.querySelector("[data-cmdk-open]");
+    if (!trigger) return;
+
+    var root = document.createElement("div");
+    root.className = "cmdk";
+    root.setAttribute("hidden", "");
+    root.innerHTML =
+      '<div class="cmdk-backdrop" data-cmdk-close></div>' +
+      '<div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdk-title">' +
+        '<h2 class="sr-only" id="cmdk-title">Search the catalogue</h2>' +
+        '<div class="cmdk-input-row">' +
+          '<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.4"/><path d="M10.3 10.3L14 14" stroke-linecap="round"/></svg>' +
+          '<input id="cmdk-input" type="search" autocomplete="off" spellcheck="false" placeholder="Search applications, tags, formats..." aria-controls="cmdk-results" aria-autocomplete="list">' +
+          '<kbd>Esc</kbd>' +
+        "</div>" +
+        '<ul class="cmdk-results" id="cmdk-results" role="listbox" aria-label="Search results"></ul>' +
+        '<div class="cmdk-foot">' +
+          "<span><kbd>Up</kbd><kbd>Down</kbd> navigate</span>" +
+          "<span><kbd>Enter</kbd> open</span>" +
+          '<a class="cmdk-all" id="cmdk-all" href="' + base + 'browse.html">See all results</a>' +
+        "</div>" +
+      "</div>";
+    document.body.appendChild(root);
+
+    var input = document.getElementById("cmdk-input");
+    var results = document.getElementById("cmdk-results");
+    var all = document.getElementById("cmdk-all");
+    var items = [];
+    var selected = 0;
+    var catalog = null;
+    var loading = false;
+    var loaded = false;
+
+    function isOpen() {
+      return !root.hasAttribute("hidden");
+    }
+
+    function open() {
+      root.removeAttribute("hidden");
+      document.body.classList.add("cmdk-open");
+      input.value = "";
+      renderQuick();
+      input.focus();
+      ensureCatalog();
+    }
+
+    function close() {
+      if (!isOpen()) return;
+      root.setAttribute("hidden", "");
+      document.body.classList.remove("cmdk-open");
+      trigger.focus();
+    }
+
+    function ensureCatalog() {
+      if (loaded || loading) return;
+      loading = true;
+      loadCatalog().then(function (data) {
+        catalog = data || [];
+        loaded = true;
+        loading = false;
+        if (input.value.trim()) renderSearch(input.value);
+      }).catch(function () {
+        loading = false;
+        results.innerHTML = '<li class="cmdk-empty">The catalogue could not be loaded.</li>';
+      });
+    }
+
+    function paint() {
+      results.innerHTML = items.map(function (item, index) {
+        return '<li class="cmdk-item' + (index === selected ? " is-selected" : "") + '" role="option" aria-selected="' + (index === selected) + '" data-href="' + escapeHtml(item.href) + '">' +
+          '<a href="' + escapeHtml(item.href) + '" tabindex="-1">' +
+            '<span class="cmdk-mark" aria-hidden="true">' + monogram(item.title) + "</span>" +
+            '<span class="cmdk-item-body">' +
+              '<span class="cmdk-item-name">' + escapeHtml(item.title) + "</span>" +
+              '<span class="cmdk-item-meta">' + escapeHtml(item.meta || "") + "</span>" +
+            "</span>" +
+          "</a></li>";
+      }).join("");
+      if (!items.length) {
+        results.innerHTML = '<li class="cmdk-empty">No application matches that search.</li>';
+      }
+      var active = results.querySelector(".cmdk-item.is-selected");
+      if (active) active.scrollIntoView({ block: "nearest" });
+    }
+
+    function setItems(next) {
+      items = next;
+      selected = 0;
+      paint();
+    }
+
+    function renderQuick() {
+      setItems([
+        { href: base + "browse.html", title: "Browse the catalogue", meta: "Filter by operating system, format, category and licence" },
+        { href: base + "releases.html", title: "Latest releases", meta: "The newest version of every project" },
+        { href: base + "stats.html", title: "Catalogue statistics", meta: "Counts by platform, format, language and licence" },
+        { href: base + "about.html", title: "About AzDirectory", meta: "How the catalogue is built and kept current" }
+      ]);
+      all.href = base + "browse.html";
+      all.textContent = "See all results";
+    }
+
+    function renderSearch(raw) {
+      var query = String(raw || "").trim().toLowerCase();
+      if (!query) { renderQuick(); return; }
+      all.href = base + "browse.html?q=" + encodeURIComponent(raw.trim());
+      all.textContent = "See all results in Browse";
+      if (!loaded) {
+        results.innerHTML = '<li class="cmdk-empty">Loading the catalogue...</li>';
+        return;
+      }
+      var terms = query.split(/\s+/);
+      var matches = [];
+      (catalog || []).forEach(function (app) {
+        var name = String(app.name || "").toLowerCase();
+        var id = String(app.id || "").toLowerCase();
+        var description = String(app.description || "").toLowerCase();
+        var tags = (app.tags || []).join(" ").toLowerCase();
+        var category = String(app.category || "").replace(/-/g, " ").toLowerCase();
+        var haystack = name + " " + id + " " + description + " " + tags + " " + category + " " +
+          String(app.language || "").toLowerCase() + " " + (app.formats || []).join(" ");
+        var matched = true;
+        for (var i = 0; i < terms.length; i += 1) {
+          if (haystack.indexOf(terms[i]) === -1) { matched = false; break; }
+        }
+        if (!matched) return;
+        var score = 0;
+        if (name === query) score += 100;
+        else if (name.indexOf(query) === 0) score += 60;
+        else if (name.indexOf(query) !== -1) score += 40;
+        if (id.indexOf(query) !== -1) score += 15;
+        if (tags.indexOf(query) !== -1) score += 10;
+        if (description.indexOf(query) !== -1) score += 4;
+        score += Math.min(15, Math.log((app.stars || 0) + 1) / Math.LN10);
+        matches.push({ score: score, app: app });
+      });
+      matches.sort(function (a, b) { return b.score - a.score; });
+      setItems(matches.slice(0, 8).map(function (match) {
+        var app = match.app;
+        return {
+          href: base + "app/" + encodeURIComponent(app.slug) + "/",
+          title: app.name,
+          meta: app.id + " \u00b7 " + String(app.category || "").replace(/-/g, " ") + " \u00b7 " + formatNumber(app.stars) + " stars"
+        };
+      }));
+    }
+
+    function move(delta) {
+      if (!items.length) return;
+      selected = (selected + delta + items.length) % items.length;
+      paint();
+    }
+
+    function openSelected() {
+      if (!items.length) return;
+      window.location.href = items[selected].href;
+    }
+
+    trigger.addEventListener("click", open);
+    root.querySelector("[data-cmdk-close]").addEventListener("click", close);
+    results.addEventListener("click", function (event) {
+      var link = event.target.closest ? event.target.closest("a") : null;
+      if (!link) return;
+      event.preventDefault();
+      window.location.href = link.getAttribute("href");
+    });
+
+    input.addEventListener("input", debounce(function () {
+      renderSearch(input.value);
+    }, 90));
+
+    input.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowDown") { event.preventDefault(); move(1); }
+      else if (event.key === "ArrowUp") { event.preventDefault(); move(-1); }
+      else if (event.key === "Enter") { event.preventDefault(); openSelected(); }
+      else if (event.key === "Escape") { event.preventDefault(); close(); }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if ((event.ctrlKey || event.metaKey) && (event.key === "k" || event.key === "K")) {
+        event.preventDefault();
+        if (isOpen()) close(); else open();
+      }
+      if (event.key === "Escape" && isOpen()) close();
+    });
+
+    root.addEventListener("keydown", function (event) {
+      if (event.key !== "Tab") return;
+      var focusable = root.querySelectorAll('a[href], button, input');
+      if (!focusable.length) return;
+      var first = focusable[0];
+      var last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    });
+  }
+
+  /* ------------------------------------------------------ copy buttons */
+
+  function setupCopyButtons() {
+    document.addEventListener("click", function (event) {
+      var button = event.target.closest ? event.target.closest("[data-copy]") : null;
+      if (!button) return;
+      var value = button.getAttribute("data-copy") || "";
+      var original = button.textContent;
+
+      function done() {
+        button.textContent = "Copied";
+        button.disabled = true;
+        setTimeout(function () {
+          button.textContent = original;
+          button.disabled = false;
+        }, 1400);
+      }
+
+      function fallback() {
+        var area = document.createElement("textarea");
+        area.value = value;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        try { document.execCommand("copy"); done(); } catch (error) { /* ignore */ }
+        document.body.removeChild(area);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  function setupRandomApp() {
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest ? event.target.closest("[data-random-app]") : null;
+      if (!link) return;
+      event.preventDefault();
+      loadCatalog().then(function (catalog) {
+        if (!catalog || !catalog.length) return;
+        var app = catalog[Math.floor(Math.random() * catalog.length)];
+        window.location.href = base + "app/" + encodeURIComponent(app.slug) + "/";
+      });
+    });
   }
 
   function setupTheme() {
@@ -182,6 +481,9 @@
   document.addEventListener("DOMContentLoaded", function () {
     setupTheme();
     setupNav();
+    setupCommandPalette();
+    setupCopyButtons();
+    setupRandomApp();
     setupSearchShortcut();
     var search = document.querySelector("[data-search-input]");
     if (search) {
@@ -200,6 +502,7 @@
     loadJSON: loadJSON,
     loadCatalog: loadCatalog,
     loadStats: loadStats,
+    loadReleases: loadReleases,
     escapeHtml: escapeHtml,
     formatNumber: formatNumber,
     formatBytes: formatBytes,
@@ -207,6 +510,8 @@
     platformLabel: platformLabel,
     badges: badges,
     formatBadges: formatBadges,
+    monogram: monogram,
+    releaseRow: releaseRow,
     appCard: appCard,
     renderGrid: renderGrid,
     debounce: debounce

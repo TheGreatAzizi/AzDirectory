@@ -22,7 +22,7 @@
     <article class="endpoint">
       <header class="endpoint-head">
         <span class="endpoint-method">GET</span>
-        <code>/data/apps/<owner>__<repo>.json</code>
+        <code>/data/apps/&#60;owner&#62;__&#60;repo&#62;.json</code>
       </header>
       <p>The full record of one application: every release and every classified asset. The file name joins <code>owner</code> and <code>repo</code> with a double underscore, e.g. <code>neovim__neovim.json</code>.</p>
     </article>
@@ -30,9 +30,25 @@
     <article class="endpoint">
       <header class="endpoint-head">
         <span class="endpoint-method">GET</span>
+        <code>/data/releases.json</code>
+      </header>
+      <p>The release feed: the newest release of every application, newest first, with its tag, date, platforms, formats and asset count.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
         <code>/data/stats.json</code>
       </header>
-      <p>Aggregated counters: applications per platform, per format, per category, per architecture and per language.</p>
+      <p>Aggregated counters: applications per platform, per format, per category, per architecture, per language and per licence.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/activity.json</code>
+      </header>
+      <p>Indexed releases and active applications per month for the last twelve months, used by the statistics chart.</p>
     </article>
 
     <article class="endpoint">
@@ -41,6 +57,14 @@
         <code>/data/meta.json</code>
       </header>
       <p>Generation timestamp, generator version and the category definitions used by the site.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/releases.xml</code>
+      </header>
+      <p>An Atom feed of the latest releases, limited to the most recent sixty entries. Point any feed reader at it.</p>
     </article>
   </div>
 </section>
@@ -72,6 +96,24 @@
     "latest_tag": "v0.11.4"
   }
 ]</code></pre>
+</section>
+
+<section class="container section">
+  <h2>Release feed entry</h2>
+  <p class="section-lead">The shape of one record in <code>/data/releases.json</code>.</p>
+  <pre><code>{
+  "slug": "neovim-neovim",
+  "name": "Neovim",
+  "id": "neovim/neovim",
+  "category": "developer-tools",
+  "tag": "v0.11.4",
+  "published_at": "2026-11-20T10:00:00Z",
+  "url": "https://github.com/neovim/neovim/releases/tag/v0.11.4",
+  "prerelease": false,
+  "assets": 8,
+  "platforms": ["windows", "linux", "macos"],
+  "formats": ["appimage", "dmg", "exe", "msi", "tar.gz"]
+}</code></pre>
 </section>
 
 <section class="container section">

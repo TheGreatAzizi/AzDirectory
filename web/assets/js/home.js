@@ -101,21 +101,18 @@
   }
 
   function fillLists(catalog) {
-    var recent = document.getElementById("recent-apps");
     var popular = document.getElementById("popular-apps");
-    if (!recent && !popular) return;
+    if (!popular) return;
+    var byStars = (catalog || []).slice().sort(function (a, b) { return (b.stars || 0) - (a.stars || 0); });
+    window.Az.renderGrid(popular, byStars.slice(0, 24));
+  }
 
-    var apps = (catalog || []).slice();
-    if (recent) {
-      var byDate = apps.slice().sort(function (a, b) {
-        return String(b.last_release_at || "").localeCompare(String(a.last_release_at || ""));
-      });
-      window.Az.renderGrid(recent, byDate.slice(0, 24));
-    }
-    if (popular) {
-      var byStars = apps.slice().sort(function (a, b) { return (b.stars || 0) - (a.stars || 0); });
-      window.Az.renderGrid(popular, byStars.slice(0, 24));
-    }
+  function fillLatestReleases(items) {
+    var target = document.getElementById("latest-releases");
+    if (!target) return;
+    target.innerHTML = (items || []).slice(0, 8).map(function (item) {
+      return window.Az.releaseRow(item, true);
+    }).join("");
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -126,6 +123,7 @@
     }).catch(function () { /* ignore */ });
     window.Az.loadStats().then(fillPlatforms).catch(function () { /* ignore */ });
     window.Az.loadStats().then(fillFormats).catch(function () { /* ignore */ });
+    window.Az.loadReleases().then(fillLatestReleases).catch(function () { /* ignore */ });
   });
 
   window.addEventListener("azdir:language", function () {
@@ -135,5 +133,6 @@
     window.Az.loadCatalog().then(function (catalog) {
       fillCategories(catalog); fillLists(catalog);
     }).catch(function () { /* ignore */ });
+    window.Az.loadReleases().then(fillLatestReleases).catch(function () { /* ignore */ });
   });
 })();

@@ -10,7 +10,7 @@ name: Scan GitHub Releases
 on:
   schedule:
     # Weekly update check: Thursday and Friday at 02:17 UTC
-    # (پنجشنبه و جمعه هر هفته برای بررسی نسخه‌های جدید)
+    # Runs on both days so a failed Thursday scan is retried on Friday.
     - cron: "17 2 * * 4,5"
   workflow_dispatch:
     inputs:

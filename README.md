@@ -25,7 +25,9 @@ browsable, searchable catalogue. Every release file is classified by
 | **Formats** | EXE, MSI, MSIX, APPX, AppImage, DEB, RPM, Snap, Flatpak, DMG, PKG, APK, IPA, JAR, WASM, Python wheels, ZIP, tar.gz, 7z and more |
 | **Architectures** | x86_64, ARM64, x86, ARM, RISC-V, universal, any |
 | **Language** | English |
-| **Freshness** | The database is rebuilt automatically every six hours by GitHub Actions |
+| **Release feed** | The newest release of every project, with an Atom feed and a JSON endpoint |
+| **Discovery** | Full-text search, a `Ctrl+K` command palette, filters for OS, format, category, architecture, language and licence, plus CSV export |
+| **Freshness** | The database is checked automatically every Thursday and Friday by GitHub Actions |
 | **Dependencies** | The scanner uses the Python standard library only - no `pip install` needed |
 
 ## How the classification works
@@ -74,8 +76,11 @@ data/               the generated database (committed)
   apps/<owner>__<repo>.json  full record of every application
   stats.json        aggregated counters
   meta.json         generation metadata
-web/                the hand written website (HTML, CSS, JS)
 site/               the generated website (not committed)
+  data/releases.json   the release feed used by the site
+  data/activity.json   releases per month for the statistics chart
+  releases.xml         Atom feed of the latest releases
+web/                the hand written website (HTML, CSS, JS)
 ```
 
 ## Local development
@@ -111,7 +116,7 @@ that folder works just as well.
 
 | Workflow | What it does |
 |---|---|
-| [`scan.yml`](.github/workflows/scan.yml) | Every 6 hours: scan GitHub Releases, rebuild `data/`, validate it and commit the result. |
+| [`scan.yml`](.github/workflows/scan.yml) | Every Thursday and Friday: scan GitHub Releases, rebuild `data/`, validate it and commit the result. |
 | [`pages.yml`](.github/workflows/pages.yml) | Render `site/` and deploy it to GitHub Pages. |
 | [`validate.yml`](.github/workflows/validate.yml) | On every push and pull request: run the tests, validate the data and render the site. |
 

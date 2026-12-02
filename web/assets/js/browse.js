@@ -13,6 +13,7 @@
     category: [],
     arch: [],
     language: [],
+    license: [],
     sort: "stars",
     shown: PAGE_SIZE
   };
@@ -35,6 +36,7 @@
     if (state.category.length && state.category.indexOf(app.category) === -1) return false;
     if (state.arch.length && !state.arch.some(function (a) { return (app.arches || []).indexOf(a) !== -1; })) return false;
     if (state.language.length && state.language.indexOf(app.language || "") === -1) return false;
+    if (state.license.length && state.license.indexOf(app.license || "") === -1) return false;
 
     if (state.query) {
       var needle = state.query.toLowerCase();
@@ -148,6 +150,14 @@
     renderFilterGroup(els.languageFilters, "language", languageValues, state.language, function (value) {
       return value;
     });
+
+    var licenseCounts = countsFor("license");
+    var licenseValues = Object.keys(licenseCounts).filter(Boolean).sort(function (a, b) {
+      return licenseCounts[b] - licenseCounts[a];
+    }).slice(0, 16);
+    renderFilterGroup(els.licenseFilters, "license", licenseValues, state.license, function (value) {
+      return value;
+    });
   }
 
   /* --------------------------------------------------------------- chips */
@@ -164,6 +174,7 @@
     state.category.forEach(function (v) { add("category", v, v.replace(/-/g, " ")); });
     state.arch.forEach(function (v) { add("arch", v, v); });
     state.language.forEach(function (v) { add("language", v, v); });
+    state.license.forEach(function (v) { add("license", v, v); });
 
     els.chips.innerHTML = chips.join("");
     els.chips.querySelectorAll("[data-chip-kind]").forEach(function (button) {
@@ -186,6 +197,12 @@
     window.Az.renderGrid(els.results, list);
     els.count.textContent = window.Az.formatNumber(state.filtered.length) + " " + t("results", "results");
     els.more.hidden = state.shown >= state.filtered.length;
+    if (els.export) els.export.disabled = !state.filtered.length;
+    if (els.filterCount) {
+      var active = state.os.length + state.format.length + state.category.length +
+        state.arch.length + state.language.length + state.license.length;
+      els.filterCount.textContent = active ? active + " active" : "";
+    }
     renderChips();
   }
 
@@ -200,6 +217,7 @@
     if (state.category.length) params.set("category", state.category.join(","));
     if (state.arch.length) params.set("arch", state.arch.join(","));
     if (state.language.length) params.set("lang", state.language.join(","));
+    if (state.license.length) params.set("lic", state.license.join(","));
     if (state.sort && state.sort !== "stars") params.set("sort", state.sort);
     var query = params.toString();
     window.history.replaceState(null, "", window.location.pathname + (query ? "?" + query : ""));
@@ -213,7 +231,39 @@
     state.category = (params.get("category") || "").split(",").filter(Boolean);
     state.arch = (params.get("arch") || "").split(",").filter(Boolean);
     state.language = (params.get("lang") || "").split(",").filter(Boolean);
+    state.license = (params.get("lic") || "").split(",").filter(Boolean);
     state.sort = params.get("sort") || "stars";
+  }
+
+  /* --------------------------------------------------------------- export */
+
+  function csvCell(value) {
+    return '"' + String(value === null || value === undefined ? "" : value).replace(/"/g, '""') + '"';
+  }
+
+  function exportCsv() {
+    if (!state.filtered.length) return;
+    var rows = [["Name", "Repository", "Category", "Platforms", "Formats", "Stars", "Language", "Licence", "Last release", "Repository URL"]];
+    state.filtered.forEach(function (app) {
+      rows.push([
+        app.name, app.id, app.category,
+        (app.platforms || []).join(" "), (app.formats || []).join(" "),
+        app.stars || 0, app.language || "", app.license || "",
+        app.last_release_at || "", app.repo_url || ""
+      ]);
+    });
+    var csv = "\ufeff" + rows.map(function (row) {
+      return row.map(csvCell).join(",");
+    }).join("\r\n");
+    var blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    var url = window.URL.createObjectURL(blob);
+    var link = document.createElement("a");
+    link.href = url;
+    link.download = "azdirectory-" + new Date().toISOString().slice(0, 10) + ".csv";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(function () { window.URL.revokeObjectURL(url); }, 1000);
   }
 
   /* ----------------------------------------------------------------- init */
@@ -227,12 +277,20 @@
     els.categoryFilters = document.getElementById("filter-category");
     els.archFilters = document.getElementById("filter-arch");
     els.languageFilters = document.getElementById("filter-language");
+    els.licenseFilters = document.getElementById("filter-license");
     els.chips = document.getElementById("chips");
     els.count = document.getElementById("result-count");
     els.more = document.getElementById("load-more");
     els.search = document.getElementById("browser-search");
     els.sort = document.getElementById("sort-select");
     els.reset = document.getElementById("reset-filters");
+    els.random = document.getElementById("random-app");
+    els.export = document.getElementById("export-csv");
+    els.filterDetails = document.getElementById("filters-details");
+    els.filterCount = document.getElementById("filters-count");
+    if (els.filterDetails && window.matchMedia && window.matchMedia("(max-width: 780px)").matches) {
+      els.filterDetails.removeAttribute("open");
+    }
 
     readUrl();
 
@@ -259,13 +317,23 @@
     }
     if (els.reset) {
       els.reset.addEventListener("click", function () {
-        state.os = []; state.format = []; state.category = []; state.arch = []; state.language = [];
+        state.os = []; state.format = []; state.category = []; state.arch = []; state.language = []; state.license = [];
         state.query = ""; state.sort = "stars";
         if (els.search) els.search.value = "";
         if (els.sort) els.sort.value = "stars";
         renderFilters();
         apply();
       });
+    }
+    if (els.random) {
+      els.random.addEventListener("click", function () {
+        if (!state.filtered.length) return;
+        var app = state.filtered[Math.floor(Math.random() * state.filtered.length)];
+        window.location.href = window.Az.base + "app/" + encodeURIComponent(app.slug) + "/";
+      });
+    }
+    if (els.export) {
+      els.export.addEventListener("click", exportCsv);
     }
 
     window.Az.loadCatalog().then(function (catalog) {

@@ -4,34 +4,46 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / Browse</p>
     <h1>Browse the catalogue</h1>
-    <p class="lead">Filter by operating system, file format, category, architecture or language. Everything is read from the public <code>data/catalog.json</code> file.</p>
+    <p class="lead">Filter by operating system, file format, category, architecture, language or licence. Everything is read from the public <code>data/catalog.json</code> file.</p>
   </div>
 </section>
 
 <section class="container section">
   <div class="browser">
     <aside class="filters">
-      <div class="filter-group">
-        <label data-i18n="filter_os">Operating system</label>
-        <div class="filter-list" id="filter-os"></div>
-      </div>
-      <div class="filter-group">
-        <label data-i18n="filter_format">File format</label>
-        <div class="filter-list" id="filter-format"></div>
-      </div>
-      <div class="filter-group">
-        <label data-i18n="filter_category">Category</label>
-        <div class="filter-list" id="filter-category"></div>
-      </div>
-      <div class="filter-group">
-        <label data-i18n="filter_arch">Architecture</label>
-        <div class="filter-list" id="filter-arch"></div>
-      </div>
-      <div class="filter-group">
-        <label data-i18n="filter_language">Language</label>
-        <div class="filter-list" id="filter-language"></div>
-      </div>
-      <button class="btn" id="reset-filters" type="button">Reset filters</button>
+      <details class="filters-details" id="filters-details" open>
+        <summary class="filters-summary">
+          <span data-i18n="filters">Filters</span>
+          <span class="filters-count" id="filters-count"></span>
+        </summary>
+        <div class="filters-body">
+          <div class="filter-group">
+            <label data-i18n="filter_os">Operating system</label>
+            <div class="filter-list" id="filter-os"></div>
+          </div>
+          <div class="filter-group">
+            <label data-i18n="filter_format">File format</label>
+            <div class="filter-list" id="filter-format"></div>
+          </div>
+          <div class="filter-group">
+            <label data-i18n="filter_category">Category</label>
+            <div class="filter-list" id="filter-category"></div>
+          </div>
+          <div class="filter-group">
+            <label data-i18n="filter_arch">Architecture</label>
+            <div class="filter-list" id="filter-arch"></div>
+          </div>
+          <div class="filter-group">
+            <label data-i18n="filter_language">Language</label>
+            <div class="filter-list" id="filter-language"></div>
+          </div>
+          <div class="filter-group">
+            <label data-i18n="filter_license">Licence</label>
+            <div class="filter-list" id="filter-license"></div>
+          </div>
+          <button class="btn" id="reset-filters" type="button">Reset filters</button>
+        </div>
+      </details>
     </aside>
 
     <div>
@@ -44,7 +56,9 @@
           <option value="downloads" data-i18n="sort_downloads">Most downloads</option>
           <option value="name" data-i18n="sort_name">Name (A-Z)</option>
         </select>
-        <span class="result-count" id="result-count"></span>
+        <button class="btn btn-ghost btn-small" id="random-app" type="button" data-i18n="random_app">Random app</button>
+        <button class="btn btn-ghost btn-small" id="export-csv" type="button" data-i18n="export_csv">Export CSV</button>
+        <span class="result-count" id="result-count" role="status" aria-live="polite"></span>
       </div>
       <div class="chips" id="chips"></div>
       <div class="app-grid" id="results">
