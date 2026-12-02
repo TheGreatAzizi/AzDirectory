@@ -100,6 +100,9 @@ def load_seeds(path: Path) -> dict[str, dict[str, Any]]:
         seeds[repo.lower()] = {
             "category": entry.get("category"),
             "tags": list(entry.get("tags") or []),
+            # A seed may pin the display name ("rancher/os" -> "RancherOS"),
+            # which the repository name alone could not produce.
+            "name": entry.get("name"),
         }
     return seeds
 
@@ -280,8 +283,17 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
         if is_due(entry):
             worklist.append((repo, entry.get("source", "discovery")))
 
-    # Prioritise seeds and never-rescanned repositories.
-    worklist.sort(key=lambda item: (item[1] != "seed", item[0]))
+    # Prioritise seeds, then never-rescanned repositories.  Operating-system
+    # seeds come first inside the seeds: the OS hunt workflow has a small
+    # repository budget, and it should spend it on distributions rather than
+    # on candidates that have already been rejected once.
+    def priority(repo: str) -> int:
+        seed = seeds.get(repo, {})
+        if seed.get("category") == "operating-systems":
+            return 0
+        return 1
+
+    worklist.sort(key=lambda item: (item[1] != "seed", priority(item[0]), item[0]))
 
     if len(worklist) > options.max_repos:
         log(options, f"work list truncated to {options.max_repos} repositories ({len(worklist)} candidates)")
@@ -372,7 +384,10 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
             if repo in existing:
                 existing.pop(repo, None)
                 report.removed += 1
+            log(options, f"  - {repo}: no downloadable software, not catalogued")
             continue
+
+        log(options, f"  + {repo}: {record['name']} ({record['assets_count']} binary files)")
 
         report.releases += len(record["releases"])
         report.assets += record["assets_count"]

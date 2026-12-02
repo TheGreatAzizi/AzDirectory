@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from azdir.classify import (  # noqa: E402
+    ARCH_ARM,
     ARCH_ARM64,
     ARCH_X86,
     ARCH_X86_64,
@@ -79,6 +80,16 @@ CASES: list[tuple[str, str, str, str]] = [
     ("redox_0.3.5.iso", ANY, "disk_image", ""),
     ("box.img", ANY, "disk_image", ""),
     ("ubuntu-24.04.1-desktop-amd64.iso.sha256", "", KIND_CHECKSUM, ""),
+    # operating systems whose file name only carries a code name or a board
+    ("blendOS-2023.01.26-x86_64.iso", LINUX, "disk_image", ARCH_X86_64),
+    ("image_2026-09-26-crankshaft-arm64-trixie-lite.img.xz", LINUX, "disk_image", ARCH_ARM64),
+    ("motioneyeos-nanopineo2-dev20201026.img.xz", LINUX, "disk_image", ""),
+    ("chromiumos_image_r114-r1-rpi4b.img.xz", LINUX, "disk_image", ARCH_ARM64),
+    ("openhabian-raspios32-latest-202602082113.img.xz", LINUX, "disk_image", ""),
+    ("ubuntu-18.04.4-preinstalled-server-arm64+raspi4.img.xz", LINUX, "disk_image", ARCH_ARM64),
+    ("Lakka-RPi.arm-devel-r18096.img.gz", LINUX, "disk_image", ARCH_ARM),
+    ("pi64-desktop.zip", LINUX, "archive", ""),
+    ("plain-archive.zip", ANY, "archive", ""),
 ]
 
 

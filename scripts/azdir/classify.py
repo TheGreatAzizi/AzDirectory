@@ -273,9 +273,13 @@ PLATFORM_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
             r"(?<![a-z0-9])(linux|gnu-linux|linux-gnu|linux-musl|musl|alpine|ubuntu|debian|fedora|"
             r"openwrt|nixos|arch-linux|archlinux|manjaro|raspbian|raspberry[-\s]?pi|raspi|suse|opensuse|"
             r"gentoo|kali|mint|mx-linux|mxlinux|elementary|zorin|deepin|solus|pop[-\s]?os|nitrux|"
-            r"endeavour|garuda|artix|void|devuan|antix|kubuntu|lubuntu|xubuntu|armbian|dietpi|glaucus|"
+            r"endeavour|garuda|artix|void|devuan|antix|kubuntu|lubuntu|xubuntu|armbian|dietpi|glaucus|parchlinux|parrot|"
             r"peropesis|rancheros|bazzite|bluefin|"
             r"haos|coreelec|libreelec|batocera|lakka|retropie|recalbox|volumio|daphile|flatcar|"
+            # Debian release names, single board computers and hobby
+            # distributions whose file names say only a code name or a board.
+            r"trixie|bookworm|bullseye|buster|blendos|motioneye|nanopi[a-z0-9]*|nanopc|nanoneo|bananapi|"
+            r"orangepi|rockpi|odroid|raspios[a-z0-9]*|chromium[-\s]?os|pi64|furros|lepotato|pine64|twister|"
             r"container[-\s]?linux|k3os|talos|kairos|rancher|vyos|openmediavault|steamos|fedora[-\s]?iot|"
             r"yocto|pm-os|postmarket[-\s]?os|webos|tizen|sailfish(?!-os)|apertis|maemo|"
             r"linuxarm|linuxarmhf|linuxarm64|linuxx86|linuxx64|linux-arm|linux-x64)(?![a-z0-9])",
@@ -341,6 +345,22 @@ ARCH_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
         ),
     ),
     (ARCH_UNIVERSAL, re.compile(r"(?<![a-z0-9])(universal|all-in-one|allinone)(?![a-z0-9])", re.IGNORECASE)),
+    # Single board computers: an image built for an RPi 4 or 5 is a 64-bit
+    # ARM image, one built for an RPi 1-3 is 32-bit ARM.
+    (
+        ARCH_ARM64,
+        re.compile(
+            r"(?<![a-z0-9])(rpi[45][a-z0-9]*|raspi[45]|raspberry[-\s]?pi[-\s]?[45]|raspios[-\s]?64)",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        ARCH_ARM,
+        re.compile(
+            r"(?<![a-z0-9])(rpi[123][a-z0-9]*|raspi[123]|raspberry[-\s]?pi[-\s]?[123]|raspios[-\s]?32)",
+            re.IGNORECASE,
+        ),
+    ),
 ]
 
 #: Architectures that ship a single build for every CPU.
@@ -421,6 +441,11 @@ def split_extension(file_name: str) -> str:
     disk images (``.img.xz``), which is how operating-system images are
     normally published: ``home-assistant/haos_rpi4-12.2.img.xz`` reports
     ``img.xz``, not ``xz``, so it is not thrown away as "deflated metadata".
+
+    A file that ends in ``.zip.001`` (or ``.zip.part1``, ``.7z.rar``) is part
+    of a split archive; the *container* extension is returned, so the part is
+    classified as the archive it belongs to and keeps its name's platform
+    tokens.
     """
     name = file_name.lower()
     compounds = [
@@ -430,6 +455,9 @@ def split_extension(file_name: str) -> str:
     for compound in compounds:
         if name.endswith("." + compound):
             return compound
+    split = re.search(r"\.(zip|7z|rar|iso|img)\.(part\d+|\d{1,4}|rar)$", name)
+    if split:
+        return split.group(1)
     if "." not in name:
         return ""
     return name.rsplit(".", 1)[1]
@@ -558,6 +586,11 @@ def is_checksum(file_name: str, extension: str) -> bool:
     return bool(re.fullmatch(r"(?i)(sha256|sha512|md5|checksums?|sums?)(\.(txt|sum|asc|sig))?", file_name.strip()))
 
 
+def name_matches_split_part(file_name: str) -> bool:
+    """True for a split archive part (``parch-latest.iso.zip.001``)."""
+    return bool(re.search(r"\.(zip|7z|rar|iso|img)\.(part\d+|\d{1,4}|rar)$", file_name.lower()))
+
+
 def classify_asset(
     file_name: str,
     *,
@@ -617,6 +650,9 @@ def classify_asset(
 
     info.platforms = detect_platforms(file_name, extension)
     info.arches = detect_arches(file_name)
+
+    if name_matches_split_part(file_name):
+        info.notes.append("split archive part")
 
     if extension == "whl":
         _wheel_platforms, wheel_arches = detect_wheel(file_name)
