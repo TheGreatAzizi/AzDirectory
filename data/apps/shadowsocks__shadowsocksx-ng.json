@@ -1,0 +1,689 @@
+{
+ "slug": "shadowsocks-shadowsocksx-ng",
+ "id": "shadowsocks/ShadowsocksX-NG",
+ "name": "ShadowsocksX-NG",
+ "repo_name": "ShadowsocksX-NG",
+ "owner": "shadowsocks",
+ "description": "Shadowsocks GUI client for mac OS",
+ "homepage": "",
+ "repo_url": "https://github.com/shadowsocks/ShadowsocksX-NG",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/3006190?v=4",
+ "icon_url": "https://github.com/shadowsocks.png?size=200",
+ "stars": 32869,
+ "forks": 7685,
+ "watchers": 915,
+ "open_issues": 3,
+ "language": "Swift",
+ "license": "GPL-3.0",
+ "topics": [
+  "hysteria2",
+  "macos",
+  "proxy",
+  "proxy-client",
+  "shadowsocks",
+  "shadowsocksx-ng",
+  "swift",
+  "v2ray-plugin"
+ ],
+ "tags": [
+  "hysteria2",
+  "macos",
+  "proxy",
+  "proxy-client",
+  "shadowsocks",
+  "shadowsocksx-ng",
+  "swift",
+  "v2ray-plugin"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2016-06-10T11:49:00Z",
+ "updated_at": "2026-12-03T14:48:49Z",
+ "pushed_at": "2026-12-03T14:15:01Z",
+ "releases_count": 30,
+ "assets_count": 28,
+ "total_downloads": 5093851,
+ "platforms": [
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "dmg",
+  "zip"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {
+  "macos": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v2.0.0-alpha.2",
+  "name": "v2.0.0-alpha.2",
+  "published_at": "2026-10-25T16:32:42Z",
+  "prerelease": false,
+  "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v2.0.0-alpha.2",
+  "assets": [
+   {
+    "name": "ShadowsocksX-NG2-2.0.0-alpha.2-3-arm64.dmg",
+    "size": 22249441,
+    "downloads": 2930,
+    "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v2.0.0-alpha.2/ShadowsocksX-NG2-2.0.0-alpha.2-3-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2016-08-04T08:55:37Z",
+ "last_release_at": "2026-10-25T16:32:42Z",
+ "releases": [
+  {
+   "tag": "v2.0.0-alpha.2",
+   "name": "v2.0.0-alpha.2",
+   "published_at": "2026-10-25T16:32:42Z",
+   "created_at": "2026-10-25T16:30:06Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v2.0.0-alpha.2",
+   "body": "# ShadowsocksX-NG2 2.0.0-alpha.2 ## Breaking Changes ### Custom rules and rule enablement settings are not migrated Custom rules and rule enablement settings from alpha.1 are **not migrated**. Recreate them in the appropriate routing preset after upgrading. Your previous files are retained, and your existing routing choice maps to the equivalent preset. ### Subscription date fields have changed Expiration and traffic reset dates now use `x_shadowsocksx_ng.expires_at` and `x_shadowsocksx_ng.traffic_reset_at`, with `schema_version: 1`. The previous top-level fields are no longer read. ## New Features ### Independent routing presets Rule mode now offers three presets: - **Proxy GFWList Targets Only** — the default for new installations. - **Direct for Mainland China** - **Proxy Mainland China Targets** Each preset keeps its own custom rules and rule enablement settings. Manage and test presets independently on the Rules page, then choose the active preset in the proxy controls. ### Automatic subscription updates Keep subscriptions updated on a daily or weekly schedule, or turn automatic updates off, subject to your provider’s policy. Updates run while the app is running, even with it…",
+   "assets": [
+    {
+     "name": "ShadowsocksX-NG2-2.0.0-alpha.2-3-arm64.dmg",
+     "size": 22249441,
+     "downloads": 2930,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v2.0.0-alpha.2/ShadowsocksX-NG2-2.0.0-alpha.2-3-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.0-alpha.1",
+   "name": "v2.0.0-alpha.1",
+   "published_at": "2026-10-22T13:05:26Z",
+   "created_at": "2026-10-22T13:03:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v2.0.0-alpha.1",
+   "body": "# ShadowsocksX-NG 2.0.0-alpha.1 The first prerelease of a modern, native rewrite of ShadowsocksX-NG, built for macOS 15 and later on Apple silicon. - Manage servers and SIP-008 subscriptions, with Global, Rules, and Direct routing modes. - Provide local SOCKS5 and HTTP proxies, with optional LAN access. - Support the new Hysteria2 transport mode through the bundled `v2ray-plugin`. Both ends must use this mode; standalone Hysteria2 nodes are not supported. Please use the latest version [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin) on the server side. - Import server configurations from Legacy 1.x. This is an early alpha and may have bugs or incomplete features. NG2 installs alongside Legacy; existing preferences, routing rules, and login item settings are not migrated.",
+   "assets": [
+    {
+     "name": "ShadowsocksX-NG2-2.0.0-alpha.1-2-arm64.dmg",
+     "size": 21858343,
+     "downloads": 337,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v2.0.0-alpha.1/ShadowsocksX-NG2-2.0.0-alpha.1-2-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.10.3",
+   "name": "v1.10.3",
+   "published_at": "2024-10-29T12:32:05Z",
+   "created_at": "2024-10-29T11:54:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.10.3",
+   "body": "## What's Changed * Feat(QRCode): Enhance 'Scan QR Code From Screen' notifications # #1250 by @hiddenSharp429 in https://github.com/shadowsocks/ShadowsocksX-NG/pull/1501 ## New Contributors * @hiddenSharp429 made their first contribution in https://github.com/shadowsocks/ShadowsocksX-NG/pull/1501 **Full Changelog**: https://github.com/shadowsocks/ShadowsocksX-NG/compare/v1.10.2...v1.10.3",
+   "assets": [
+    {
+     "name": "ShadowsocksX-NG.dmg",
+     "size": 30660448,
+     "downloads": 1926252,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v1.10.3/ShadowsocksX-NG.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ShadowsocksX-NG.dmg.checksum",
+     "size": 100,
+     "downloads": 5999,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v1.10.3/ShadowsocksX-NG.dmg.checksum",
+     "kind": "metadata",
+     "format": "checksum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.10.2",
+   "name": "v1.10.2",
+   "published_at": "2023-03-29T02:38:59Z",
+   "created_at": "2023-03-28T13:55:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.10.2",
+   "body": "## What's Changed * Delay write of plist file to fix frequent notification issue on Ventura by @bdyebd in https://github.com/shadowsocks/ShadowsocksX-NG/pull/1461 ## New Contributors * @bdyebd made their first contribution in https://github.com/shadowsocks/ShadowsocksX-NG/pull/1461 **Full Changelog**: https://github.com/shadowsocks/ShadowsocksX-NG/compare/v1.10.1...v1.10.2",
+   "assets": [
+    {
+     "name": "ShadowsocksX-NG.dmg",
+     "size": 31844350,
+     "downloads": 156593,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v1.10.2/ShadowsocksX-NG.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ShadowsocksX-NG.dmg.checksum",
+     "size": 100,
+     "downloads": 5704,
+     "url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v1.10.2/ShadowsocksX-NG.dmg.checksum",
+     "kind": "metadata",
+     "format": "checksum",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v1.10.1",
+   "name": "v1.10.1",
+   "published_at": "2023-03-10T09:42:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.10.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.dmg"
+   ]
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "v1.10.0",
+   "published_at": "2023-01-11T01:53:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.10.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.dmg"
+   ]
+  },
+  {
+   "tag": "v1.9.4",
+   "name": "v1.9.4",
+   "published_at": "2019-11-13T02:13:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.9.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.9.4.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.3",
+   "name": "v1.9.3",
+   "published_at": "2019-10-31T04:08:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.9.3.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.2",
+   "name": "v1.9.2",
+   "published_at": "2019-09-10T02:27:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.9.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.app.1.9.2.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.1",
+   "name": "v1.9.1",
+   "published_at": "2019-09-09T06:31:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.app.1.9.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "v1.9.0",
+   "published_at": "2019-09-09T04:43:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.app.1.9.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.8.2",
+   "name": "v1.8.2",
+   "published_at": "2018-10-01T08:30:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.app.1.8.2.zip"
+   ]
+  },
+  {
+   "tag": "v1.8.1",
+   "name": "v1.8.1",
+   "published_at": "2018-09-21T04:42:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.8.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.8.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.8.0",
+   "name": "v1.8.0",
+   "published_at": "2018-09-16T13:15:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.8.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.8.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "Fixes crash bug",
+   "published_at": "2018-02-06T06:42:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.7.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.7.0",
+   "name": "v1.7.0",
+   "published_at": "2017-12-05T12:11:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.7.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.7.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.6.1",
+   "name": "v1.6.1",
+   "published_at": "2017-09-16T09:25:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.6.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.6.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.6.0",
+   "name": "v1.6.0",
+   "published_at": "2017-09-08T07:29:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.6.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.5.1",
+   "name": "v1.5.1 - Fix a crash bug",
+   "published_at": "2017-05-03T10:00:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.5.1.zip"
+   ]
+  },
+  {
+   "tag": "v1.5.0",
+   "name": "v1.5.0",
+   "published_at": "2017-04-24T06:35:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.5.0.zip"
+   ]
+  },
+  {
+   "tag": "v1.5-beta.2",
+   "name": "v1.5-beta.2",
+   "published_at": "2017-03-28T15:46:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.5-beta.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.5-beta.2.zip"
+   ]
+  },
+  {
+   "tag": "v1.5-beta",
+   "name": "v1.5-beta, Upgrade ss-local and kcptun, support AEAD",
+   "published_at": "2017-03-28T12:35:13Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.5-beta",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v1.5-alpha",
+   "name": "v1.5-alpha",
+   "published_at": "2017-03-21T15:10:31Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.5-alpha",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG.1.5-alpha.zip"
+   ]
+  },
+  {
+   "tag": "v1.4",
+   "name": "v1.4",
+   "published_at": "2017-03-10T14:03:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.4.zip"
+   ]
+  },
+  {
+   "tag": "v1.4-beta",
+   "name": "Integrated kcptun, ss-local 2.5.6",
+   "published_at": "2017-02-06T09:38:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.4-beta",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.4-beta.zip"
+   ]
+  },
+  {
+   "tag": "v1.4-alpha",
+   "name": "Integrated kcptun, ss-local 2.5.6",
+   "published_at": "2017-01-16T08:21:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/v1.4-alpha",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.4-alpha.zip"
+   ]
+  },
+  {
+   "tag": "1.3.2",
+   "name": "v1.3.2 - Fix bugs",
+   "published_at": "2016-11-01T03:40:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/1.3.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.3.2.zip"
+   ]
+  },
+  {
+   "tag": "1.3.1",
+   "name": "v1.3.1 - Fix crash bug",
+   "published_at": "2016-10-19T06:40:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/1.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.3.1.dmg"
+   ]
+  },
+  {
+   "tag": "1.3",
+   "name": "v1.3 - Support mac os 10.12 and embed privoxy",
+   "published_at": "2016-10-14T16:16:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/1.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "1.2",
+   "name": "1.2",
+   "published_at": "2016-08-04T08:55:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/shadowsocks/ShadowsocksX-NG/releases/tag/1.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ShadowsocksX-NG-1.2.dmg"
+   ]
+  }
+ ]
+}

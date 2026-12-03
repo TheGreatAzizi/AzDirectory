@@ -1,0 +1,801 @@
+{
+ "slug": "onevcat-kingfisher",
+ "id": "onevcat/Kingfisher",
+ "name": "Kingfisher",
+ "repo_name": "Kingfisher",
+ "owner": "onevcat",
+ "description": "A lightweight, pure-Swift library for downloading and caching images from the web.",
+ "homepage": "",
+ "repo_url": "https://github.com/onevcat/Kingfisher",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1019875?v=4",
+ "icon_url": "https://github.com/onevcat.png?size=200",
+ "stars": 24421,
+ "forks": 2778,
+ "watchers": 356,
+ "open_issues": 144,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "cache",
+  "filters",
+  "image",
+  "image-processor",
+  "ios",
+  "kingfisher",
+  "macos",
+  "swift",
+  "xcode"
+ ],
+ "tags": [
+  "cache",
+  "filters",
+  "image",
+  "image-processor",
+  "ios",
+  "kingfisher",
+  "macos",
+  "swift",
+  "xcode"
+ ],
+ "category": "graphics",
+ "archived": false,
+ "created_at": "2015-04-06T14:26:21Z",
+ "updated_at": "2026-12-03T15:17:27Z",
+ "pushed_at": "2026-12-03T09:57:35Z",
+ "releases_count": 30,
+ "assets_count": 52,
+ "total_downloads": 17797,
+ "platforms": [
+  "ios",
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "ios": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "8.17.0",
+  "name": "8.17.0 - Bright Side",
+  "published_at": "2026-11-28T14:33:38Z",
+  "prerelease": false,
+  "url": "https://github.com/onevcat/Kingfisher/releases/tag/8.17.0",
+  "assets": [
+   {
+    "name": "Kingfisher-8.17.0.xcframework.zip",
+    "size": 43956396,
+    "downloads": 14,
+    "url": "https://github.com/onevcat/Kingfisher/releases/download/8.17.0/Kingfisher-8.17.0.xcframework.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "Kingfisher-iOS-8.17.0.xcframework.zip",
+    "size": 9158973,
+    "downloads": 19,
+    "url": "https://github.com/onevcat/Kingfisher/releases/download/8.17.0/Kingfisher-iOS-8.17.0.xcframework.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "ios"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2024-09-18T14:07:30Z",
+ "last_release_at": "2026-11-28T14:33:38Z",
+ "releases": [
+  {
+   "tag": "8.17.0",
+   "name": "8.17.0 - Bright Side",
+   "published_at": "2026-11-28T14:33:38Z",
+   "created_at": "2026-11-28T14:30:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.17.0",
+   "body": "#### Add * Add an opt-in `.preferHighDynamicRange` option and `preferHighDynamicRange(_:)` setter to decode images with a gain map (such as photos from recent iPhones and Ultra HDR JPEGs) as HDR on iOS 17, tvOS 17 and visionOS 1 or later. The HDR content is kept through downsampling, background decoding, the disk cache, and the drawing and Core Image processors. On macOS, the gain map of an HDR image is now kept when the image is stored to the disk cache. [#2647](https://github.com/onevcat/Kingfisher/pull/2647) [#2648](https://github.com/onevcat/Kingfisher/pull/2648) [#2650](https://github.com/onevcat/Kingfisher/pull/2650) [#2328](https://github.com/onevcat/Kingfisher/issues/2328) [#2137](https://github.com/onevcat/Kingfisher/issues/2137) @onevcat @CloudlessMoon @jerrellmardis * Add the `.onDataReceived` option and the `onDataReceived(_:)` setter to observe each chunk of image data that `ImageDownloader` receives. Handlers add up with the ones in `defaultOptions`, and a stale request is not called. [#2640](https://github.com/onevcat/Kingfisher/pull/2640) [#2635](https://github.com/onevcat/Kingfisher/pull/2635) [#2118](https://github.com/onevcat/Kingfisher/issues/2118) @shubhransh-…",
+   "assets": [
+    {
+     "name": "Kingfisher-8.17.0.xcframework.zip",
+     "size": 43956396,
+     "downloads": 14,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.17.0/Kingfisher-8.17.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Kingfisher-iOS-8.17.0.xcframework.zip",
+     "size": 9158973,
+     "downloads": 19,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.17.0/Kingfisher-iOS-8.17.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.16.0",
+   "name": "8.16.0 - Extension Cord",
+   "published_at": "2026-11-14T07:31:32Z",
+   "created_at": "2026-11-14T07:28:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.16.0",
+   "body": "#### Add * Add `asyncCacheTypeCheck(_:)` and `forcedCacheFileExtension(_:)` to `KFOptionSetter`, and move `onlyLoadFirstFrame(_:)` there from `KF.Builder`, so both `KF.Builder` and `KFImage` can set these options without the `options` array. [#2614](https://github.com/onevcat/Kingfisher/pull/2614) @shubhransh-gupta #### Fix * Make a `nil` returned by an `ImageDownloadRequestModifier` interrupt the download with `.requestError(reason: .emptyRequest)` again for downloads through `KingfisherManager`, such as `kf.setImage`, `KFImage` and `ImagePrefetcher`. Since 8.11.0, these downloads ignored the `nil` and sent the original request. [#2623](https://github.com/onevcat/Kingfisher/pull/2623) @unaltolga * Keep `cancel()` and priority changes on a `DownloadTask` that is returned before the real task starts, for example with `.asyncCacheTypeCheck` or an `AsyncImageDownloadRequestModifier`. The calls are applied when the real task is linked, so a `KFImage` that disappears quickly no longer finishes its download. [#2619](https://github.com/onevcat/Kingfisher/pull/2619) [#2618](https://github.com/onevcat/Kingfisher/pull/2618) @shubhransh-gupta * Store the original image under the forced cache…",
+   "assets": [
+    {
+     "name": "Kingfisher-8.16.0.xcframework.zip",
+     "size": 42433480,
+     "downloads": 21,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.16.0/Kingfisher-8.16.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Kingfisher-iOS-8.16.0.xcframework.zip",
+     "size": 8848777,
+     "downloads": 28,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.16.0/Kingfisher-iOS-8.16.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.15.0",
+   "name": "8.15.0 - Control Freak",
+   "published_at": "2026-11-03T07:24:47Z",
+   "created_at": "2026-11-03T07:21:59Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.15.0",
+   "body": "#### Add * Add an opt-in `.respectCacheControl` option and `KF.Builder.respectCacheControl()` to honor the response `Cache-Control` header when an image is stored. `no-store` stores nothing and removes an entry cached earlier under the same key; `max-age` minus the `Age` header caps the expiration of both cache layers, never beyond the configured one. The response is available as `ImageLoadingResult.response`. The cap applies to the entries stored for that response only; an image processed later from a cached original gets the regular expiration. [#2609](https://github.com/onevcat/Kingfisher/pull/2609) [#2603](https://github.com/onevcat/Kingfisher/pull/2603) [#2507](https://github.com/onevcat/Kingfisher/issues/2507) @feather2222 @buscarini * Mark all `KingfisherWrapper` stored-property setters on image views, `NSTextAttachment`, and `PHLivePhotoView` as `nonmutating`, so a `let` copy of the wrapper can configure the view, the same as the button and `CPListItem` extensions. [#2607](https://github.com/onevcat/Kingfisher/pull/2607) [#2601](https://github.com/onevcat/Kingfisher/pull/2601) @sereivoanyong #### Fix * Deliver the final completion on `options.callbackQueue` when `waitForCa…",
+   "assets": [
+    {
+     "name": "Kingfisher-8.15.0.xcframework.zip",
+     "size": 42386413,
+     "downloads": 24,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.15.0/Kingfisher-8.15.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Kingfisher-iOS-8.15.0.xcframework.zip",
+     "size": 8837085,
+     "downloads": 30,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.15.0/Kingfisher-iOS-8.15.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.14.0",
+   "name": "8.14.0 - Leaf Me Alone",
+   "published_at": "2026-10-17T14:00:24Z",
+   "created_at": "2026-10-17T13:57:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.14.0",
+   "body": "#### Add * Add `setConfigurationBackgroundImage`, its cancellation method, and `KF.Builder.setConfigurationBackground(to:)` for buttons that use `UIButton.Configuration`. [#2587](https://github.com/onevcat/Kingfisher/pull/2587) [#2566](https://github.com/onevcat/Kingfisher/issues/2566) @onevcat @zhangyutao12 * Show eligible memory-cached images in the first render pass of `KFImage` and `KFAnimatedImage` to reduce placeholder flashes and scroll jumps. This is enabled by default; use `loadMemoryCacheSynchronously(false)` to keep the previous behavior. [#2590](https://github.com/onevcat/Kingfisher/pull/2590) [#2589](https://github.com/onevcat/Kingfisher/issues/2589) [#2490](https://github.com/onevcat/Kingfisher/issues/2490) @onevcat @esthefanielanza @dream4java * Add an opt-in `memoryPolicy` to the built-in cache serializers to skip encoding when estimated memory needs exceed the available process allowance. The default remains unrestricted. The check is inactive on macOS and Simulator; on supported devices, skipped writes can reduce disk cache hits. This policy does not guarantee protection from out-of-memory termination. [#2597](https://github.com/onevcat/Kingfisher/pull/2597) [#24…",
+   "assets": [
+    {
+     "name": "Kingfisher-8.14.0.xcframework.zip",
+     "size": 42139690,
+     "downloads": 162,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.14.0/Kingfisher-8.14.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Kingfisher-iOS-8.14.0.xcframework.zip",
+     "size": 8788877,
+     "downloads": 159,
+     "url": "https://github.com/onevcat/Kingfisher/releases/download/8.14.0/Kingfisher-iOS-8.14.0.xcframework.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "8.13.0",
+   "name": "8.13.0 - Mirror Mirror",
+   "published_at": "2026-09-23T01:56:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.13.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.13.0.xcframework.zip",
+    "Kingfisher-iOS-8.13.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.12.0",
+   "name": "8.12.0 - Let It Go",
+   "published_at": "2026-08-25T15:21:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.12.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.12.0.xcframework.zip",
+    "Kingfisher-iOS-8.12.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.11.0",
+   "name": "8.11.0 - Steady Flight",
+   "published_at": "2026-07-20T05:54:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.11.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.11.0.xcframework.zip",
+    "Kingfisher-iOS-8.11.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.10.0",
+   "name": "8.10.0 - Bean Counter",
+   "published_at": "2026-06-12T14:13:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.10.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.10.0.xcframework.zip",
+    "Kingfisher-iOS-8.10.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.9.0",
+   "name": "8.9.0 - Free Flight",
+   "published_at": "2026-05-05T08:07:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.9.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.9.0.xcframework.zip",
+    "Kingfisher-iOS-8.9.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.8.1",
+   "name": "8.8.1 - Fresh Cache",
+   "published_at": "2026-04-01T14:56:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.8.1",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.8.1.xcframework.zip",
+    "Kingfisher-iOS-8.8.1.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.8.0",
+   "name": "8.8.0 - Background Relief",
+   "published_at": "2026-03-04T14:46:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.8.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.8.0.xcframework.zip",
+    "Kingfisher-iOS-8.8.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.7.0",
+   "name": "8.7.0 - Async Expedition",
+   "published_at": "2026-02-18T00:24:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.7.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.7.0.xcframework.zip",
+    "Kingfisher-iOS-8.7.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.6.2",
+   "name": "8.6.2 - High Fidelity",
+   "published_at": "2025-11-17T07:00:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.6.2",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.6.2.xcframework.zip",
+    "Kingfisher-iOS-8.6.2.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.6.1",
+   "name": "8.6.1 - Atomic",
+   "published_at": "2025-10-27T13:32:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.6.1",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.6.1.xcframework.zip",
+    "Kingfisher-iOS-8.6.1.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.6.0",
+   "name": "8.6.0 - Retryfisher",
+   "published_at": "2025-10-05T13:28:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.6.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.6.0.xcframework.zip",
+    "Kingfisher-iOS-8.6.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.5.0",
+   "name": "8.5.0 - Transition Dancer",
+   "published_at": "2025-07-14T16:26:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.5.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.5.0.xcframework.zip",
+    "Kingfisher-iOS-8.5.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.4.0",
+   "name": "8.4.0 - Failure Fisher",
+   "published_at": "2025-07-03T13:18:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.4.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.4.0.xcframework.zip",
+    "Kingfisher-iOS-8.4.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.3.3",
+   "name": "8.3.3 - Swift Harmony",
+   "published_at": "2025-06-22T01:56:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.3.3",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.3.3.xcframework.zip",
+    "Kingfisher-iOS-8.3.3.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.3.2",
+   "name": "8.3.2 - Tariffisher",
+   "published_at": "2025-04-10T14:06:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.3.2",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.3.2.xcframework.zip",
+    "Kingfisher-iOS-8.3.2.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.3.1",
+   "name": "8.3.1 - Potential Cache Deadlock",
+   "published_at": "2025-03-15T09:09:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.3.1",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.3.1.xcframework.zip",
+    "Kingfisher-iOS-8.3.1.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.3.0",
+   "name": "8.3.0 - Progressive Loading Improvement",
+   "published_at": "2025-03-04T14:55:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.3.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.3.0.xcframework.zip",
+    "Kingfisher-iOS-8.3.0.xcframework.zip"
+   ]
+  },
+  {
+   "tag": "8.2.0",
+   "name": "8.2.0 - Snake Year",
+   "published_at": "2025-02-04T15:16:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.2.0",
+   "platforms": [
+    "any",
+    "ios"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "Kingfisher-8.2.0.zip",
+    "Kingfisher-iOS-8.2.0.zip"
+   ]
+  },
+  {
+   "tag": "8.1.4",
+   "name": "8.1.4 - Avoid Recreation",
+   "published_at": "2025-01-29T13:39:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.1.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.1.4.zip"
+   ]
+  },
+  {
+   "tag": "8.1.3",
+   "name": "8.1.3 - Failing Size",
+   "published_at": "2024-12-17T13:09:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.1.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.1.3.zip"
+   ]
+  },
+  {
+   "tag": "8.1.2",
+   "name": "8.1.2 - Data Racing",
+   "published_at": "2024-12-06T15:29:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.1.2.zip"
+   ]
+  },
+  {
+   "tag": "8.1.1",
+   "name": "8.1.1 - Clean Completion",
+   "published_at": "2024-11-19T15:55:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.1.1.zip"
+   ]
+  },
+  {
+   "tag": "8.1.0",
+   "name": "8.1.0 - Live Photo",
+   "published_at": "2024-10-13T14:56:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.1.0.zip"
+   ]
+  },
+  {
+   "tag": "8.0.3",
+   "name": "8.0.3 - Animated Image Hitting",
+   "published_at": "2024-09-21T14:56:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.0.3.zip"
+   ]
+  },
+  {
+   "tag": "8.0.2",
+   "name": "8.0.2 - Blur Scale",
+   "published_at": "2024-09-20T16:29:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.0.2.zip"
+   ]
+  },
+  {
+   "tag": "8.0.1",
+   "name": "8.0.1 - Old Friends Matter",
+   "published_at": "2024-09-18T14:07:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/onevcat/Kingfisher/releases/tag/8.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Kingfisher-8.0.1.zip"
+   ]
+  }
+ ]
+}

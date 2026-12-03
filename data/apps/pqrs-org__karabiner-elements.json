@@ -1,0 +1,676 @@
+{
+ "slug": "pqrs-org-karabiner-elements",
+ "id": "pqrs-org/Karabiner-Elements",
+ "name": "Karabiner-Elements",
+ "repo_name": "Karabiner-Elements",
+ "owner": "pqrs-org",
+ "description": "Karabiner-Elements is a powerful tool for customizing keyboards on macOS",
+ "homepage": "https://karabiner-elements.pqrs.org/",
+ "repo_url": "https://github.com/pqrs-org/Karabiner-Elements",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/29721576?v=4",
+ "icon_url": "https://github.com/pqrs-org.png?size=200",
+ "stars": 23203,
+ "forks": 969,
+ "watchers": 198,
+ "open_issues": 41,
+ "language": "C++",
+ "license": "Unlicense",
+ "topics": [
+  "keyboard",
+  "macos"
+ ],
+ "tags": [
+  "keyboard",
+  "macos"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2016-07-11T04:57:55Z",
+ "updated_at": "2026-12-03T14:36:43Z",
+ "pushed_at": "2026-12-02T14:17:41Z",
+ "releases_count": 30,
+ "assets_count": 31,
+ "total_downloads": 7780763,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "beta",
+  "name": "beta",
+  "published_at": "2026-12-02T09:29:42Z",
+  "prerelease": true,
+  "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/beta",
+  "assets": [
+   {
+    "name": "Karabiner-Elements-17.0.2.dmg",
+    "size": 37104654,
+    "downloads": 25,
+    "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.2.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "Karabiner-Elements-17.0.3.dmg",
+    "size": 37132506,
+    "downloads": 101,
+    "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.3.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2021-06-20T16:32:20Z",
+ "last_release_at": "2026-12-02T09:29:42Z",
+ "releases": [
+  {
+   "tag": "beta",
+   "name": "beta",
+   "published_at": "2026-12-02T09:29:42Z",
+   "created_at": "2026-12-02T03:43:42Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/beta",
+   "body": "- ✨ New Features - Added Russian (ru) translations. (Thanks to @Snowman833) - ⚡️ Improvements - Unified the event remapping pipeline to improve edge cases involving chained remaps, modifier handling, and device disconnections. - 📝 Notes - Caps Lock in `to.modifiers` now affects only matching in later rules. It does not send a Caps Lock key event to macOS. Specifying `\"key_code\": \"caps_lock\"` directly in a `to` event still sends a Caps Lock key event as before.",
+   "assets": [
+    {
+     "name": "Karabiner-Elements-17.0.2.dmg",
+     "size": 37104654,
+     "downloads": 25,
+     "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.2.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Karabiner-Elements-17.0.3.dmg",
+     "size": 37132506,
+     "downloads": 101,
+     "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/beta/Karabiner-Elements-17.0.3.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v17.0.0",
+   "name": "v17.0.0",
+   "published_at": "2026-11-26T23:02:09Z",
+   "created_at": "2026-11-26T22:50:46Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v17.0.0",
+   "body": "- [📦 Download](https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg) - 📅 Release date - Nov 27, 2026 - 🔔 Important Notes - After upgrading, enable `Karabiner-Elements Privileged Daemons v3` under Background App Activity in System Settings. - When upgrading, a one-time `Karabiner-Updater.app can't be opened` error may appear after the update. This error can be safely ignored. - 💥 Breaking Changes - Moved `karabiner_cli` from `/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli` to `/Applications/Karabiner-Elements.app/Contents/Helpers/karabiner_cli`. - Moved bundled helper apps into `/Applications/Karabiner-Elements.app/Contents/Helpers`. - Moved maintenance scripts into `/Applications/Karabiner-Elements.app/Contents/Resources`. - 🔒 Security - Fixed a race in configuration file ownership checks. On Karabiner-Elements 16.3.0 and earlier, a local attacker on a Mac with multiple user accounts could infer limited information about another user's configuration, such as custom key mappings. [Security advisory GHSA-3xf6-mj44-3q6g](https://github.com/pqrs-org/Karabiner-Elements/security/advisories/GHSA-3xf6-mj44-3q6g)…",
+   "assets": [
+    {
+     "name": "Karabiner-Elements-17.0.0.dmg",
+     "size": 36850918,
+     "downloads": 195546,
+     "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v17.0.0/Karabiner-Elements-17.0.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v16.3.0",
+   "name": "v16.3.0",
+   "published_at": "2026-09-06T07:49:45Z",
+   "created_at": "2026-09-06T07:34:16Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v16.3.0",
+   "body": "- [📦 Download](https://github.com/pqrs-org/Karabiner-Elements/releases/download/v16.3.0/Karabiner-Elements-16.3.0.dmg) - 📅 Release date - Sep 6, 2026 - 🐛 Bug Fixes - Fixed an issue where modifier keys could become stuck when both the left and right Command or Shift keys were pressed while CGEventTap fallback was enabled. - Fixed an issue where updates were checked every time the system woke from sleep. - Fixed an issue where Karabiner-Elements would stop modifying keys for 30 seconds when the Mac woke immediately after going to sleep. - ⚡️ Improvements - Added support for buttons 6–8 on the ELECOM HUGE trackballs. (Thanks to @BenjaminVanRyseghem)",
+   "assets": [
+    {
+     "name": "Karabiner-Elements-16.3.0.dmg",
+     "size": 42388528,
+     "downloads": 783550,
+     "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v16.3.0/Karabiner-Elements-16.3.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v16.2.0",
+   "name": "v16.2.0",
+   "published_at": "2026-08-30T04:46:57Z",
+   "created_at": "2026-08-30T03:46:24Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v16.2.0",
+   "body": "- [📦 Download](https://github.com/pqrs-org/Karabiner-Elements/releases/download/v16.2.0/Karabiner-Elements-16.2.0.dmg) - 📅 Release date - Aug 30, 2026 - 🔔 Important Notes - When upgrading from v15.9.0 or earlier, automatic startup of the Karabiner-Elements services will be disabled. After upgrading, open Karabiner-Elements.app to re-enable automatic startup. - 💥 Breaking changes - Integrated the Multitouch Extension menu into the Karabiner-Elements menu. Open the Multitouch Extension settings from the Karabiner-Elements menu. - ✨ New Features - Added the `Swap ISO layout-specific keys` configuration to Device tab. - Added filtering functionality to the Complex Modifications list. - Added support for buttons 6–8 on the ELECOM HUGE PLUS and DEFT trackballs. (Thanks to @z11i) - Added appearance settings for the notification window. (Thanks to @xianjianlf2) - Added `Capture Raw Input Events` and `Capture Raw Input Records` to EventViewer. - Added `--set-variables-from-stdin` option to karabiner_cli. - Added the `duration_milliseconds` option to `set_notification_message`. (Thanks to @xianjianlf2) - Added the `Modify events for pointing devices by default` setting to Expert tab. (Thank…",
+   "assets": [
+    {
+     "name": "Karabiner-Elements-16.2.0.dmg",
+     "size": 42282452,
+     "downloads": 136128,
+     "url": "https://github.com/pqrs-org/Karabiner-Elements/releases/download/v16.2.0/Karabiner-Elements-16.2.0.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v16.1.0",
+   "name": "v16.1.0",
+   "published_at": "2026-07-05T01:15:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v16.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-16.1.0.dmg"
+   ]
+  },
+  {
+   "tag": "v16.0.0",
+   "name": "v16.0.0",
+   "published_at": "2026-05-03T05:26:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v16.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-16.0.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.9.0",
+   "name": "v15.9.0",
+   "published_at": "2026-01-19T00:55:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.9.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.9.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.8.0",
+   "name": "v15.8.0",
+   "published_at": "2026-01-18T12:49:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.8.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.8.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.7.0",
+   "name": "v15.7.0",
+   "published_at": "2025-11-10T03:45:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.7.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.6.0",
+   "name": "v15.6.0",
+   "published_at": "2025-11-03T00:42:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.6.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.5.0",
+   "name": "v15.5.0",
+   "published_at": "2025-07-29T13:46:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.5.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.4.0",
+   "name": "v15.4.0",
+   "published_at": "2025-06-29T09:52:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.4.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.4.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.3.0",
+   "name": "v15.3.0",
+   "published_at": "2024-10-28T13:37:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.3.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.2.0",
+   "name": "v15.2.0",
+   "published_at": "2024-10-07T15:01:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.2.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.1.0",
+   "name": "v15.1.0",
+   "published_at": "2024-10-06T13:02:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.1.0.dmg"
+   ]
+  },
+  {
+   "tag": "v15.0.0",
+   "name": "v15.0.0",
+   "published_at": "2024-08-08T23:52:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v15.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-15.0.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.13.0",
+   "name": "v14.13.0",
+   "published_at": "2023-12-09T14:40:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.13.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.13.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.12.0",
+   "name": "v14.12.0",
+   "published_at": "2023-04-16T06:55:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.12.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.12.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.11.0",
+   "name": "v14.11.0",
+   "published_at": "2023-01-07T07:08:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.11.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.11.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.10.0",
+   "name": "v14.10.0",
+   "published_at": "2022-09-25T14:32:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.10.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.10.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.9.0",
+   "name": "v14.9.0",
+   "published_at": "2022-09-11T07:19:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.9.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.9.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.8.0",
+   "name": "v14.8.0",
+   "published_at": "2022-08-11T15:07:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.8.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.8.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.6.0",
+   "name": "v14.6.0",
+   "published_at": "2022-07-31T01:53:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.6.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.5.0",
+   "name": "v14.5.0",
+   "published_at": "2022-07-17T08:15:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.5.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.4.0",
+   "name": "v14.4.0",
+   "published_at": "2022-03-01T12:49:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.4.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.4.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.3.0",
+   "name": "v14.3.0",
+   "published_at": "2021-11-20T12:22:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.3.0.dmg"
+   ]
+  },
+  {
+   "tag": "v14.2.0",
+   "name": "v14.2.0",
+   "published_at": "2021-11-03T08:50:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v14.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-14.2.0.dmg"
+   ]
+  },
+  {
+   "tag": "v13.7.0",
+   "name": "v13.7.0",
+   "published_at": "2021-09-06T13:07:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v13.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-13.7.0.dmg"
+   ]
+  },
+  {
+   "tag": "v13.6.0",
+   "name": "v13.6.0",
+   "published_at": "2021-09-03T15:19:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v13.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-13.6.0.dmg"
+   ]
+  },
+  {
+   "tag": "v13.5.0",
+   "name": "v13.5.0",
+   "published_at": "2021-06-20T16:32:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/pqrs-org/Karabiner-Elements/releases/tag/v13.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Karabiner-Elements-13.5.0.dmg"
+   ]
+  }
+ ]
+}

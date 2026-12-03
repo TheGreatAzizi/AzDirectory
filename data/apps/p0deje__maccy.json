@@ -1,0 +1,665 @@
+{
+ "slug": "p0deje-maccy",
+ "id": "p0deje/Maccy",
+ "name": "Maccy",
+ "repo_name": "Maccy",
+ "owner": "p0deje",
+ "description": "Lightweight clipboard manager for macOS",
+ "homepage": "https://maccy.app",
+ "repo_url": "https://github.com/p0deje/Maccy",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/665846?v=4",
+ "icon_url": "https://github.com/p0deje.png?size=200",
+ "stars": 22577,
+ "forks": 1325,
+ "watchers": 69,
+ "open_issues": 244,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "clipboard-manager",
+  "maccy",
+  "macos"
+ ],
+ "tags": [
+  "clipboard-manager",
+  "maccy",
+  "macos"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2018-01-31T05:01:53Z",
+ "updated_at": "2026-12-03T16:38:10Z",
+ "pushed_at": "2026-11-22T23:00:24Z",
+ "releases_count": 30,
+ "assets_count": 30,
+ "total_downloads": 2295724,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "2.8.0",
+  "name": "2.8.0",
+  "published_at": "2026-10-26T15:19:27Z",
+  "prerelease": false,
+  "url": "https://github.com/p0deje/Maccy/releases/tag/2.8.0",
+  "assets": [
+   {
+    "name": "Maccy.app.zip",
+    "size": 5288775,
+    "downloads": 268578,
+    "url": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2024-07-24T02:58:54Z",
+ "last_release_at": "2026-10-26T15:19:27Z",
+ "releases": [
+  {
+   "tag": "2.8.0",
+   "name": "2.8.0",
+   "published_at": "2026-10-26T15:19:27Z",
+   "created_at": "2026-10-26T15:19:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.8.0",
+   "body": "- Added VoiceOver accessibility (#1448). - Added drag and drop reordering of pinned items. - Added editing of pinned items inside the preview. The Pins settings pane is removed. - Added support for special symbols as pin keys (`[];'./-=\\`). - Added image size to the image preview (#1589). - Added support for ignoring apps outside /Applications (#1540). - Improved OCR accuracy with automatic language detection (#1586). - Removed Safari WebArchives and other unselected pasteboard types storage (#1543). - Fixed memory leak of every history item (#1552). - Fixed slow menu bar title rendering with large history (#1551). - Fixed orphaned history item content not being cleaned up (#1509). - Fixed hang on macOS 26 caused by U+FFFC in titles (#1524). - Fixed hidden footer warning not wrapping in long translations (#1592). - Fixed settings window being too narrow (#1505). - Migrated to Swift 6 (#1532).",
+   "assets": [
+    {
+     "name": "Maccy.app.zip",
+     "size": 5288775,
+     "downloads": 268578,
+     "url": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.7.1",
+   "name": "2.7.1",
+   "published_at": "2026-08-10T14:35:26Z",
+   "created_at": "2026-08-10T14:35:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.7.1",
+   "body": "- Updated app icon for Liquid Glass (#1474) (credits to @genucoder). - Increased the minimum popup height to 3 history items. - Added Portuguese translation. - Added Khmer translation. - Fixed paste without formatting not pasting (#1473). - Fixed bug freeze due to a closed preview still receiving mouse events (#1484). - Fixed selection jump to the previous item when deleting the first unpinned item (#1485). - Fixed crash when copying the bottom-most pinned item at full capacity (#1466). - Fixed preview shortcut registering as a global hotkey (#1482). - Fixed height increasing upon preview open, even though it's sufficient. - Fixed a double separator when history has no non-pinned items. - Fixed preview text not taking up the width.",
+   "assets": [
+    {
+     "name": "Maccy.app.zip",
+     "size": 4709233,
+     "downloads": 507034,
+     "url": "https://github.com/p0deje/Maccy/releases/download/2.7.1/Maccy.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.7.0",
+   "name": "2.7.0",
+   "published_at": "2026-07-28T19:31:52Z",
+   "created_at": "2026-07-28T18:57:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.7.0",
+   "body": "- Redesigned image/text preview as a slideout panel with a toolbar, openable via `⌃Space`. - Added a button to copy OCR text from an image. - Added a setting to toggle auto-open preview (#1440). - Added a setting to toggle a HEX color swatch (#1338). - Show image dimensions in the preview (#1357). - Improved memory usage and performance (cache decoded images, skip history fetch when checking for similar items, render long text with `NSTextView`, using asynchronous views). - Fixed `⌃K` (kill-to-end) when already on the first item (#1460). - Raised the pop-up above Chrome autofill (#1403). - Keep the pop-up constrained to the active screen (#1421, #1452). - Refresh the app icon after the source app is updated (#1461). - Fixed open preferences warning text overflow on long localizations (#1329). - Fixed an issue when transient pasteboard types from VS Code and Notes would create duplicate items. - Improved Persian/Croatian/Uzbek/Spanish translations (#1282, #1290).",
+   "assets": [
+    {
+     "name": "Maccy.app.zip",
+     "size": 3578987,
+     "downloads": 109966,
+     "url": "https://github.com/p0deje/Maccy/releases/download/2.7.0/Maccy.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.1",
+   "name": "2.6.1",
+   "published_at": "2025-11-27T22:30:26Z",
+   "created_at": "2025-11-27T20:18:45Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.6.1",
+   "body": "* Fixed a crash when copying on macOS 14 (#1264). * Fixed a text beam cursor when hovering a header with a hidden search field.",
+   "assets": [
+    {
+     "name": "Maccy.app.zip",
+     "size": 3385221,
+     "downloads": 833303,
+     "url": "https://github.com/p0deje/Maccy/releases/download/2.6.1/Maccy.app.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "2.6.0",
+   "name": "2.6.0",
+   "published_at": "2025-11-21T15:30:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.5.1",
+   "name": "2.5.1",
+   "published_at": "2025-09-15T21:13:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.5.0",
+   "name": "2.5.0",
+   "published_at": "2025-08-29T16:26:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.4.1",
+   "name": "2.4.1",
+   "published_at": "2025-07-24T14:27:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.4.0",
+   "name": "2.4.0",
+   "published_at": "2025-07-20T17:52:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.3.0",
+   "name": "2.3.0",
+   "published_at": "2024-12-11T17:15:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.2.1",
+   "name": "2.2.1",
+   "published_at": "2024-11-23T20:57:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.2.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.2.0",
+   "name": "2.2.0",
+   "published_at": "2024-11-23T01:05:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.1.0",
+   "name": "2.1.0",
+   "published_at": "2024-10-02T14:07:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.1",
+   "name": "2.0.1",
+   "published_at": "2024-09-20T16:43:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0",
+   "name": "2.0.0",
+   "published_at": "2024-09-16T13:52:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.15",
+   "name": "2.0.0.beta.15",
+   "published_at": "2024-09-10T15:48:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.15",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.14",
+   "name": "2.0.0.beta.14",
+   "published_at": "2024-09-06T19:40:05Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.14",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.13",
+   "name": "2.0.0.beta.13",
+   "published_at": "2024-08-26T03:58:41Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.13",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.12",
+   "name": "2.0.0.beta.12",
+   "published_at": "2024-08-14T05:28:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.12",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.11",
+   "name": "2.0.0.beta.11",
+   "published_at": "2024-08-12T15:29:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.11",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.10",
+   "name": "2.0.0.beta.10",
+   "published_at": "2024-08-06T22:19:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.10",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.9",
+   "name": "2.0.0.beta.9",
+   "published_at": "2024-08-04T04:24:36Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.9",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.8",
+   "name": "2.0.0.beta.8",
+   "published_at": "2024-08-02T15:45:11Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.7",
+   "name": "2.0.0.beta.7",
+   "published_at": "2024-08-01T20:18:00Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.6",
+   "name": "2.0.0.beta.6",
+   "published_at": "2024-07-31T21:46:48Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.5",
+   "name": "2.0.0.beta.5",
+   "published_at": "2024-07-30T17:17:37Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.4",
+   "name": "2.0.0.beta.4",
+   "published_at": "2024-07-29T16:37:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.3",
+   "name": "2.0.0.beta.3",
+   "published_at": "2024-07-27T18:59:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.2",
+   "name": "2.0.0.beta.2",
+   "published_at": "2024-07-24T20:11:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  },
+  {
+   "tag": "2.0.0.beta.1",
+   "name": "2.0.0.beta.1",
+   "published_at": "2024-07-24T02:58:54Z",
+   "prerelease": true,
+   "html_url": "https://github.com/p0deje/Maccy/releases/tag/2.0.0.beta.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "Maccy.app.zip"
+   ]
+  }
+ ]
+}

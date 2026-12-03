@@ -1,0 +1,849 @@
+{
+ "slug": "yanue-v2rayu",
+ "id": "yanue/V2rayU",
+ "name": "V2rayU",
+ "repo_name": "V2rayU",
+ "owner": "yanue",
+ "description": "V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,支持trojan,vmess,shadowsocks,socks5等服务协议,支持订阅, 支持二维码,剪贴板导入,手动配置,二维码分享等",
+ "homepage": "https://github.com/yanue/V2rayU",
+ "repo_url": "https://github.com/yanue/V2rayU",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/1435250?v=4",
+ "icon_url": "https://github.com/yanue.png?size=200",
+ "stars": 20205,
+ "forks": 2959,
+ "watchers": 273,
+ "open_issues": 7,
+ "language": "",
+ "license": "",
+ "topics": [
+  "anytls",
+  "clash",
+  "mac",
+  "macos",
+  "native",
+  "v2ray",
+  "v2rayu",
+  "vless",
+  "vmess",
+  "xhttp",
+  "xray",
+  "xray-core"
+ ],
+ "tags": [
+  "anytls",
+  "clash",
+  "mac",
+  "macos",
+  "native",
+  "v2ray",
+  "v2rayu",
+  "vless",
+  "vmess",
+  "xhttp",
+  "xray",
+  "xray-core"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2018-10-12T11:42:16Z",
+ "updated_at": "2026-12-03T04:26:14Z",
+ "pushed_at": "2026-11-08T13:26:17Z",
+ "releases_count": 30,
+ "assets_count": 59,
+ "total_downloads": 4816929,
+ "platforms": [
+  "macos"
+ ],
+ "formats": [
+  "dmg"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "macos": [
+   "dmg"
+  ]
+ },
+ "platform_arches": {
+  "macos": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v5.4.1",
+  "name": "v5.4.1 - 新增 TUIC、WireGuard 协议及多处修复",
+  "published_at": "2026-11-08T13:26:18Z",
+  "prerelease": false,
+  "url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.1",
+  "assets": [
+   {
+    "name": "V2rayU-64.dmg",
+    "size": 82753635,
+    "downloads": 38576,
+    "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "V2rayU-arm64.dmg",
+    "size": 82753629,
+    "downloads": 190915,
+    "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "V2rayU-dSYM.zip",
+    "size": 38420505,
+    "downloads": 210,
+    "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-dSYM.zip",
+    "kind": "metadata",
+    "format": "zip",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "debug symbols"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2021-06-22T14:14:05Z",
+ "last_release_at": "2026-11-08T13:26:18Z",
+ "releases": [
+  {
+   "tag": "v5.4.1",
+   "name": "v5.4.1 - 新增 TUIC、WireGuard 协议及多处修复",
+   "published_at": "2026-11-08T13:26:18Z",
+   "created_at": "2026-11-08T13:04:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.1",
+   "body": "- 新增 TUIC v5 协议（走 sing-box），支持 tuic:// 链接、Clash 订阅导入和手动编辑 (#1709) - 新增 WireGuard 协议，支持 wireguard:// / wg:// 链接、Clash 订阅和 Xray / sing-box 配置导入，默认走 Xray - TUN 模式写入系统 DNS 的占位地址可在设置中修改，默认仍为 114.114.114.114 (#1710) - 修复路由选「全局」或「仅绕过局域网」时 sing-box 启动即崩溃 (#1708) - Clash 订阅里个别节点格式错误时只跳过该节点，不再整份订阅导入失败 - 修复切换列表页时表格边距跳动，TUN 设置页下拉框对齐 **Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.4.0...v5.4.1",
+   "assets": [
+    {
+     "name": "V2rayU-64.dmg",
+     "size": 82753635,
+     "downloads": 38576,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-arm64.dmg",
+     "size": 82753629,
+     "downloads": 190915,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-dSYM.zip",
+     "size": 38420505,
+     "downloads": 210,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-dSYM.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.4.0",
+   "name": "v5.4.0 - 新增概览页、连接、日志与配置备份",
+   "published_at": "2026-10-30T16:36:01Z",
+   "created_at": "2026-10-30T16:27:26Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.4.0",
+   "body": "- 新增概览页：运行状态与一键启停，直接切换模式、服务器、路由；延迟、实时网速、实时及历史流量图（按天 / 按月）、出口 IP 信息、今日流量和订阅剩余 - 新增连接页：查看 sing-box 当前活跃连接，可单个或全部断开 - 新增应用内日志：核心 / TUN / App 日志实时查看，按级别过滤和搜索 - 新增配置备份与恢复：节点、订阅、路由、组合和设置打包成一个 zip，换机器直接导入 - 新增路由规则集自动更新（xray geoip/geosite，sing-box 规则集），定时更新不会自动重启核心，下次启动或切换时生效 - 新增快捷分流：菜单里把最近访问的域名一键加到直连 / 代理 / 拦截 - 订阅显示剩余流量和到期时间 - 新增节点真实下载测速，能筛出延迟低但带宽差的节点 - 支持机场一键导入订阅（clash:// sing-box:// v2rayu://），网页里的分享链接也能拉起导入，导入前都会确认 - 主窗口界面调整：标题栏透明、侧边栏分组、内容区铺满，各列表样式统一 - TUN 模式下修改或切换路由会整体重启，按进程分流规则立即生效 **Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.3.2...v5.4.0",
+   "assets": [
+    {
+     "name": "V2rayU-64.dmg",
+     "size": 82646910,
+     "downloads": 15059,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.0/V2rayU-64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-arm64.dmg",
+     "size": 82646914,
+     "downloads": 69884,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.0/V2rayU-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-dSYM.zip",
+     "size": 38172893,
+     "downloads": 225,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.4.0/V2rayU-dSYM.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.3.2",
+   "name": "v5.3.2 - 修复订阅更新与多处问题",
+   "published_at": "2026-10-28T14:00:46Z",
+   "created_at": "2026-10-28T13:51:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.3.2",
+   "body": "- 支持 VLESS Encryption（抗量子加密）节点，需 Xray-core 25.8.31 及以上，sing-box 不支持不再自动回退 (#1675) - 修复 Clash/mihomo 订阅解析丢失 ws 路径、Host、reality 公钥、跳过证书验证等字段，vless 的 encryption 字段也能导入 - 修复 Xray v1.8.24 ~ v24.12.31 之间版本混合端口 HTTP 代理连不上 (#1649) - 修复订阅更新：删掉的订阅被重新插回、备注变化导致正在用的节点丢失、部分面板按 User-Agent 拒绝请求、服务器报错时旧节点被清空 (#1668 #1669 #1707) - 修复批量删除服务器/订阅/路由时表格反复重载、菜单不刷新、点到已删服务器出错 (#1674) - 修复导入、订阅更新后服务器窗口列表不刷新 (#1684) - 从 v4 升级时一并迁移路由规则 (#1613) - 启动前检查节点缺 UUID/密码/地址等必填项并提示；诊断能识别核心启动失败和崩溃 (#1694 #1686) - 修复唤醒后网络未恢复导致重启失败后代理一直关着，会自动重试一次 (#1691 #1701) - 修复路由规则里 10.0.0.0/8 这类网段被当成域名 (#1695) - 菜单栏图标被挤掉时，再次打开 App 会显示主窗口 (#1621) - TUN 模式 IPv6 默认关闭，与设置界面一致 (#1661) - 列表不再随网速更新每秒重绘 **Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.3.1...v5.3.2",
+   "assets": [
+    {
+     "name": "V2rayU-64.dmg",
+     "size": 81982268,
+     "downloads": 4021,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.2/V2rayU-64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-arm64.dmg",
+     "size": 81982275,
+     "downloads": 18545,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.2/V2rayU-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-dSYM.zip",
+     "size": 36509378,
+     "downloads": 45,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.2/V2rayU-dSYM.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.3.1",
+   "name": "v5.3.1 - 修复 CPU 占用高及多处崩溃",
+   "published_at": "2026-10-26T16:13:43Z",
+   "created_at": "2026-10-26T15:36:36Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.3.1",
+   "body": "- 修复菜单栏图标导致 CPU 占用过高 (#1705)，改善多屏下菜单栏图标不随非活动屏幕变暗 (#1704) - 修复切换节点后流量统计连接越积越多、关闭代理后仍不断重连 - 无流量时不再写入流量统计 - 修复切换节点时实时延迟测速偶发闪退 - 修复订阅更新间隔填了负数或过大值后每次启动都崩溃 - 修复列表拖动排序：多选拖到末尾崩溃、新系统上放不下去、拖动后菜单不刷新 - 修复部分情况下弹出提示时崩溃（关闭 Firebase AppDelegate 代理） - 新安装默认不再屏蔽广告（与 v2rayN 一致），已有路由规则不变 **Full Changelog**: https://github.com/yanue/V2rayU/compare/v5.3.0...v5.3.1",
+   "assets": [
+    {
+     "name": "V2rayU-64.dmg",
+     "size": 81928837,
+     "downloads": 3950,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.1/V2rayU-64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-arm64.dmg",
+     "size": 81928766,
+     "downloads": 16678,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.1/V2rayU-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "V2rayU-dSYM.zip",
+     "size": 36335074,
+     "downloads": 80,
+     "url": "https://github.com/yanue/V2rayU/releases/download/v5.3.1/V2rayU-dSYM.zip",
+     "kind": "metadata",
+     "format": "zip",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "debug symbols"
+     ]
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v5.3.0",
+   "name": "v5.3.0 - 链式代理、延迟测试改进与 TUN 修复",
+   "published_at": "2026-10-24T15:31:40Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.2.0",
+   "name": "v5.2.0 - bug修复与功能优化",
+   "published_at": "2026-08-02T13:11:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.1.0",
+   "name": "v5.1.0 - 全新ui正式版",
+   "published_at": "2026-06-21T15:56:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.0.3",
+   "name": "v5.0.3 - 全新ui(预览版) - 功能增强",
+   "published_at": "2026-06-14T15:24:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.0.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.0.2",
+   "name": "v5.0.2 - 全新ui(预览版) - 修复权限问题",
+   "published_at": "2026-04-14T15:41:58Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.0.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.0.1",
+   "name": "v5.0.1 - 全新ui(预览版) - bug修复",
+   "published_at": "2026-04-13T14:47:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.0.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v5.0.0",
+   "name": "v5.0.0 -  全新ui(预览版)",
+   "published_at": "2026-04-09T15:43:24Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v5.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.8",
+   "name": "v4.2.8",
+   "published_at": "2025-10-29T15:44:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.8",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.7",
+   "name": "v4.2.7",
+   "published_at": "2025-10-28T12:24:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.7",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.6",
+   "name": "v4.2.6",
+   "published_at": "2025-06-15T10:56:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.6",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.5",
+   "name": "v4.2.5",
+   "published_at": "2024-07-28T07:38:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.5",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.4",
+   "name": "v4.2.4",
+   "published_at": "2024-07-22T14:37:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.4",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.3",
+   "name": "v4.2.3",
+   "published_at": "2024-07-21T11:01:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.3",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.2",
+   "name": "v4.2.2",
+   "published_at": "2024-07-07T16:11:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.9.0",
+   "name": "v3.9.0",
+   "published_at": "2024-07-07T15:21:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.9.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.1",
+   "name": "v4.2.1",
+   "published_at": "2024-07-07T13:34:28Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.2.0",
+   "name": "v4.2.0",
+   "published_at": "2024-07-06T11:47:30Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.1.0",
+   "name": "v4.1.0 预览版",
+   "published_at": "2023-11-27T16:03:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.1.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v4.0.0",
+   "name": "4.0预览版",
+   "published_at": "2023-10-14T12:25:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v4.0.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.8.0",
+   "name": "v3.8.0",
+   "published_at": "2023-07-17T15:13:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.8.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.7.0",
+   "name": "v3.7.0",
+   "published_at": "2023-07-13T13:37:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.7.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.6.0",
+   "name": "v3.6.0",
+   "published_at": "2023-07-12T13:57:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.6.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "v3.5.0",
+   "published_at": "2023-07-11T15:27:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.5.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "v3.4.0-preview",
+   "name": "v3.4.0-preview",
+   "published_at": "2023-07-04T15:51:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/v3.4.0-preview",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "3.3.0",
+   "name": "支持apple arm64,修复trojan导入问题",
+   "published_at": "2022-08-19T13:30:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/3.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "V2rayU-64.dmg",
+    "V2rayU-arm64.dmg"
+   ]
+  },
+  {
+   "tag": "3.2.0",
+   "name": "修复地址乱码,修复越界导致崩溃",
+   "published_at": "2021-06-22T14:14:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yanue/V2rayU/releases/tag/3.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "dmg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "V2rayU.dmg"
+   ]
+  }
+ ]
+}

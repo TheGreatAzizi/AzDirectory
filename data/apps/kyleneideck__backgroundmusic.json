@@ -1,0 +1,812 @@
+{
+ "slug": "kyleneideck-backgroundmusic",
+ "id": "kyleneideck/BackgroundMusic",
+ "name": "BackgroundMusic",
+ "repo_name": "BackgroundMusic",
+ "owner": "kyleneideck",
+ "description": "Background Music, a macOS audio utility: automatically pause your music, set individual apps' volumes and record system audio.",
+ "homepage": "",
+ "repo_url": "https://github.com/kyleneideck/BackgroundMusic",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/2290968?v=4",
+ "icon_url": "https://github.com/kyleneideck.png?size=200",
+ "stars": 19419,
+ "forks": 790,
+ "watchers": 154,
+ "open_issues": 550,
+ "language": "C++",
+ "license": "GPL-2.0",
+ "topics": [
+  "audio",
+  "audio-utility",
+  "cpp",
+  "macos",
+  "objective-c"
+ ],
+ "tags": [
+  "audio",
+  "audio-utility",
+  "cpp",
+  "macos",
+  "objective-c"
+ ],
+ "category": "audio",
+ "archived": false,
+ "created_at": "2016-02-24T07:19:32Z",
+ "updated_at": "2026-12-03T16:38:56Z",
+ "pushed_at": "2026-06-10T08:58:49Z",
+ "releases_count": 30,
+ "assets_count": 41,
+ "total_downloads": 2460963,
+ "platforms": [
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "pkg",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "macos": [
+   "pkg"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.5.0",
+  "name": "Background Music v0.5.0",
+  "published_at": "2026-06-10T08:45:52Z",
+  "prerelease": false,
+  "url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.5.0",
+  "assets": [
+   {
+    "name": "BackgroundMusic-0.5.0.pkg",
+    "size": 806818,
+    "downloads": 710702,
+    "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "BackgroundMusic-0.5.0.pkg.asc",
+    "size": 833,
+    "downloads": 281,
+    "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "build-artifacts-v0.5.0.zip",
+    "size": 9240141,
+    "downloads": 833,
+    "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/build-artifacts-v0.5.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2018-10-04T12:36:38Z",
+ "last_release_at": "2026-06-10T08:45:52Z",
+ "releases": [
+  {
+   "tag": "v0.5.0",
+   "name": "Background Music v0.5.0",
+   "published_at": "2026-06-10T08:45:52Z",
+   "created_at": "2026-06-09T13:25:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.5.0",
+   "body": "If you don't know which file to download, you want `BackgroundMusic-0.5.0.pkg` and you can ignore the others. ## Changes since v0.4.3 ### New * Per-app mute button by @TwelfthFace in #843 * Configurable auto-pause delays, for better YouTube compatibility, by @jackdrowlands in #818 * Improved per-app volume support for Safari, Google Chrome, Microsoft Edge, Brave, Arc Browser, NAVER Whale and Discord. Thanks to @manzick (#741), @abdulkadiryugruk (#839) and @GloryWord (#852). * Background Music now stops processing audio when nothing is playing, so macOS won't show the microphone indicator. It still shows while audio is playing. We're working on that. (2171d9f) * Installs without needing Rosetta 2 installed (48bdcd1) * Turning on debug logging now also enables it in Background Music's virtual audio driver (BGMDriver) (0f808cf) ### Fixes * Fix a crash when an app's volume is set with no bundle ID by @abdulkadiryugruk and @kyleneideck in #839 * Fix the volume icon not being centred in the menu bar by @7Backwards in #767 * Fix multiple crashes in Background Music.app by @johzzy in #777 and #778 * Fix a theoretical crash (use-after-free) in audio playthrough (5158af0) * Fix the \"device…",
+   "assets": [
+    {
+     "name": "BackgroundMusic-0.5.0.pkg",
+     "size": 806818,
+     "downloads": 710702,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BackgroundMusic-0.5.0.pkg.asc",
+     "size": 833,
+     "downloads": 281,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/BackgroundMusic-0.5.0.pkg.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "build-artifacts-v0.5.0.zip",
+     "size": 9240141,
+     "downloads": 833,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.5.0/build-artifacts-v0.5.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.4.3",
+   "name": "Background Music v0.4.3",
+   "published_at": "2024-04-26T01:57:57Z",
+   "created_at": "2024-04-26T00:46:44Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.4.3",
+   "body": "If you don't know which file to download, you want `BackgroundMusic-0.4.3.pkg` and you can ignore the others. This release mostly fixes issues introduced in new versions of macOS. ## Changes since v0.4.0 * Add Run / Configure instructions to README by @Kache in https://github.com/kyleneideck/BackgroundMusic/pull/614 * Fix menu alignment on macOS Big Sur and later by @dnicolson in https://github.com/kyleneideck/BackgroundMusic/pull/622 * Update references to `System Preferences` by @LawrenceWarren in https://github.com/kyleneideck/BackgroundMusic/pull/638 * Fix Login Items path in README by @mrbaloghakos in https://github.com/kyleneideck/BackgroundMusic/pull/721 * Fix installer failing in macOS 14.5. Thanks to @gchilds for solving this issue. (3097f4b6210e3ee4fedb28a23066dd90fce69f4c, #705) * In the About panel, link to the contributors page on GitHub. (9257d50b15a011fc32142257a21039433f23c5a7) * Fix the About panel not always opening on macOS 14.4+. (e655d571e05a7d7b91084076841508dc22d5fea1) * Fix BGMDevice not immediately removed after uninstall on macOS 14.4. (ad14e1b0a45686555c7b568b2942a1afd108a8ed, #731) * Fix BGMXPCHelper not launching due to Gatekeeper in macOS 14.5. (b96fc…",
+   "assets": [
+    {
+     "name": "BackgroundMusic-0.4.3.pkg",
+     "size": 789889,
+     "downloads": 677156,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.3/BackgroundMusic-0.4.3.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BackgroundMusic-0.4.3.pkg.asc",
+     "size": 833,
+     "downloads": 1115,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.3/BackgroundMusic-0.4.3.pkg.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "build-artifacts-v0.4.3.zip",
+     "size": 8754634,
+     "downloads": 2617,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.3/build-artifacts-v0.4.3.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.4.0",
+   "name": "Background Music v0.4.0",
+   "published_at": "2022-06-15T05:35:30Z",
+   "created_at": "2022-06-12T05:03:01Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.4.0",
+   "body": "If you don't know which file to download, you want `BackgroundMusic-0.4.0.pkg` and you can ignore the others. Changes since v0.3.2: - Make sure the installer launches BGMApp as the logged-in user. (4c7eba30afb7c19567e1920dc20d9f5558b7da37) - Add app volume workaround for Google Chrome. See #61. (dfad77dc35cd065390cff0d870ed6bcb81042d7e) - BGMDriver: Copy settings when a new client matches an existing one. (f61f998c5142f05fc26f412327d28bd4d7e8aece) - Fix stale data when recording system audio #217 (40f0128dcd5319da6f1a1795c1b733a26c6fe675) - Add optional debug logging in release builds. (2c1677305d5ce9b932965be4e4cad4187ab83610) - Hopefully fix a segfault caused by BGM_PlayThrough. (488ed16dfce7950ac6d0aef2cd904abbe12e097e) - Fix apps failing to start audio after upgrading Background Music. (70a64de73428820e345dbfb5b33ec51b5267afa5) - Try to avoid using the discrete GPU on multi-GPU systems to save power. (f24a6cb2f12b35820dfc825d58d7340b72f618ba) - Workaround deadlocks when starting IO on macOS Big Sur. (c0ab98b98b0f2fab1f1fb4ddf1b19c807e71c972) - Added app volume and pan setting to AppleScript #457 (9765193c1fb42d28bbfc1d881424daf554e999a6) - Add a bundle ID property for apps in…",
+   "assets": [
+    {
+     "name": "background-music-xcarchives-0.4.0.zip",
+     "size": 8602340,
+     "downloads": 7832,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/background-music-xcarchives-0.4.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "BackgroundMusic-0.4.0.pkg",
+     "size": 916486,
+     "downloads": 466613,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/BackgroundMusic-0.4.0.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "BackgroundMusic-0.4.0.pkg.asc",
+     "size": 565,
+     "downloads": 696,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/BackgroundMusic-0.4.0.pkg.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "BackgroundMusic-0.4.0.unsigned.pkg",
+     "size": 880206,
+     "downloads": 1150,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/BackgroundMusic-0.4.0.unsigned.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "build-artifacts-0.4.0.zip",
+     "size": 258855,
+     "downloads": 418,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/v0.4.0/build-artifacts-0.4.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "pkg",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-b38f6dd",
+   "name": "0.4.0-SNAPSHOT-b38f6dd",
+   "published_at": "2021-04-03T07:18:46Z",
+   "created_at": "2021-03-31T07:25:56Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-b38f6dd",
+   "body": "ℹ️ **This version works on macOS Big Sur, but will sometimes cut off the first few milliseconds when audio starts playing.** (It doesn't have that issue on older versions of macOS.) Changes since 0.4.0-SNAPSHOT-c0ab98b: - Added app volume and pan settings to the AppleScript API. Thanks to @marcuswu (#457). - Add a bundle ID property for apps in the AppleScript API. - Installer: Retry if opening BGMApp fails. - Fix uninstall failing when BGMApp has debug symbols.",
+   "assets": [
+    {
+     "name": "BackgroundMusic-0.4.0-SNAPSHOT-b38f6dd.pkg",
+     "size": 854371,
+     "downloads": 74599,
+     "url": "https://github.com/kyleneideck/BackgroundMusic/releases/download/0.4.0-SNAPSHOT-b38f6dd/BackgroundMusic-0.4.0-SNAPSHOT-b38f6dd.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-c0ab98b",
+   "name": "0.4.0-SNAPSHOT-c0ab98b",
+   "published_at": "2020-11-26T12:23:57Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-c0ab98b",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.4.0-SNAPSHOT-c0ab98b.pkg"
+   ]
+  },
+  {
+   "tag": "0.4.0-DEBUG-f20dd57",
+   "name": "0.4.0-DEBUG-f20dd57",
+   "published_at": "2020-06-22T10:03:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-DEBUG-f20dd57",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-f24a6cb",
+   "name": "0.4.0-SNAPSHOT-f24a6cb",
+   "published_at": "2020-04-21T05:54:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-f24a6cb",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "background-music-xcarchives-0.4.0-SNAPSHOT-f24a6cb.zip",
+    "BackgroundMusic-0.4.0-SNAPSHOT-f24a6cb.pkg"
+   ]
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-70a64de",
+   "name": "0.4.0-SNAPSHOT-70a64de",
+   "published_at": "2020-04-19T09:41:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-70a64de",
+   "platforms": [
+    "any",
+    "macos"
+   ],
+   "formats": [
+    "zip",
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "background-music-xcarchives-0.4.0-SNAPSHOT-70a64de.zip",
+    "BackgroundMusic-0.4.0-SNAPSHOT-70a64de.pkg"
+   ]
+  },
+  {
+   "tag": "v0.3.2",
+   "name": "Background Music v0.3.2",
+   "published_at": "2019-11-17T11:37:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.3.2",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.2.pkg"
+   ]
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-bab1ec9",
+   "name": "0.4.0-SNAPSHOT-bab1ec9",
+   "published_at": "2019-11-16T08:29:15Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-bab1ec9",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.4.0-SNAPSHOT-bab1ec9.pkg"
+   ]
+  },
+  {
+   "tag": "0.4.0-SNAPSHOT-c024116",
+   "name": "0.4.0-SNAPSHOT-c024116",
+   "published_at": "2019-10-17T04:00:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.4.0-SNAPSHOT-c024116",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.4.0-SNAPSHOT-c024116.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "v0.3.1",
+   "name": "Background Music v0.3.1",
+   "published_at": "2019-08-13T00:35:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.3.1",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.1.pkg",
+    "BackgroundMusic-0.3.1.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "v0.3.0",
+   "name": "Background Music v0.3.0",
+   "published_at": "2019-08-11T09:21:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.3.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.0.pkg",
+    "BackgroundMusic-0.3.0.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-0388b26",
+   "name": "0.3.0-SNAPSHOT-0388b26",
+   "published_at": "2019-08-10T13:20:23Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-0388b26",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-0388b26.pkg",
+    "BackgroundMusic-0.3.0-SNAPSHOT-0388b26.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-a45335b",
+   "name": "0.3.0-SNAPSHOT-a45335b",
+   "published_at": "2019-08-05T12:16:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-a45335b",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-a45335b.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-04f1730",
+   "name": "0.3.0-SNAPSHOT-04f1730",
+   "published_at": "2019-06-09T10:35:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-04f1730",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-04f1730.pkg",
+    "BackgroundMusic-0.3.0-SNAPSHOT-04f1730.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-503d1a9",
+   "name": "0.3.0-SNAPSHOT-503d1a9",
+   "published_at": "2019-03-28T08:23:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-503d1a9",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-503d1a9.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-a40dfde",
+   "name": "0.3.0-SNAPSHOT-a40dfde",
+   "published_at": "2019-03-27T03:06:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-a40dfde",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-a40dfde.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-e093e7d",
+   "name": "0.3.0-SNAPSHOT-e093e7d",
+   "published_at": "2019-03-04T15:20:02Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-e093e7d",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-e093e7d.pkg",
+    "BackgroundMusic-0.3.0-SNAPSHOT-e093e7d.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-624369f",
+   "name": "0.3.0-SNAPSHOT-624369f",
+   "published_at": "2018-11-28T02:15:29Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-624369f",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-624369f.pkg",
+    "BackgroundMusic-0.3.0-SNAPSHOT-624369f.unsigned.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-475d141",
+   "name": "0.3.0-SNAPSHOT-475d141",
+   "published_at": "2018-11-13T02:59:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-475d141",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-475d141.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-7b8d1a0",
+   "name": "0.3.0-SNAPSHOT-7b8d1a0",
+   "published_at": "2018-11-04T06:13:06Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-7b8d1a0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-7b8d1a0.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-4c0c656",
+   "name": "0.3.0-SNAPSHOT-4c0c656",
+   "published_at": "2018-10-28T06:29:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-4c0c656",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-4c0c656.pkg"
+   ]
+  },
+  {
+   "tag": "0.3.0-SNAPSHOT-871bb97",
+   "name": "0.3.0-SNAPSHOT-871bb97",
+   "published_at": "2018-10-24T13:20:50Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.3.0-SNAPSHOT-871bb97",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.3.0-SNAPSHOT-871bb97.pkg"
+   ]
+  },
+  {
+   "tag": "v0.2.0",
+   "name": "Background Music v0.2.0",
+   "published_at": "2018-10-16T03:16:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/v0.2.0",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.2.0.pkg"
+   ]
+  },
+  {
+   "tag": "0.2.0-SNAPSHOT-94a5f37",
+   "name": "0.2.0-SNAPSHOT-94a5f37",
+   "published_at": "2018-10-06T14:03:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-SNAPSHOT-94a5f37",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.2.0-SNAPSHOT-94a5f37.pkg"
+   ]
+  },
+  {
+   "tag": "0.2.0-DEBUG-b3b4482",
+   "name": "0.2.0-DEBUG-b3b4482",
+   "published_at": "2018-10-06T05:16:04Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-DEBUG-b3b4482",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.2.0-SNAPSHOT-b3b4482",
+   "name": "0.2.0-SNAPSHOT-b3b4482",
+   "published_at": "2018-10-06T04:57:33Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-SNAPSHOT-b3b4482",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.2.0-SNAPSHOT-b3b4482.pkg"
+   ]
+  },
+  {
+   "tag": "0.2.0-SNAPSHOT-9b33fff",
+   "name": "0.2.0-SNAPSHOT-9b33fff",
+   "published_at": "2018-10-06T03:08:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-SNAPSHOT-9b33fff",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.2.0-SNAPSHOT-9b33fff.pkg"
+   ]
+  },
+  {
+   "tag": "0.2.0-SNAPSHOT-ac33909",
+   "name": "0.2.0-SNAPSHOT-ac33909",
+   "published_at": "2018-10-04T12:36:38Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kyleneideck/BackgroundMusic/releases/tag/0.2.0-SNAPSHOT-ac33909",
+   "platforms": [
+    "macos"
+   ],
+   "formats": [
+    "pkg"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "BackgroundMusic-0.2.0-SNAPSHOT-ac33909.pkg"
+   ]
+  }
+ ]
+}
