@@ -368,18 +368,18 @@
     var more = document.getElementById("listing-more");
     var shown = PAGE_SIZE;
 
-    window.Az.loadCatalog().then(function (catalog) {
-      var apps = (catalog || []).filter(function (app) {
-        if (kind === "os") return (app.platforms || []).indexOf(value) !== -1;
-        if (kind === "format") return (app.formats || []).indexOf(value) !== -1;
-        if (kind === "category") return app.category === value;
-        return true;
+    // The renderer has already grouped the applications into
+    // data/list/<kind>/<value>.json, so a listing page never downloads the
+    // whole catalogue.
+    var source = window.Az.loadList(kind, value);
+    source.then(function (apps) {
+      var sorted = (apps || []).slice().sort(function (a, b) {
+        return (b.stars || 0) - (a.stars || 0);
       });
-      apps.sort(function (a, b) { return (b.stars || 0) - (a.stars || 0); });
 
       function paint() {
-        window.Az.renderGrid(container, apps.slice(0, shown));
-        if (more) more.hidden = shown >= apps.length;
+        window.Az.renderGrid(container, sorted.slice(0, shown));
+        if (more) more.hidden = shown >= sorted.length;
       }
 
       if (more) {

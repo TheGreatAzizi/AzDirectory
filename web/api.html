@@ -4,7 +4,7 @@
   <div class="container">
     <p class="crumbs"><a href="index.html">AzDirectory</a> / API</p>
     <h1>JSON API</h1>
-    <p class="lead">Everything this site shows is available as plain JSON. No key, no rate limit, no registration - every file is served from the same GitHub Pages host as the website.</p>
+    <p class="lead">Everything this site shows is available as plain files. No key, no rate limit, no registration - every endpoint is served from the same host as the website, and every response carries permissive CORS headers.</p>
   </div>
 </section>
 
@@ -15,8 +15,50 @@
         <span class="endpoint-method">GET</span>
         <code>/data/catalog.json</code>
       </header>
-      <p>The compact catalogue. One entry per application, no release history. This is the file the browser UI loads.</p>
+      <p>The full catalogue: one entry per application with every field, no release history. The largest file, and the one to use when you need the repository URLs, the update timestamps or the download counters.</p>
       <p class="endpoint-size"><span data-i18n="ep_size">approx.</span> <span class="mono" id="cat-size">-</span></p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/catalog.slim.json</code>
+      </header>
+      <p>The same applications without the fields only the full catalogue needs. This is what the website itself loads, and what you should load when you build a list: about a third smaller, identical for filtering, sorting and searching.</p>
+      <p class="endpoint-size"><span data-i18n="ep_size">approx.</span> <span class="mono" id="slim-size">-</span></p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/catalog.csv</code>
+      </header>
+      <p>The whole catalogue as a spreadsheet: one row per application, with platforms, formats, architectures, stars, downloads and both release dates. Opens directly in Excel, LibreOffice or pandas.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/list/os/&#60;platform&#62;.json</code>
+      </header>
+      <p>Only the applications that publish for one operating system, ranked by stars. Pre-grouped by the renderer, so you do not download 1,000 records to show the 690 Windows ones. Replace <code>os</code> with <code>format</code> or <code>category</code> for the other two facets.</p>
+      <p class="endpoint-size"><span data-i18n="ep_size">approx.</span> <span class="mono" id="list-size">-</span></p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/facets.json</code>
+      </header>
+      <p>Every filter value with its display label and the number of applications: platforms, formats, categories, architectures, languages and licences. Use it to build a filter UI without counting records yourself.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
+        <code>/data/apps.json</code>
+      </header>
+      <p>Every application slug with the path of its full record, so you can go from <code>/app/neovim-neovim/</code> to the matching JSON without guessing the file name.</p>
     </article>
 
     <article class="endpoint">
@@ -24,7 +66,7 @@
         <span class="endpoint-method">GET</span>
         <code>/data/apps/&#60;owner&#62;__&#60;repo&#62;.json</code>
       </header>
-      <p>The full record of one application: every release and every classified asset. The file name joins <code>owner</code> and <code>repo</code> with a double underscore, e.g. <code>neovim__neovim.json</code>.</p>
+      <p>The full record of one application: every release and every classified asset, with download URLs and counters. The file name joins <code>owner</code> and <code>repo</code> with a double underscore, e.g. <code>neovim__neovim.json</code>.</p>
     </article>
 
     <article class="endpoint">
@@ -62,16 +104,61 @@
     <article class="endpoint">
       <header class="endpoint-head">
         <span class="endpoint-method">GET</span>
+        <code>/data/index.json</code>
+      </header>
+      <p>A manifest of every endpoint with the record count of each file. Start here if you want to discover the API instead of reading this page.</p>
+    </article>
+
+    <article class="endpoint">
+      <header class="endpoint-head">
+        <span class="endpoint-method">GET</span>
         <code>/releases.xml</code>
       </header>
-      <p>An Atom feed of the latest releases, limited to the most recent sixty entries. Point any feed reader at it.</p>
+      <p>An Atom feed of the latest releases. Point any feed reader at it.</p>
     </article>
   </div>
 </section>
 
 <section class="container section">
+  <h2>Which file should I use?</h2>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr><th>Task</th><th>File</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Show every application, with all filters and sorts</td>
+          <td><code>/data/catalog.slim.json</code></td>
+        </tr>
+        <tr>
+          <td>Show the applications of one operating system, format or category</td>
+          <td><code>/data/list/<facet>/<value>.json</code></td>
+        </tr>
+        <tr>
+          <td>Count something, or draw a chart</td>
+          <td><code>/data/activity.json</code>, <code>/data/stats.json</code></td>
+        </tr>
+        <tr>
+          <td>Get every download URL of one project</td>
+          <td><code>/data/apps/<owner>__<repo>.json</code></td>
+        </tr>
+        <tr>
+          <td>Export a spreadsheet</td>
+          <td><code>/data/catalog.csv</code></td>
+        </tr>
+        <tr>
+          <td>Check whether the catalogue is current</td>
+          <td><code>/data/meta.json</code></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="container section">
   <h2>Catalogue entry</h2>
-  <p class="section-lead">The shape of one record in <code>/data/catalog.json</code>.</p>
+  <p class="section-lead">The shape of one record in <code>/data/catalog.json</code>. <code>catalog.slim.json</code> keeps the same names and drops <code>forks</code>, <code>homepage</code>, <code>icon_url</code>, <code>owner_avatar</code>, <code>updated_at</code>, <code>releases_count</code>, <code>assets_count</code>, <code>latest_tag</code> and <code>latest_prerelease</code>.</p>
   <pre><code>[
   {
     "slug": "neovim-neovim",
@@ -88,14 +175,34 @@
     "license": "Apache-2.0",
     "tags": ["vim", "editor", "text-editor"],
     "repo_url": "https://github.com/neovim/neovim",
+    "homepage": "",
     "icon_url": "https://github.com/neovim/neovim.png?size=200",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/478768?v=4",
+    "archived": false,
     "releases_count": 60,
     "assets_count": 412,
     "total_downloads": 12000000,
+    "updated_at": "2026-12-01T08:00:00Z",
     "last_release_at": "2026-11-20T10:00:00Z",
-    "latest_tag": "v0.11.4"
+    "latest_tag": "v0.11.4",
+    "latest_prerelease": false
   }
 ]</code></pre>
+</section>
+
+<section class="container section">
+  <h2>Facet entry</h2>
+  <p class="section-lead">The shape of one section of <code>/data/facets.json</code>.</p>
+  <pre><code>{
+  "platform": [
+    {"value": "windows", "label": "Windows", "apps": 697},
+    {"value": "linux", "label": "Linux", "apps": 660}
+  ],
+  "format": [
+    {"value": "zip", "label": "ZIP", "apps": 617},
+    {"value": "exe", "label": "EXE", "apps": 454}
+  ]
+}</code></pre>
 </section>
 
 <section class="container section">
@@ -155,7 +262,7 @@
       <tbody>
         <tr>
           <td><code>kind</code></td>
-          <td class="mono">executable, installer, package, archive, script, source, checksum, metadata</td>
+          <td class="mono">executable, installer, package, archive, script, source, checksum, metadata, disk_image</td>
           <td>What kind of file a release asset is, decided from the file name.</td>
         </tr>
         <tr>
@@ -179,6 +286,11 @@
           <td>The package format, derived from the file extension.</td>
         </tr>
         <tr>
+          <td><code>archived</code></td>
+          <td class="mono">true / false</td>
+          <td>Whether the repository is archived by its owner. Archived projects stay listed but are marked.</td>
+        </tr>
+        <tr>
           <td><code>license</code></td>
           <td class="mono">e.g. MIT, Apache-2.0, GPL-3.0</td>
           <td>The licence of the <em>catalogued project</em> itself, as declared on GitHub. Not the licence of AzDirectory, which is the <a href="https://github.com/TheGreatAzizi/AzDirectory/blob/main/LICENSE" rel="noopener" target="_blank">AzDirectory Community License v1.1</a>.</td>
@@ -189,10 +301,25 @@
 </section>
 
 <section class="container section">
-  <h2>Example</h2>
-  <p class="section-lead">Count the Windows applications in the catalogue with a single request.</p>
-  <pre><code>curl -s https://dir.theazizi.ir/data/catalog.json \
-  | jq '[.[] | select(.platforms | index("windows"))] | length'</code></pre>
+  <h2>Examples</h2>
+  <p class="section-lead">Every request is one file - no query string to learn.</p>
+  <pre><code># the Linux applications, ranked by stars
+curl -s https://dir.theazizi.ir/data/list/os/linux.json | jq '.[0:3] | .[] | .name'
+
+# every pixel editor, without filtering the whole catalogue
+curl -s https://dir.theazizi.ir/data/list/category/graphics.json | jq 'length'
+
+# the filter values and how many applications use them
+curl -s https://dir.theazizi.ir/data/facets.json | jq '.platform'
+
+# a spreadsheet straight into pandas
+python3 -c "import pandas; print(pandas.read_csv('https://dir.theazizi.ir/data/catalog.csv').shape)"
+
+# inside a browser, with no build step
+fetch('https://dir.theazizi.ir/data/list/format/appimage.json')
+  .then(r => r.json())
+  .then(apps => console.log(apps.length, 'AppImage applications'));</code></pre>
 </section>
 
 <!--include:footer-->
+<!--scripts:api.js-->

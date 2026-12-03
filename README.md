@@ -82,17 +82,41 @@ project being catalogued always gets the traffic.
 
 | Endpoint | Contents |
 |---|---|
-| `data/catalog.json` | One compact record per application: name, description, category, topics, platforms, formats, architectures, stars, language, licence, last release. This is what the website itself loads. |
-| `data/releases.json` | The newest release of every project, newest first. |
+| `data/catalog.json` | One record per application, every field, no release history. The complete public catalogue. |
+| `data/catalog.slim.json` | The same applications without repository badges, timestamps and release counters - about a third smaller. This is what the website itself loads. |
+| `data/catalog.csv` | The catalogue as a spreadsheet: one row per application, opens in Excel, LibreOffice or pandas. |
+| `data/list/os/<platform>.json` | Only the applications of one operating system, ranked by stars. Pre-grouped, so a listing page never downloads the whole catalogue. Also `list/format/<format>.json` and `list/category/<slug>.json`. |
+| `data/facets.json` | Every filter value with its display label and the number of applications - platforms, formats, categories, architectures, languages, licences. |
+| `data/apps.json` | Every application slug with the path of its full record. |
+| `data/apps/<owner>__<repo>.json` | The full record of one application: every release, every classified file, with download URLs and counters. |
+| `data/releases.json` | The newest release of every application, newest first. |
 | `data/stats.json` | Aggregated counters by platform, format, category, architecture, language and licence. |
 | `data/activity.json` | Releases per month, used by the statistics chart. |
-| `data/apps/<owner>__<repo>.json` | The full record of one application, including every release and every classified file. |
+| `data/meta.json` | When the catalogue was generated, and by which tool. |
+| `data/index.json` | A manifest of every endpoint with its record count - the machine readable version of the [API page](https://dir.theazizi.ir/api.html). |
 | `releases.xml` | Atom feed of the latest releases. |
 | `sitemap.xml` | Every application and listing page. |
 
 ```bash
+# the whole catalogue, and the lean file the website uses
 curl -s https://dir.theazizi.ir/data/catalog.json | jq '.[0]'
+curl -s https://dir.theazizi.ir/data/catalog.slim.json | jq 'length'
+
+# only the applications of one facet - no filtering on your side
+curl -s https://dir.theazizi.ir/data/list/os/linux.json | jq '.[0:3] | .[] | .name'
+curl -s https://dir.theazizi.ir/data/list/format/appimage.json | jq 'length'
+curl -s https://dir.theazizi.ir/data/list/category/games.json | jq 'length'
+
+# the filter values, for building a UI
+curl -s https://dir.theazizi.ir/data/facets.json | jq '.format[0:3]'
+
+# a spreadsheet
+curl -sO https://dir.theazizi.ir/data/catalog.csv
 ```
+
+There is no query string to learn and no pagination: every response is a static
+file served with permissive CORS headers, so the same URLs work from `fetch`,
+`curl`, a spreadsheet and a feed reader alike.
 
 ---
 

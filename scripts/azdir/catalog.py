@@ -347,6 +347,23 @@ def build_app_record(
     return record
 
 
+#: Fields of the slim record.  This is the shape the browser UI works with, so
+#: a field only belongs here when a filter, a sort, a search term, a card or
+#: the CSV export actually reads it.  Repository badges, the update timestamp
+#: and the release counters are deliberately left behind: they cost about a
+#: third of the payload and nothing on the site needs them.
+SLIM_FIELDS: tuple[str, ...] = (
+    "slug", "id", "name", "description", "category", "platforms", "formats",
+    "arches", "stars", "language", "license", "tags", "repo_url", "archived",
+    "total_downloads", "last_release_at",
+)
+
+
+def slim_record(record: dict[str, Any]) -> dict[str, Any]:
+    """The lean representation used by the browser UI and the list endpoints."""
+    return {field: record.get(field) for field in SLIM_FIELDS}
+
+
 def compact_record(record: dict[str, Any]) -> dict[str, Any]:
     """The compact representation stored in ``data/catalog.json``."""
     latest = record.get("latest_release") or {}

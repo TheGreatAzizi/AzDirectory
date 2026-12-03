@@ -5,6 +5,7 @@
   var base = (window.AZDIR && window.AZDIR.base) || document.body.getAttribute("data-base") || "";
   var catalogPromise = null;
   var releasesPromise = null;
+  var listPromises = {};
 
   function assetUrl(path) {
     return base + path;
@@ -17,14 +18,33 @@
     });
   }
 
+  /* The slim catalogue carries everything the UI renders - a filter, a sort,
+     a search index or a card never reads the repository badges or the update
+     timestamp that the full catalogue.json holds for API consumers.  It is a
+     third smaller, so every page starts faster. */
   function loadCatalog() {
     if (!catalogPromise) {
-      catalogPromise = loadJSON("data/catalog.json").catch(function (error) {
+      catalogPromise = loadJSON("data/catalog.slim.json").catch(function (error) {
         catalogPromise = null;
         throw error;
       });
     }
     return catalogPromise;
+  }
+
+  /* A listing page only needs the applications of one facet; the server has
+     already grouped them, so fetch that slice instead of filtering in the
+     browser.  ``kind`` is "os", "format" or "category". */
+  function loadList(kind, value) {
+    var key = kind + ":" + value;
+    if (!listPromises[key]) {
+      listPromises[key] = loadJSON("data/list/" + kind + "/" + encodeURIComponent(value) + ".json")
+        .catch(function (error) {
+          listPromises[key] = null;
+          throw error;
+        });
+    }
+    return listPromises[key];
   }
 
   function loadStats() {
@@ -550,6 +570,7 @@
     base: base,
     loadJSON: loadJSON,
     loadCatalog: loadCatalog,
+    loadList: loadList,
     loadStats: loadStats,
     loadReleases: loadReleases,
     escapeHtml: escapeHtml,

@@ -31,6 +31,7 @@ from typing import Any, Iterable
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
+from .catalog import CATEGORY_DEFINITIONS, slim_record
 from .classify import ARCH_LABELS, KIND_LABELS, PLATFORM_LABELS, classify_asset, format_label
 from .config import (
     APPS_DATA_DIR,
@@ -291,7 +292,10 @@ FOOTER = """<footer class="site-footer">
       <h4 data-i18n="data">Data</h4>
       <ul>
         <li><a href="{base}data/catalog.json">catalog.json</a></li>
+        <li><a href="{base}data/catalog.csv">catalog.csv</a></li>
         <li><a href="{base}data/releases.json">releases.json</a></li>
+        <li><a href="{base}data/facets.json">facets.json</a></li>
+        <li><a href="{base}data/index.json">API index</a></li>
         <li><a href="{base}data/stats.json">stats.json</a></li>
         <li><a href="{base}releases.xml">Atom feed</a></li>
         <li><a href="{base}sitemap.xml">sitemap.xml</a></li>
@@ -407,13 +411,25 @@ def app_card_html(record: dict[str, Any]) -> str:
 </a>"""
 
 
+def platform_label(platform: str) -> str:
+    return PLATFORM_LABELS.get(platform, platform.title())
+
+
 def platform_badge(platform: str) -> str:
-    label = PLATFORM_LABELS.get(platform, platform.title())
+    label = platform_label(platform)
     return f'<span class="badge badge-{esc(platform)}">{esc(label)}</span>'
 
 
 def format_badge(file_format: str) -> str:
     return f'<span class="badge badge-format">{esc(format_label(file_format))}</span>'
+
+
+def category_label(category: str) -> str:
+    """Display label of a category slug, falling back to the slug itself."""
+    label = CATEGORY_DEFINITIONS.get(category, "")
+    if label:
+        return label
+    return category.replace("-", " ").title()
 
 
 def asset_row(asset: dict[str, Any]) -> str:
@@ -825,6 +841,7 @@ def render_listing_page(
     <p class="search-inline">
       <input type="search" id="quick-search" placeholder="Search {esc(heading)}..." aria-label="Search" autocomplete="off">
       <a class="btn btn-ghost" href="{base}browse.html">Open full browser</a>
+      <a class="btn btn-ghost" href="{base}data/list/{esc(kind)}/{esc(quote(str(value), safe=''))}.json" download>Download as JSON</a>
     </p>
   </div>
 </section>
@@ -992,6 +1009,180 @@ def render_atom_feed(items: list[dict[str, Any]], updated_at: str) -> str:
 """
 
 
+# --------------------------------------------------------------------------- #
+# Public API files
+#
+# Everything below is written into ``site/data/`` during the render, so the
+# public JSON API is part of the deployment and never has to be rebuilt by
+# hand.  The rules are simple: a consumer should be able to fetch exactly the
+# slice it needs, and the slices the browser itself loads should be small.
+# --------------------------------------------------------------------------- #
+
+
+def write_list_files(
+    target_data: Path,
+    by_platform: dict[str, list[dict[str, Any]]],
+    by_format: dict[str, list[dict[str, Any]]],
+    by_category: dict[str, list[dict[str, Any]]],
+) -> dict[str, int]:
+    """Pre-filtered lists, one file per facet value.
+
+    A listing page that only shows Linux downloads should not have to download
+    the whole catalogue and filter in the browser, and neither should a
+    consumer.  Each file holds the slim records of one facet value.
+    """
+    sizes: dict[str, int] = {}
+    for folder, groups in (
+        ("os", by_platform),
+        ("format", by_format),
+        ("category", by_category),
+    ):
+        directory = target_data / "list" / folder
+        directory.mkdir(parents=True, exist_ok=True)
+        for value, records in groups.items():
+            if not value:
+                continue
+            payload = sorted(
+                (slim_record(record) for record in records),
+                key=lambda item: int(item.get("stars") or 0),
+                reverse=True,
+            )
+            write_json(directory / f"{value}.json", payload)
+            sizes[f"list/{folder}/{value}.json"] = len(payload)
+    return sizes
+
+
+def write_facets_json(
+    target_data: Path,
+    by_platform: dict[str, list[dict[str, Any]]],
+    by_format: dict[str, list[dict[str, Any]]],
+    by_category: dict[str, list[dict[str, Any]]],
+    by_arch: dict[str, list[dict[str, Any]]],
+    by_language: dict[str, list[dict[str, Any]]],
+    by_license: dict[str, list[dict[str, Any]]],
+) -> None:
+    """Every filter value with its label and its application count.
+
+    A consumer building a filter UI reads this instead of counting records, and
+    learns the display label of a value such as ``appimage`` at the same time.
+    """
+    def entries(
+        groups: dict[str, list[dict[str, Any]]], label_fn,
+    ) -> list[dict[str, Any]]:
+        rows = [
+            {"value": value, "label": label_fn(value), "apps": len(records)}
+            for value, records in groups.items() if value
+        ]
+        rows.sort(key=lambda row: (-row["apps"], str(row["value"])))
+        return rows
+
+    payload = {
+        "platform": entries(by_platform, platform_label),
+        "format": entries(by_format, format_label),
+        "category": entries(by_category, category_label),
+        "architecture": entries(
+            by_arch, lambda value: ARCH_LABELS.get(value, value),
+        ),
+        "language": entries(by_language, lambda value: value),
+        "license": entries(by_license, lambda value: value or "no license"),
+    }
+    write_json(target_data / "facets.json", payload)
+
+
+def write_catalog_csv(target_data: Path, records: list[dict[str, Any]]) -> None:
+    """The whole catalogue as CSV, so a download needs no JavaScript."""
+    header = [
+        "name", "repository", "category", "platforms", "formats", "architectures",
+        "stars", "forks", "language", "license", "releases", "files",
+        "downloads", "first_release", "last_release", "repo_url", "homepage",
+        "archived",
+    ]
+
+    def cells(record: dict[str, Any]) -> list[str]:
+        return [
+            record.get("name", ""),
+            record.get("id", ""),
+            record.get("category", ""),
+            " ".join(record.get("platforms", [])),
+            " ".join(record.get("formats", [])),
+            " ".join(record.get("arches", [])),
+            str(record.get("stars", 0)),
+            str(record.get("forks", 0)),
+            record.get("language", ""),
+            record.get("license", ""),
+            str(record.get("releases_count", 0)),
+            str(record.get("assets_count", 0)),
+            str(record.get("total_downloads", 0)),
+            (record.get("first_release_at") or "")[:10],
+            (record.get("last_release_at") or "")[:10],
+            record.get("repo_url", ""),
+            record.get("homepage", ""),
+            "yes" if record.get("archived") else "no",
+        ]
+
+    lines = [",".join(header)]
+    for record in sorted(records, key=lambda item: str(item.get("name", "")).lower()):
+        lines.append(
+            ",".join(
+                '"' + str(cell).replace('"', '""') + '"' for cell in cells(record)
+            )
+        )
+    # A BOM keeps Excel happy with the UTF-8 file.
+    write_text(target_data / "catalog.csv", "\ufeff" + "\r\n".join(lines) + "\r\n")
+
+
+def write_api_index(
+    target_data: Path,
+    *,
+    catalog_size: int,
+    slim_size: int,
+    list_sizes: dict[str, int],
+    updated_at: str,
+) -> None:
+    """A manifest of every endpoint, with the record count of each file."""
+    def count(path: str) -> int:
+        name = path.rsplit("/", 1)[-1]
+        payload = read_json(target_data / path, default=[])
+        return len(payload) if isinstance(payload, list) else 0
+
+    endpoints = [
+        {"path": "data/catalog.json", "records": catalog_size,
+         "description": "One compact record per application - everything the site knows."},
+        {"path": "data/catalog.slim.json", "records": slim_size,
+         "description": "The same fields the browser UI reads, without the repository badges."},
+        {"path": "data/catalog.csv", "records": catalog_size,
+         "description": "The catalogue as a CSV spreadsheet - one row per application."},
+        {"path": "data/facets.json", "records": 0,
+         "description": "Every filter value with its label and the number of applications."},
+        {"path": "data/apps.json", "records": count("apps.json"),
+         "description": "Slug to record path: how to fetch the full record of one application."},
+        {"path": "data/releases.json", "records": count("releases.json"),
+         "description": "The newest release of every application, newest first."},
+        {"path": "data/stats.json", "records": 0,
+         "description": "Counters by platform, format, category, architecture, language and licence."},
+        {"path": "data/activity.json", "records": 0,
+         "description": "Releases per month for the last year."},
+        {"path": "data/meta.json", "records": 0,
+         "description": "When the catalogue was generated and by which tool."},
+        {"path": "releases.xml", "records": count("releases.json"),
+         "description": "Atom feed of the newest release of every application."},
+        {"path": "sitemap.xml", "records": 0, "description": "Every page of the site."},
+    ]
+    for path in sorted(list_sizes):
+        endpoints.append(
+            {"path": f"data/{path}", "records": list_sizes[path],
+             "description": "Applications of one facet value, ranked by stars."},
+        )
+    endpoints.append(
+        {"path": "data/apps/<owner>__<repo>.json", "records": 0,
+         "description": "The full record of one application, with every release and file. The exact file name comes from data/apps.json."},
+    )
+    write_json(
+        target_data / "index.json",
+        {"generated_at": updated_at, "count": len(endpoints), "endpoints": endpoints},
+    )
+
+
 def pick_similar(
     record: dict[str, Any],
     pool: list[dict[str, Any]],
@@ -1081,6 +1272,14 @@ def build_site(
     write_json(target_data / "releases.json", release_items)
     write_json(target_data / "activity.json", activity)
 
+    slim = [slim_record(record) for record in catalog]
+    write_json(target_data / "catalog.slim.json", slim)
+    write_json(target_data / "apps.json", [
+        {"slug": item.get("slug", ""), "name": item.get("name", ""),
+         "repository": item.get("id", ""), "record": f"data/apps/{item['slug']}.json"}
+        for item in sorted(catalog, key=lambda entry: str(entry.get("slug", "")))
+    ])
+
     # ---- application pages ----------------------------------------------- #
     if clean:
         for folder in ("app", "os", "format", "category"):
@@ -1114,8 +1313,34 @@ def build_site(
             by_format[file_format].append(record)
         by_category[record.get("category", "other")].append(record)
 
+    # ---- the facet slices of the public JSON API --------------------------- #
+    # One file per operating system, file format and category: a listing page
+    # fetches the slice it renders instead of the whole catalogue, and an
+    # outside consumer gets the same slice without filtering anything.
+    list_sizes = write_list_files(target_data, by_platform, by_format, by_category)
+
+    by_arch: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_language: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    by_license: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for record in records:
+        for value in record.get("arches", []):
+            by_arch[value].append(record)
+        by_language[record.get("language") or ""].append(record)
+        by_license[record.get("license") or ""].append(record)
+    write_facets_json(
+        target_data, by_platform, by_format, by_category, by_arch, by_language, by_license,
+    )
+    write_catalog_csv(target_data, records)
+    write_api_index(
+        target_data,
+        catalog_size=len(catalog),
+        slim_size=len(slim),
+        list_sizes=list_sizes,
+        updated_at=updated_at,
+    )
+
     for platform, items in sorted(by_platform.items()):
-        label = PLATFORM_LABELS.get(platform, platform.title())
+        label = platform_label(platform)
         page = render_listing_page(
             title=f"{label} software on GitHub - {SITE_NAME}",
             description=f"Every {label} application published on GitHub Releases, indexed by AzDirectory.",
