@@ -35,9 +35,13 @@ Open an issue and tell us:
 Pull requests that improve [`scripts/azdir/classify.py`](scripts/azdir/classify.py)
 are the most valuable contribution of all. Please add a test case to
 [`tests/test_classify.py`](tests/test_classify.py) for every rule you change.
+Category rules in [`scripts/azdir/config.py`](scripts/azdir/config.py) are
+covered the same way by
+[`tests/test_categories.py`](tests/test_categories.py).
 
 ```bash
 python tests/test_classify.py
+python tests/test_categories.py
 ```
 
 ## 3. Improve the website
@@ -55,6 +59,7 @@ has to be made in [`scripts/azdir/catalog.py`](scripts/azdir/catalog.py) and
 ## Pull request checklist
 
 * [ ] `python tests/test_classify.py` passes
+* [ ] `python tests/test_categories.py` passes
 * [ ] `python scripts/validate.py` passes
 * [ ] `python scripts/build_site.py` renders without errors
 * [ ] the pull request description explains *why* the change is needed
