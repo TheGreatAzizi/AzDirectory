@@ -11,10 +11,12 @@ What is rendered
 ``format/<slug>/index.html``   one listing page per file format
 ``category/<slug>/index.html`` one listing page per category
 ``sitemap.xml``                sitemap for search engines
+``robots.txt``                 crawler rules, points at the sitemap
+``CNAME``                      custom domain of the GitHub Pages deployment
 ``data/``                      a copy of the catalogue for the browser UI
 
 All paths inside the generated HTML are relative, so the site works from a
-sub-directory (``/AzDirectory/``) and from ``file://`` as well.
+sub-directory and from ``file://`` as well.
 """
 
 from __future__ import annotations
@@ -34,6 +36,7 @@ from .config import (
     APPS_DATA_DIR,
     CATALOG_FILE,
     CATEGORIES_FILE,
+    CUSTOM_DOMAIN,
     DATA_DIR,
     META_FILE,
     SITE_AUTHOR,
@@ -1098,6 +1101,13 @@ def build_site(
         site_dir / "robots.txt",
         "User-agent: *\nAllow: /\n" f"Sitemap: {SITE_URL}/sitemap.xml\n",
     )
+
+    # ---- custom domain ---------------------------------------------------- #
+    # The Pages workflow publishes the ``site/`` directory as an artifact, so a
+    # CNAME file in the repository root would be ignored.  Writing it into the
+    # artifact keeps GitHub Pages serving the custom domain across deploys;
+    # without it the site silently falls back to the *.github.io address.
+    write_text(site_dir / "CNAME", CUSTOM_DOMAIN + "\n")
 
     # ---- hand written pages ---------------------------------------------- #
     if web_dir.exists():

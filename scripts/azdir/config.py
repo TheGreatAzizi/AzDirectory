@@ -42,8 +42,15 @@ SITE_AUTHOR = "TheGreatAzizi"
 #: The GitHub repository that hosts the project (used for links in the UI).
 UPSTREAM_REPO = "https://github.com/TheGreatAzizi/AzDirectory"
 
-#: Where the deployed site lives.
-SITE_URL = "https://thegreatazizi.github.io/AzDirectory"
+#: Where the deployed site lives.  The site is served from its own domain
+#: (GitHub Pages custom domain), so every canonical URL, the sitemap, the
+#: robots.txt file and the Atom feed are built from this value.
+SITE_URL = "https://dir.theazizi.ir"
+
+#: Custom domain of the GitHub Pages site.  The file with this name has to
+#: exist in the published root, otherwise GitHub serves the site only from
+#: ``<user>.github.io/<repo>`` again after the next deployment.
+CUSTOM_DOMAIN = "dir.theazizi.ir"
 
 # --------------------------------------------------------------------------- #
 # Categories

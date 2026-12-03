@@ -191,7 +191,7 @@
 <section class="container section">
   <h2>Example</h2>
   <p class="section-lead">Count the Windows applications in the catalogue with a single request.</p>
-  <pre><code>curl -s https://thegreatazizi.github.io/AzDirectory/data/catalog.json \
+  <pre><code>curl -s https://dir.theazizi.ir/data/catalog.json \
   | jq '[.[] | select(.platforms | index("windows"))] | length'</code></pre>
 </section>
 

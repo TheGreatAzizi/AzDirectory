@@ -14,9 +14,9 @@ browsable, searchable catalogue. Every release file is classified by
 > the rest are filed under the operating systems they install, by way of the
 > `.iso` / `.img` images they publish.
 
-* **Website:** <https://thegreatazizi.github.io/AzDirectory/>
+* **Website:** <https://dir.theazizi.ir/>
 * **Repository:** <https://github.com/TheGreatAzizi/AzDirectory>
-* **Public JSON API:** <https://thegreatazizi.github.io/AzDirectory/data/catalog.json>
+* **Public JSON API:** <https://dir.theazizi.ir/data/catalog.json>
 
 ---
 

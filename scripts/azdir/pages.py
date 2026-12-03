@@ -121,10 +121,15 @@ def render_templates(
             "<!--include:footer-->", f"</main>\n{footer}"
         )
 
+        canonical = f"{SITE_URL}/{meta.get('path', '')}"
+        # "index.html" and its directory are the same document, so the short
+        # address is the one search engines should show.
+        if canonical.endswith("/index.html"):
+            canonical = canonical[: -len("index.html")]
         values = {
             "title": meta.get("title", SITE_NAME),
             "description": meta.get("description", SITE_DESCRIPTION),
-            "canonical": f"{SITE_URL}/{meta.get('path', '')}",
+            "canonical": canonical,
             "base": base,
             "updated": updated or "",
             "site_name": SITE_NAME,
@@ -149,7 +154,7 @@ def render_templates(
 <meta property="og:description" content="{values["description"]}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:url" content="{values["canonical"]}">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{values["title"]}">
 <meta name="twitter:description" content="{values["description"]}">
 <meta name="theme-color" content="#0b1220">
