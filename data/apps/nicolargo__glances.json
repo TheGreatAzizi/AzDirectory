@@ -1,0 +1,731 @@
+{
+ "slug": "nicolargo-glances",
+ "id": "nicolargo/glances",
+ "name": "glances",
+ "repo_name": "glances",
+ "owner": "nicolargo",
+ "description": "Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.",
+ "homepage": "http://nicolargo.github.io/glances/",
+ "repo_url": "https://github.com/nicolargo/glances",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/776747?v=4",
+ "icon_url": "https://github.com/nicolargo.png?size=200",
+ "stars": 34046,
+ "forks": 1850,
+ "watchers": 490,
+ "open_issues": 104,
+ "language": "Python",
+ "license": "",
+ "topics": [
+  "monitoring",
+  "multi-platform",
+  "python",
+  "restful",
+  "restful-api",
+  "system",
+  "terminal",
+  "web"
+ ],
+ "tags": [
+  "monitoring",
+  "multi-platform",
+  "python",
+  "restful",
+  "restful-api",
+  "system",
+  "terminal",
+  "web"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2011-12-04T08:49:15Z",
+ "updated_at": "2026-12-03T17:24:59Z",
+ "pushed_at": "2026-12-03T09:04:13Z",
+ "releases_count": 30,
+ "assets_count": 14,
+ "total_downloads": 1902,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "rpm",
+  "sh",
+  "whl"
+ ],
+ "arches": [
+  "any",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "whl"
+  ],
+  "linux": [
+   "deb",
+   "rpm",
+   "sh"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ],
+  "linux": [
+   "any",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v3.3.1",
+  "name": "Glances 3.3.1",
+  "published_at": "2023-01-14T15:00:47Z",
+  "prerelease": false,
+  "url": "https://github.com/nicolargo/glances/releases/tag/v3.3.1",
+  "assets": [
+   {
+    "name": "Glances-3.3.1-py3-none-any.whl",
+    "size": 708166,
+    "downloads": 150,
+    "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/Glances-3.3.1-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "python-glances-3.3.1-1.noarch.rpm",
+    "size": 834656,
+    "downloads": 196,
+    "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/python-glances-3.3.1-1.noarch.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "python-glances_3.3.1_all.deb",
+    "size": 827536,
+    "downloads": 306,
+    "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/python-glances_3.3.1_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2015-07-21T12:03:02Z",
+ "last_release_at": "2023-01-14T15:00:47Z",
+ "releases": [
+  {
+   "tag": "v3.3.1",
+   "name": "Glances 3.3.1",
+   "published_at": "2023-01-14T15:00:47Z",
+   "created_at": "2023-01-14T09:01:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.3.1",
+   "body": "Enhancements: * Minor change on the help screen * Refactor some loop in the processes function * Replace json by ujson #2201 Bug corrected: * Unable to see docker related information #2180 * CSV export dependent on sort order for docker container cpu #2156 * Error when process list is displayed in Programs mode #2209 * Console formatting permanently messed up when other text printed #2211 * API GET uptime returns formatted string, not seconds as the doc says #2158 * Glances UI is breaking for multiline commands #2189 Documentation and CI: * Add unitary test for memory profiling * Update memory profile chart * Add run-docker-ubuntu-* in Makefile * The open-web-browser option was missing dashes #2219 * Correct regexp in glances.conf file example * What is CW from network #2222 (related to discussion #2221) * Change Glances repology URL * Add example for the date format * Correct Flake8 configuration file * Drop UT for Python 3.5 and 3.6 (no more available in Ubuntu 22.04) * Correct unitary test with Python 3.5 * Update Makefile with comments * Update Python minimal requirement for py3nvlm * Update security policy (user can open private issue directly in Github) * Add a simple run sc…",
+   "assets": [
+    {
+     "name": "Glances-3.3.1-py3-none-any.whl",
+     "size": 708166,
+     "downloads": 150,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/Glances-3.3.1-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances-3.3.1-1.noarch.rpm",
+     "size": 834656,
+     "downloads": 196,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/python-glances-3.3.1-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances_3.3.1_all.deb",
+     "size": 827536,
+     "downloads": 306,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.3.1/python-glances_3.3.1_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "whl"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "Glances 3.3.0",
+   "published_at": "2022-10-29T09:42:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.7",
+   "name": "Glances 3.2.7",
+   "published_at": "2022-07-29T11:22:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.5",
+   "name": "Glances 3.2.5",
+   "published_at": "2022-04-16T07:01:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.4.2",
+   "name": "Glances 3.2.4.2",
+   "published_at": "2021-11-29T13:01:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.4",
+   "name": "Glances 3.2.4",
+   "published_at": "2021-11-20T09:32:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.3",
+   "name": "Glances 3.2.3",
+   "published_at": "2021-08-14T15:24:27Z",
+   "created_at": "2021-08-14T15:06:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.3",
+   "body": "Bugs corrected: - Docker container monitoring only show half command? #1912 - Processor name getting cut off #1917 - batinfo not in docker image (and in requirements files...) ? #1915 - Glances don't send hostname (tag) to influxdb2 #1913 - Public IP address doesn't display anymore #1910 - Debian Docker images broken with version 3.2.2 #1905 Enhancement requests: - Make the process sort list configurable through the command line #1903 - [WebUI] truncates network name #1699",
+   "assets": [
+    {
+     "name": "python-glances-3.2.3-1.noarch.rpm",
+     "size": 1586162,
+     "downloads": 137,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.2.3/python-glances-3.2.3-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances_3.2.3_all.deb",
+     "size": 1605090,
+     "downloads": 252,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.2.3/python-glances_3.2.3_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v3.2.2",
+   "name": "Glances 3.2.2",
+   "published_at": "2021-07-24T17:36:58Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "Glances 3.2.0",
+   "published_at": "2021-07-10T07:13:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.2.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1.7",
+   "name": "Glances 3.1.7",
+   "published_at": "2021-05-11T07:14:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.1.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1.6",
+   "name": "Glances 3.1.6",
+   "published_at": "2021-01-23T16:50:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.1.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1.5",
+   "name": "Glances 3.1.5",
+   "published_at": "2020-08-20T08:36:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.1.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1.4",
+   "name": "Glances 3.1.4",
+   "published_at": "2020-03-11T07:26:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.1.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "Glances 3.1.0",
+   "published_at": "2019-01-19T16:08:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.1.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v3.0.2",
+   "name": "Glances 3.0.2",
+   "published_at": "2018-10-14T08:16:59Z",
+   "created_at": "2018-09-29T08:35:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.0.2",
+   "body": "Version 3.0.2 ============= Bug corrected: * Glances IO Errorno 22 - Invalid argument #1326 Version 3.0.1 ============= Bug corrected: * AMPs error if no output are provided by the system call #1314 Version 3.0 =========== See the release note here: https://github.com/nicolargo/glances/wiki/Glances-3.0-Release-Note Enhancements and new features: * Make the left side bar width dynamic in the Curse UI #1177 * Add threads number in the process list #1259 * A way to have only REST API available and disable WEB GUI access #1149 * Refactor graph export plugin (& replace Matplolib by Pygal) #697 * Docker module doesn't export details about stopped containers #1152 * Add dynamic fields in all sections of the configuration file #1204 * Make plugins and export CLI option dynamical #1173 * Add a light mode for the console UI #1165 * Refactor InfluxDB (API is now stable) #1166 * Add deflate compression support to the RestAPI #1182 * Add a code of conduct for Glances project's participants #1211 * Context switches bottleneck identification #1212 * Take advantage of the psutil issue #1025 (Add process_iter(attrs, ad_value)) #1105 * Nice Process Priority Configuration #1218 * Display debug messa…",
+   "assets": [
+    {
+     "name": "python-bottle-0.12.13-1.noarch.rpm",
+     "size": 151661,
+     "downloads": 89,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-bottle-0.12.13-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-bottle_0.12.13_all.deb",
+     "size": 148766,
+     "downloads": 82,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-bottle_0.12.13_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances-3.0.2-1.noarch.rpm",
+     "size": 1447026,
+     "downloads": 111,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-glances-3.0.2-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances_3.0.2_all.deb",
+     "size": 1459668,
+     "downloads": 121,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-glances_3.0.2_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-psutil-5.4.7-1.x86_64.rpm",
+     "size": 480483,
+     "downloads": 89,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-psutil-5.4.7-1.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-psutil_5.4.7_amd64.deb",
+     "size": 479426,
+     "downloads": 94,
+     "url": "https://github.com/nicolargo/glances/releases/download/v3.0.2/python-psutil_5.4.7_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm"
+   ],
+   "asset_count": 6
+  },
+  {
+   "tag": "v3.0",
+   "name": "Glances 3.0",
+   "published_at": "2018-09-05T06:31:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v3.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.11",
+   "name": "Glances 2.11",
+   "published_at": "2017-08-27T12:10:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.11",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.10",
+   "name": "Glances 2.10",
+   "published_at": "2017-05-26T14:36:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.10",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.9.1",
+   "name": "Glances 2.9.1",
+   "published_at": "2017-04-03T16:32:53Z",
+   "created_at": "2017-03-29T10:00:42Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.9.1",
+   "body": "Version 2.9.1 ============= Bugs corrected: * Glances PerCPU issues with Curses UI on Android (issue #1071) * Remove extra } in format string (issue #1073)",
+   "assets": [
+    {
+     "name": "python-glances-2.9.1-1.noarch.rpm",
+     "size": 875239,
+     "downloads": 100,
+     "url": "https://github.com/nicolargo/glances/releases/download/v2.9.1/python-glances-2.9.1-1.noarch.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances.sh",
+     "size": 3677989,
+     "downloads": 87,
+     "url": "https://github.com/nicolargo/glances/releases/download/v2.9.1/python-glances.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "python-glances_2.9.1_all.deb",
+     "size": 883806,
+     "downloads": 88,
+     "url": "https://github.com/nicolargo/glances/releases/download/v2.9.1/python-glances_2.9.1_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "sh"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.9.0",
+   "name": "Glances 2.9.0",
+   "published_at": "2017-03-27T15:33:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.9.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.8.1_1",
+   "name": "Glances 2.8.1",
+   "published_at": "2017-02-06T18:39:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.8.1_1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.8",
+   "name": "Glances 2.8",
+   "published_at": "2017-01-21T14:44:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.7",
+   "name": "Glances 2.7 release notes",
+   "published_at": "2016-09-10T13:20:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.6.2",
+   "name": "Glances 2.6.2",
+   "published_at": "2016-05-12T09:03:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.6.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.6.1",
+   "name": "Glances 2.6.1",
+   "published_at": "2016-03-26T17:11:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.6.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.6",
+   "name": "Glances 2.6",
+   "published_at": "2016-03-16T16:59:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.5.1",
+   "name": "Glances 2.5.1",
+   "published_at": "2015-10-22T20:29:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.5.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.5",
+   "name": "Glances 2.5",
+   "published_at": "2015-10-06T08:12:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.4",
+   "name": "Glances 2.4",
+   "published_at": "2015-07-21T12:03:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.4.1",
+   "name": "Glances 2.4.1",
+   "published_at": "2015-07-21T12:03:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/nicolargo/glances/releases/tag/v2.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}
