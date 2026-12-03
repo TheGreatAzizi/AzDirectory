@@ -1,0 +1,163 @@
+{
+ "slug": "nullmoth-1401",
+ "id": "nullmoth/1401",
+ "name": "1401",
+ "repo_name": "1401",
+ "owner": "nullmoth",
+ "description": "Install macOS on your PC from Windows",
+ "homepage": "https://nullmothsystems.com",
+ "repo_url": "https://github.com/nullmoth/1401",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/333880792?v=4",
+ "icon_url": "https://github.com/nullmoth.png?size=200",
+ "stars": 2028,
+ "forks": 163,
+ "watchers": 22,
+ "open_issues": 173,
+ "language": "Python",
+ "license": "",
+ "topics": [
+  "installer",
+  "macos",
+  "opencore",
+  "windows"
+ ],
+ "tags": [
+  "installer",
+  "macos",
+  "opencore",
+  "windows"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2026-10-07T08:13:16Z",
+ "updated_at": "2026-12-03T17:56:16Z",
+ "pushed_at": "2026-11-25T17:07:47Z",
+ "releases_count": 1,
+ "assets_count": 1,
+ "total_downloads": 10765,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.1",
+  "name": "1401 3.1 for Windows",
+  "published_at": "2026-11-24T04:40:03Z",
+  "prerelease": false,
+  "url": "https://github.com/nullmoth/1401/releases/tag/v3.1",
+  "assets": [
+   {
+    "name": "1401-Windows-3.1.0.zip",
+    "size": 95470529,
+    "downloads": 10765,
+    "url": "https://github.com/nullmoth/1401/releases/download/v3.1/1401-Windows-3.1.0.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "1401-Windows-3.1.0.zip.sig",
+    "size": 89,
+    "downloads": 916,
+    "url": "https://github.com/nullmoth/1401/releases/download/v3.1/1401-Windows-3.1.0.zip.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 90,
+    "downloads": 16588,
+    "url": "https://github.com/nullmoth/1401/releases/download/v3.1/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-11-24T04:40:03Z",
+ "last_release_at": "2026-11-24T04:40:03Z",
+ "releases": [
+  {
+   "tag": "v3.1",
+   "name": "1401 3.1 for Windows",
+   "published_at": "2026-11-24T04:40:03Z",
+   "created_at": "2026-11-24T04:36:23Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/nullmoth/1401/releases/tag/v3.1",
+   "body": "1401 for Windows, the Mac app and the NVIDIA driver, all 3.1. For macOS 26 and earlier. The driver's changes are in its own changelog: the lock-screen crash loop, offline installs, the boot guard, the Ryzen power profile. - Mac app: the window showed only drifting stars on a black background on some NVIDIA systems (#646); the page now draws in full. - Mac app: settings that are saved as boot arguments (experimental features, verbose startup, brightness, Ryzen power) did nothing after a restart on Macs whose NVRAM refuses writes on macOS 26 (#590). They now go into the OpenCore config when NVRAM refuses them, and the app says so. - Builds on networks where GitHub's downloads time out finish again. The OpenCore and kext lists are now read from the NullMoth mirror this release recorded, so every file they name is on the mirror too. In 3.0 the live lists moved on to OpenCore and Lilu builds published after the 3.0 mirror was recorded, and those builds stopped. - When OcBinaryData cannot be downloaded, the build continues with OpenCore's own HFS+ driver (OpenHfsPlus.efi) and the built-in boot picker instead of stopping. macOS 26 still needs Apple's APFS driver from it; that build now s…",
+   "assets": [
+    {
+     "name": "1401-Windows-3.1.0.zip",
+     "size": 95470529,
+     "downloads": 10765,
+     "url": "https://github.com/nullmoth/1401/releases/download/v3.1/1401-Windows-3.1.0.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "1401-Windows-3.1.0.zip.sig",
+     "size": 89,
+     "downloads": 916,
+     "url": "https://github.com/nullmoth/1401/releases/download/v3.1/1401-Windows-3.1.0.zip.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 90,
+     "downloads": 16588,
+     "url": "https://github.com/nullmoth/1401/releases/download/v3.1/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  }
+ ]
+}

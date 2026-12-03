@@ -1,0 +1,490 @@
+{
+ "slug": "wxxsfxyzm-installerx-revived",
+ "id": "wxxsfxyzm/InstallerX-Revived",
+ "name": "InstallerX-Revived",
+ "repo_name": "InstallerX-Revived",
+ "owner": "wxxsfxyzm",
+ "description": "More Expressive InstallerX !",
+ "homepage": "https://wxxsfxyzm.github.io/InstallerX-Revived-Website",
+ "repo_url": "https://github.com/wxxsfxyzm/InstallerX-Revived",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/65166044?v=4",
+ "icon_url": "https://github.com/wxxsfxyzm.png?size=200",
+ "stars": 7804,
+ "forks": 287,
+ "watchers": 30,
+ "open_issues": 43,
+ "language": "Kotlin",
+ "license": "GPL-3.0",
+ "topics": [
+  "android",
+  "apk",
+  "apks",
+  "dhizuku",
+  "installer",
+  "md3",
+  "miuix",
+  "root",
+  "shizuku"
+ ],
+ "tags": [
+  "android",
+  "apk",
+  "apks",
+  "dhizuku",
+  "installer",
+  "md3",
+  "miuix",
+  "root",
+  "shizuku"
+ ],
+ "category": "other",
+ "archived": false,
+ "created_at": "2024-11-06T13:19:18Z",
+ "updated_at": "2026-12-03T18:14:37Z",
+ "pushed_at": "2026-12-03T04:40:58Z",
+ "releases_count": 17,
+ "assets_count": 28,
+ "total_downloads": 347584,
+ "platforms": [
+  "android"
+ ],
+ "formats": [
+  "apk"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm",
+   "arm64",
+   "x86",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "26.11.caccb78",
+  "name": "InstallerX Revived Preview (caccb78)",
+  "published_at": "2026-11-12T14:44:39Z",
+  "prerelease": true,
+  "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.11.caccb78",
+  "assets": [
+   {
+    "name": "InstallerX-Revived-online-26.11.caccb78.apk",
+    "size": 6167449,
+    "downloads": 7950,
+    "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.11.caccb78/InstallerX-Revived-online-26.11.caccb78.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2025-01-26T16:50:31Z",
+ "last_release_at": "2026-11-12T14:44:39Z",
+ "releases": [
+  {
+   "tag": "26.11.caccb78",
+   "name": "InstallerX Revived Preview (caccb78)",
+   "published_at": "2026-11-12T14:44:39Z",
+   "created_at": "2026-11-12T14:35:37Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.11.caccb78",
+   "body": "## 这是自动构建的最新测试版。 - **这是一个预发布版本，并非为生产环境准备就绪。** - 我们非常鼓励您分享您的看法！ ## This is an automatically built latest Preview release. - **This is a pre-release version and is not intended for production use.** - We appreciate any feedback! **更新日志（Changelog）:** - fix: prevent crash when switching from Miuix to Material 3 (wxxsfxyzm) - i18n: Translations update from Hosted Weblate (#897) (Weblate (bot)) - feat(ui): add OS4 glass styling to Miuix settings (wxxsfxyzm) - fix: respect target user in uninstall requests (wxxsfxyzm) - fix(deps): update dependency org.jetbrains.kotlinx:kotlinx-serialization-json to v1.13.0 (#911) (renovate[bot]) **Full Changelog:** [`26.09...26.11.caccb78`](https://github.com/wxxsfxyzm/InstallerX-Revived/compare/26.09...26.11.caccb78)",
+   "assets": [
+    {
+     "name": "InstallerX-Revived-online-26.11.caccb78.apk",
+     "size": 6167449,
+     "downloads": 7950,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.11.caccb78/InstallerX-Revived-online-26.11.caccb78.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "26.09",
+   "name": "26.09",
+   "published_at": "2026-09-30T05:04:25Z",
+   "created_at": "2026-09-30T04:32:41Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.09",
+   "body": "[English](#english) | [中文](#chinese) <a id=\"english\"></a> <!-- English changelog begin --> ## Highlights * One APK for online and offline use, with configurable network access and download modes * More control over signature analysis, profile authorization, and installation sources * Operation history, backup and restore, and installed-module version comparison * Better installation compatibility, archived-app handling in system package manager mode, and stability fixes * 26.09 is the last release supporting Android 8.0 and 8.1 --- ## What's Changed ### New Features * Added: network source modes: Full download (default), Smart, and Low storage. A single APK can be streamed when supported; package archives are still downloaded in full. Streaming cannot perform full APK signature verification; Android performs the final check. Choose Full download when full pre-install signature analysis is needed. @Shikochin * Added: configurable app signature analysis, a separate split-package analysis toggle, and details such as certificate summaries, signature schemes, and verification issues. App signature analysis is on by default; split-package analysis is off. On supported system SDKs, Insta…",
+   "assets": [
+    {
+     "name": "InstallerX-Revived-online-26.09.apk",
+     "size": 6058248,
+     "downloads": 81732,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.09/InstallerX-Revived-online-26.09.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "26.05.01",
+   "name": "26.05.01",
+   "published_at": "2026-05-30T04:27:33Z",
+   "created_at": "2026-05-30T04:14:05Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.05.01",
+   "body": "Patch 01 fix: fixed a problem causing Android 12- crash 补丁版本01 修复：紧急修复一个导致 Android 12 以下闪退的问题",
+   "assets": [
+    {
+     "name": "InstallerX-Revived-offline-26.05.01.apk",
+     "size": 4964119,
+     "downloads": 62845,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.05.01/InstallerX-Revived-offline-26.05.01.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "InstallerX-Revived-online-26.05.01.apk",
+     "size": 5099647,
+     "downloads": 45052,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.05.01/InstallerX-Revived-online-26.05.01.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "26.05",
+   "name": "26.05",
+   "published_at": "2026-05-30T02:45:55Z",
+   "created_at": "2026-05-30T02:22:00Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/26.05",
+   "body": "[English](#english) | [中文](#chinese) <a id=\"english\"></a> <!-- English changelog begin --> ## Highlights * Major UI and interaction upgrade: Miuix / Material 3 Expressive redesign, floating bottom bar, dynamic backgrounds, refined motion, and broader responsive layout improvements * Stronger installer strategy: configurable installer modes, unified authorization handling, and per-profile signature policy controls * Better notifications and system integration: Xiaomi Super Island support, Control Center tile, improved progress feedback, and more reliable notification behavior * More complete installation experience: long-press install actions, APK select-all, duplicate package detection, richer install details, and better split / XAPK / ZIP handling * Extensive stability fixes and internal refactoring across installation sessions, parsing flows, navigation animations, module handling, update behavior, settings, and dependency injection --- ## What's Changed ### New Features * Added: Stable version naming now uses the date-based `26.05` format * Added: Configurable installer modes with a redesigned mode selection flow * Added: Per-profile policy toggles for signature mismatch and un…",
+   "assets": [
+    {
+     "name": "InstallerX-Revived-offline-26.05.apk",
+     "size": 4964272,
+     "downloads": 900,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.05/InstallerX-Revived-offline-26.05.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "InstallerX-Revived-online-26.05.apk",
+     "size": 5099584,
+     "downloads": 929,
+     "url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/download/26.05/InstallerX-Revived-online-26.05.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.3.2",
+   "name": "v2.3.2",
+   "published_at": "2026-02-10T06:48:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.3.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "InstallerX-Revived-offline-v2.3.2.apk",
+    "InstallerX-Revived-online-v2.3.2.apk"
+   ]
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "v2.3.1",
+   "published_at": "2025-12-30T13:06:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.3.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "InstallerX-Revived-offline-v2.3.1.apk",
+    "InstallerX-Revived-online-v2.3.1.apk"
+   ]
+  },
+  {
+   "tag": "v2.3.0",
+   "name": "v2.3.0",
+   "published_at": "2025-11-07T09:22:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.3.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "InstallerX-Revived-offline-v2.3.0.apk",
+    "InstallerX-Revived-online-v2.3.0.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.7",
+   "name": "v2.2.7",
+   "published_at": "2025-09-20T09:06:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.7",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "InstallerX-Revived-offline-v2.2.7.apk",
+    "InstallerX-Revived-online-v2.2.7.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.6",
+   "name": "v2.2.6",
+   "published_at": "2025-08-24T05:55:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.6",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "InstallerX-Revived-v2.2.6.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.5",
+   "name": "v2.2.5",
+   "published_at": "2025-07-27T05:37:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.5",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "InstallerX-Revived-v2.2.5-arm64-v8a.apk",
+    "InstallerX-Revived-v2.2.5-x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.4",
+   "name": "v2.2.4",
+   "published_at": "2025-07-04T08:22:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.4",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "InstallerX-Revived-v2.2.4-arm64-v8a.apk",
+    "InstallerX-Revived-v2.2.4-armeabi-v7a.apk",
+    "InstallerX-Revived-v2.2.4-x86.apk",
+    "InstallerX-Revived-v2.2.4-x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.3",
+   "name": "v2.2.3",
+   "published_at": "2025-06-14T14:32:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.3",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-Stable-release.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.2",
+   "name": "v2.2.2",
+   "published_at": "2025-06-02T03:28:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-Stable-release.apk"
+   ]
+  },
+  {
+   "tag": "v2.2.1",
+   "name": "v2.2.1",
+   "published_at": "2025-05-17T10:05:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-Stable-release.apk"
+   ]
+  },
+  {
+   "tag": "v2.2",
+   "name": "v2.2",
+   "published_at": "2025-05-03T17:01:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.2",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "app-stable-release.apk",
+    "InstallerX.locker.v1.3.apk"
+   ]
+  },
+  {
+   "tag": "v2.1",
+   "name": "v2.1",
+   "published_at": "2025-02-01T05:15:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.1",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-stable-release.apk"
+   ]
+  },
+  {
+   "tag": "v2.0",
+   "name": "v2.0",
+   "published_at": "2025-01-26T16:50:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/wxxsfxyzm/InstallerX-Revived/releases/tag/v2.0",
+   "platforms": [
+    "android"
+   ],
+   "formats": [
+    "apk"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "app-stable-release.apk"
+   ]
+  }
+ ]
+}

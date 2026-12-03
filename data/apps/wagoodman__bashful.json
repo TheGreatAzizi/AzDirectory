@@ -1,0 +1,577 @@
+{
+ "slug": "wagoodman-bashful",
+ "id": "wagoodman/bashful",
+ "name": "bashful",
+ "repo_name": "bashful",
+ "owner": "wagoodman",
+ "description": "Use a yaml file to stitch together commands and bash snippits and run them with a bit of style. Why? Because your bash script should be quiet and shy-like (...and not such a loud mouth).",
+ "homepage": "",
+ "repo_url": "https://github.com/wagoodman/bashful",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/590471?v=4",
+ "icon_url": "https://github.com/wagoodman.png?size=200",
+ "stars": 1163,
+ "forks": 45,
+ "watchers": 15,
+ "open_issues": 23,
+ "language": "Go",
+ "license": "MIT",
+ "topics": [
+  "bash",
+  "build-tool",
+  "golang",
+  "installer",
+  "parallel-processing",
+  "pretty",
+  "progress-bar",
+  "yaml"
+ ],
+ "tags": [
+  "bash",
+  "build-tool",
+  "golang",
+  "installer",
+  "parallel-processing",
+  "pretty",
+  "progress-bar",
+  "yaml"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2017-09-18T01:04:55Z",
+ "updated_at": "2026-11-19T20:38:21Z",
+ "pushed_at": "2022-03-20T17:08:43Z",
+ "releases_count": 4,
+ "assets_count": 16,
+ "total_downloads": 2851,
+ "platforms": [
+  "linux",
+  "macos"
+ ],
+ "formats": [
+  "deb",
+  "rpm",
+  "tar.gz"
+ ],
+ "arches": [
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.1.1",
+  "name": "v0.1.1",
+  "published_at": "2018-04-11T01:29:14Z",
+  "prerelease": true,
+  "url": "https://github.com/wagoodman/bashful/releases/tag/v0.1.1",
+  "assets": [
+   {
+    "name": "bashful_0.1.1_checksums.txt",
+    "size": 391,
+    "downloads": 79,
+    "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "bashful_0.1.1_darwin_amd64.tar.gz",
+    "size": 2590605,
+    "downloads": 679,
+    "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "bashful_0.1.1_linux_amd64.deb",
+    "size": 2480174,
+    "downloads": 274,
+    "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "bashful_0.1.1_linux_amd64.rpm",
+    "size": 2066692,
+    "downloads": 73,
+    "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "bashful_0.1.1_linux_amd64.tar.gz",
+    "size": 2485963,
+    "downloads": 929,
+    "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2018-02-01T05:29:38Z",
+ "last_release_at": "2018-04-11T01:29:14Z",
+ "releases": [
+  {
+   "tag": "v0.1.1",
+   "name": "v0.1.1",
+   "published_at": "2018-04-11T01:29:14Z",
+   "created_at": "2018-04-11T01:13:04Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wagoodman/bashful/releases/tag/v0.1.1",
+   "body": "## Changelog c30096e no relative path to parents allowed in tar references e50f5fb changed wording; allow bundle runner to accept arguments 6d4bf7d Add CWD support (#53) 8622e51 with updated doc and runner path 0df2c25 basic archive working d04811f dont allow failing example 89764f0 splash of bold ca9a75a added include docs 44455cc Add Yaml include functionality (#52)",
+   "assets": [
+    {
+     "name": "bashful_0.1.1_checksums.txt",
+     "size": 391,
+     "downloads": 79,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.1.1_darwin_amd64.tar.gz",
+     "size": 2590605,
+     "downloads": 679,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bashful_0.1.1_linux_amd64.deb",
+     "size": 2480174,
+     "downloads": 274,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.1.1_linux_amd64.rpm",
+     "size": 2066692,
+     "downloads": 73,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.1.1_linux_amd64.tar.gz",
+     "size": 2485963,
+     "downloads": 929,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.1.1/bashful_0.1.1_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.0.12",
+   "name": "v0.0.12",
+   "published_at": "2018-02-19T12:38:27Z",
+   "created_at": "2018-02-18T18:43:20Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wagoodman/bashful/releases/tag/v0.0.12",
+   "body": "## Changelog a17fbcd Add basic sudo support (#50) 5ec1d5c updated docs for single line d5bb49b single line output f69ad05 improved coverage a64fbce change eta displays when negative or unknown; closes #48 --- Automated with [GoReleaser](https://github.com/goreleaser) Built with go version go1.8 linux/amd64",
+   "assets": [
+    {
+     "name": "bashful_0.0.12_checksums.txt",
+     "size": 395,
+     "downloads": 9,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.12/bashful_0.0.12_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.12_darwin_amd64.tar.gz",
+     "size": 2811342,
+     "downloads": 53,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.12/bashful_0.0.12_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bashful_0.0.12_linux_amd64.deb",
+     "size": 2661372,
+     "downloads": 32,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.12/bashful_0.0.12_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.12_linux_amd64.rpm",
+     "size": 2634001,
+     "downloads": 17,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.12/bashful_0.0.12_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.12_linux_amd64.tar.gz",
+     "size": 2701468,
+     "downloads": 20,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.12/bashful_0.0.12_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.0.11",
+   "name": "v0.0.11",
+   "published_at": "2018-02-05T12:18:32Z",
+   "created_at": "2018-02-05T12:17:57Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wagoodman/bashful/releases/tag/v0.0.11",
+   "body": "## Changelog 54765cf update makefile for running all examples fc979e2 Add basic support for passing command-line arguments to commands (#38) c456116 update docs to show env vars and config colors 584ef1e Merge branch 'master' of github.com:wagoodman/bashful e04d9ec configurable colors; fixed error detection e14605d added travis badge da02808 Adding lenter and travis CI support (#46) 1012bef Merge branch 'keep-env-vars-across-tasks' 5500b29 added test for env persistence 489c5b7 cap fix b532382 persist env vars between serial tasks c90ff8f read abs path to executable when bundling; fixes #41 09c0843 Fixed 'repetative' typo (#44) 6688207 Fix tags declaration (#42) e4f4af0 Configurable cache path (#39) f0bd02f ensure there is a configured shell f655799 add minor notes for bundle feature b0e387b updated docs with install vectors --- Automated with [GoReleaser](https://github.com/goreleaser) Built with go version go1.8 linux/amd64",
+   "assets": [
+    {
+     "name": "bashful_0.0.11_checksums.txt",
+     "size": 395,
+     "downloads": 8,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.11/bashful_0.0.11_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.11_darwin_amd64.tar.gz",
+     "size": 2802094,
+     "downloads": 40,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.11/bashful_0.0.11_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bashful_0.0.11_linux_amd64.deb",
+     "size": 2654074,
+     "downloads": 31,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.11/bashful_0.0.11_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.11_linux_amd64.rpm",
+     "size": 2626048,
+     "downloads": 16,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.11/bashful_0.0.11_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.11_linux_amd64.tar.gz",
+     "size": 2692585,
+     "downloads": 24,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.11/bashful_0.0.11_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v0.0.10",
+   "name": "v0.0.10",
+   "published_at": "2018-02-01T05:29:38Z",
+   "created_at": "2018-02-01T05:29:08Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/wagoodman/bashful/releases/tag/v0.0.10",
+   "body": "## Changelog c514abc brew requires tar.gz archive format 3d6eaa7 add brew 0959afd release binaries c903008 Merge branch 'master' of github.com:wagoodman/bashful 2d67e26 release from root dir 543923b fix foreach replica insertions 74da3b1 fix foreach replica insertions 6b490e6 with gorelease fbb686c added mit license 601c4f1 Fixed little hickup (#34) cf7d6d7 Fix minor syntax issue in README (#31) 267d867 Merge branch 'master' of github.com:wagoodman/bashful 73d27d4 with parallel replacements --- Automated with [GoReleaser](https://github.com/goreleaser) Built with go version go1.8 linux/amd64",
+   "assets": [
+    {
+     "name": "bashful_0.0.10_checksums.txt",
+     "size": 395,
+     "downloads": 8,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.10/bashful_0.0.10_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.10_darwin_amd64.tar.gz",
+     "size": 2799087,
+     "downloads": 32,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.10/bashful_0.0.10_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "bashful_0.0.10_linux_amd64.deb",
+     "size": 2651890,
+     "downloads": 522,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.10/bashful_0.0.10_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.10_linux_amd64.rpm",
+     "size": 2625029,
+     "downloads": 85,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.10/bashful_0.0.10_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "bashful_0.0.10_linux_amd64.tar.gz",
+     "size": 2690911,
+     "downloads": 24,
+     "url": "https://github.com/wagoodman/bashful/releases/download/v0.0.10/bashful_0.0.10_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz"
+   ],
+   "asset_count": 4
+  }
+ ]
+}

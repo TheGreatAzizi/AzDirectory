@@ -1,0 +1,367 @@
+{
+ "slug": "postmodern-ruby-install",
+ "id": "postmodern/ruby-install",
+ "name": "ruby-install",
+ "repo_name": "ruby-install",
+ "owner": "postmodern",
+ "description": "Installs Ruby, JRuby, TruffleRuby, or mruby",
+ "homepage": "",
+ "repo_url": "https://github.com/postmodern/ruby-install",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/12671?v=4",
+ "icon_url": "https://github.com/postmodern.png?size=200",
+ "stars": 1981,
+ "forks": 259,
+ "watchers": 51,
+ "open_issues": 52,
+ "language": "Shell",
+ "license": "MIT",
+ "topics": [
+  "bash-script",
+  "bash-utility",
+  "installer",
+  "jruby",
+  "mruby",
+  "rubies",
+  "ruby",
+  "ruby-builder",
+  "ruby-install",
+  "ruby-installer",
+  "truffleruby"
+ ],
+ "tags": [
+  "bash-script",
+  "bash-utility",
+  "installer",
+  "jruby",
+  "mruby",
+  "rubies",
+  "ruby",
+  "ruby-builder",
+  "ruby-install",
+  "ruby-installer",
+  "truffleruby"
+ ],
+ "category": "utilities",
+ "archived": false,
+ "created_at": "2013-02-24T02:50:09Z",
+ "updated_at": "2026-12-02T01:23:34Z",
+ "pushed_at": "2026-01-14T01:32:41Z",
+ "releases_count": 8,
+ "assets_count": 8,
+ "total_downloads": 520714,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v0.10.2",
+  "name": "0.10.2",
+  "published_at": "2026-01-13T23:54:53Z",
+  "prerelease": false,
+  "url": "https://github.com/postmodern/ruby-install/releases/tag/v0.10.2",
+  "assets": [
+   {
+    "name": "ruby-install-0.10.2.tar.gz",
+    "size": 43847,
+    "downloads": 38074,
+    "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.2/ruby-install-0.10.2.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "ruby-install-0.10.2.tar.gz.asc",
+    "size": 195,
+    "downloads": 29194,
+    "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.2/ruby-install-0.10.2.tar.gz.asc",
+    "kind": "checksum",
+    "format": "asc",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-04-19T23:39:26Z",
+ "last_release_at": "2026-01-13T23:54:53Z",
+ "releases": [
+  {
+   "tag": "v0.10.2",
+   "name": "0.10.2",
+   "published_at": "2026-01-13T23:54:53Z",
+   "created_at": "2026-01-13T23:53:04Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.10.2",
+   "body": "* Improve detection of specific Linux distributions. * Fix detection of OpenSUSE. * Fixed loading of ruby dependencies when `--no-install-deps` is specified. #### ruby * Pass the paths to [homebrew] and [macports] dependencies to `./configure` using individual `--with-*-dir` options, instead of a single `--with-opt-dir` option. In Ruby < 3.4.0 the `--with-opt-dir` option was not treated the same as individual `--with-*-dir` options. * Omit the `bison` and `readline` dependencies for Ruby >= 3.3.0. * Added the `gmp` library as a dependency to accelerate the `Bignum` class. * Ruby has supported optionally using the GMP library to accelerate the `Bignum` class since version 2.1.0. https://bugs.ruby-lang.org/issues/8796 #### truffleruby / truffleruby-graalvm * Updated the download URLs to use https://github.com/truffleruby/truffleruby. * TruffleRuby >= 33 no longer requires the `openssl` and `libyaml` dependencies. * See https://github.com/truffleruby/truffleruby/blob/master/doc/user/installing-libssl.md and https://github.com/truffleruby/truffleruby/blob/master/doc/user/inst alling-libyaml.md. * TruffleRuby >= 20.0 no longer requires the `libxml2` dependency.",
+   "assets": [
+    {
+     "name": "ruby-install-0.10.2.tar.gz",
+     "size": 43847,
+     "downloads": 38074,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.2/ruby-install-0.10.2.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ruby-install-0.10.2.tar.gz.asc",
+     "size": 195,
+     "downloads": 29194,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.2/ruby-install-0.10.2.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.1",
+   "name": "0.10.1",
+   "published_at": "2025-02-06T18:54:39Z",
+   "created_at": "2025-02-06T18:53:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.10.1",
+   "body": "#### ruby * Pass in the path of [homebrew]'s `jemalloc` to `./configure` via `--with-opt-dir`. [homebrew]: https://brew.sh/",
+   "assets": [
+    {
+     "name": "ruby-install-0.10.1.tar.gz",
+     "size": 43057,
+     "downloads": 77593,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.1/ruby-install-0.10.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ruby-install-0.10.1.tar.gz.asc",
+     "size": 195,
+     "downloads": 16292,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.1/ruby-install-0.10.1.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.10.0",
+   "name": "0.10.0",
+   "published_at": "2025-02-05T22:26:49Z",
+   "created_at": "2025-02-05T22:24:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.10.0",
+   "body": "* If the installation directory or one of it's parent directories cannot be written to then `ruby-install` will exit with an error before attempting to build the Ruby. * When running under a non-TTY, disable the more verbose output of `wget` and `curl`. * Expand relative paths given to the `--src-dir`, `--install-dir`, and `--rubies-dir` options. #### ruby * Run `make` with `-j` option with the number of CPU cores by default. * Omit the `gdbm` dependency for ruby versions >= 3.1.0. * Add `libjemalloc` as a dependency if the `--with-jemalloc` configuration option is given: $ ruby-install ruby -- --with-jemalloc * Add `rust`/`rustc` as a dependency if the `--enable-yjit` configuration option is given *and* the `rustc` command is not already installed. This will *fully* build and enable YJIT support: $ ruby-install ruby -- --enable-yjit #### jruby * Updated the dependencies for supported package managers: * `apt` - `default-jre` * `dnf` - `java-latest-openjdk` * `yum` - `java-latest-openjdk` * `pacman` - `jre21-openjdk` * `zypper` - `java-21-openjdk` * `xbps` - `openjdk-jre` * `brew` - `openjdk` * `port` - `openjdk21` * `pkg` - `openjdk21-jre` * Only install the OpenJDK JRE package i…",
+   "assets": [
+    {
+     "name": "ruby-install-0.10.0.tar.gz",
+     "size": 42871,
+     "downloads": 335,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.0/ruby-install-0.10.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ruby-install-0.10.0.tar.gz.asc",
+     "size": 195,
+     "downloads": 36,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.10.0/ruby-install-0.10.0.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.4",
+   "name": "0.9.4",
+   "published_at": "2024-12-13T22:59:35Z",
+   "created_at": "2024-12-13T22:56:39Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.9.4",
+   "body": "#### ruby * Changed the [apt] ncurses dependency from `libncurses5-dev` to `libncurses-dev`. * Added `xz` as a [homebrew] dependency. #### truffleruby * Update the [homebrew] openssl dependency to `openssl@3`. #### truffleruby-graalvm * Update the [homebrew] openssl dependency to `openssl@3`. [apt]: http://wiki.debian.org/Apt [dnf]: https://fedoraproject.org/wiki/Features/DNF [yum]: http://yum.baseurl.org/ [pacman]: https://wiki.archlinux.org/index.php/Pacman [homebrew]: http://mxcl.github.com/homebrew/",
+   "assets": [
+    {
+     "name": "ruby-install-0.9.4.tar.gz",
+     "size": 39183,
+     "downloads": 9963,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.9.4/ruby-install-0.9.4.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "ruby-install-0.9.4.tar.gz.asc",
+     "size": 195,
+     "downloads": 4078,
+     "url": "https://github.com/postmodern/ruby-install/releases/download/v0.9.4/ruby-install-0.9.4.tar.gz.asc",
+     "kind": "checksum",
+     "format": "asc",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v0.9.3",
+   "name": "0.9.3",
+   "published_at": "2023-12-01T21:16:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.9.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ruby-install-0.9.3.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.2",
+   "name": "0.9.2",
+   "published_at": "2023-09-19T20:17:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.9.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ruby-install-0.9.2.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.1",
+   "name": "0.9.1",
+   "published_at": "2023-06-23T16:27:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.9.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ruby-install-0.9.1.tar.gz"
+   ]
+  },
+  {
+   "tag": "v0.9.0",
+   "name": "0.9.0",
+   "published_at": "2023-04-19T23:39:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/postmodern/ruby-install/releases/tag/v0.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "ruby-install-0.9.0.tar.gz"
+   ]
+  }
+ ]
+}

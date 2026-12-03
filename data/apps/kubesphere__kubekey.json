@@ -1,0 +1,3378 @@
+{
+ "slug": "kubesphere-kubekey",
+ "id": "kubesphere/kubekey",
+ "name": "kubekey",
+ "repo_name": "kubekey",
+ "owner": "kubesphere",
+ "description": "Install Kubernetes, and related cloud-native add-ons, it supports all-in-one, multi-node, and HA 🔥 ⎈ 🐳",
+ "homepage": "https://kubesphere.io",
+ "repo_url": "https://github.com/kubesphere/kubekey",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/37326490?v=4",
+ "icon_url": "https://github.com/kubesphere.png?size=200",
+ "stars": 2876,
+ "forks": 837,
+ "watchers": 40,
+ "open_issues": 261,
+ "language": "Go",
+ "license": "Apache-2.0",
+ "topics": [
+  "hacktoberfest",
+  "installer",
+  "k8s",
+  "kubeadm",
+  "kubernetes",
+  "kubernetes-cluster",
+  "kubernetes-deployment"
+ ],
+ "tags": [
+  "hacktoberfest",
+  "installer",
+  "k8s",
+  "kubeadm",
+  "kubernetes",
+  "kubernetes-cluster",
+  "kubernetes-deployment"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2020-03-19T01:53:08Z",
+ "updated_at": "2026-12-02T07:15:31Z",
+ "pushed_at": "2026-12-03T06:01:26Z",
+ "releases_count": 30,
+ "assets_count": 223,
+ "total_downloads": 186444,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "iso",
+  "sh",
+  "tar.gz",
+  "tgz"
+ ],
+ "arches": [
+  "any",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "iso",
+   "tgz"
+  ],
+  "linux": [
+   "iso",
+   "sh",
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "any",
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "iso-latest",
+  "name": "iso-latest",
+  "published_at": "2026-11-22T10:13:49Z",
+  "prerelease": true,
+  "url": "https://github.com/kubesphere/kubekey/releases/tag/iso-latest",
+  "assets": [
+   {
+    "name": "almalinux-9.0-rpms-amd64.iso",
+    "size": 111071232,
+    "downloads": 27,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "almalinux-9.0-rpms-arm64.iso",
+    "size": 100448256,
+    "downloads": 27,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "almalinux-9.0-rpms.iso.sha256sum.txt",
+    "size": 190,
+    "downloads": 14,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "anolis-8.6-anck-rpms-amd64.iso",
+    "size": 85438464,
+    "downloads": 25,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "anolis-8.6-anck-rpms-arm64.iso",
+    "size": 83083264,
+    "downloads": 23,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "anolis-8.6-anck-rpms.iso.sha256sum.txt",
+    "size": 194,
+    "downloads": 15,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "anolis-8.6-rhck-rpms-amd64.iso",
+    "size": 85438464,
+    "downloads": 23,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "anolis-8.6-rhck-rpms-arm64.iso",
+    "size": 83083264,
+    "downloads": 21,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "anolis-8.6-rhck-rpms.iso.sha256sum.txt",
+    "size": 194,
+    "downloads": 14,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "centos-10-rpms-amd64.iso",
+    "size": 53737472,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-10-rpms-arm64.iso",
+    "size": 52860928,
+    "downloads": 22,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-10-rpms.iso.sha256sum.txt",
+    "size": 182,
+    "downloads": 13,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "centos-8-rpms-amd64.iso",
+    "size": 78522368,
+    "downloads": 28,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-8-rpms-arm64.iso",
+    "size": 76533760,
+    "downloads": 25,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-8-rpms.iso.sha256sum.txt",
+    "size": 180,
+    "downloads": 15,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "centos-9-rpms-amd64.iso",
+    "size": 48472064,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-9-rpms-arm64.iso",
+    "size": 47679488,
+    "downloads": 22,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "centos-9-rpms.iso.sha256sum.txt",
+    "size": 180,
+    "downloads": 13,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "debian-10-debs-amd64.iso",
+    "size": 69142528,
+    "downloads": 31,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-10-debs-arm64.iso",
+    "size": 66750464,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-10-debs.iso.sha256sum.txt",
+    "size": 182,
+    "downloads": 15,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "debian-11-debs-amd64.iso",
+    "size": 50444288,
+    "downloads": 26,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-11-debs-arm64.iso",
+    "size": 48736256,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-11-debs.iso.sha256sum.txt",
+    "size": 182,
+    "downloads": 16,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "debian-12-debs-amd64.iso",
+    "size": 38006784,
+    "downloads": 25,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-12-debs-arm64.iso",
+    "size": 36669440,
+    "downloads": 22,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "debian-12-debs.iso.sha256sum.txt",
+    "size": 182,
+    "downloads": 15,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "harbor-offline-installer-v2.10.2.tgz",
+    "size": 505791395,
+    "downloads": 1,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/harbor-offline-installer-v2.10.2.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "harbor-offline-installer-v2.13.0.tgz",
+    "size": 560461184,
+    "downloads": 2,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/harbor-offline-installer-v2.13.0.tgz",
+    "kind": "archive",
+    "format": "tgz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "kylin-v10SP1-rpms-amd64.iso",
+    "size": 109838336,
+    "downloads": 30,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP1-rpms-arm64.iso",
+    "size": 108963840,
+    "downloads": 35,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP1-rpms.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 18,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kylin-v10SP2-rpms-amd64.iso",
+    "size": 68087808,
+    "downloads": 30,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP2-rpms-arm64.iso",
+    "size": 67665920,
+    "downloads": 31,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP2-rpms.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 17,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kylin-v10SP3-2403-rpms-amd64.iso",
+    "size": 83298304,
+    "downloads": 37,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP3-2403-rpms-arm64.iso",
+    "size": 67106816,
+    "downloads": 35,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP3-2403-rpms.iso.sha256sum.txt",
+    "size": 198,
+    "downloads": 18,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "kylin-v10SP3-rpms-amd64.iso",
+    "size": 79065088,
+    "downloads": 34,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP3-rpms-arm64.iso",
+    "size": 60493824,
+    "downloads": 32,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "kylin-v10SP3-rpms.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 16,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openeuler-22.03-rpms-amd64.iso",
+    "size": 68579328,
+    "downloads": 31,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "openeuler-22.03-rpms-arm64.iso",
+    "size": 66449408,
+    "downloads": 26,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "openeuler-22.03-rpms.iso.sha256sum.txt",
+    "size": 194,
+    "downloads": 14,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "openeuler-24.03-rpms-amd64.iso",
+    "size": 60022784,
+    "downloads": 33,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "openeuler-24.03-rpms-arm64.iso",
+    "size": 57610240,
+    "downloads": 21,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "openeuler-24.03-rpms.iso.sha256sum.txt",
+    "size": 194,
+    "downloads": 14,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rocky-8-rpms-amd64.iso",
+    "size": 86910976,
+    "downloads": 32,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "rocky-8-rpms-arm64.iso",
+    "size": 84496384,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "rocky-8-rpms.iso.sha256sum.txt",
+    "size": 178,
+    "downloads": 13,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "rocky-9-rpms-amd64.iso",
+    "size": 53161984,
+    "downloads": 22,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "rocky-9-rpms-arm64.iso",
+    "size": 52066304,
+    "downloads": 22,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build"
+    ]
+   },
+   {
+    "name": "rocky-9-rpms.iso.sha256sum.txt",
+    "size": 178,
+    "downloads": 13,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-18.04-debs-amd64.iso",
+    "size": 85633024,
+    "downloads": 31,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-18.04-debs-arm64.iso",
+    "size": 77754368,
+    "downloads": 25,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-18.04-debs.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 15,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-20.04-debs-amd64.iso",
+    "size": 24137728,
+    "downloads": 31,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-20.04-debs-arm64.iso",
+    "size": 22984704,
+    "downloads": 24,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-20.04-debs.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 16,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-22.04-debs-amd64.iso",
+    "size": 24690688,
+    "downloads": 76,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-22.04-debs-arm64.iso",
+    "size": 24440832,
+    "downloads": 39,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-22.04-debs.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 19,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-24.04-debs-amd64.iso",
+    "size": 26697728,
+    "downloads": 62,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs-amd64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-24.04-debs-arm64.iso",
+    "size": 26470400,
+    "downloads": 32,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs-arm64.iso",
+    "kind": "disk_image",
+    "format": "iso",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "ubuntu-24.04-debs.iso.sha256sum.txt",
+    "size": 188,
+    "downloads": 23,
+    "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs.iso.sha256sum.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-01-20T10:40:32Z",
+ "last_release_at": "2026-11-22T10:13:49Z",
+ "releases": [
+  {
+   "tag": "iso-latest",
+   "name": "iso-latest",
+   "published_at": "2026-11-22T10:13:49Z",
+   "created_at": "2026-11-22T10:03:00Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/iso-latest",
+   "body": "This release provides the **latest ISO build** for testing and ongoing updates. ⚠️ Note: - This is a **rolling Pre-release**, not an official product version. - The `/releases/latest` endpoint on GitHub still points to official releases. Do **not** rely on this release for production deployments. - ISO files in this release may be updated or replaced over time. ## Purpose - Provide the newest ISO builds for testing or validation - Maintain a fixed download location for automation or internal workflows ## Usage - Download the latest ISO file directly - Access assets via GitHub CLI or API as needed",
+   "assets": [
+    {
+     "name": "almalinux-9.0-rpms-amd64.iso",
+     "size": 111071232,
+     "downloads": 27,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "almalinux-9.0-rpms-arm64.iso",
+     "size": 100448256,
+     "downloads": 27,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "almalinux-9.0-rpms.iso.sha256sum.txt",
+     "size": 190,
+     "downloads": 14,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/almalinux-9.0-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "anolis-8.6-anck-rpms-amd64.iso",
+     "size": 85438464,
+     "downloads": 25,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "anolis-8.6-anck-rpms-arm64.iso",
+     "size": 83083264,
+     "downloads": 23,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "anolis-8.6-anck-rpms.iso.sha256sum.txt",
+     "size": 194,
+     "downloads": 15,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-anck-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "anolis-8.6-rhck-rpms-amd64.iso",
+     "size": 85438464,
+     "downloads": 23,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "anolis-8.6-rhck-rpms-arm64.iso",
+     "size": 83083264,
+     "downloads": 21,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "anolis-8.6-rhck-rpms.iso.sha256sum.txt",
+     "size": 194,
+     "downloads": 14,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/anolis-8.6-rhck-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "centos-10-rpms-amd64.iso",
+     "size": 53737472,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-10-rpms-arm64.iso",
+     "size": 52860928,
+     "downloads": 22,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-10-rpms.iso.sha256sum.txt",
+     "size": 182,
+     "downloads": 13,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-10-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "centos-8-rpms-amd64.iso",
+     "size": 78522368,
+     "downloads": 28,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-8-rpms-arm64.iso",
+     "size": 76533760,
+     "downloads": 25,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-8-rpms.iso.sha256sum.txt",
+     "size": 180,
+     "downloads": 15,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-8-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "centos-9-rpms-amd64.iso",
+     "size": 48472064,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-9-rpms-arm64.iso",
+     "size": 47679488,
+     "downloads": 22,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "centos-9-rpms.iso.sha256sum.txt",
+     "size": 180,
+     "downloads": 13,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/centos-9-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "debian-10-debs-amd64.iso",
+     "size": 69142528,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-10-debs-arm64.iso",
+     "size": 66750464,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-10-debs.iso.sha256sum.txt",
+     "size": 182,
+     "downloads": 15,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-10-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "debian-11-debs-amd64.iso",
+     "size": 50444288,
+     "downloads": 26,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-11-debs-arm64.iso",
+     "size": 48736256,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-11-debs.iso.sha256sum.txt",
+     "size": 182,
+     "downloads": 16,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-11-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "debian-12-debs-amd64.iso",
+     "size": 38006784,
+     "downloads": 25,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-12-debs-arm64.iso",
+     "size": 36669440,
+     "downloads": 22,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "debian-12-debs.iso.sha256sum.txt",
+     "size": 182,
+     "downloads": 15,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/debian-12-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "harbor-offline-installer-v2.10.2.tgz",
+     "size": 505791395,
+     "downloads": 1,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/harbor-offline-installer-v2.10.2.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "harbor-offline-installer-v2.13.0.tgz",
+     "size": 560461184,
+     "downloads": 2,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/harbor-offline-installer-v2.13.0.tgz",
+     "kind": "archive",
+     "format": "tgz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kylin-v10SP1-rpms-amd64.iso",
+     "size": 109838336,
+     "downloads": 30,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP1-rpms-arm64.iso",
+     "size": 108963840,
+     "downloads": 35,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP1-rpms.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 18,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP1-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kylin-v10SP2-rpms-amd64.iso",
+     "size": 68087808,
+     "downloads": 30,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP2-rpms-arm64.iso",
+     "size": 67665920,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP2-rpms.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 17,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP2-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kylin-v10SP3-2403-rpms-amd64.iso",
+     "size": 83298304,
+     "downloads": 37,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP3-2403-rpms-arm64.iso",
+     "size": 67106816,
+     "downloads": 35,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP3-2403-rpms.iso.sha256sum.txt",
+     "size": 198,
+     "downloads": 18,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-2403-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kylin-v10SP3-rpms-amd64.iso",
+     "size": 79065088,
+     "downloads": 34,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP3-rpms-arm64.iso",
+     "size": 60493824,
+     "downloads": 32,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "kylin-v10SP3-rpms.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 16,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/kylin-v10SP3-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openeuler-22.03-rpms-amd64.iso",
+     "size": 68579328,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "openeuler-22.03-rpms-arm64.iso",
+     "size": 66449408,
+     "downloads": 26,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "openeuler-22.03-rpms.iso.sha256sum.txt",
+     "size": 194,
+     "downloads": 14,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-22.03-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "openeuler-24.03-rpms-amd64.iso",
+     "size": 60022784,
+     "downloads": 33,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "openeuler-24.03-rpms-arm64.iso",
+     "size": 57610240,
+     "downloads": 21,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "openeuler-24.03-rpms.iso.sha256sum.txt",
+     "size": 194,
+     "downloads": 14,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/openeuler-24.03-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rocky-8-rpms-amd64.iso",
+     "size": 86910976,
+     "downloads": 32,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "rocky-8-rpms-arm64.iso",
+     "size": 84496384,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "rocky-8-rpms.iso.sha256sum.txt",
+     "size": 178,
+     "downloads": 13,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-8-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "rocky-9-rpms-amd64.iso",
+     "size": 53161984,
+     "downloads": 22,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "rocky-9-rpms-arm64.iso",
+     "size": 52066304,
+     "downloads": 22,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build"
+     ]
+    },
+    {
+     "name": "rocky-9-rpms.iso.sha256sum.txt",
+     "size": 178,
+     "downloads": 13,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/rocky-9-rpms.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-18.04-debs-amd64.iso",
+     "size": 85633024,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-18.04-debs-arm64.iso",
+     "size": 77754368,
+     "downloads": 25,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-18.04-debs.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 15,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-18.04-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-20.04-debs-amd64.iso",
+     "size": 24137728,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-20.04-debs-arm64.iso",
+     "size": 22984704,
+     "downloads": 24,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-20.04-debs.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 16,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-20.04-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-22.04-debs-amd64.iso",
+     "size": 24690688,
+     "downloads": 76,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-22.04-debs-arm64.iso",
+     "size": 24440832,
+     "downloads": 39,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-22.04-debs.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 19,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-22.04-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-24.04-debs-amd64.iso",
+     "size": 26697728,
+     "downloads": 62,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs-amd64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-24.04-debs-arm64.iso",
+     "size": 26470400,
+     "downloads": 32,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs-arm64.iso",
+     "kind": "disk_image",
+     "format": "iso",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "ubuntu-24.04-debs.iso.sha256sum.txt",
+     "size": 188,
+     "downloads": 23,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/iso-latest/ubuntu-24.04-debs.iso.sha256sum.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "iso",
+    "tgz"
+   ],
+   "asset_count": 44
+  },
+  {
+   "tag": "v4.0.10",
+   "name": "v4.0.10",
+   "published_at": "2026-11-13T05:34:39Z",
+   "created_at": "2026-11-13T05:10:51Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.10",
+   "body": "## What's Changed * fix(iso): resolve offline ISO packages one by one instead of as a closure by @redscholar in https://github.com/kubesphere/kubekey/pull/3290 * fix(image-registry): persist docker-registry data directory on host by @redscholar in https://github.com/kubesphere/kubekey/pull/3292 * fix(image-registry): make Harbor HA keepalived virtual_router_id configurable by @redscholar in https://github.com/kubesphere/kubekey/pull/3291 * fix(etcd): use ETCD_ENDPOINTS in backup script to fix unbound variable by @Young-Zen in https://github.com/kubesphere/kubekey/pull/3294 * fix(certs): fix cert renewal shebang gluing and ExecStart path mismatch by @Young-Zen in https://github.com/kubesphere/kubekey/pull/3296 * fix(uninstall): remove k8s-certs-renew timer, service, and script on teardown by @Young-Zen in https://github.com/kubesphere/kubekey/pull/3299 * feat(harbor): add v2.13.0 offline package build and mirror amd64 package to OSS by @redscholar in https://github.com/kubesphere/kubekey/pull/3297 * fix(harbor): scope docker save to the packaged platform and build every version from the repo root by @redscholar in https://github.com/kubesphere/kubekey/pull/3301 * build(deps): bump…",
+   "assets": [
+    {
+     "name": "cluster-template.yaml",
+     "size": 2893,
+     "downloads": 19,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/cluster-template.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "downloadKubekey.sh",
+     "size": 4264,
+     "downloads": 1487,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/downloadKubekey.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "infrastructure-components.yaml",
+     "size": 181943,
+     "downloads": 129,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/infrastructure-components.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kubekey-v4.0.10-darwin-amd64.tar.gz",
+     "size": 51087819,
+     "downloads": 12,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-darwin-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-darwin-arm64.tar.gz",
+     "size": 48432688,
+     "downloads": 45,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-darwin-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-linux-amd64.tar.gz",
+     "size": 48303079,
+     "downloads": 276,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-linux-arm64.tar.gz",
+     "size": 44528331,
+     "downloads": 35,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-windows-amd64.tar.gz",
+     "size": 48966755,
+     "downloads": 23,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-windows-arm64.tar.gz",
+     "size": 44747349,
+     "downloads": 7,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey-v4.0.10-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey_v4.0.10_checksums.txt",
+     "size": 612,
+     "downloads": 19,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/kubekey_v4.0.10_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metadata.yaml",
+     "size": 403,
+     "downloads": 217,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10/metadata.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v4.0.10-alpha.0",
+   "name": "v4.0.10-alpha.0",
+   "published_at": "2026-11-02T06:46:20Z",
+   "created_at": "2026-11-02T06:43:05Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.10-alpha.0",
+   "body": "## What's Changed * fix(iso): resolve offline ISO packages one by one instead of as a closure by @redscholar in https://github.com/kubesphere/kubekey/pull/3290 * fix(image-registry): persist docker-registry data directory on host by @redscholar in https://github.com/kubesphere/kubekey/pull/3292 * fix(image-registry): make Harbor HA keepalived virtual_router_id configurable by @redscholar in https://github.com/kubesphere/kubekey/pull/3291 * fix(etcd): use ETCD_ENDPOINTS in backup script to fix unbound variable by @Young-Zen in https://github.com/kubesphere/kubekey/pull/3294 ## New Contributors * @Young-Zen made their first contribution in https://github.com/kubesphere/kubekey/pull/3294 **Full Changelog**: https://github.com/kubesphere/kubekey/compare/v4.0.9...v4.0.10-alpha.0",
+   "assets": [
+    {
+     "name": "cluster-template.yaml",
+     "size": 2893,
+     "downloads": 2,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/cluster-template.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "downloadKubekey.sh",
+     "size": 4272,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/downloadKubekey.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "infrastructure-components.yaml",
+     "size": 173818,
+     "downloads": 2,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/infrastructure-components.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-darwin-amd64.tar.gz",
+     "size": 50131551,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-darwin-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-darwin-arm64.tar.gz",
+     "size": 47524127,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-darwin-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-linux-amd64.tar.gz",
+     "size": 47401772,
+     "downloads": 17,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-linux-arm64.tar.gz",
+     "size": 43670992,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-windows-amd64.tar.gz",
+     "size": 48058761,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.10-alpha.0-windows-arm64.tar.gz",
+     "size": 43878144,
+     "downloads": 4,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey-v4.0.10-alpha.0-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey_v4.0.10-alpha.0_checksums.txt",
+     "size": 660,
+     "downloads": 2,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/kubekey_v4.0.10-alpha.0_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metadata.yaml",
+     "size": 403,
+     "downloads": 1,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.10-alpha.0/metadata.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v4.0.9",
+   "name": "v4.0.9",
+   "published_at": "2026-10-27T06:09:46Z",
+   "created_at": "2026-10-27T04:21:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.9",
+   "body": "## What's Changed * fix(iso): capture full dependency closure in offline ISO build by @redscholar in https://github.com/kubesphere/kubekey/pull/3284 * fix(cri): use containerd v2 config layout (version 3, split CRI plugins) by @redscholar in https://github.com/kubesphere/kubekey/pull/3286 * build(deps): bump docker/login-action from 4.6.0 to 4.7.0 by @dependabot[bot] in https://github.com/kubesphere/kubekey/pull/3285 * build(deps): bump google.golang.org/grpc from 1.83.1 to 1.83.2 by @dependabot[bot] in https://github.com/kubesphere/kubekey/pull/3240 * build(deps): bump go.opentelemetry.io/otel/sdk from 1.44.0 to 1.45.0 by @dependabot[bot] in https://github.com/kubesphere/kubekey/pull/3253 * fix(cri): make the docker role render the same containerd config as the cri role by @redscholar in https://github.com/kubesphere/kubekey/pull/3287 **Full Changelog**: https://github.com/kubesphere/kubekey/compare/v4.0.8...v4.0.9",
+   "assets": [
+    {
+     "name": "cluster-template.yaml",
+     "size": 2893,
+     "downloads": 36,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/cluster-template.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "downloadKubekey.sh",
+     "size": 4263,
+     "downloads": 1506,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/downloadKubekey.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "infrastructure-components.yaml",
+     "size": 173782,
+     "downloads": 23,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/infrastructure-components.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "kubekey-v4.0.9-darwin-amd64.tar.gz",
+     "size": 50132495,
+     "downloads": 28,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-darwin-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.9-darwin-arm64.tar.gz",
+     "size": 47522155,
+     "downloads": 31,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-darwin-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.9-linux-amd64.tar.gz",
+     "size": 47401249,
+     "downloads": 329,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.9-linux-arm64.tar.gz",
+     "size": 43669427,
+     "downloads": 63,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.9-windows-amd64.tar.gz",
+     "size": 48055184,
+     "downloads": 25,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-windows-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey-v4.0.9-windows-arm64.tar.gz",
+     "size": 43878276,
+     "downloads": 19,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey-v4.0.9-windows-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "kubekey_v4.0.9_checksums.txt",
+     "size": 606,
+     "downloads": 48,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/kubekey_v4.0.9_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "metadata.yaml",
+     "size": 403,
+     "downloads": 29,
+     "url": "https://github.com/kubesphere/kubekey/releases/download/v4.0.9/metadata.yaml",
+     "kind": "metadata",
+     "format": "yaml",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7
+  },
+  {
+   "tag": "v4.0.8",
+   "name": "v4.0.8",
+   "published_at": "2026-10-23T06:15:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.8",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.8-darwin-amd64.tar.gz",
+    "kubekey-v4.0.8-darwin-arm64.tar.gz",
+    "kubekey-v4.0.8-linux-amd64.tar.gz",
+    "kubekey-v4.0.8-linux-arm64.tar.gz",
+    "kubekey-v4.0.8-windows-amd64.tar.gz",
+    "kubekey-v4.0.8-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.7",
+   "name": "v4.0.7",
+   "published_at": "2026-09-06T16:26:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.7",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.7-darwin-amd64.tar.gz",
+    "kubekey-v4.0.7-darwin-arm64.tar.gz",
+    "kubekey-v4.0.7-linux-amd64.tar.gz",
+    "kubekey-v4.0.7-linux-arm64.tar.gz",
+    "kubekey-v4.0.7-windows-amd64.tar.gz",
+    "kubekey-v4.0.7-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.7-alpha.1",
+   "name": "v4.0.7-alpha.1",
+   "published_at": "2026-08-21T13:30:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.7-alpha.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.7-alpha.1-darwin-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.1-darwin-arm64.tar.gz",
+    "kubekey-v4.0.7-alpha.1-linux-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.1-linux-arm64.tar.gz",
+    "kubekey-v4.0.7-alpha.1-windows-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.1-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.7-alpha.0",
+   "name": "v4.0.7-alpha.0",
+   "published_at": "2026-08-20T02:44:17Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.7-alpha.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.7-alpha.0-darwin-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.0-darwin-arm64.tar.gz",
+    "kubekey-v4.0.7-alpha.0-linux-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.0-linux-arm64.tar.gz",
+    "kubekey-v4.0.7-alpha.0-windows-amd64.tar.gz",
+    "kubekey-v4.0.7-alpha.0-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6",
+   "name": "v4.0.6",
+   "published_at": "2026-08-14T08:27:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.5",
+   "name": "v4.0.6-alpha.5",
+   "published_at": "2026-08-12T02:31:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.5-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.5-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.5-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.5-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.5-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.5-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.4",
+   "name": "v4.0.6-alpha.4",
+   "published_at": "2026-08-04T15:58:32Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.4",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.4-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.4-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.4-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.4-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.4-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.4-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.3",
+   "name": "v4.0.6-alpha.3",
+   "published_at": "2026-07-24T12:05:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.3",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.3-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.3-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.3-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.3-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.3-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.3-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.2",
+   "name": "v4.0.6-alpha.2",
+   "published_at": "2026-07-11T11:51:51Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.2",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.2-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.2-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.2-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.2-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.2-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.2-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.1",
+   "name": "v4.0.6-alpha.1",
+   "published_at": "2026-07-08T13:40:21Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.1-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.1-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.1-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.1-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.1-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.1-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.6-alpha.0",
+   "name": "v4.0.6-alpha.0",
+   "published_at": "2026-06-23T07:16:55Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.6-alpha.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.6-alpha.0-darwin-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.0-darwin-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.0-linux-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.0-linux-arm64.tar.gz",
+    "kubekey-v4.0.6-alpha.0-windows-amd64.tar.gz",
+    "kubekey-v4.0.6-alpha.0-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.5",
+   "name": "v4.0.5",
+   "published_at": "2026-06-05T09:58:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 7,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.5-darwin-amd64.tar.gz",
+    "kubekey-v4.0.5-darwin-arm64.tar.gz",
+    "kubekey-v4.0.5-linux-amd64.tar.gz",
+    "kubekey-v4.0.5-linux-arm64.tar.gz",
+    "kubekey-v4.0.5-windows-amd64.tar.gz",
+    "kubekey-v4.0.5-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.1.0-rc.0-20260415-1",
+   "name": "v3.1.0-rc.0-20260415-1",
+   "published_at": "2026-04-15T10:33:08Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v3.1.0-rc.0-20260415-1",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "kubekey-v3.1.0-rc.0-20260415-1-darwin-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260415-1-darwin-arm64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260415-1-linux-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260415-1-linux-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.1.0-rc.0-20260414-1",
+   "name": "v3.1.0-rc.0-20260414-1",
+   "published_at": "2026-04-14T01:53:43Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v3.1.0-rc.0-20260414-1",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "kubekey-v3.1.0-rc.0-20260414-1-darwin-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260414-1-darwin-arm64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260414-1-linux-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260414-1-linux-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.5-rc.0",
+   "name": "v4.0.5-rc.0",
+   "published_at": "2026-04-10T10:28:22Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.5-rc.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.5-rc.0-darwin-all.tar.gz",
+    "kubekey-v4.0.5-rc.0-linux-amd64.tar.gz",
+    "kubekey-v4.0.5-rc.0-linux-arm64.tar.gz",
+    "kubekey-v4.0.5-rc.0-windows-amd64.tar.gz",
+    "kubekey-v4.0.5-rc.0-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4",
+   "name": "v4.0.4",
+   "published_at": "2026-04-03T10:29:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-darwin-all.tar.gz",
+    "kubekey-v4.0.4-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.6",
+   "name": "v4.0.4-rc.6",
+   "published_at": "2026-04-01T07:19:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.6",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.6-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.6-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.6-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.6-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.6-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.5",
+   "name": "v4.0.4-rc.5",
+   "published_at": "2026-03-30T06:57:45Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.5-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.5-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.5-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.5-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.5-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.4",
+   "name": "v4.0.4-rc.4",
+   "published_at": "2026-03-25T10:18:18Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.4",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.4-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.4-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.4-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.4-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.4-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.3",
+   "name": "v4.0.4-rc.3",
+   "published_at": "2026-03-24T10:45:47Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.3",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.3-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.3-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.3-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.3-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.3-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.2",
+   "name": "v4.0.4-rc.2",
+   "published_at": "2026-03-23T09:02:34Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.2",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.2-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.2-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.2-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.2-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.2-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.1",
+   "name": "v4.0.4-rc.1",
+   "published_at": "2026-03-19T02:36:09Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.1-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.1-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.1-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.1-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.1-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.4-rc.0",
+   "name": "v4.0.4-rc.0",
+   "published_at": "2026-03-10T09:45:26Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.4-rc.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.4-rc.0-darwin-all.tar.gz",
+    "kubekey-v4.0.4-rc.0-linux-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.0-linux-arm64.tar.gz",
+    "kubekey-v4.0.4-rc.0-windows-amd64.tar.gz",
+    "kubekey-v4.0.4-rc.0-windows-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.1.0-rc.0-20260226-1",
+   "name": "v3.1.0-rc.0-20260226-1",
+   "published_at": "2026-02-26T05:35:44Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v3.1.0-rc.0-20260226-1",
+   "platforms": [
+    "macos",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 4,
+   "assets": [
+    "kubekey-v3.1.0-rc.0-20260226-1-darwin-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260226-1-darwin-arm64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260226-1-linux-amd64.tar.gz",
+    "kubekey-v3.1.0-rc.0-20260226-1-linux-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v3.1.12",
+   "name": "v3.1.12",
+   "published_at": "2026-01-26T08:20:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v3.1.12",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "kubekey-v3.1.12-linux-amd64.tar.gz",
+    "kubekey-v3.1.12-linux-arm64.tar.gz"
+   ]
+  },
+  {
+   "tag": "v4.0.3",
+   "name": "v4.0.3",
+   "published_at": "2026-01-20T10:40:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/kubesphere/kubekey/releases/tag/v4.0.3",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "sh",
+    "tar.gz"
+   ],
+   "asset_count": 6,
+   "assets": [
+    "downloadKubekey.sh",
+    "kubekey-v4.0.3-darwin-all.tar.gz",
+    "kubekey-v4.0.3-linux-amd64.tar.gz",
+    "kubekey-v4.0.3-linux-arm64.tar.gz",
+    "kubekey-v4.0.3-windows-amd64.tar.gz",
+    "kubekey-v4.0.3-windows-arm64.tar.gz"
+   ]
+  }
+ ]
+}

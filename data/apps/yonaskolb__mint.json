@@ -1,0 +1,630 @@
+{
+ "slug": "yonaskolb-mint",
+ "id": "yonaskolb/Mint",
+ "name": "Mint",
+ "repo_name": "Mint",
+ "owner": "yonaskolb",
+ "description": "A package manager that installs and runs executable Swift packages",
+ "homepage": "",
+ "repo_url": "https://github.com/yonaskolb/Mint",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/2393781?v=4",
+ "icon_url": "https://github.com/yonaskolb.png?size=200",
+ "stars": 2523,
+ "forks": 136,
+ "watchers": 29,
+ "open_issues": 61,
+ "language": "Swift",
+ "license": "MIT",
+ "topics": [
+  "command-line-tool",
+  "dependency-manager",
+  "installer",
+  "package-manager",
+  "spm",
+  "swift"
+ ],
+ "tags": [
+  "command-line-tool",
+  "dependency-manager",
+  "installer",
+  "package-manager",
+  "spm",
+  "swift"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2017-09-26T21:34:12Z",
+ "updated_at": "2026-11-30T07:35:49Z",
+ "pushed_at": "2026-01-03T07:18:29Z",
+ "releases_count": 30,
+ "assets_count": 24,
+ "total_downloads": 2013668,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "linux": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "0.18.0",
+  "name": "0.18.0",
+  "published_at": "2025-06-04T14:08:30Z",
+  "prerelease": false,
+  "url": "https://github.com/yonaskolb/Mint/releases/tag/0.18.0",
+  "assets": [
+   {
+    "name": "mint.zip",
+    "size": 810978,
+    "downloads": 32686,
+    "url": "https://github.com/yonaskolb/Mint/releases/download/0.18.0/mint.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   }
+  ]
+ },
+ "first_release_at": "2017-10-01T16:45:14Z",
+ "last_release_at": "2025-06-04T14:08:30Z",
+ "releases": [
+  {
+   "tag": "0.18.0",
+   "name": "0.18.0",
+   "published_at": "2025-06-04T14:08:30Z",
+   "created_at": "2025-06-04T14:06:09Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.18.0",
+   "body": "### Added - Added `outdated` command for listing outdated packages in a Mintfile [#237](https://github.com/yonaskolb/Mint/pull/237) @AF-cgi - Globally installed packages can now access their own resource artifacts, as they are also linked [#265](https://github.com/yonaskolb/Mint/pull/265) @jagreenwood ### Fixed - Fixed binary copying when customized `MINT_PATH` or `MINT_LINK_PATH` contained spaces [#269](https://github.com/yonaskolb/Mint/pull/269) @olejnjak ### Internal - Update the package to Swift 5.9 [#275](https://github.com/yonaskolb/Mint/pull/275) @yonaskolb",
+   "assets": [
+    {
+     "name": "mint.zip",
+     "size": 810978,
+     "downloads": 32686,
+     "url": "https://github.com/yonaskolb/Mint/releases/download/0.18.0/mint.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.17.5",
+   "name": "0.17.5",
+   "published_at": "2022-12-22T05:43:48Z",
+   "created_at": "2022-12-22T05:42:13Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.17.5",
+   "body": "### Fixed - Fixed a regression in 0.17.3 where packages with multiple executables were not being installed properly [#256]",
+   "assets": [
+    {
+     "name": "mint.zip",
+     "size": 898543,
+     "downloads": 188316,
+     "url": "https://github.com/yonaskolb/Mint/releases/download/0.17.5/mint.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.17.4",
+   "name": "0.17.4",
+   "published_at": "2022-12-01T07:09:15Z",
+   "created_at": "2022-12-01T07:07:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.17.4",
+   "body": "### Fixed - Fixed increased package installation sizes since 0.17.2. Mint now only installs required build artifacts like executables, bundles, resources, and dylibs [#253](https://github.com/yonaskolb/Mint/pull/253) @yonaskolb [Commits](https://github.com/yonaskolb/Mint/compare/0.17.3...0.17.4)",
+   "assets": [
+    {
+     "name": "mint.zip",
+     "size": 899507,
+     "downloads": 4437,
+     "url": "https://github.com/yonaskolb/Mint/releases/download/0.17.4/mint.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.17.3",
+   "name": "0.17.3",
+   "published_at": "2022-11-20T02:38:37Z",
+   "created_at": "2022-11-20T02:36:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.17.3",
+   "body": "#### Changed - Only build executables from the package [#251](https://github.com/yonaskolb/Mint/pull/251) @417-72KI #### Fixed - Fixed some packages like newest version of SwiftlLint building as we're not building tests anymore [#251](https://github.com/yonaskolb/Mint/pull/251) @417-72KI",
+   "assets": [
+    {
+     "name": "mint.zip",
+     "size": 896255,
+     "downloads": 1267,
+     "url": "https://github.com/yonaskolb/Mint/releases/download/0.17.3/mint.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "0.17.2",
+   "name": "0.17.2",
+   "published_at": "2022-09-29T03:26:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.17.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.17.0",
+   "name": "0.17.0",
+   "published_at": "2021-09-23T08:45:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.17.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.16.0",
+   "name": "0.16.0",
+   "published_at": "2020-11-18T10:20:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.16.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.15.0",
+   "name": "0.15.0",
+   "published_at": "2020-10-23T11:23:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.15.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.14.2",
+   "name": "0.14.2",
+   "published_at": "2020-04-13T13:02:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.14.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.14.1",
+   "name": "0.14.1",
+   "published_at": "2020-02-13T12:09:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.14.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.14.0",
+   "name": "0.14.0",
+   "published_at": "2020-02-13T11:33:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.14.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.13.0",
+   "name": "0.13.0",
+   "published_at": "2019-10-14T11:46:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.13.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.12.0",
+   "name": "0.12.0",
+   "published_at": "2019-03-29T09:44:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.12.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.11.3",
+   "name": "0.11.3",
+   "published_at": "2018-12-17T13:02:30Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.11.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.11.2",
+   "name": "0.11.2",
+   "published_at": "2018-08-13T10:39:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.11.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.11.1",
+   "name": "0.11.1",
+   "published_at": "2018-08-09T11:26:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.11.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.11.0",
+   "name": "0.11.0",
+   "published_at": "2018-08-07T13:19:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.11.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.10.2",
+   "name": "0.10.2",
+   "published_at": "2018-06-23T03:37:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.10.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.10.1",
+   "name": "0.10.1",
+   "published_at": "2018-06-07T08:54:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.10.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.10.0",
+   "name": "0.10.0",
+   "published_at": "2018-06-06T03:16:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.10.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.9.1",
+   "name": "0.9.1",
+   "published_at": "2018-04-13T02:11:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.9.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.9.0",
+   "name": "0.9.0",
+   "published_at": "2018-04-12T12:19:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.9.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.8.0",
+   "name": "0.8.0",
+   "published_at": "2018-04-03T04:46:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.8.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.7.1",
+   "name": "0.7.1",
+   "published_at": "2018-01-06T10:00:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.7.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "mint.zip"
+   ]
+  },
+  {
+   "tag": "0.7.0",
+   "name": "0.7.0",
+   "published_at": "2018-01-06T09:28:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.7.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.6.1",
+   "name": "0.6.1",
+   "published_at": "2017-12-01T09:33:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.6.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.6.0",
+   "name": "0.6.0",
+   "published_at": "2017-11-30T22:39:46Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.6.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.5.0",
+   "name": "0.5.0",
+   "published_at": "2017-10-13T15:33:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.4.1",
+   "name": "0.4.1",
+   "published_at": "2017-10-03T15:39:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "0.4.0",
+   "name": "0.4.0",
+   "published_at": "2017-10-01T16:45:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/yonaskolb/Mint/releases/tag/0.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}
