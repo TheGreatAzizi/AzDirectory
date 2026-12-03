@@ -51,6 +51,7 @@
         <input type="search" id="browser-search" autocomplete="off"
                placeholder="Search software..." data-i18n-placeholder="search_placeholder" aria-label="Search">
         <select id="sort-select" aria-label="Sort by">
+          <option value="relevance" data-i18n="sort_relevance">Best match</option>
           <option value="stars" data-i18n="sort_stars">Most stars</option>
           <option value="updated" data-i18n="sort_updated">Recently updated</option>
           <option value="downloads" data-i18n="sort_downloads">Most downloads</option>
@@ -61,6 +62,7 @@
         <span class="result-count" id="result-count" role="status" aria-live="polite"></span>
       </div>
       <div class="chips" id="chips"></div>
+      <h2 class="sr-only">Search results</h2>
       <div class="app-grid" id="results">
         <p class="loading" data-i18n="loading">Loading the catalogue...</p>
       </div>

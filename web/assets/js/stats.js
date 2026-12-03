@@ -3,12 +3,12 @@
   "use strict";
 
   var DIMENSIONS = {
-    platform: { source: "by_platform", label: "platformLabel" },
-    format: { source: "by_format", label: "formatLabel" },
-    category: { source: "by_category", label: "categoryLabel" },
-    arch: { source: "by_arch", label: "plainLabel" },
-    language: { source: "by_language", label: "plainLabel" },
-    license: { source: "by_license", label: "plainLabel" }
+    platform: { source: "by_platform", label: "platformLabel", param: "os" },
+    format: { source: "by_format", label: "formatLabel", param: "format" },
+    category: { source: "by_category", label: "categoryLabel", param: "category" },
+    arch: { source: "by_arch", label: "plainLabel", param: "arch" },
+    language: { source: "by_language", label: "plainLabel", param: "lang" },
+    license: { source: "by_license", label: "plainLabel", param: "lic" }
   };
 
   function resolveLabel(kind, value) {
@@ -37,14 +37,18 @@
     var systems = categories["operating-systems"] || 0;
     var formats = Object.keys(stats.by_format || {}).length;
     var items = [
-      ["releases", stats.releases || 0],
-      ["binary files", stats.assets || 0],
-      ["operating systems indexed", systems],
-      ["file formats", formats],
-      ["recorded downloads", stats.total_downloads || 0]
+      ["releases", stats.releases || 0, ""],
+      ["binary files", stats.assets || 0, ""],
+      ["operating systems indexed", systems, "category/operating-systems/"],
+      ["file formats", formats, ""],
+      ["recorded downloads", stats.total_downloads || 0, ""]
     ];
     side.innerHTML = items.map(function (item) {
-      return '<div class="summary-item"><dt>' + window.Az.escapeHtml(String(item[0])) +
+      var label = window.Az.escapeHtml(String(item[0]));
+      if (item[2]) {
+        label = '<a href="' + window.Az.escapeHtml(window.Az.base + item[2]) + '">' + label + "</a>";
+      }
+      return '<div class="summary-item"><dt>' + label +
         '</dt><dd>' + formatNumber(item[1]) + '</dd></div>';
     }).join("");
   }
@@ -73,8 +77,9 @@
       } catch (error) {
         label = key;
       }
+      var href = window.Az.base + "browse.html?" + config.param + "=" + encodeURIComponent(key);
       return '<tr>' +
-        '<td>' + window.Az.escapeHtml(String(label)) + '</td>' +
+        '<td><a href="' + window.Az.escapeHtml(href) + '">' + window.Az.escapeHtml(String(label)) + '</a></td>' +
         '<td><span class="ledger-bar"><span class="ledger-bar-fill" style="width:' + percent + '%"></span></span></td>' +
         '<td class="num">' + formatNumber(count) + '</td>' +
         '</tr>';

@@ -32,6 +32,9 @@ jobs:
       - name: Classifier tests
         run: python tests/test_classify.py
 
+      - name: Category tests
+        run: python tests/test_categories.py
+
       - name: Validate the catalogue
         run: python scripts/validate.py
 

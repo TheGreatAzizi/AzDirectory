@@ -14,7 +14,10 @@
     arch: [],
     language: [],
     license: [],
-    sort: "stars",
+    // "relevance" is a real sort when a query is present and falls back to
+    // stars for an empty search, so the browser can keep one default that
+    // behaves the way people expect in both states.
+    sort: "relevance",
     shown: PAGE_SIZE
   };
 
@@ -37,21 +40,12 @@
     if (state.arch.length && !state.arch.some(function (a) { return (app.arches || []).indexOf(a) !== -1; })) return false;
     if (state.language.length && state.language.indexOf(app.language || "") === -1) return false;
     if (state.license.length && state.license.indexOf(app.license || "") === -1) return false;
-
-    if (state.query) {
-      var needle = state.query.toLowerCase();
-      var haystack = [
-        app.name, app.id, app.description, app.category, app.language,
-        (app.tags || []).join(" "), (app.platforms || []).join(" "), (app.formats || []).join(" ")
-      ].join(" ").toLowerCase();
-      if (haystack.indexOf(needle) === -1) return false;
-    }
     return true;
   }
 
   function sortApps(apps) {
     var list = apps.slice();
-    if (state.sort === "stars") {
+    if (state.sort === "stars" || state.sort === "relevance") {
       list.sort(function (a, b) { return (b.stars || 0) - (a.stars || 0); });
     } else if (state.sort === "updated") {
       list.sort(function (a, b) { return String(b.last_release_at || "").localeCompare(String(a.last_release_at || "")); });
@@ -64,7 +58,24 @@
   }
 
   function apply() {
-    state.filtered = sortApps(state.apps.filter(matches));
+    var scores = null;
+    if (state.query) {
+      scores = {};
+      window.Az.searchCatalogue(state.apps, state.query).forEach(function (match) {
+        scores[match.app.slug] = match.score;
+      });
+    }
+    state.filtered = state.apps.filter(function (app) {
+      if (!matches(app)) return false;
+      return !scores || Object.prototype.hasOwnProperty.call(scores, app.slug);
+    });
+    if (state.sort === "relevance" && scores) {
+      state.filtered.sort(function (a, b) {
+        return (scores[b.slug] - scores[a.slug]) || ((b.stars || 0) - (a.stars || 0));
+      });
+    } else {
+      state.filtered = sortApps(state.filtered);
+    }
     state.shown = PAGE_SIZE;
     render();
     syncUrl();
@@ -195,7 +206,8 @@
   function render() {
     var list = state.filtered.slice(0, state.shown);
     window.Az.renderGrid(els.results, list);
-    els.count.textContent = window.Az.formatNumber(state.filtered.length) + " " + t("results", "results");
+    els.count.textContent = window.Az.formatNumber(state.filtered.length) + " " +
+      (state.filtered.length === 1 ? t("result_one", "result") : t("results", "results"));
     els.more.hidden = state.shown >= state.filtered.length;
     if (els.export) els.export.disabled = !state.filtered.length;
     if (els.filterCount) {
@@ -218,7 +230,7 @@
     if (state.arch.length) params.set("arch", state.arch.join(","));
     if (state.language.length) params.set("lang", state.language.join(","));
     if (state.license.length) params.set("lic", state.license.join(","));
-    if (state.sort && state.sort !== "stars") params.set("sort", state.sort);
+    if (state.sort && state.sort !== "relevance") params.set("sort", state.sort);
     var query = params.toString();
     window.history.replaceState(null, "", window.location.pathname + (query ? "?" + query : ""));
   }
@@ -232,7 +244,8 @@
     state.arch = (params.get("arch") || "").split(",").filter(Boolean);
     state.language = (params.get("lang") || "").split(",").filter(Boolean);
     state.license = (params.get("lic") || "").split(",").filter(Boolean);
-    state.sort = params.get("sort") || "stars";
+    var sort = params.get("sort") || "relevance";
+    state.sort = ["relevance", "stars", "updated", "downloads", "name"].indexOf(sort) === -1 ? "relevance" : sort;
   }
 
   /* --------------------------------------------------------------- export */
@@ -318,9 +331,9 @@
     if (els.reset) {
       els.reset.addEventListener("click", function () {
         state.os = []; state.format = []; state.category = []; state.arch = []; state.language = []; state.license = [];
-        state.query = ""; state.sort = "stars";
+        state.query = ""; state.sort = "relevance";
         if (els.search) els.search.value = "";
-        if (els.sort) els.sort.value = "stars";
+        if (els.sort) els.sort.value = "relevance";
         renderFilters();
         apply();
       });

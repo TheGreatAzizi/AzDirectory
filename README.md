@@ -94,8 +94,9 @@ web/                the hand written website (HTML, CSS, JS)
 git clone https://github.com/TheGreatAzizi/AzDirectory.git
 cd AzDirectory-
 
-# run the classifier tests
+# run the classifier and category tests
 python tests/test_classify.py
+python tests/test_categories.py
 
 # scan GitHub Releases (anonymous = 60 requests/hour, use a token for more)
 GITHUB_TOKEN=ghp_xxx python scripts/scan.py --max-repos 50

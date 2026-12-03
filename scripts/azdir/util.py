@@ -57,6 +57,22 @@ def repo_slug(full_name: str) -> str:
     return f"{slugify(owner, fallback='owner', max_length=60)}__{slugify(repo, fallback='repo', max_length=60)}"
 
 
+def normalize_url(value: str) -> str:
+    """Return an absolute web address.
+
+    GitHub does not require a scheme in a repository's homepage field, and a
+    bare ``example.com`` in an ``href`` is treated as a *relative* link by the
+    browser.  Prefix such values so every generated link leaves the site.
+    """
+    url = (value or "").strip()
+    if not url:
+        return ""
+    lowered = url.lower()
+    if "://" in url or lowered.startswith(("mailto:", "/")):
+        return url
+    return "https://" + url.lstrip("/")
+
+
 def app_slug(full_name: str) -> str:
     """``owner/repo`` -> ``owner-repo`` (safe for pretty URLs)."""
     owner, _, repo = full_name.partition("/")

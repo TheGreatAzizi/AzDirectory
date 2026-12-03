@@ -156,7 +156,9 @@
           "<h3>" + escapeHtml(app.name) + "</h3>" +
           '<p class="app-owner">' + escapeHtml(app.id) + "</p>" +
           '<p class="app-desc">' + escapeHtml(description) + "</p>" +
-          '<div class="badges">' + badges(app.platforms, 4) + "</div>" +
+          '<div class="badges">' + badges(app.platforms, 4) +
+            (app.archived ? '<span class="badge badge-archived">archived</span>' : "") +
+          "</div>" +
           '<div class="app-meta">' +
             '<span class="meta-stars"><svg class="meta-icon" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false"><path d="M8 1.6l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.4l-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>' + formatNumber(app.stars) + "</span>" +
             "<span>" + escapeHtml(app.language || "-") + "</span>" +
@@ -182,6 +184,74 @@
       clearTimeout(timer);
       timer = setTimeout(function () { fn.apply(self, args); }, delay || 180);
     };
+  }
+
+  /* ----------------------------------------------------- catalogue search */
+  /* Every word of the query must occur somewhere in the record, but the words
+     do not have to sit next to each other: "video linux" finds a video editor
+     whose release files target Linux.  The whole phrase still ranks higher
+     when it appears verbatim.  Stars only break ties, logarithmically, so a
+     very popular project cannot bury an exact name match. */
+  function searchCatalogue(catalog, query) {
+    var phrase = String(query || "").trim().toLowerCase();
+    if (!phrase) return [];
+    var terms = phrase.split(/\s+/).filter(function (term) { return term.length > 0; });
+    var matches = [];
+
+    /* One or two letter words are matched as whole words.  Otherwise "c"
+       matches every record with a "c" anywhere and "ai" matches "email". */
+    var strict = {};
+    terms.forEach(function (term) {
+      if (term.length <= 2) {
+        strict[term] = new RegExp("(^|[^a-z0-9])" + term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9+#]|$)");
+      }
+    });
+    function contains(text, term) {
+      return strict[term] ? strict[term].test(text) : text.indexOf(term) !== -1;
+    }
+
+    (catalog || []).forEach(function (app) {
+      var name = String(app.name || "").toLowerCase();
+      var id = String(app.id || "").toLowerCase();
+      var description = String(app.description || "").toLowerCase();
+      var tags = (app.tags || []).join(" ").toLowerCase();
+      var extra = [app.category, app.language, (app.platforms || []).join(" "), (app.formats || []).join(" ")]
+        .join(" ").toLowerCase();
+      var haystack = name + " " + id + " " + description + " " + tags + " " + extra;
+      var i;
+
+      for (i = 0; i < terms.length; i += 1) {
+        if (!contains(haystack, terms[i])) return;
+      }
+
+      var score = 0;
+      if (name === phrase) score += 140;
+      else if (name.indexOf(phrase) === 0) score += 80;
+      else if (name.indexOf(phrase) !== -1) score += 55;
+
+      var nameWords = name.split(/[^a-z0-9]+/);
+      for (i = 0; i < terms.length; i += 1) {
+        var term = terms[i];
+        if (nameWords.indexOf(term) !== -1) score += 20;
+        else if (contains(name, term)) score += 10;
+        if (contains(tags, term)) score += 7;
+        if (contains(id, term)) score += 5;
+        if (contains(description, term)) score += 3;
+        if (String(app.language || "").toLowerCase() === term) score += 25;
+        if (String(app.category || "").toLowerCase() === term) score += 15;
+        if ((app.platforms || []).indexOf(term) !== -1) score += 12;
+        if ((app.formats || []).indexOf(term) !== -1) score += 10;
+      }
+      if (terms.length > 1 && nameWords.join(" ").indexOf(phrase) !== -1) score += 15;
+
+      score += Math.min(10, Math.log((app.stars || 0) + 1) / Math.LN10);
+      matches.push({ app: app, score: score });
+    });
+
+    matches.sort(function (a, b) {
+      return b.score - a.score || (b.app.stars || 0) - (a.app.stars || 0);
+    });
+    return matches;
   }
 
   /* ------------------------------------------------------ command palette */
@@ -298,32 +368,7 @@
         results.innerHTML = '<li class="cmdk-empty">Loading the catalogue...</li>';
         return;
       }
-      var terms = query.split(/\s+/);
-      var matches = [];
-      (catalog || []).forEach(function (app) {
-        var name = String(app.name || "").toLowerCase();
-        var id = String(app.id || "").toLowerCase();
-        var description = String(app.description || "").toLowerCase();
-        var tags = (app.tags || []).join(" ").toLowerCase();
-        var category = String(app.category || "").replace(/-/g, " ").toLowerCase();
-        var haystack = name + " " + id + " " + description + " " + tags + " " + category + " " +
-          String(app.language || "").toLowerCase() + " " + (app.formats || []).join(" ");
-        var matched = true;
-        for (var i = 0; i < terms.length; i += 1) {
-          if (haystack.indexOf(terms[i]) === -1) { matched = false; break; }
-        }
-        if (!matched) return;
-        var score = 0;
-        if (name === query) score += 100;
-        else if (name.indexOf(query) === 0) score += 60;
-        else if (name.indexOf(query) !== -1) score += 40;
-        if (id.indexOf(query) !== -1) score += 15;
-        if (tags.indexOf(query) !== -1) score += 10;
-        if (description.indexOf(query) !== -1) score += 4;
-        score += Math.min(15, Math.log((app.stars || 0) + 1) / Math.LN10);
-        matches.push({ score: score, app: app });
-      });
-      matches.sort(function (a, b) { return b.score - a.score; });
+      var matches = searchCatalogue(catalog, raw);
       setItems(matches.slice(0, 8).map(function (match) {
         var app = match.app;
         return {
@@ -518,6 +563,7 @@
     releaseRow: releaseRow,
     appCard: appCard,
     renderGrid: renderGrid,
+    searchCatalogue: searchCatalogue,
     debounce: debounce
   };
 })();

@@ -46,7 +46,7 @@ from .config import (
     STATS_FILE,
     UPSTREAM_REPO,
 )
-from .util import clip, human_size, iso_now, load_yaml, read_json, write_json, write_text
+from .util import clip, human_size, iso_now, load_yaml, normalize_url, read_json, write_json, write_text
 
 PLATFORM_ORDER = ["windows", "linux", "macos", "android", "ios", "bsd", "java", "web", "source"]
 
@@ -188,7 +188,7 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:description" content="{description}">
 <meta property="og:site_name" content="{site_name}">
 <meta property="og:url" content="{canonical}">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{description}">
 <meta name="theme-color" content="#0b1220">
@@ -224,7 +224,7 @@ HEADER = """<header class="site-header">
       <a href="{base}about.html" data-i18n="about">About</a>
       <a href="{upstream}" rel="noopener" target="_blank" class="btn btn-ghost">GitHub</a>
     </nav>
-    <button class="cmdk-trigger" type="button" data-cmdk-open aria-label="Search the catalogue" aria-haspopup="dialog">
+    <button class="cmdk-trigger" type="button" data-cmdk-open aria-haspopup="dialog">
       <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.4"/><path d="M10.3 10.3L14 14" stroke-linecap="round"/></svg>
       <span class="cmdk-trigger-label">Search</span>
       <kbd>Ctrl K</kbd>
@@ -362,13 +362,14 @@ def app_card_html(record: dict[str, Any]) -> str:
     """A compact application card, used for the "similar applications" rail."""
     platforms = "".join(platform_badge(p) for p in record.get("platforms", [])[:4])
     license_name = record.get("license") or ""
+    archived = '<span class="badge badge-archived">archived</span>' if record.get("archived") else ""
     return f"""<a class="app-card" href="../../app/{esc(record.get('slug', ''))}/">
   {monogram_mark(record.get('name', ''), 42, class_name='app-mono', decorative=True)}
   <div class="app-body">
     <h3>{esc(record.get('name', ''))}</h3>
     <p class="app-owner">{esc(record.get('id', ''))}</p>
     <p class="app-desc">{esc(record.get('description', ''))}</p>
-    <div class="badges">{platforms}</div>
+    <div class="badges">{platforms}{archived}</div>
     <div class="app-meta">
       <span class="meta-stars">{STAR_ICON}{record.get('stars', 0):,}</span>
       <span>{esc(record.get('language') or '-')}</span>
@@ -466,6 +467,7 @@ def render_app_page(
 
     platform_html = "".join(platform_badge(p) for p in platforms)
     format_html = "".join(format_badge(f) for f in formats)
+    archived_html = '<span class="badge badge-archived">archived</span>' if record.get("archived") else ""
 
     # --- download matrix -------------------------------------------------- #
     matrix_rows: list[str] = []
@@ -561,7 +563,7 @@ def render_app_page(
     tag_html = "".join(f'<a class="tag" href="{base}browse.html?q={esc(tag)}">{esc(tag)}</a>' for tag in tags)
 
     repo_url = record.get("repo_url", "")
-    homepage = record.get("homepage", "")
+    homepage = normalize_url(record.get("homepage", ""))
     owner = record.get("owner", "")
     stars = record.get("stars", 0)
     forks = record.get("forks", 0)
@@ -622,7 +624,8 @@ def render_app_page(
       <h1>{esc(record.get('name', ''))}</h1>
       <p class="app-owner"><a href="https://github.com/{esc(owner)}" rel="noopener" target="_blank">{esc(owner)}</a> / <a href="{esc(repo_url)}" rel="noopener" target="_blank">{esc(record.get('repo_name', ''))}</a></p>
       <p class="app-description">{esc(record.get('description', '') or 'No description provided.')}</p>
-      <div class="badges">{platform_html}{format_html}</div>
+      <div class="badges">{platform_html}{format_html}{archived_html}</div>
+      {('<p class="muted small">This repository is archived by its owner. The release links stay available for reference, but the project may no longer be maintained.</p>') if record.get('archived') else ''}
       <div class="app-stats">
         <span><span class="meta-with-icon">{STAR_ICON}{stars:,} stars</span></span><span>{forks:,} forks</span><span>{esc(language)}</span><span>{esc(license_name)}</span>
       </div>
@@ -686,7 +689,6 @@ def render_app_page(
         <li><a href="{esc(repo_url)}" rel="noopener" target="_blank">{esc(repo_url)}</a></li>
         <li><a href="{esc(repo_url)}/releases" rel="noopener" target="_blank">All releases on GitHub</a></li>
         <li><a href="{esc(repo_url)}/issues" rel="noopener" target="_blank">Issues</a></li>
-        <li><a href="{esc(repo_url)}/blob/main/LICENSE" rel="noopener" target="_blank">License</a></li>
         <li><a href="{esc(correction_url)}" rel="noopener" target="_blank">Report a correction</a></li>
       </ul>
     </div>
@@ -753,6 +755,7 @@ def render_listing_page(
 </section>
 
 <section class="container section">
+  <h2 class="sr-only">Applications</h2>
   <div id="listing" class="app-grid" data-listing-kind="{esc(kind)}" data-listing-value="{esc(value)}">
     <p class="loading" data-i18n="loading">Loading the catalogue...</p>
   </div>
@@ -1061,21 +1064,31 @@ def build_site(
         write_text(site_dir / "category" / slug / "index.html", page)
 
     # ---- sitemap ---------------------------------------------------------- #
-    sitemap_urls: list[tuple[str, str]] = [(f"{SITE_URL}/", "daily")]
+    # ``lastmod`` tells a crawler which pages actually changed, so it does not
+    # re-fetch 1,000 unchanged application pages on every visit.  An app page
+    # changes when its newest release does; listing pages change with the
+    # catalogue.
+    updated_date = (updated_at or "")[:10]
+    sitemap_urls: list[tuple[str, str, str]] = [(f"{SITE_URL}/", "daily", updated_date)]
     for static_page in ("browse.html", "releases.html", "stats.html", "about.html", "api.html", "contribute.html", "policy.html"):
-        sitemap_urls.append((f"{SITE_URL}/{static_page}", "weekly"))
+        sitemap_urls.append((f"{SITE_URL}/{static_page}", "weekly", updated_date))
     for record in records:
-        sitemap_urls.append((f"{SITE_URL}/app/{record['slug']}/", "weekly"))
+        last_modified = (record.get("last_release_at") or updated_date)[:10]
+        sitemap_urls.append((f"{SITE_URL}/app/{record['slug']}/", "weekly", last_modified))
     for platform in by_platform:
-        sitemap_urls.append((f"{SITE_URL}/os/{platform}/", "daily"))
+        sitemap_urls.append((f"{SITE_URL}/os/{platform}/", "daily", updated_date))
     for file_format in by_format:
-        sitemap_urls.append((f"{SITE_URL}/format/{file_format}/", "daily"))
+        sitemap_urls.append((f"{SITE_URL}/format/{file_format}/", "daily", updated_date))
     for category in by_category:
-        sitemap_urls.append((f"{SITE_URL}/category/{category}/", "daily"))
+        sitemap_urls.append((f"{SITE_URL}/category/{category}/", "daily", updated_date))
 
     sitemap_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for url, changefreq in sitemap_urls:
-        sitemap_lines.append(f"  <url><loc>{esc(url)}</loc><changefreq>{changefreq}</changefreq></url>")
+    for url, changefreq, last_modified in sitemap_urls:
+        sitemap_lines.append(
+            f"  <url><loc>{esc(url)}</loc><lastmod>{last_modified}</lastmod><changefreq>{changefreq}</changefreq></url>"
+            if last_modified else
+            f"  <url><loc>{esc(url)}</loc><changefreq>{changefreq}</changefreq></url>"
+        )
     sitemap_lines.append("</urlset>")
     write_text(site_dir / "sitemap.xml", "\n".join(sitemap_lines) + "\n")
 

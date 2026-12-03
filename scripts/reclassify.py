@@ -31,7 +31,7 @@ from azdir.classify import (  # noqa: E402
 )
 from azdir.config import APPS_DATA_DIR, CATALOG_FILE, CATEGORIES_FILE, META_FILE, SEEDS_FILE, STATS_FILE  # noqa: E402
 from azdir.pipeline import build_stats  # noqa: E402
-from azdir.util import clip, iso_now, load_yaml, read_json, write_json  # noqa: E402
+from azdir.util import clip, iso_now, load_yaml, normalize_url, read_json, write_json  # noqa: E402
 
 
 def load_seeds(path: Path) -> dict[str, dict[str, Any]]:
@@ -171,6 +171,7 @@ def reclassify_record(record: dict[str, Any], original: dict[str, Any] | None = 
                     if arch not in platform_arches[platform]:
                         platform_arches[platform].append(arch)
 
+    record["homepage"] = normalize_url(str(record.get("homepage") or ""))
     record["assets_count"] = binary_count + trimmed_binary
     # Downloads can only be recounted for the releases that still store their
     # asset dictionaries.  Trimmed releases (file names only) contributed a

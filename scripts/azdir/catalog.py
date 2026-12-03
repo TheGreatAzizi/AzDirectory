@@ -27,9 +27,10 @@ from .classify import (
 from .config import (
     CATEGORY_DEFINITIONS,
     DESCRIPTION_CATEGORY_KEYWORDS,
+    FALLBACK_CATEGORY_KEYWORDS,
     TOPIC_CATEGORY_MAP,
 )
-from .util import app_slug, clip, repo_slug
+from .util import app_slug, clip, normalize_url, repo_slug
 
 #: Kinds that make a release genuinely useful for an end user.  Bootable
 #: installation media counts too: an OS image is exactly what a visitor of a
@@ -89,6 +90,10 @@ def infer_category(topics: Iterable[str], description: str, seed_category: str |
         for key, category in TOPIC_CATEGORY_MAP.items():
             if key in topic:
                 return category
+
+    for keyword, category in FALLBACK_CATEGORY_KEYWORDS:
+        if keyword in lowered:
+            return category
 
     return "other"
 
@@ -245,7 +250,7 @@ def build_app_record(
         "repo_name": repo.get("name", ""),
         "owner": owner_login,
         "description": clip(repo.get("description") or "", 400),
-        "homepage": repo.get("homepage") or "",
+        "homepage": normalize_url(repo.get("homepage") or ""),
         "repo_url": repo.get("html_url", f"https://github.com/{full_name}"),
         "owner_avatar": repo.get("owner", {}).get("avatar_url", ""),
         "icon_url": icon_url,
