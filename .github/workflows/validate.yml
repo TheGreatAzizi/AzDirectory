@@ -35,6 +35,9 @@ jobs:
       - name: Category tests
         run: python tests/test_categories.py
 
+      - name: Record tests
+        run: python tests/test_records.py
+
       - name: Validate the catalogue
         run: python scripts/validate.py
 

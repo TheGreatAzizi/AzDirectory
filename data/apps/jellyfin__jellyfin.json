@@ -1,0 +1,2494 @@
+{
+ "slug": "jellyfin-jellyfin",
+ "id": "jellyfin/jellyfin",
+ "name": "jellyfin",
+ "repo_name": "jellyfin",
+ "owner": "jellyfin",
+ "description": "The Free Software Media System - Server Backend & API",
+ "homepage": "https://jellyfin.org",
+ "repo_url": "https://github.com/jellyfin/jellyfin",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/45698031?v=4",
+ "icon_url": "https://github.com/jellyfin.png?size=200",
+ "stars": 60026,
+ "forks": 5927,
+ "watchers": 373,
+ "open_issues": 981,
+ "language": "C#",
+ "license": "GPL-2.0",
+ "topics": [
+  "csharp",
+  "dotnet",
+  "hacktoberfest",
+  "jellyfin"
+ ],
+ "tags": [
+  "csharp",
+  "dotnet",
+  "hacktoberfest",
+  "jellyfin"
+ ],
+ "category": "multimedia",
+ "archived": false,
+ "created_at": "2018-12-09T06:36:45Z",
+ "updated_at": "2026-12-03T16:39:02Z",
+ "pushed_at": "2026-12-03T15:12:01Z",
+ "releases": [
+  {
+   "tag": "v10.5.5",
+   "name": "Release 10.5.5",
+   "published_at": "2020-04-26T22:34:47Z",
+   "created_at": "2020-04-26T20:03:58Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.5",
+   "body": "# Jellyfin 10.5.5 Stable hotfix release for 10.5.Z release branch. ## New Features and Major Improvements N/A ## Release Notes * [all] Various server and UI bugfixes. ## Changelog GitHub Project: https://github.com/orgs/jellyfin/projects/26 ### [jellyfin](https://github.com/jellyfin/jellyfin) [17] * #2990 [@mark-monteiro] Create Missing Data Folders * #2940 [@balu92] Fix missing colons * #2936 [@anthonylavado] Remove JsonIgnore from the DateLastSaved property of BaseItem * #2935 [@anthonylavado] Revert \"Fix eTags DateLastSaved\" * #2928 [@anthonylavado] Fix eTags DateLastSaved * #2915 [@randrey] Fix imdbid regex * #2910 [@randrey] Additional mime types for DLNA (VLC) * #2906 [@randrey] Fix InvalidOperationException while browsing via DLNA client. * #2903 [@randrey] Fix DLNA clients displaying wrong album art. * #2868 [@JustAMan] Fix passing web branch * #2864 [@JustAMan] Make Last-Modified and If-Modified-Since headers follow the spec * #2849 [@lyonzy] Handle null outputFileExtension in GetOutputFilePath * #2848 [@ZadenRB] Fix casing of JSON in Jellyfin API * #2834 [@mark-monteiro] Add nuget.config file * #2813 [@nyanmisaka] Switch to jellyfin-ffmpeg with integrated driver in docke…",
+   "assets": [
+    {
+     "name": "jellyfin-10.5.5-1.el7.x86_64.rpm",
+     "size": 78157844,
+     "downloads": 201,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin-10.5.5-1.el7.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin-10.5.5-1.fc31.x86_64.rpm",
+     "size": 77566371,
+     "downloads": 69,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin-10.5.5-1.fc31.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-amd64.buildinfo",
+     "size": 13806,
+     "downloads": 62,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-amd64.deb",
+     "size": 72837780,
+     "downloads": 1317,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-arm64.buildinfo",
+     "size": 13832,
+     "downloads": 49,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-arm64.deb",
+     "size": 71128432,
+     "downloads": 173,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-armhf.buildinfo",
+     "size": 13832,
+     "downloads": 49,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_debian-armhf.deb",
+     "size": 73337256,
+     "downloads": 195,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-amd64.buildinfo",
+     "size": 7324,
+     "downloads": 55,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-amd64.deb",
+     "size": 72831972,
+     "downloads": 727,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-arm64.buildinfo",
+     "size": 7409,
+     "downloads": 53,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-arm64.deb",
+     "size": 71123968,
+     "downloads": 194,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-armhf.buildinfo",
+     "size": 7409,
+     "downloads": 52,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5-1_ubuntu-armhf.deb",
+     "size": 73355660,
+     "downloads": 107,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.5.portable_windows-x64.zip",
+     "size": 137553965,
+     "downloads": 1136,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5.portable_windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.5.portable_windows-x86.zip",
+     "size": 127330888,
+     "downloads": 298,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5.portable_windows-x86.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.5_linux-amd64.tar.gz",
+     "size": 89931155,
+     "downloads": 1751,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.5_macos.tar.gz",
+     "size": 89956652,
+     "downloads": 241,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_macos.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.5_portable.tar.gz",
+     "size": 78103243,
+     "downloads": 174,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_portable.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_v10.5.5-x64_windows.exe",
+     "size": 144616727,
+     "downloads": 1989,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_v10.5.5-x64_windows.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 14
+  },
+  {
+   "tag": "v10.5.4",
+   "name": "Release 10.5.4",
+   "published_at": "2020-04-13T04:51:12Z",
+   "created_at": "2020-04-13T04:24:43Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.4",
+   "body": "# Jellyfin 10.5.4 Stable hotfix release for 10.5.Z release branch. ## New Features and Major Improvements N/A ## Release Notes * [all] Various server and UI bugfixes. ## Changelog GitHub Project: https://github.com/orgs/jellyfin/projects/24 ### [jellyfin](https://github.com/jellyfin/jellyfin) [9] * #2847 [@mark-monteiro] Fix compilation error in HttpListenerHost * #2821 [@nyanmisaka] Fix MPEG4 broken on VAAPI * #2796 [@JustAMan] Make codec check in profile examine profile type first * #2785 [@nyanmisaka] Fix MPEG4 packback error regression on vaapi * #2783 [@JustAMan] Add logging of URL being processed when logging an error * #2782 [@JustAMan] Fix support for attachments with baseURL set * #2779 [@KristupasSavickas] Fix ffmpeg path on ARM docker image * #2758 [@Bond-009] Remove PluginInstalled * #2721 [@PrplHaz4] Separate Channels permissions from All Libraries * #2715 [@nyanmisaka] Prefer to use libfdk_aac encoder for better audio quality when it is available ### [jellyfin-web](https://github.com/jellyfin/jellyfin-web) [8] * jellyfin/jellyfin-web#963 [@MrTimscampi] Don't scale logo on details page * jellyfin/jellyfin-web#1072 [@ferferga] Move \"hide watched media\" checkbox * jelly…",
+   "assets": [
+    {
+     "name": "jellyfin-10.5.4-1.el7.x86_64.rpm",
+     "size": 78156864,
+     "downloads": 66,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin-10.5.4-1.el7.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin-10.5.4-1.fc31.x86_64.rpm",
+     "size": 77575769,
+     "downloads": 44,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin-10.5.4-1.fc31.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-amd64.buildinfo",
+     "size": 13806,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-amd64.deb",
+     "size": 72974244,
+     "downloads": 270,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-arm64.buildinfo",
+     "size": 13832,
+     "downloads": 39,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-arm64.deb",
+     "size": 71237428,
+     "downloads": 59,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-armhf.buildinfo",
+     "size": 13832,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_debian-armhf.deb",
+     "size": 73558580,
+     "downloads": 78,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_debian-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-amd64.buildinfo",
+     "size": 7310,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-amd64.deb",
+     "size": 72976112,
+     "downloads": 185,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-arm64.buildinfo",
+     "size": 7395,
+     "downloads": 41,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-arm64.deb",
+     "size": 71237660,
+     "downloads": 61,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-armhf.buildinfo",
+     "size": 7395,
+     "downloads": 42,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4-1_ubuntu-armhf.deb",
+     "size": 73561636,
+     "downloads": 60,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4-1_ubuntu-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.4_linux-amd64.tar.gz",
+     "size": 89905151,
+     "downloads": 280,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4_linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.4_macos.tar.gz",
+     "size": 89950777,
+     "downloads": 90,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4_macos.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.4_portable.tar.gz",
+     "size": 78101929,
+     "downloads": 68,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_10.5.4_portable.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_jellyfin_10.5.4.portable_windows-x64_windows-x64.zip",
+     "size": 137553269,
+     "downloads": 168,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_jellyfin_10.5.4.portable_windows-x64_windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_jellyfin_10.5.4.portable_windows-x86_windows-x86.zip",
+     "size": 127330199,
+     "downloads": 58,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_jellyfin_10.5.4.portable_windows-x86_windows-x86.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_v10.5.4-x64_windows.exe",
+     "size": 144618401,
+     "downloads": 575,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.4/jellyfin_v10.5.4-x64_windows.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 14
+  },
+  {
+   "tag": "v10.5.3",
+   "name": "Release 10.5.3",
+   "published_at": "2020-04-05T21:23:27Z",
+   "created_at": "2020-04-05T19:20:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.3",
+   "body": "# Jellyfin 10.5.3 Stable hotfix release for 10.5.Z release branch. ## New Features and Major Improvements N/A ## Release Notes * [all] Various server and UI bugfixes. * [various] Fix build issues (manually) that caused Master branch web to be put into 10.5.2 for some packages. ## Changelog GitHub Project: https://github.com/orgs/jellyfin/projects/23 ### [jellyfin](https://github.com/jellyfin/jellyfin) [11] * #2740 [@JustAMan] Fix GetLocalApiUrl for cases with https enabled * #2730 [@Bond-009] Try to not crash on unsupported plugin load * #2723 [@jairbubbles] Update Jellyfin.SkiaSharp.NativeAssets.LinuxArm to version 1.68.1 * #2720 [@dkanada] Fix custom musicbrainz servers * #2712 [@joshuaboniface] Revert #2146 ordering change * #2674 [@JustAMan] Make variables binding correspond with column names * #2668 [@mark-monteiro] Fix ApplicationHost Dispose() method * #2655 [@lfoust] Fix FormatException when mapping TVDB series * #2653 [@iwalton3] Fix embedded mkv subtitles. * #2559 [@whooo] Add descriptive TV episode titles for DLNA browsing * #2503 [@nyanmisaka] Fix various bugs in HWA subtitle burn-in ### [jellyfin-web](https://github.com/jellyfin/jellyfin-web) [8] * jellyfin/jellyfin-w…",
+   "assets": [
+    {
+     "name": "jellyfin-10.5.3-1.el7.x86_64.rpm",
+     "size": 78311472,
+     "downloads": 82,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin-10.5.3-1.el7.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin-10.5.3-1.fc31.x86_64.rpm",
+     "size": 77760915,
+     "downloads": 63,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin-10.5.3-1.fc31.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-amd64.buildinfo",
+     "size": 13806,
+     "downloads": 41,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-amd64.deb",
+     "size": 72994064,
+     "downloads": 214,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-arm64.buildinfo",
+     "size": 13832,
+     "downloads": 37,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-arm64.deb",
+     "size": 71295224,
+     "downloads": 58,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-armhf.buildinfo",
+     "size": 13832,
+     "downloads": 37,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_debian-armhf.deb",
+     "size": 73498432,
+     "downloads": 58,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_debian-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-amd64.buildinfo",
+     "size": 7310,
+     "downloads": 40,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-amd64.deb",
+     "size": 72997692,
+     "downloads": 85,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-arm64.buildinfo",
+     "size": 7395,
+     "downloads": 35,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-arm64.deb",
+     "size": 71292720,
+     "downloads": 56,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-armhf.buildinfo",
+     "size": 7395,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3-1_ubuntu-armhf.deb",
+     "size": 73515988,
+     "downloads": 54,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3-1_ubuntu-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.3.portable_windows-x64.zip",
+     "size": 137701384,
+     "downloads": 183,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3.portable_windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.3.portable_windows-x86.zip",
+     "size": 127478314,
+     "downloads": 67,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3.portable_windows-x86.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.3_linux-amd64.tar.gz",
+     "size": 90083758,
+     "downloads": 225,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3_linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.3_macos.tar.gz",
+     "size": 90091114,
+     "downloads": 74,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3_macos.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.3_portable.tar.gz",
+     "size": 78256551,
+     "downloads": 92,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_10.5.3_portable.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_v10.5.3-x64_windows.exe",
+     "size": 144871370,
+     "downloads": 341,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.3/jellyfin_v10.5.3-x64_windows.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 14
+  },
+  {
+   "tag": "v10.5.2",
+   "name": "Release 10.5.2",
+   "published_at": "2020-03-22T21:43:43Z",
+   "created_at": "2020-03-22T19:25:11Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.2",
+   "body": "# Jellyfin 10.5.2 Stable hotfix release for 10.5.Z release branch. NOTE: As [10.5.1](https://github.com/jellyfin/jellyfin/releases/tag/v10.5.1) was never technically released, includes all updates and release notes from there as well. ## New Features and Major Improvements N/A ## Release Notes * [all] Various server and UI bugfixes. ## Changelog GitHub Project: https://github.com/orgs/jellyfin/projects/22 ### [jellyfin](https://github.com/jellyfin/jellyfin) [4] * #2642 [@mark-monteiro] Add missing null check when retrieving extras * #2622 [@Artiume] Fix Release 10.5.z * #2617 [@Shawmon] add wasm mimetype * #2478 [@JustAMan] Fix ordering of search results ### [jellyfin-web](https://github.com/jellyfin/jellyfin-web) [9] * jellyfin/jellyfin-web#969 [@dmitrylyzo] Fix XviD playback on Tizen * jellyfin/jellyfin-web#958 [@MrTimscampi] Show missing indicator in ListView * jellyfin/jellyfin-web#955 [@thornbill] Fix schedules direct buttons being hidden by default * jellyfin/jellyfin-web#951 [@dtparr] Correct the url in the wizardstart.html to remove the administrator folder * jellyfin/jellyfin-web#932 [@MrTimscampi] Show hamburger menu on mobile and fix title padding * jellyfin/jellyfin-we…",
+   "assets": [
+    {
+     "name": "jellyfin-10.5.2-1.el7.x86_64.rpm",
+     "size": 78489016,
+     "downloads": 63,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin-10.5.2-1.el7.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin-10.5.2-1.fc31.x86_64.rpm",
+     "size": 77829077,
+     "downloads": 46,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin-10.5.2-1.fc31.x86_64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-amd64.buildinfo",
+     "size": 13798,
+     "downloads": 37,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-amd64.deb",
+     "size": 73164944,
+     "downloads": 102,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-arm64.buildinfo",
+     "size": 13824,
+     "downloads": 41,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-arm64.deb",
+     "size": 71308344,
+     "downloads": 78,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-armhf.buildinfo",
+     "size": 13824,
+     "downloads": 39,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_debian-armhf.deb",
+     "size": 74076420,
+     "downloads": 59,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_debian-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-amd64.buildinfo",
+     "size": 7321,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-amd64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-amd64.deb",
+     "size": 73165232,
+     "downloads": 104,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-arm64.buildinfo",
+     "size": 7406,
+     "downloads": 36,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-arm64.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-arm64.deb",
+     "size": 71295484,
+     "downloads": 61,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-armhf.buildinfo",
+     "size": 7406,
+     "downloads": 39,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-armhf.buildinfo",
+     "kind": "metadata",
+     "format": "buildinfo",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2-1_ubuntu-armhf.deb",
+     "size": 74066736,
+     "downloads": 44,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2-1_ubuntu-armhf.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jellyfin_10.5.2.portable_windows-x64.zip",
+     "size": 136570619,
+     "downloads": 291,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2.portable_windows-x64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.2_linux-amd64.tar.gz",
+     "size": 88925577,
+     "downloads": 195,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2_linux-amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.2_macos.tar.gz",
+     "size": 89174675,
+     "downloads": 90,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2_macos.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_10.5.2_portable.tar.gz",
+     "size": 77301121,
+     "downloads": 83,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_10.5.2_portable.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "jellyfin_v10.5.2-x64_windows.exe",
+     "size": 144931837,
+     "downloads": 566,
+     "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.2/jellyfin_v10.5.2-x64_windows.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 13
+  },
+  {
+   "tag": "v10.5.1",
+   "name": "Release 10.5.1",
+   "published_at": "2020-03-16T10:23:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v10.5.0",
+   "name": "Release 10.5.0",
+   "published_at": "2020-03-08T21:32:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.0",
+   "assets": [
+    "jellyfin-10.5.0-1.fc31.x86_64.rpm",
+    "jellyfin_10.5.0-1_debian-amd64.deb",
+    "jellyfin_10.5.0-1_debian-arm64.deb",
+    "jellyfin_10.5.0-1_debian-armhf.deb",
+    "jellyfin_10.5.0-1_ubuntu-amd64.deb",
+    "jellyfin_10.5.0-1_ubuntu-arm64.deb",
+    "jellyfin_10.5.0-1_ubuntu-armhf.deb",
+    "jellyfin_10.5.0.portable_windows-x64.zip",
+    "jellyfin_10.5.0.portable_windows-x86.zip",
+    "jellyfin_10.5.0_linux-amd64.tar.gz",
+    "jellyfin_10.5.0_macos.tar.gz",
+    "jellyfin_10.5.0_portable.tar.gz",
+    "jellyfin_v10.5.0-x64_windows.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v10.4.3",
+   "name": "Release 10.4.3",
+   "published_at": "2019-12-06T23:22:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.4.3",
+   "assets": [
+    "jellyfin-10.4.3-1.el7.x86_64.rpm",
+    "jellyfin-10.4.3-1.fc29.x86_64.rpm",
+    "jellyfin_10.4.3-1_debian-amd64.deb",
+    "jellyfin_10.4.3-1_debian-arm64.deb",
+    "jellyfin_10.4.3-1_debian-armhf.deb",
+    "jellyfin_10.4.3-1_ubuntu-amd64.deb",
+    "jellyfin_10.4.3-1_ubuntu-arm64.deb",
+    "jellyfin_10.4.3-1_ubuntu-armhf.deb",
+    "jellyfin_10.4.3.portable_windows-x64.zip",
+    "jellyfin_10.4.3.portable_windows-x86.zip",
+    "jellyfin_10.4.3_linux-amd64.tar.gz",
+    "jellyfin_10.4.3_macos.tar.gz",
+    "jellyfin_10.4.3_portable.tar.gz",
+    "jellyfin_v10.4.3-x64_windows.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v10.4.2",
+   "name": "Release 10.4.2",
+   "published_at": "2019-11-24T21:20:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.4.2",
+   "assets": [
+    "jellyfin-10.4.2-1.el7.x86_64.rpm",
+    "jellyfin-10.4.2-1.fc29.x86_64.rpm",
+    "jellyfin_10.4.2-1_debian-amd64.deb",
+    "jellyfin_10.4.2-1_debian-arm64.deb",
+    "jellyfin_10.4.2-1_debian-armhf.deb",
+    "jellyfin_10.4.2-1_ubuntu-amd64.deb",
+    "jellyfin_10.4.2-1_ubuntu-arm64.deb",
+    "jellyfin_10.4.2-1_ubuntu-armhf.deb",
+    "jellyfin_10.4.2.portable_windows-x64.zip",
+    "jellyfin_10.4.2.portable_windows-x86.zip",
+    "jellyfin_10.4.2_linux-amd64.tar.gz",
+    "jellyfin_10.4.2_macos.tar.gz",
+    "jellyfin_10.4.2_portable.tar.gz",
+    "jellyfin_10.4.2_windows-x64.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v10.4.1",
+   "name": "Release 10.4.1",
+   "published_at": "2019-11-03T20:14:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.4.1",
+   "assets": [
+    "jellyfin-10.4.1-1.el7.x86_64.rpm",
+    "jellyfin-10.4.1-1.fc29.x86_64.rpm",
+    "jellyfin_10.4.1-1_debian-amd64.deb",
+    "jellyfin_10.4.1-1_debian-arm64.deb",
+    "jellyfin_10.4.1-1_debian-armhf.deb",
+    "jellyfin_10.4.1-1_ubuntu-amd64.deb",
+    "jellyfin_10.4.1-1_ubuntu-arm64.deb",
+    "jellyfin_10.4.1-1_ubuntu-armhf.deb",
+    "jellyfin_10.4.1.portable_windows-x64.zip",
+    "jellyfin_10.4.1.portable_windows-x86.zip",
+    "jellyfin_10.4.1_linux-amd64.tar.gz",
+    "jellyfin_10.4.1_macos.tar.gz",
+    "jellyfin_10.4.1_portable.tar.gz",
+    "jellyfin_v10.4.1-x64_windows.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v10.4.0",
+   "name": "Release 10.4.0",
+   "published_at": "2019-10-07T00:32:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.4.0",
+   "assets": [
+    "jellyfin-10.4.0-1.fc29.x86_64.rpm",
+    "jellyfin_10.4.0-1_debian-amd64.deb",
+    "jellyfin_10.4.0-1_debian-arm64.deb",
+    "jellyfin_10.4.0-1_debian-armhf.deb",
+    "jellyfin_10.4.0-1_ubuntu-amd64.deb",
+    "jellyfin_10.4.0-1_ubuntu-arm64.deb",
+    "jellyfin_10.4.0-1_ubuntu-armhf.deb",
+    "jellyfin_10.4.0.portable_windows-x64.zip",
+    "jellyfin_10.4.0.portable_windows-x86.zip",
+    "jellyfin_10.4.0_linux-amd64.tar.gz",
+    "jellyfin_10.4.0_macos.tar.gz",
+    "jellyfin_10.4.0_portable.tar.gz",
+    "jellyfin_v10.4.0-x64_windows.exe"
+   ],
+   "platforms": [
+    "linux",
+    "windows",
+    "macos",
+    "any"
+   ],
+   "formats": [
+    "deb",
+    "exe",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "v10.3.7",
+   "name": "Release 10.3.7",
+   "published_at": "2019-07-24T14:52:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.7",
+   "assets": [
+    "jellyfin-10.3.7-1.el7.x86_64.rpm",
+    "jellyfin-10.3.7-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.7-1_debian-amd64.deb",
+    "jellyfin_10.3.7-1_debian-arm64.deb",
+    "jellyfin_10.3.7-1_debian-armhf.deb",
+    "jellyfin_10.3.7-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.7-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.7-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.7_linux-amd64.tar.gz",
+    "jellyfin_10.3.7_macos.tar.gz",
+    "jellyfin_10.3.7_portable.tar.gz",
+    "jellyfin_10.3.7_windows-x64.zip",
+    "jellyfin_10.3.7_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.6",
+   "name": "Release 10.3.6",
+   "published_at": "2019-07-06T21:03:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.6",
+   "assets": [
+    "jellyfin-10.3.6-1.el7.x86_64.rpm",
+    "jellyfin-10.3.6-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.6-1_debian-amd64.deb",
+    "jellyfin_10.3.6-1_debian-arm64.deb",
+    "jellyfin_10.3.6-1_debian-armhf.deb",
+    "jellyfin_10.3.6-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.6-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.6-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.6_linux-amd64.tar.gz",
+    "jellyfin_10.3.6_macos.tar.gz",
+    "jellyfin_10.3.6_portable.tar.gz",
+    "jellyfin_10.3.6_windows-x64.zip",
+    "jellyfin_10.3.6_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.5",
+   "name": "Release 10.3.5",
+   "published_at": "2019-06-10T01:51:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.5",
+   "assets": [
+    "jellyfin-10.3.5-1.el7.x86_64.rpm",
+    "jellyfin-10.3.5-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.5-1_debian-amd64.deb",
+    "jellyfin_10.3.5-1_debian-arm64.deb",
+    "jellyfin_10.3.5-1_debian-armhf.deb",
+    "jellyfin_10.3.5-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.5-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.5-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.5_linux-amd64.tar.gz",
+    "jellyfin_10.3.5_macos.tar.gz",
+    "jellyfin_10.3.5_portable.tar.gz",
+    "jellyfin_10.3.5_windows-x64.zip",
+    "jellyfin_10.3.5_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.4",
+   "name": "Release 10.3.4",
+   "published_at": "2019-06-07T02:48:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.4",
+   "assets": [
+    "jellyfin-10.3.4-1.el7.x86_64.rpm",
+    "jellyfin-10.3.4-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.4-1_debian-amd64.deb",
+    "jellyfin_10.3.4-1_debian-arm64.deb",
+    "jellyfin_10.3.4-1_debian-armhf.deb",
+    "jellyfin_10.3.4-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.4-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.4-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.4_linux-amd64.tar.gz",
+    "jellyfin_10.3.4_macos.tar.gz",
+    "jellyfin_10.3.4_portable.tar.gz",
+    "jellyfin_10.3.4_windows-x64.zip",
+    "jellyfin_10.3.4_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.3",
+   "name": "Release 10.3.3",
+   "published_at": "2019-05-18T18:38:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.3",
+   "assets": [
+    "jellyfin-10.3.3-1.el7.x86_64.rpm",
+    "jellyfin-10.3.3-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.3-1_debian-amd64.deb",
+    "jellyfin_10.3.3-1_debian-arm64.deb",
+    "jellyfin_10.3.3-1_debian-armhf.deb",
+    "jellyfin_10.3.3-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.3-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.3-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.3_linux-amd64.tar.gz",
+    "jellyfin_10.3.3_macos.tar.gz",
+    "jellyfin_10.3.3_portable.tar.gz",
+    "jellyfin_10.3.3_windows-x64.zip",
+    "jellyfin_10.3.3_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.2",
+   "name": "Release 10.3.2",
+   "published_at": "2019-05-01T01:16:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.2",
+   "assets": [
+    "jellyfin-10.3.2-1.el7.x86_64.rpm",
+    "jellyfin-10.3.2-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.2-1_debian-amd64.deb",
+    "jellyfin_10.3.2-1_debian-arm64.deb",
+    "jellyfin_10.3.2-1_debian-armhf.deb",
+    "jellyfin_10.3.2-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.2-1_ubuntu-arm64.deb",
+    "jellyfin_10.3.2-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.2_linux-amd64.tar.gz",
+    "jellyfin_10.3.2_macos.tar.gz",
+    "jellyfin_10.3.2_portable.tar.gz",
+    "jellyfin_10.3.2_windows-x64.zip",
+    "jellyfin_10.3.2_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.1",
+   "name": "Release 10.3.1",
+   "published_at": "2019-04-22T14:38:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.1",
+   "assets": [
+    "jellyfin-10.3.1-1.el7.x86_64.rpm",
+    "jellyfin-10.3.1-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.1-1_debian-amd64.deb",
+    "jellyfin_10.3.1-1_debian-armhf.deb",
+    "jellyfin_10.3.1-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.1-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.1_linux-amd64.tar.gz",
+    "jellyfin_10.3.1_macos.tar.gz",
+    "jellyfin_10.3.1_portable.tar.gz",
+    "jellyfin_10.3.1_windows-x64.zip",
+    "jellyfin_10.3.1_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.0",
+   "name": "Release 10.3.0",
+   "published_at": "2019-04-19T19:17:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.0",
+   "assets": [
+    "jellyfin-10.3.0-1.el7.x86_64.rpm",
+    "jellyfin-10.3.0-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.0-1_debian-amd64.deb",
+    "jellyfin_10.3.0-1_debian-armhf.deb",
+    "jellyfin_10.3.0-1_ubuntu-amd64.deb",
+    "jellyfin_10.3.0-1_ubuntu-armhf.deb",
+    "jellyfin_10.3.0_linux-amd64.tar.gz",
+    "jellyfin_10.3.0_macos.tar.gz",
+    "jellyfin_10.3.0_portable.tar.gz",
+    "jellyfin_10.3.0_windows-x64.zip",
+    "jellyfin_10.3.0_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.0-rc2",
+   "name": "Prerelease 10.3.0-rc2",
+   "published_at": "2019-04-10T23:48:25Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.0-rc2",
+   "assets": [
+    "jellyfin-10.3.0-1.el7.x86_64.rpm",
+    "jellyfin-10.3.0-1.fc29.x86_64.rpm",
+    "jellyfin_10.3.0-rc2_linux-amd64.tar.gz",
+    "jellyfin_10.3.0-rc2_macos.tar.gz",
+    "jellyfin_10.3.0-rc2_portable.tar.gz",
+    "jellyfin_10.3.0-rc2_windows-x64.zip",
+    "jellyfin_10.3.0-rc2_windows-x86.zip",
+    "jellyfin_10.3.0.rc2_debian-amd64.deb",
+    "jellyfin_10.3.0.rc2_debian-armhf.deb",
+    "jellyfin_10.3.0.rc2_ubuntu-amd64.deb",
+    "jellyfin_10.3.0.rc2_ubuntu-armhf.deb"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.3.0-rc1",
+   "name": "Prerelease 10.3.0-rc1",
+   "published_at": "2019-03-30T20:54:59Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.3.0-rc1",
+   "assets": [
+    "jellyfin-10.3.0-rc1.el7.x86_64.rpm",
+    "jellyfin-10.3.0-rc1.fc29.x86_64.rpm",
+    "jellyfin_10.3.0-rc1_linux-amd64.tar.gz",
+    "jellyfin_10.3.0-rc1_macos.tar.gz",
+    "jellyfin_10.3.0-rc1_portable.tar.gz",
+    "jellyfin_10.3.0-rc1_windows-x64.zip",
+    "jellyfin_10.3.0-rc1_windows-x86.zip",
+    "jellyfin_10.3.0.rc1_debian-amd64.deb",
+    "jellyfin_10.3.0.rc1_debian-armhf.deb",
+    "jellyfin_10.3.0.rc1_ubuntu-amd64.deb",
+    "jellyfin_10.3.0.rc1_ubuntu-armhf.deb"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.2.2",
+   "name": "Release 10.2.2",
+   "published_at": "2019-03-01T03:41:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.2.2",
+   "assets": [
+    "jellyfin-10.2.2-1.el7.x86_64.rpm",
+    "jellyfin-10.2.2-1.fc29.x86_64.rpm",
+    "jellyfin_10.2.2-1_debian-amd64.deb",
+    "jellyfin_10.2.2-1_debian-armhf.deb",
+    "jellyfin_10.2.2-1_ubuntu-amd64.deb",
+    "jellyfin_10.2.2_linux-amd64.tar.gz",
+    "jellyfin_10.2.2_macos.tar.gz",
+    "jellyfin_10.2.2_portable.tar.gz",
+    "jellyfin_10.2.2_windows-x64.zip",
+    "jellyfin_10.2.2_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.2.1",
+   "name": "Release 10.2.1",
+   "published_at": "2019-02-21T04:28:10Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.2.1",
+   "assets": [
+    "jellyfin-10.2.1-1.el7.x86_64.rpm",
+    "jellyfin-10.2.1-1.fc29.x86_64.rpm",
+    "jellyfin_10.2.1-1_debian-amd64.deb",
+    "jellyfin_10.2.1-1_debian-armhf.deb",
+    "jellyfin_10.2.1-1_ubuntu-amd64.deb",
+    "jellyfin_10.2.1_linux-amd64.tar.gz",
+    "jellyfin_10.2.1_macos.tar.gz",
+    "jellyfin_10.2.1_portable.tar.gz",
+    "jellyfin_10.2.1_windows-x64.zip",
+    "jellyfin_10.2.1_windows-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.2.0",
+   "name": "Release 10.2.0",
+   "published_at": "2019-02-16T17:53:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.2.0",
+   "assets": [
+    "jellyfin-10.2.0-2.el7.x86_64.rpm",
+    "jellyfin-10.2.0-2.fc29.x86_64.rpm",
+    "jellyfin_10.2.0-2_debian_amd64.deb",
+    "jellyfin_10.2.0-2_ubuntu_amd64.deb",
+    "jellyfin_10.2.0.linux-amd64.tar.gz",
+    "jellyfin_10.2.0.macos.tar.gz",
+    "jellyfin_10.2.0.portable.tar.gz",
+    "jellyfin_10.2.0_win-x64.zip",
+    "jellyfin_10.2.0_win-x86.zip"
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "deb",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 4
+  },
+  {
+   "tag": "v10.0.0",
+   "name": "Release 10.0.0",
+   "published_at": "2019-01-25T05:11:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.0.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v10.0.1",
+   "name": "Release 10.0.1",
+   "published_at": "2019-01-25T05:11:05Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v10.0.2",
+   "name": "Release 10.0.2",
+   "published_at": "2019-01-25T05:10:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.0.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v10.1.0",
+   "name": "Release 10.1.0",
+   "published_at": "2019-01-25T05:10:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.1.0",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 27,
+ "first_release_at": "2019-01-25T05:10:44Z",
+ "assets_count": 274,
+ "total_downloads": 55186,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "deb",
+  "exe",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "tar.gz"
+  ],
+  "windows": [
+   "exe",
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86",
+   "x86_64"
+  ]
+ },
+ "last_release_at": "2020-04-26T22:34:47Z",
+ "latest_release": {
+  "tag": "v10.5.5",
+  "name": "Release 10.5.5",
+  "published_at": "2020-04-26T22:34:47Z",
+  "prerelease": false,
+  "url": "https://github.com/jellyfin/jellyfin/releases/tag/v10.5.5",
+  "assets": [
+   {
+    "name": "jellyfin-10.5.5-1.el7.x86_64.rpm",
+    "size": 78157844,
+    "downloads": 201,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin-10.5.5-1.el7.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin-10.5.5-1.fc31.x86_64.rpm",
+    "size": 77566371,
+    "downloads": 69,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin-10.5.5-1.fc31.x86_64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-amd64.buildinfo",
+    "size": 13806,
+    "downloads": 62,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-amd64.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-amd64.deb",
+    "size": 72837780,
+    "downloads": 1317,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-arm64.buildinfo",
+    "size": 13832,
+    "downloads": 49,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-arm64.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-arm64.deb",
+    "size": 71128432,
+    "downloads": 173,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-armhf.buildinfo",
+    "size": 13832,
+    "downloads": 49,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-armhf.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_debian-armhf.deb",
+    "size": 73337256,
+    "downloads": 195,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_debian-armhf.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-amd64.buildinfo",
+    "size": 7324,
+    "downloads": 55,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-amd64.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-amd64.deb",
+    "size": 72831972,
+    "downloads": 727,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-arm64.buildinfo",
+    "size": 7409,
+    "downloads": 53,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-arm64.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-arm64.deb",
+    "size": 71123968,
+    "downloads": 194,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-armhf.buildinfo",
+    "size": 7409,
+    "downloads": 52,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-armhf.buildinfo",
+    "kind": "metadata",
+    "format": "buildinfo",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5-1_ubuntu-armhf.deb",
+    "size": 73355660,
+    "downloads": 107,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5-1_ubuntu-armhf.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jellyfin_10.5.5.portable_windows-x64.zip",
+    "size": 137553965,
+    "downloads": 1136,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5.portable_windows-x64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jellyfin_10.5.5.portable_windows-x86.zip",
+    "size": 127330888,
+    "downloads": 298,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5.portable_windows-x86.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jellyfin_10.5.5_linux-amd64.tar.gz",
+    "size": 89931155,
+    "downloads": 1751,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_linux-amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jellyfin_10.5.5_macos.tar.gz",
+    "size": 89956652,
+    "downloads": 241,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_macos.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jellyfin_10.5.5_portable.tar.gz",
+    "size": 78103243,
+    "downloads": 174,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_10.5.5_portable.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "jellyfin_v10.5.5-x64_windows.exe",
+    "size": 144616727,
+    "downloads": 1989,
+    "url": "https://github.com/jellyfin/jellyfin/releases/download/v10.5.5/jellyfin_v10.5.5-x64_windows.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

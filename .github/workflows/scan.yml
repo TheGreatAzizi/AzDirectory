@@ -71,6 +71,9 @@ jobs:
       - name: Run the category tests
         run: python tests/test_categories.py
 
+      - name: Run the record tests
+        run: python tests/test_records.py
+
       - name: Scan GitHub Releases
         id: scan
         run: |

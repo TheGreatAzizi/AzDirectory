@@ -1,0 +1,576 @@
+{
+ "slug": "advplyr-audiobookshelf",
+ "id": "advplyr/audiobookshelf",
+ "name": "audiobookshelf",
+ "repo_name": "audiobookshelf",
+ "owner": "advplyr",
+ "description": "Self-hosted audiobook and podcast server",
+ "homepage": "https://audiobookshelf.org",
+ "repo_url": "https://github.com/advplyr/audiobookshelf",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/67830747?v=4",
+ "icon_url": "https://github.com/advplyr.png?size=200",
+ "stars": 15194,
+ "forks": 1299,
+ "watchers": 75,
+ "open_issues": 1318,
+ "language": "JavaScript",
+ "license": "GPL-3.0",
+ "topics": [
+  "audiobook-manager",
+  "audiobooks",
+  "audiobookshelf",
+  "podcasts",
+  "self-hosted"
+ ],
+ "tags": [
+  "audiobook-manager",
+  "audiobooks",
+  "audiobookshelf",
+  "podcasts",
+  "self-hosted"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2021-08-17T22:00:40Z",
+ "updated_at": "2026-12-03T14:33:43Z",
+ "pushed_at": "2026-12-02T22:30:30Z",
+ "releases": [
+  {
+   "tag": "v2.1.5",
+   "name": "v2.1.5",
+   "published_at": "2022-09-05T21:15:54Z",
+   "created_at": "2022-09-05T21:08:55Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.5",
+   "body": "### Added - Podcast episode queue for audio player with auto-play next episode setting #603 - Podcast episodes batch mark as finished #941 - Podcast quick match ### Fixed - Open RSS feed not updating with changes #939 - User permissions for collection API routes and UI #951 - Book library search page tags shelf - Mobile app local listening session most recent media time by @ronaldheft in https://github.com/advplyr/audiobookshelf/pull/942 - Clearing selected episodes from podcast episode search modal (fixes #931) by @barrycarey in https://github.com/advplyr/audiobookshelf/pull/946 - Re-Scan item using context menu on library page #948 - Chapter page navigating away while playing chapter sample #945 - Decoding HTML entities when stripping to plain text (fixes #929) by @barrycarey in https://github.com/advplyr/audiobookshelf/pull/955 - Book library filter for \"No Series\" #956 - Refresh library after clearing issues (fixes #694) by @barrycarey in https://github.com/advplyr/audiobookshelf/pull/961 - Podcast episode sort order set by pubDate ### Changed - Scrollbar width and color for Firefox browsers #950 - Audiobook RSS feed track order reversed #952 - Lock scanner when a scan is runn…",
+   "assets": [
+    {
+     "name": "audiobookshelf-cli.exe",
+     "size": 41288997,
+     "downloads": 132,
+     "url": "https://github.com/advplyr/audiobookshelf/releases/download/v2.1.5/audiobookshelf-cli.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.4",
+   "name": "v2.1.4",
+   "published_at": "2022-08-21T01:09:59Z",
+   "created_at": "2022-08-21T01:06:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.4",
+   "body": "### Fixed - Crash when adding new podcast w/ auto-download #920 **Full Changelog**: https://github.com/advplyr/audiobookshelf/compare/v2.1.3...v2.1.4",
+   "assets": [
+    {
+     "name": "audiobookshelf-cli.exe",
+     "size": 41258251,
+     "downloads": 77,
+     "url": "https://github.com/advplyr/audiobookshelf/releases/download/v2.1.4/audiobookshelf-cli.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.3",
+   "name": "v2.1.3",
+   "published_at": "2022-08-20T22:19:18Z",
+   "created_at": "2022-08-20T22:13:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.3",
+   "body": "### Added - Schedule periodic library scans (new schedule tab in edit library modal) #655 - Set schedule for automatic backups #822 - Set schedule for new podcast episode checks (new schedule tab in edit podcast modal) - Multi-select podcast episodes and batch delete - Podcast auto-download setting for max episodes to keep #903 - Button to delete listening session in session view modal - Separate setting for setting alternative bookshelf view on home page - Sort library by published year #918 - API endpoint to get in-progress library items across all libraries (for mobile) ### Fixed - Audible match results incorrect runtime format #904 - Appbar UI for mobile screen size ### Changed - Use square covers server setting moved to library setting #387 - Book page shows subtitle underneath title and series above author #898 - OPF parser supports multiple authors/narrators (fixes parse issue) #907 - Backups now include author images from `/metadata/authors` #781 - Show cover image on match tab after selecting a match item #899 - Match tab for selected item now has a checkbox for select all/none - Podcast episode edit modal shows the audio file URL from the RSS feed **Full Changelog**: htt…",
+   "assets": [
+    {
+     "name": "audiobookshelf-cli.exe",
+     "size": 41258012,
+     "downloads": 30,
+     "url": "https://github.com/advplyr/audiobookshelf/releases/download/v2.1.3/audiobookshelf-cli.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "v2.1.2",
+   "published_at": "2022-08-06T22:48:03Z",
+   "created_at": "2022-08-06T22:44:57Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.2",
+   "body": "### Added - Podcast episode match tab - RSS feed icon over library item cover when feed is open #893 - Filter for open RSS feeds #893 - Duration & narrator on audible match results #886 - Image width x height shown under covers on covers tab #885 ### Fixed - Continue series shelf in reverse order - Overdrive chapter parser crash on invalid metadata #880 - Audiobook RSS feed episodes out of order because pubDate was the same #888 - Finished items showing yellow bar on library item page cover - Library stats page overflowing under side nav #896 ### Changed - Library item match tab runs search when opening tab #882 - Collections page shows total audiobook duration - Editing series on book sets focus to first available input #889 - Episode auto-downloader update max failed attempts to 24 (from 3) - New episodes scanned in from file system use filename without extension as title - Mobile screen size updates & cleanup **Full Changelog**: https://github.com/advplyr/audiobookshelf/compare/v2.1.1...v2.1.2",
+   "assets": [
+    {
+     "name": "audiobookshelf-cli.exe",
+     "size": 41220275,
+     "downloads": 78,
+     "url": "https://github.com/advplyr/audiobookshelf/releases/download/v2.1.2/audiobookshelf-cli.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "v2.1.1",
+   "published_at": "2022-07-30T23:48:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.1",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "v2.1.0",
+   "published_at": "2022-07-19T00:25:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.0",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.24",
+   "name": "v2.0.24",
+   "published_at": "2022-07-15T01:46:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.24",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.23",
+   "name": "v2.0.23",
+   "published_at": "2022-07-03T01:14:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.23",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.22",
+   "name": "v2.0.22",
+   "published_at": "2022-06-19T00:20:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.22",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.21",
+   "name": "v2.0.21",
+   "published_at": "2022-06-09T23:57:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.21",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.20",
+   "name": "v2.0.20",
+   "published_at": "2022-06-05T16:35:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.20",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.19",
+   "name": "v2.0.19",
+   "published_at": "2022-06-04T22:38:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.19",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.18",
+   "name": "v2.0.18",
+   "published_at": "2022-05-29T19:05:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.18",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.17",
+   "name": "v2.0.17",
+   "published_at": "2022-05-25T13:24:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.17",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.16",
+   "name": "v2.0.16",
+   "published_at": "2022-05-25T01:06:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.16",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.15",
+   "name": "v2.0.15",
+   "published_at": "2022-05-20T01:27:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.15",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.14",
+   "name": "v2.0.14",
+   "published_at": "2022-05-15T18:44:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.14",
+   "assets": [
+    "audiobookshelf-cli.exe"
+   ],
+   "platforms": [
+    "windows"
+   ],
+   "formats": [
+    "exe"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v2.0.13",
+   "name": "v2.0.13",
+   "published_at": "2022-05-12T00:35:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.13",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.12",
+   "name": "v2.0.12",
+   "published_at": "2022-05-10T01:20:33Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.12",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.11",
+   "name": "v2.0.11",
+   "published_at": "2022-05-06T00:21:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.11",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.10",
+   "name": "v2.0.10",
+   "published_at": "2022-05-04T01:14:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.10",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.9",
+   "name": "v2.0.9",
+   "published_at": "2022-05-03T00:29:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.9",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.8",
+   "name": "v2.0.8",
+   "published_at": "2022-04-30T19:14:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.8",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.7",
+   "name": "v2.0.7",
+   "published_at": "2022-04-29T18:58:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.7",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.4",
+   "name": "v2.0.4",
+   "published_at": "2022-04-29T00:59:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.4",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.3",
+   "name": "v2.0.3",
+   "published_at": "2022-04-25T00:55:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.3",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.2",
+   "name": "v2.0.2",
+   "published_at": "2022-04-24T01:13:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "v2.0.1",
+   "published_at": "2022-04-22T20:28:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.0.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.7.2",
+   "name": "v1.7.2",
+   "published_at": "2022-03-05T23:01:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v1.7.2",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  },
+  {
+   "tag": "v1.7.1",
+   "name": "v1.7.1",
+   "published_at": "2022-02-28T01:41:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/advplyr/audiobookshelf/releases/tag/v1.7.1",
+   "assets": [],
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0
+  }
+ ],
+ "releases_count": 30,
+ "first_release_at": "2022-02-28T01:41:23Z",
+ "assets_count": 17,
+ "total_downloads": 811,
+ "platforms": [
+  "windows"
+ ],
+ "formats": [
+  "exe"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "last_release_at": "2022-09-05T21:15:54Z",
+ "latest_release": {
+  "tag": "v2.1.5",
+  "name": "v2.1.5",
+  "published_at": "2022-09-05T21:15:54Z",
+  "prerelease": false,
+  "url": "https://github.com/advplyr/audiobookshelf/releases/tag/v2.1.5",
+  "assets": [
+   {
+    "name": "audiobookshelf-cli.exe",
+    "size": 41288997,
+    "downloads": 132,
+    "url": "https://github.com/advplyr/audiobookshelf/releases/download/v2.1.5/audiobookshelf-cli.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ }
+}

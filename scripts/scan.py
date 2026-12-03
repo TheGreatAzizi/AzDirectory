@@ -6,6 +6,7 @@ Examples
     python scripts/scan.py                       # incremental scan
     python scripts/scan.py --no-discovery        # only re-scan the seed list
     python scripts/scan.py --max-repos 50        # quick local run
+    python scripts/scan.py --repos owner/name    # one specific repository
     GITHUB_TOKEN=ghp_xxx python scripts/scan.py  # 5000 requests/hour instead of 60
 """
 
@@ -45,6 +46,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--no-cache", action="store_true", help="ignore the local HTTP cache")
     parser.add_argument("--cache-ttl", type=int, default=21600, help="cache lifetime in seconds")
+    parser.add_argument(
+        "--repos",
+        default="",
+        help="scan exactly these repositories (comma separated 'owner/name'), ignoring discovery and the rescan window",
+    )
     parser.add_argument("--quiet", action="store_true", help="less output")
     return parser.parse_args(argv)
 
@@ -62,6 +68,7 @@ def main(argv: list[str] | None = None) -> int:
         discover=not args.no_discovery,
         discovery_group=args.discovery_group,
         discovery_ids=args.discovery_ids,
+        repos=[name for name in (args.repos or "").split(",") if name.strip()],
         verbose=not args.quiet,
     )
 

@@ -42,10 +42,21 @@ STRONG_KINDS = {
 #: Number of releases kept in the full record.
 MAX_RELEASES = 30
 
+#: How many releases older than the newest one that ships a file are still
+#: kept in the full record.  A project such as ``jellyfin/jellyfin`` stopped
+#: attaching files six years ago but publishes one empty maintenance tag after
+#: another: keeping the newest 30 *releases* would then drop the last release
+#: that actually carried a download and lose the project completely.  The
+#: stored window therefore starts at the newest release with files and runs
+#: for this many entries.
+MAX_RELEASES_BEYOND_LATEST = 29
+
 #: The newest releases keep the full asset metadata (platform, architecture,
 #: kind, download link and counter).  Older releases keep only the file names
 #: plus a release level platform/format summary - the download link of an old
-#: file is always ``<release url>/download/<tag>/<file name>``.
+#: file is always ``<release url>/download/<tag>/<file name>``.  Only releases
+#: that carry files are counted: empty maintenance tags must not consume the
+#: budget, otherwise the release the download matrix points at ends up trimmed.
 FULL_ASSET_RELEASES = 3
 
 #: Number of releases shown on the compact catalog entry.
@@ -178,9 +189,26 @@ def build_app_record(
         classified = classify_release(release, context=full_name)
         classified_releases.append(classified)
 
-    # Keep the newest releases only.
+    # Keep the newest releases only - but count from the newest release that
+    # actually ships a file.  A repository that replaced its downloads with
+    # empty maintenance tags (jellyfin, audiobookshelf, ...) still publishes
+    # real software further down its history, and dropping it because the
+    # newest 30 tags hold no file would lose the project entirely.
     classified_releases.sort(key=lambda item: item.get("published_at") or "", reverse=True)
-    classified_releases = classified_releases[:MAX_RELEASES]
+    newest_with_files = next(
+        (
+            index for index, release in enumerate(classified_releases)
+            if any(asset.get("is_binary") for asset in release.get("assets", []))
+        ),
+        None,
+    )
+    if newest_with_files is None:
+        # Nothing downloadable anywhere in the fetched window.
+        return None
+    window_end = min(
+        newest_with_files + MAX_RELEASES_BEYOND_LATEST + 1, len(classified_releases),
+    )
+    classified_releases = classified_releases[newest_with_files:window_end]
 
     platforms: set[str] = set()
     formats: set[str] = set()
@@ -292,10 +320,17 @@ def build_app_record(
         }
 
     # Older releases are trimmed down to the file names and a release level
-    # platform/format summary.
+    # platform/format summary.  Only releases that carry a file spend one of
+    # the FULL_ASSET_RELEASES slots: the newest release is always kept in full,
+    # because that is the one the download matrix and the release feed point
+    # at, and an empty tag in between must not push it out.
     trimmed: list[dict[str, Any]] = []
+    full_slots = FULL_ASSET_RELEASES
     for index, release in enumerate(classified_releases):
-        if index < FULL_ASSET_RELEASES:
+        carries_files = any(a.get("is_binary") for a in release.get("assets", []))
+        if index == 0 or (carries_files and full_slots > 0):
+            if index != 0:
+                full_slots -= 1
             summary = dict(release)
             summary["platforms"] = sorted(
                 {p for a in release["assets"] if a.get("is_binary") for p in a.get("platforms", [])}

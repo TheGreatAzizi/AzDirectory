@@ -31,7 +31,7 @@ from typing import Any, Iterable
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
-from .classify import ARCH_LABELS, KIND_LABELS, PLATFORM_LABELS, format_label
+from .classify import ARCH_LABELS, KIND_LABELS, PLATFORM_LABELS, classify_asset, format_label
 from .config import (
     APPS_DATA_DIR,
     CATALOG_FILE,
@@ -52,6 +52,31 @@ from .config import (
 from .util import clip, human_size, iso_now, load_yaml, normalize_url, read_json, write_json, write_text
 
 PLATFORM_ORDER = ["windows", "linux", "macos", "android", "ios", "bsd", "java", "web", "source"]
+
+
+def asset_download_url(release: dict[str, Any], file_name: str) -> str:
+    """Download URL of a file that was trimmed down to its name.
+
+    GitHub serves a release asset at
+    ``<repository>/releases/download/<tag>/<file name>``.  The file name is
+    percent-encoded because asset names regularly contain spaces, ``+`` and
+    ``#``.  The ``repo_url`` of the record is the reliable base: the ``url`` of
+    a release points at ``/releases/tag/<tag>``, which is not the download
+    path.
+    """
+    tag = release.get("tag", "")
+    repo_url = (release.get("repo_url") or "").rstrip("/")
+    if not repo_url:
+        url = (release.get("url") or "").rstrip("/")
+        # "<repo>/releases/tag/<tag>" -> "<repo>/releases"
+        if "/tag/" in url:
+            repo_url = url.split("/tag/", 1)[0]
+        else:
+            repo_url = url
+    if not repo_url:
+        return ""
+    return f"{repo_url}/releases/download/{quote(tag, safe='')}/{quote(file_name, safe='')}"
+
 
 PLATFORM_BLURB = {
     "windows": "Everything that ships as an .exe, .msi, .msix or .appx installer.",
@@ -396,7 +421,12 @@ def asset_row(asset: dict[str, Any]) -> str:
     arches = ", ".join(ARCH_LABELS.get(a, a) for a in asset.get("arches", []))
     size = human_size(asset.get("size"))
     downloads = asset.get("downloads", 0)
-    download_text = f"{downloads:,} downloads" if downloads else "no downloads yet"
+    # A trimmed release never stored its counters, so "0" must not be printed
+    # as "no downloads yet".
+    download_text = (
+        "not counted" if downloads is None
+        else f"{downloads:,} downloads" if downloads else "no downloads yet"
+    )
     url = asset.get("url", "")
     name = asset.get("name", "")
     return f"""      <tr>
@@ -404,7 +434,7 @@ def asset_row(asset: dict[str, Any]) -> str:
         <td>{platforms}</td>
         <td>{esc(arches) or '-'}</td>
         <td class="num">{esc(size)}</td>
-        <td class="num">{downloads:,}</td>
+        <td class="num">{esc(download_text)}</td>
         <td class="asset-actions"><a class="btn btn-small" href="{esc(url)}" rel="noopener" target="_blank" download>Download</a><button class="btn btn-small btn-ghost copy-btn" type="button" data-copy="{esc(url)}" aria-label="Copy download link">Copy</button></td>
       </tr>"""
 
@@ -473,16 +503,41 @@ def render_app_page(
     archived_html = '<span class="badge badge-archived">archived</span>' if record.get("archived") else ""
 
     # --- download matrix -------------------------------------------------- #
+    # The newest release keeps the full asset metadata, but a release that was
+    # trimmed to file names still has everything a download link needs: the
+    # repository URL plus the tag and the file name give
+    # ``<repository>/releases/download/<tag>/<file name>``, and the classifier
+    # tells us which platform, architecture and format that name implies.
     matrix_rows: list[str] = []
     latest_assets = latest.get("assets", [])
+    latest = dict(latest)
+    latest["repo_url"] = record.get("repo_url", "")
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for asset in latest_assets:
-        if not isinstance(asset, dict) or not asset.get("is_binary"):
-            continue
-        for platform in asset.get("platforms", []) or ["other"]:
-            grouped[platform].append(asset)
+        if isinstance(asset, dict):
+            if not asset.get("is_binary"):
+                continue
+            resolved = asset
+        else:
+            info = classify_asset(str(asset), context=record.get("id", ""))
+            if not info.is_binary:
+                continue
+            resolved = {
+                "format": info.format,
+                "platforms": info.platforms,
+                "arches": info.arches,
+                "url": asset_download_url(latest, str(asset)),
+                "trimmed": True,
+            }
+        for platform in resolved.get("platforms") or ["other"]:
+            grouped[platform].append(resolved)
 
-    for platform in PLATFORM_ORDER:
+    # Every platform that has a file gets a row, in the canonical order and
+    # with anything unexpected (portable builds, "solaris") after it.
+    platform_order = PLATFORM_ORDER + [
+        value for value in grouped if value not in PLATFORM_ORDER
+    ]
+    for platform in platform_order:
         assets = grouped.get(platform)
         if not assets:
             continue
@@ -491,10 +546,12 @@ def render_app_page(
             arch = asset.get("arches") or []
             arch_label = ", ".join(ARCH_LABELS.get(a, a) for a in arch)
             suffix = f" · {esc(arch_label)}" if arch_label else ""
+            size = human_size(asset.get("size")) if not asset.get("trimmed") else ""
             links.append(
                 f'<li><a href="{esc(asset.get("url", ""))}" rel="noopener" target="_blank" download>'
                 f'{esc(format_label(asset.get("format", "")))}{suffix}</a>'
-                f'<span class="muted small"> · {esc(human_size(asset.get("size")))}</span></li>'
+                + (f'<span class="muted small"> · {esc(size)}</span>' if size else "") +
+                "</li>"
             )
         matrix_rows.append(
             f"""      <tr>
@@ -553,9 +610,24 @@ def render_app_page(
     # --- assets of the latest release ------------------------------------- #
     asset_rows: list[str] = []
     for asset in latest.get("assets", []):
-        if not isinstance(asset, dict) or not asset.get("is_binary"):
+        if isinstance(asset, dict):
+            if asset.get("is_binary"):
+                asset_rows.append(asset_row(asset))
             continue
-        asset_rows.append(asset_row(asset))
+        info = classify_asset(str(asset), context=record.get("id", ""))
+        if not info.is_binary:
+            continue
+        asset_rows.append(
+            asset_row({
+                "name": str(asset),
+                "format": info.format,
+                "platforms": info.platforms,
+                "arches": info.arches,
+                "kind": info.kind,
+                "url": asset_download_url(latest, str(asset)),
+                "downloads": None,
+            })
+        )
     asset_table = (
         "\n".join(asset_rows)
         if asset_rows
@@ -788,8 +860,11 @@ def render_listing_page(
 def build_release_feed(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """The newest release of every application, newest first.
 
-    Only binary assets count: a tag without a downloadable file is not a
-    release a visitor can use.
+    Only releases with a downloadable file count.  A release that was trimmed
+    down to its file names still counts: the classifier recovers platform and
+    format from the name, and the download link follows from the release URL,
+    so an application is not dropped from the feed just because its record was
+    compacted.
     """
     items: list[dict[str, Any]] = []
     for record in records:
@@ -798,7 +873,11 @@ def build_release_feed(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
             asset for asset in latest.get("assets", [])
             if isinstance(asset, dict) and asset.get("is_binary")
         ]
-        if not assets:
+        trimmed = [
+            name for name in latest.get("assets", [])
+            if not isinstance(name, dict)
+        ]
+        if not assets and not trimmed:
             continue
         platforms: list[str] = []
         formats: list[str] = []
@@ -809,6 +888,17 @@ def build_release_feed(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
             file_format = asset.get("format", "")
             if file_format and file_format not in formats:
                 formats.append(file_format)
+        for name in trimmed:
+            info = classify_asset(str(name), context=record.get("id", ""))
+            if not info.is_binary:
+                continue
+            for platform in info.platforms:
+                if platform not in platforms:
+                    platforms.append(platform)
+            if info.format and info.format not in formats:
+                formats.append(info.format)
+        if not platforms and not formats:
+            continue
         platforms.sort(key=lambda p: PLATFORM_ORDER.index(p) if p in PLATFORM_ORDER else 99)
         items.append({
             "slug": record["slug"],

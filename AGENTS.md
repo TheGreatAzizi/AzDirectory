@@ -36,6 +36,7 @@ site/                       the generated website (NOT committed)
 ```bash
 python tests/test_classify.py     # classifier tests, no dependencies
 python tests/test_categories.py   # category inference tests
+python tests/test_records.py     # release window, trimming, release feed
 python scripts/validate.py        # validate data/
 python scripts/scan.py --help      # scan GitHub Releases
 python scripts/build_site.py --serve --open

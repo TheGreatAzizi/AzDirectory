@@ -272,8 +272,9 @@ lets the site rebuild immediately instead of waiting for the six-hour schedule.
 ## Testing and data quality
 
 ```bash
-python tests/test_classify.py     # 52+ asset classification cases
+python tests/test_classify.py     # 52 asset classification cases
 python tests/test_categories.py   # category inference and precedence
+python tests/test_records.py     # release window, trimming, release feed
 python scripts/validate.py        # data/ integrity, duplicates, broken links
 python scripts/build_site.py      # full render, must exit 0
 ```
@@ -281,6 +282,14 @@ python scripts/build_site.py      # full render, must exit 0
 Every workflow runs these on every push, so a broken classifier or a
 malformed record cannot reach the website. The generated site scores 100/100/100
 on Lighthouse for accessibility, best practices and SEO on the indexed pages.
+
+If a project is missing, ask the scanner directly - it reports the reason
+instead of guessing:
+
+```bash
+python scripts/scan.py --repos owner/name          # one repository, verbose
+python scripts/scan.py --repos owner/a,owner/b     # a few at once
+```
 
 ---
 

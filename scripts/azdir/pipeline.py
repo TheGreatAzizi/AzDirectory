@@ -55,6 +55,10 @@ class ScanOptions:
     rescan_hours: int = 24
     include_prereleases: bool = True
     discover: bool = True
+    #: Scan exactly these ``owner/name`` repositories, ignoring the discovery
+    #: step, the state file and the rescan age.  A maintainer uses this to
+    #: check why one specific project is (not) on the site.
+    repos: list[str] = field(default_factory=list)
     verbose: bool = True
 
 
@@ -283,17 +287,29 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
         if is_due(entry):
             worklist.append((repo, entry.get("source", "discovery")))
 
-    # Prioritise seeds, then never-rescanned repositories.  Operating-system
-    # seeds come first inside the seeds: the OS hunt workflow has a small
-    # repository budget, and it should spend it on distributions rather than
-    # on candidates that have already been rejected once.
-    def priority(repo: str) -> int:
-        seed = seeds.get(repo, {})
-        if seed.get("category") == "operating-systems":
-            return 0
-        return 1
+    # An explicit ``--repos`` list replaces the work list completely: no
+    # discovery, no rescan window, no "already on the site" shortcut.  It is
+    # the tool for "why is this project missing?".
+    forced = [name.strip().lower() for name in options.repos if name.strip()]
+    if forced:
+        unique: list[str] = []
+        for repo in forced:
+            if repo not in unique:
+                unique.append(repo)
+        worklist = [(repo, "forced") for repo in unique]
+        log(options, f"scanning {len(worklist)} requested repositories ...")
+    else:
+        # Prioritise seeds, then never-rescanned repositories.  Operating-system
+        # seeds come first inside the seeds: the OS hunt workflow has a small
+        # repository budget, and it should spend it on distributions rather than
+        # on candidates that have already been rejected once.
+        def priority(repo: str) -> int:
+            seed = seeds.get(repo, {})
+            if seed.get("category") == "operating-systems":
+                return 0
+            return 1
 
-    worklist.sort(key=lambda item: (item[1] != "seed", priority(item[0]), item[0]))
+        worklist.sort(key=lambda item: (item[1] != "seed", priority(item[0]), item[0]))
 
     if len(worklist) > options.max_repos:
         log(options, f"work list truncated to {options.max_repos} repositories ({len(worklist)} candidates)")
