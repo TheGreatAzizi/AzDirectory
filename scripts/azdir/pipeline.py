@@ -33,6 +33,11 @@ from .config import (
     STATS_FILE,
 )
 from .github import GitHubClient, GitHubError, RateLimitError
+
+#: How often a repository that was scanned and *not* catalogued is looked at
+#: again.  The normal ``rescan_hours`` window keeps the catalogue fresh; this
+#: much longer one stops rejected candidates from eating the weekly budget.
+REJECTED_RESCAN_HOURS = 24 * 30
 from .util import clip, iso_now, load_yaml, read_json, utcnow, write_json
 
 
@@ -49,6 +54,13 @@ class ScanOptions:
     #: Only run these discovery ids (comma separated).  Empty means "every
     #: query".  Both filters are used together when both are set.
     discovery_ids: str = ""
+    #: Walk *every* discovery query of every group in this run instead of the
+    #: weekly single-query round-robin.  That is the "grow the catalogue now"
+    #: switch: the regular run only ever visits one query, so it can only ever
+    #: add a handful of candidates at a time.
+    discovery_all: bool = False
+    #: Report what would change and leave ``data/`` and the state file alone.
+    dry_run: bool = False
     max_repos: int = 500
     max_seconds: int = 2400
     discovery_per_query: int = 100
@@ -71,6 +83,12 @@ class ScanReport:
     skipped: int = 0
     errors: int = 0
     discovered: int = 0
+    apps: int = 0
+    releases: int = 0
+    assets: int = 0
+    duration: float = 0.0
+    summary: dict[str, Any] = field(default_factory=dict)
+    messages: list[str] = field(default_factory=list)
     releases: int = 0
     assets: int = 0
     apps: int = 0
@@ -219,7 +237,7 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
         # A focused run (``--discovery-group os``) walks every selected query
         # so one manual run covers the whole theme; the regular scan keeps its
         # round-robin behaviour of one query per run.
-        focused = bool(options.discovery_group or options.discovery_ids)
+        focused = bool(options.discovery_group or options.discovery_ids or options.discovery_all)
         order = list(range(len(queries)))
         if not focused:
             order = [cursor]
@@ -270,6 +288,18 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
         last = float(entry.get("scanned_at") or 0)
         return (now - last) > options.rescan_hours * 3600
 
+    def rejected_grace_passed(entry: dict[str, Any]) -> bool:
+        """A repository that was checked and dropped is looked at again only
+        once every ``REJECTED_RESCAN_HOURS``.
+
+        Without this the weekly budget is spent on the few hundred projects
+        that were visited once and never published a downloadable file - they
+        are checked again and again, while repositories that were never visited
+        at all wait behind them in the queue.
+        """
+        last = float(entry.get("scanned_at") or 0)
+        return (now - last) > REJECTED_RESCAN_HOURS * 3600
+
     worklist: list[tuple[str, str]] = []  # (repo, source)
     for repo in sorted(seeds):
         if repo.lower() in existing:
@@ -284,7 +314,9 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
             continue
         if repo.lower() in existing:
             continue                      # already on the site - ignore
-        if is_due(entry):
+        if entry.get("in_catalog"):
+            continue                      # catalogued somewhere else already
+        if is_due(entry) and (entry.get("has_releases") or rejected_grace_passed(entry)):
             worklist.append((repo, entry.get("source", "discovery")))
 
     # An explicit ``--repos`` list replaces the work list completely: no
@@ -434,6 +466,16 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
     records = list(deduplicated.values())
     records.sort(key=lambda item: (-item.get("stars", 0), item.get("id", "").lower()))
 
+    # A dry run reports what would change and leaves data/ untouched, so the
+    # workflow input of the same name does what it promises.
+    if options.dry_run:
+        log(options, f"dry run: {len(records)} applications would be written, "
+                     f"{report.added} of them new")
+        report.apps = len(records)
+        report.duration = time.time() - started
+        report.summary = catalogue_summary(records)
+        return report
+
     # Remove stale files.
     keep = {data_file_name(record["id"]) for record in records}
     for path in sorted(apps_dir.glob("*.json")):
@@ -468,7 +510,27 @@ def run_scan(client: GitHubClient, options: ScanOptions) -> ScanReport:
 
     report.apps = len(records)
     report.duration = time.time() - started
+    report.summary = catalogue_summary(records)
     return report
+
+
+def catalogue_summary(records: list[dict[str, Any]]) -> dict[str, Any]:
+    """Counts the scanner prints at the end of a run."""
+
+    def grouped(key: str) -> dict[str, int]:
+        values: dict[str, int] = {}
+        for record in records:
+            for value in record.get(key) or []:
+                values[value] = values.get(value, 0) + 1
+        return dict(sorted(values.items()))
+
+    return {
+        "apps": len(records),
+        "platforms": grouped("platforms"),
+        "formats": grouped("formats"),
+        "categories": grouped("category"),
+        "stats": build_stats(records),
+    }
 
 
 def build_stats(records: list[dict[str, Any]]) -> dict[str, Any]:

@@ -242,12 +242,20 @@ Useful scanner flags:
 
 ```bash
 python scripts/scan.py --no-discovery          # only re-scan the seed list
+python scripts/scan.py --discovery-all         # walk every discovery query in one run
 python scripts/scan.py --max-repos 500         # repositories per run
 python scripts/scan.py --max-seconds 2400      # time budget of the run
 python scripts/scan.py --rescan-hours 6        # refresh a repo after 6 hours
 python scripts/scan.py --dry-run               # report, do not write
 python scripts/scan.py --discovery-group os    # run one discovery group
+python scripts/scan.py --repos owner/name      # scan exactly this repository
 ```
+
+Every scheduled run visits **one** discovery query - the position is remembered
+in `data/state/discovery.json`, so the whole list is covered one query at a
+time. `--discovery-all` walks all 62 queries of every group in a single run,
+which is the switch to use when you want the catalogue to grow quickly rather
+than gradually.
 
 `python -m http.server` inside `site/` serves the generated website just as
 well. Relative paths are used everywhere, so the site also works from `file://`.

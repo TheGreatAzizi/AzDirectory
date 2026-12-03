@@ -5,6 +5,7 @@ Examples
 --------
     python scripts/scan.py                       # incremental scan
     python scripts/scan.py --no-discovery        # only re-scan the seed list
+    python scripts/scan.py --discovery-all      # walk every discovery query in one run
     python scripts/scan.py --max-repos 50        # quick local run
     python scripts/scan.py --repos owner/name    # one specific repository
     GITHUB_TOKEN=ghp_xxx python scripts/scan.py  # 5000 requests/hour instead of 60
@@ -44,7 +45,17 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default="",
         help="run only these discovery ids (comma separated, e.g. 'topic-iso,topic-livecd')",
     )
+    parser.add_argument(
+        "--discovery-all",
+        action="store_true",
+        help="walk every discovery query of every group in one run (the weekly run visits only one), so many new repositories are found at once",
+    )
     parser.add_argument("--no-cache", action="store_true", help="ignore the local HTTP cache")
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="report what would change, do not write data/ or the state file",
+    )
     parser.add_argument("--cache-ttl", type=int, default=21600, help="cache lifetime in seconds")
     parser.add_argument(
         "--repos",
@@ -68,6 +79,8 @@ def main(argv: list[str] | None = None) -> int:
         discover=not args.no_discovery,
         discovery_group=args.discovery_group,
         discovery_ids=args.discovery_ids,
+        discovery_all=args.discovery_all,
+        dry_run=args.dry_run,
         repos=[name for name in (args.repos or "").split(",") if name.strip()],
         verbose=not args.quiet,
     )
