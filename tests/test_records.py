@@ -19,7 +19,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from azdir.catalog import FULL_ASSET_RELEASES, MAX_RELEASES_BEYOND_LATEST, build_app_record  # noqa: E402
+from azdir.catalog import (  # noqa: E402
+    FULL_ASSET_RELEASES,
+    MAX_RELEASES_BEYOND_LATEST,
+    SLIM_FIELDS,
+    build_app_record,
+)
 from azdir.render import build_release_feed  # noqa: E402
 
 
@@ -122,10 +127,45 @@ def test_the_release_feed_skips_releases_without_files() -> None:
     assert build_release_feed([record]) == []
 
 
+def test_the_slim_record_keeps_only_what_the_site_reads() -> None:
+    """The slim catalogue must stay lean, and stay usable for every filter."""
+    from azdir.catalog import slim_record
+
+    record = build_app_record(
+        REPO,
+        [release("v1", 1, [asset("app_1_amd64.deb")])],
+    )
+    assert record is not None
+    slim = slim_record(record)
+    assert set(slim) == set(SLIM_FIELDS), sorted(set(slim) ^ set(SLIM_FIELDS))
+    # Nothing the browser UI or the CSV export reads may be missing.
+    for field in ("slug", "name", "description", "category", "platforms", "formats",
+                  "arches", "stars", "language", "license", "tags", "repo_url",
+                  "archived", "total_downloads", "last_release_at"):
+        assert field in slim, field
+
+
+def test_apps_json_points_at_the_real_record_file() -> None:
+    """``data/apps.json`` maps a slug to a file that actually exists."""
+    from azdir.catalog import data_file_name
+
+    record = build_app_record(
+        {"full_name": "Acme/App", "name": "app", "owner": {"login": "acme"}, "description": "Debian package"},
+        [release("v1", 1, [asset("app_1_amd64.deb")])],
+    )
+    assert record is not None
+    # The pretty slug and the file name of the record differ, so the mapping
+    # has to go through data_file_name - never through the slug.
+    assert data_file_name(record["id"]) == "acme__app.json"
+    assert data_file_name(record["id"]) != f'{record["slug"]}.json'
+
+
 if __name__ == "__main__":
     test_empty_tags_do_not_consume_the_full_asset_budget()
     test_the_stored_window_starts_at_the_newest_release_with_files()
     test_a_repository_without_any_download_is_dropped()
     test_the_release_feed_includes_trimmed_releases()
     test_the_release_feed_skips_releases_without_files()
+    test_the_slim_record_keeps_only_what_the_site_reads()
+    test_apps_json_points_at_the_real_record_file()
     print("ok - all record tests passed")

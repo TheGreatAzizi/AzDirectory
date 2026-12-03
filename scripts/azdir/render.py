@@ -31,7 +31,7 @@ from typing import Any, Iterable
 from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
-from .catalog import CATEGORY_DEFINITIONS, slim_record
+from .catalog import CATEGORY_DEFINITIONS, data_file_name, slim_record
 from .classify import ARCH_LABELS, KIND_LABELS, PLATFORM_LABELS, classify_asset, format_label
 from .config import (
     APPS_DATA_DIR,
@@ -1274,9 +1274,14 @@ def build_site(
 
     slim = [slim_record(record) for record in catalog]
     write_json(target_data / "catalog.slim.json", slim)
+    # The record file is named after the repository (owner__repo), not after the
+    # pretty slug of the application page, so the mapping has to be built from
+    # the same helper the writer uses - otherwise apps.json points at files
+    # that do not exist.
     write_json(target_data / "apps.json", [
         {"slug": item.get("slug", ""), "name": item.get("name", ""),
-         "repository": item.get("id", ""), "record": f"data/apps/{item['slug']}.json"}
+         "repository": item.get("id", ""),
+         "record": f"data/apps/{data_file_name(str(item.get('id', '')))}"}
         for item in sorted(catalog, key=lambda entry: str(entry.get("slug", "")))
     ])
 
