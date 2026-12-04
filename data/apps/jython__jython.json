@@ -1,0 +1,330 @@
+{
+ "slug": "jython-jython",
+ "id": "jython/jython",
+ "name": "jython",
+ "repo_name": "jython",
+ "owner": "jython",
+ "description": "Python for the Java Platform",
+ "homepage": "https://www.jython.org",
+ "repo_url": "https://github.com/jython/jython",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/10533356?v=4",
+ "icon_url": "https://github.com/jython.png?size=200",
+ "stars": 1552,
+ "forks": 238,
+ "watchers": 45,
+ "open_issues": 110,
+ "language": "Python",
+ "license": "",
+ "topics": [],
+ "tags": [],
+ "category": "other",
+ "archived": false,
+ "created_at": "2020-07-25T16:17:43Z",
+ "updated_at": "2026-12-01T15:19:02Z",
+ "pushed_at": "2026-12-01T20:57:50Z",
+ "releases_count": 5,
+ "assets_count": 12,
+ "total_downloads": 23955,
+ "platforms": [
+  "java"
+ ],
+ "formats": [
+  "jar"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "java": [
+   "jar"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v2.7.5",
+  "name": "Jython v2.7.5",
+  "published_at": "2026-11-30T23:13:00Z",
+  "prerelease": false,
+  "url": "https://github.com/jython/jython/releases/tag/v2.7.5",
+  "assets": [
+   {
+    "name": "jython-installer-2.7.5.jar",
+    "size": 100268828,
+    "downloads": 528,
+    "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-installer-2.7.5.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jython-standalone-2.7.5-javadoc.jar",
+    "size": 3669979,
+    "downloads": 25,
+    "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-standalone-2.7.5-javadoc.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "jython-standalone-2.7.5.jar",
+    "size": 53062888,
+    "downloads": 640,
+    "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-standalone-2.7.5.jar",
+    "kind": "executable",
+    "format": "jar",
+    "platforms": [
+     "java"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-09-26T16:57:12Z",
+ "last_release_at": "2026-11-30T23:13:00Z",
+ "releases": [
+  {
+   "tag": "v2.7.5",
+   "name": "Jython v2.7.5",
+   "published_at": "2026-11-30T23:13:00Z",
+   "created_at": "2026-11-30T10:33:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jython/jython/releases/tag/v2.7.5",
+   "body": "## What's Changed * Java 25 is supported when running Jython built for its lowest supported Java bytecode level. The launchers add the Java 25 native-access options needed by Jython's native dependencies, and so must some tests. Related fixes include locale expectations, float repr accuracy, skipping SecurityManager tests, and other test improvements. * Windows code page 65001 detection and support as UTF-8. * Servlet support is updated to use the jakarta namespace. As part of this change, the classes org.python.util.PyServlet, org.python.util.PyFilter and org.python.util.PyServletInitializer have been relocated to a new package org.python.servlet. Users should double-check that this change is adjusted in their config if necessary. The relocation allows adding the old classes (with javax.servlet imports) to the classpath on top of jython.jar without name conflict. In many cases this should suffice to retain workability of a legacy setup if needed. * Upgrade of jffi to 1.3.15 eliminates the need for sun.misc.Unsafe, which is deprecated for removal in Java 26. See https://github.com/jnr/jffi/issues/165 * zxJDBC has been modernised. Related optional tests (`Lib/test/zxjdbc`) now pass…",
+   "assets": [
+    {
+     "name": "jython-installer-2.7.5.jar",
+     "size": 100268828,
+     "downloads": 528,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-installer-2.7.5.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.5-javadoc.jar",
+     "size": 3669979,
+     "downloads": 25,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-standalone-2.7.5-javadoc.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.5.jar",
+     "size": 53062888,
+     "downloads": 640,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5/jython-standalone-2.7.5.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.7.5rc2",
+   "name": "Jython v2.7.5rc2",
+   "published_at": "2026-11-21T08:00:25Z",
+   "created_at": "2026-11-16T22:23:23Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jython/jython/releases/tag/v2.7.5rc2",
+   "body": "The project code is the same as in v2.7.5rc1, but Netty and Guava dependencies have been updated.",
+   "assets": [
+    {
+     "name": "jython-installer-2.7.5rc2.jar",
+     "size": 100270410,
+     "downloads": 288,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5rc2/jython-installer-2.7.5rc2.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.5rc2.jar",
+     "size": 53063566,
+     "downloads": 764,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5rc2/jython-standalone-2.7.5rc2.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.7.5rc1",
+   "name": "Jython v2.7.5rc1",
+   "published_at": "2026-11-07T10:41:21Z",
+   "created_at": "2026-11-02T11:48:30Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/jython/jython/releases/tag/v2.7.5rc1",
+   "body": "## What's Changed Only the name: functionally this is the same as v2.7.5b1 **Changelog**: https://github.com/jython/jython/compare/v2.7.5b1...v2.7.5rc1",
+   "assets": [
+    {
+     "name": "jython-installer-2.7.5rc1.jar",
+     "size": 100215591,
+     "downloads": 415,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5rc1/jython-installer-2.7.5rc1.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.5rc1-javadoc.jar",
+     "size": 3669726,
+     "downloads": 8,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5rc1/jython-standalone-2.7.5rc1-javadoc.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.5rc1.jar",
+     "size": 53034803,
+     "downloads": 950,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.5rc1/jython-standalone-2.7.5rc1.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 3
+  },
+  {
+   "tag": "v2.7.4",
+   "name": "Jython v2.7.4",
+   "published_at": "2026-09-28T14:27:37Z",
+   "created_at": "2024-08-18T08:57:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/jython/jython/releases/tag/v2.7.4",
+   "body": "The project is using GitHub Releases experimentally for JARs that may be used other than at build time. This provides an alternative download location to Sonatype infrastructure. We are doing this *retrospectively* for selected final releases and current betas: the date of the release at GitHub is not the date of the version (18 August 2024). New Features in v2.7.4 - When building a modular application or library, the jython-slim JAR may be placed on the *module* path [GH-325]. It will export its usual packages in an automatic module org.python.jython2. Application build tools that create a run script will generally add the dependencies of Jython to the module path automatically. The developer may have to add (via the build script) --add-modules ALL-MODULE-PATH to the java command to ensure that these dependencies are resolved. - The jython-standalone JAR (module org.python.jython2.standalone) may also be used. Many shaded (and some unshaded) dependencies are then duplicated in its module, which can be a problem. It may be necessary to --add-modules ALL-DEFAULT to ensure JDK classes are resolved. See https://github.com/jython/jython/blob/v2.7.4/NEWS for bugs fixed.",
+   "assets": [
+    {
+     "name": "jython-installer-2.7.4.jar",
+     "size": 95341227,
+     "downloads": 7091,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.4/jython-installer-2.7.4.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "jython-standalone-2.7.4.jar",
+     "size": 50453449,
+     "downloads": 10163,
+     "url": "https://github.com/jython/jython/releases/download/v2.7.4/jython-standalone-2.7.4.jar",
+     "kind": "executable",
+     "format": "jar",
+     "platforms": [
+      "java"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2.7.5b1",
+   "name": "Jython v2.7.5b1",
+   "published_at": "2026-09-26T16:57:12Z",
+   "prerelease": true,
+   "html_url": "https://github.com/jython/jython/releases/tag/v2.7.5b1",
+   "platforms": [
+    "java"
+   ],
+   "formats": [
+    "jar"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "jython-installer-2.7.5b1.jar",
+    "jython-standalone-2.7.5b1.jar"
+   ]
+  }
+ ]
+}
