@@ -1,0 +1,747 @@
+{
+ "slug": "chaitin-safeline",
+ "id": "chaitin/SafeLine",
+ "name": "SafeLine",
+ "repo_name": "SafeLine",
+ "owner": "chaitin",
+ "description": "SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits.",
+ "homepage": "https://ly.cyberserval.tech/d4HFBvC",
+ "repo_url": "https://github.com/chaitin/SafeLine",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/7302766?v=4",
+ "icon_url": "https://github.com/chaitin.png?size=200",
+ "stars": 23551,
+ "forks": 1642,
+ "watchers": 111,
+ "open_issues": 52,
+ "language": "Go",
+ "license": "GPL-3.0",
+ "topics": [
+  "api-gateway",
+  "application-security",
+  "appsec",
+  "blueteam",
+  "bruteforce",
+  "captcha",
+  "cve",
+  "cybersecurity",
+  "firewall",
+  "hackers",
+  "http-flood",
+  "security",
+  "self-hosted",
+  "sql-injection",
+  "vulnerability",
+  "waf",
+  "web-application-firewall",
+  "web-security",
+  "websecurity",
+  "xss"
+ ],
+ "tags": [
+  "api-gateway",
+  "application-security",
+  "appsec",
+  "blueteam",
+  "bruteforce",
+  "captcha",
+  "cve",
+  "cybersecurity",
+  "firewall",
+  "hackers",
+  "http-flood",
+  "security",
+  "self-hosted",
+  "sql-injection",
+  "vulnerability",
+  "waf",
+  "web-application-firewall",
+  "web-security",
+  "websecurity",
+  "xss"
+ ],
+ "category": "internet",
+ "archived": false,
+ "created_at": "2023-04-12T11:30:14Z",
+ "updated_at": "2026-12-07T00:58:37Z",
+ "pushed_at": "2026-11-23T02:06:28Z",
+ "releases_count": 30,
+ "assets_count": 28,
+ "total_downloads": 1307,
+ "platforms": [
+  "any"
+ ],
+ "formats": [
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "v3.10.1",
+  "name": "SafeLine-CE 3.10.1",
+  "published_at": "2023-11-03T04:34:30Z",
+  "prerelease": false,
+  "url": "https://github.com/chaitin/SafeLine/releases/tag/v3.10.1",
+  "assets": [
+   {
+    "name": "safeline.zip",
+    "size": 14188,
+    "downloads": 145,
+    "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.1/safeline.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "sha256.txt",
+    "size": 79,
+    "downloads": 29,
+    "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.1/sha256.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-06-12T03:11:45Z",
+ "last_release_at": "2023-11-03T04:34:30Z",
+ "releases": [
+  {
+   "tag": "v3.10.1",
+   "name": "SafeLine-CE 3.10.1",
+   "published_at": "2023-11-03T04:34:30Z",
+   "created_at": "2023-11-03T04:22:07Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.10.1",
+   "body": "### 修复 - 修复无法修改 通用配置-其他-拦截页面附加说明 的问题",
+   "assets": [
+    {
+     "name": "safeline.zip",
+     "size": 14188,
+     "downloads": 145,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.1/safeline.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 79,
+     "downloads": 29,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.1/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.10.0",
+   "name": "SafeLine-CE 3.10.0",
+   "published_at": "2023-11-02T09:10:25Z",
+   "created_at": "2023-11-02T08:44:21Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.10.0",
+   "body": "### 新增 - 在证书管理创建证书时，支持直接粘贴证书与私钥内容（[#77](https://github.com/chaitin/SafeLine/issues/77)） ### 优化 - 人机验证的客户端文件从 138k 减小到 78k，提高加载速度 - 人机验证 cookie 改为 httpOnly 模式，避免在 JavaScript 运行时泄露 - 人机验证防止简单绕过 （[#405](https://github.com/chaitin/SafeLine/issues/405)） - 修复站点详情中，资源 “今日请求” 的总和大于站点 “今日请求总量” 的问题（[#410](https://github.com/chaitin/SafeLine/issues/410)）",
+   "assets": [
+    {
+     "name": "safeline.zip",
+     "size": 14188,
+     "downloads": 25,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.0/safeline.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 79,
+     "downloads": 19,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.10.0/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.9.0",
+   "name": "SafeLine-CE 3.9.0",
+   "published_at": "2023-11-02T09:08:59Z",
+   "created_at": "2023-10-26T10:23:17Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.9.0",
+   "body": "### 优化 - 人机验证页面增加响应头 Cache-Control，向下游声明不希望被缓存，避免被 CND 缓存导致不断重复验证（[#402](https://github.com/chaitin/SafeLine/issues/402) ） - 修复人机验证在 iframe 中会不断重复验证的问题（[#397](https://github.com/chaitin/SafeLine/issues/397) ） - 修复人机验证在 alook 浏览器中页面空白的问题（[#393](https://github.com/chaitin/SafeLine/issues/393) ） - 修复添加、编辑站点有时出现 “Service abnormal” 异常的问题 - 修复申请免费证书时，无法填写多个域名的问题 - 修复编辑站点时，域名无法设为空的问题 - 升级过程增加安装方式检查，通过牧云助手安装的，需要通过牧云助手升级，避免故障",
+   "assets": [
+    {
+     "name": "safeline.zip",
+     "size": 14187,
+     "downloads": 19,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.9.0/safeline.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 79,
+     "downloads": 13,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.9.0/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.7.3",
+   "name": "SafeLine-CE 3.7.3",
+   "published_at": "2023-10-16T09:56:34Z",
+   "created_at": "2023-10-16T09:45:28Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.7.3",
+   "body": "### 修复 - 修复获取上游服务器的 favicon 和标题失败时，可能导致站点管理无法配置站点的问题 - 修复 IP 组中的网段解析错误，导致匹配结果不正确的问题",
+   "assets": [
+    {
+     "name": "safeline.zip",
+     "size": 14092,
+     "downloads": 84,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.7.3/safeline.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sha256.txt",
+     "size": 79,
+     "downloads": 19,
+     "url": "https://github.com/chaitin/SafeLine/releases/download/v3.7.3/sha256.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1
+  },
+  {
+   "tag": "v3.7.2",
+   "name": "SafeLine-CE 3.7.2",
+   "published_at": "2023-10-13T10:20:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.7.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.7.1",
+   "name": "SafeLine-CE 3.7.1",
+   "published_at": "2023-10-13T08:55:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.7.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.6.3",
+   "name": "SafeLine-CE 3.6.3",
+   "published_at": "2023-10-09T08:56:31Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.6.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.5.1",
+   "name": "SafeLine-CE 3.5.1",
+   "published_at": "2023-09-26T03:18:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.5.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.5.0",
+   "name": "SafeLine-CE 3.5.0",
+   "published_at": "2023-09-21T11:20:59Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.4.1",
+   "name": "SafeLine-CE 3.4.1",
+   "published_at": "2023-09-15T09:14:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.4.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.4.0",
+   "name": "SafeLine-CE 3.4.0",
+   "published_at": "2023-09-14T09:28:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.4.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.3.0",
+   "name": "SafeLine-CE 3.3.0",
+   "published_at": "2023-09-07T10:01:41Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.3.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.2.0",
+   "name": "SafeLine-CE 3.2.0",
+   "published_at": "2023-08-31T11:03:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.1.0",
+   "name": "SafeLine-CE 3.1.0",
+   "published_at": "2023-08-25T03:15:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.1",
+   "name": "SafeLine-CE 3.0.1",
+   "published_at": "2023-08-18T10:56:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v3.0.0",
+   "name": "SafeLine-CE 3.0.0",
+   "published_at": "2023-08-17T11:57:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v3.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.6.0",
+   "name": "SafeLine-CE 2.6.0",
+   "published_at": "2023-08-10T09:06:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.6.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.5.0",
+   "name": "SafeLine-CE 2.5.0",
+   "published_at": "2023-08-03T10:18:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.5.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.4.0",
+   "name": "SafeLine-CE 2.4.0",
+   "published_at": "2023-07-27T08:17:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.4.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.3.2",
+   "name": "SafeLine-CE 2.3.2",
+   "published_at": "2023-07-24T11:10:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.3.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "v2.3.1",
+   "name": "SafeLine-CE 2.3.1",
+   "published_at": "2023-07-20T09:49:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.3.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.2.0",
+   "name": "SafeLine-CE 2.2.0",
+   "published_at": "2023-07-14T12:27:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.2.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.2",
+   "name": "SafeLine-CE 2.1.2",
+   "published_at": "2023-07-07T05:40:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.1.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.1",
+   "name": "SafeLine-CE 2.1.1",
+   "published_at": "2023-07-06T12:19:22Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.1.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.1.0",
+   "name": "SafeLine-CE 2.1.0",
+   "published_at": "2023-07-06T10:30:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.1.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.0.1",
+   "name": "SafeLine-CE 2.0.1",
+   "published_at": "2023-06-30T07:07:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v2.0.0",
+   "name": "SafeLine-CE 2.0.0",
+   "published_at": "2023-06-29T03:08:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v2.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v1.10.0",
+   "name": "SafeLine-CE 1.10.0",
+   "published_at": "2023-06-21T09:08:55Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v1.10.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v1.9.0",
+   "name": "SafeLine-CE 1.9.0",
+   "published_at": "2023-06-16T04:47:24Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v1.9.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  },
+  {
+   "tag": "v1.8.2",
+   "name": "SafeLine-CE 1.8.2",
+   "published_at": "2023-06-12T03:11:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/chaitin/SafeLine/releases/tag/v1.8.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "zip"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "safeline.zip"
+   ]
+  }
+ ]
+}

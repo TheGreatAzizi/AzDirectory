@@ -1,0 +1,790 @@
+{
+ "slug": "dokku-dokku",
+ "id": "dokku/dokku",
+ "name": "dokku",
+ "repo_name": "dokku",
+ "owner": "dokku",
+ "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+ "homepage": "https://dokku.com",
+ "repo_url": "https://github.com/dokku/dokku",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/13455795?v=4",
+ "icon_url": "https://github.com/dokku.png?size=200",
+ "stars": 32256,
+ "forks": 2098,
+ "watchers": 331,
+ "open_issues": 26,
+ "language": "Go",
+ "license": "MIT",
+ "topics": [
+  "buildpack",
+  "containers",
+  "devops",
+  "docker",
+  "dokku",
+  "heroku",
+  "kubernetes",
+  "nomad",
+  "paas",
+  "self-hosted",
+  "selfhosted"
+ ],
+ "tags": [
+  "buildpack",
+  "containers",
+  "devops",
+  "docker",
+  "dokku",
+  "heroku",
+  "kubernetes",
+  "nomad",
+  "paas",
+  "self-hosted",
+  "selfhosted"
+ ],
+ "category": "servers",
+ "archived": false,
+ "created_at": "2013-06-08T10:26:57Z",
+ "updated_at": "2026-12-06T04:16:16Z",
+ "pushed_at": "2026-12-06T23:19:33Z",
+ "releases_count": 30,
+ "assets_count": 60,
+ "total_downloads": 430,
+ "platforms": [
+  "linux"
+ ],
+ "formats": [
+  "deb"
+ ],
+ "arches": [
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "linux": [
+   "deb"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v0.35.4",
+  "name": "v0.35.4",
+  "published_at": "2024-09-29T07:44:37Z",
+  "prerelease": false,
+  "url": "https://github.com/dokku/dokku/releases/tag/v0.35.4",
+  "assets": [
+   {
+    "name": "dokku_0.35.4_amd64.deb",
+    "size": 43072960,
+    "downloads": 11,
+    "url": "https://github.com/dokku/dokku/releases/download/v0.35.4/dokku_0.35.4_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "dokku_0.35.4_arm64.deb",
+    "size": 38104052,
+    "downloads": 11,
+    "url": "https://github.com/dokku/dokku/releases/download/v0.35.4/dokku_0.35.4_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2023-10-17T12:18:47Z",
+ "last_release_at": "2024-09-29T07:44:37Z",
+ "releases": [
+  {
+   "tag": "v0.35.4",
+   "name": "v0.35.4",
+   "published_at": "2024-09-29T07:44:37Z",
+   "created_at": "2024-09-29T06:50:53Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.35.4",
+   "body": "Install/update via the bootstrap script: ```shell wget -NP . https://dokku.com/install/v0.35.4/bootstrap.sh sudo DOKKU_TAG=v0.35.4 bash bootstrap.sh ``` ### Bug Fixes - #7209: @josegonzalez Exit non-zero if any deployment tasks fails - #7211: @josegonzalez Always set the git rev env var when building an app via git:sync - #7208: @josegonzalez Compute path for docker-container-healthchecker - #7205: @Cactusbone chore: fix vagrant dokku-windows config ### Tests - #7210: @josegonzalez Ensure pack binary is installed correctly when running tests in a devcontainer ### Dependencies - #7206: @dependabot[bot] chore(deps): bump mkdocs-material from 9.5.37 to 9.5.38 in /docs/_build - #7207: @dependabot[bot] chore(deps): bump pymdown-extensions from 10.10.1 to 10.10.2 in /docs/_build - #7203: @dependabot[bot] chore(deps): bump mkdocs-material from 9.5.36 to 9.5.37 in /docs/_build",
+   "assets": [
+    {
+     "name": "dokku_0.35.4_amd64.deb",
+     "size": 43072960,
+     "downloads": 11,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.4/dokku_0.35.4_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "dokku_0.35.4_arm64.deb",
+     "size": 38104052,
+     "downloads": 11,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.4/dokku_0.35.4_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.35.3",
+   "name": "v0.35.3",
+   "published_at": "2024-09-25T02:09:19Z",
+   "created_at": "2024-09-24T19:01:02Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.35.3",
+   "body": "Install/update via the bootstrap script: ```shell wget -NP . https://dokku.com/install/v0.35.3/bootstrap.sh sudo DOKKU_TAG=v0.35.3 bash bootstrap.sh ``` ### Bug Fixes - #7200: @josegonzalez Automatically select a container type if none is specified - #7199: @josegonzalez Check if nginx is running before reloading during an app deletion - #7198: @josegonzalez Add builder-herokuish to default help output - #7197: @josegonzalez Implement missing network:info command ### Tests - #7201: @josegonzalez Run arm build on 22.04 ### Dependencies - #7193: @dependabot[bot] chore(deps): bump pymdown-extensions from 10.9 to 10.10.1 in /docs/_build - #7194: @dependabot[bot] chore(deps): bump traefik from 3.1.2 to 3.1.4 in /plugins/traefik-vhosts - #7195: @dependabot[bot] chore(deps): bump dokku/openresty-docker-proxy from 0.9.0 to 0.9.1 in /plugins/openresty-vhosts - #7196: @dependabot[bot] chore(deps): bump socket.io from 4.7.5 to 4.8.0 in /tests/apps/.websocket.disabled",
+   "assets": [
+    {
+     "name": "dokku_0.35.3_amd64.deb",
+     "size": 43078612,
+     "downloads": 7,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.3/dokku_0.35.3_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "dokku_0.35.3_arm64.deb",
+     "size": 38104980,
+     "downloads": 7,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.3/dokku_0.35.3_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.35.2",
+   "name": "v0.35.2",
+   "published_at": "2024-09-23T10:14:35Z",
+   "created_at": "2024-09-23T09:19:30Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.35.2",
+   "body": "Install/update via the bootstrap script: ```shell wget -NP . https://dokku.com/install/v0.35.2/bootstrap.sh sudo DOKKU_TAG=v0.35.2 bash bootstrap.sh ``` ### Bug Fixes - #7191: @josegonzalez Revert to building Dokku on Ubunut 20.04 Focal to hotfix glibc issues ### New Features - #7190: @josegonzalez Allow setting most nginx properties globally",
+   "assets": [
+    {
+     "name": "dokku_0.35.2_amd64.deb",
+     "size": 43000352,
+     "downloads": 9,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.2/dokku_0.35.2_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "dokku_0.35.2_arm64.deb",
+     "size": 38061496,
+     "downloads": 6,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.2/dokku_0.35.2_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.35.1",
+   "name": "v0.35.1",
+   "published_at": "2024-09-23T10:14:26Z",
+   "created_at": "2024-09-23T07:31:52Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.35.1",
+   "body": "Install/update via the bootstrap script: ```shell wget -NP . https://dokku.com/install/v0.35.1/bootstrap.sh sudo DOKKU_TAG=v0.35.1 bash bootstrap.sh ``` ### Bug Fixes - #7188: @josegonzalez Respect GO environment variables when building to ensure CGO is disabled ### Documentation - #7187: @josegonzalez Remove reference to old web ui ### Dependencies - #7115: @dependabot[bot] chore(deps): bump golang.org/x/crypto from 0.26.0 to 0.27.0 in /plugins/common - #7160: @dependabot[bot] chore(deps): bump github.com/traefik/traefik/v2 from 2.10.7 to 2.11.9 in /plugins/scheduler-k3s - #7094: @dependabot[bot] chore(deps): bump github.com/onsi/gomega from 1.34.1 to 1.34.2 in /plugins/common - #7096: @dependabot[bot] chore(deps): bump github.com/onsi/gomega from 1.34.1 to 1.34.2 in /plugins/config - #7109: @dependabot[bot] chore(deps): bump watchdog from 4.0.2 to 5.0.2 in /docs/_build - #7127: @dependabot[bot] chore(deps): bump python from 3.12.5-alpine to 3.12.6-alpine in /docs/_build - #7117: @dependabot[bot] chore(deps): bump golang from 1.23.0 to 1.23.1 in /tests/apps/go-fail-postdeploy - #7116: @dependabot[bot] chore(deps): bump golang from 1.23.0 to 1.23.1 in /tests/apps/zombies-dockerfil…",
+   "assets": [
+    {
+     "name": "dokku_0.35.1_amd64.deb",
+     "size": 42112388,
+     "downloads": 10,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.1/dokku_0.35.1_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "dokku_0.35.1_arm64.deb",
+     "size": 39173530,
+     "downloads": 9,
+     "url": "https://github.com/dokku/dokku/releases/download/v0.35.1/dokku_0.35.1_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v0.35.0",
+   "name": "v0.35.0",
+   "published_at": "2024-09-23T06:01:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.35.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.35.0_amd64.deb",
+    "dokku_0.35.0_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.9",
+   "name": "v0.34.9",
+   "published_at": "2024-08-25T03:45:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.9",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.9_amd64.deb",
+    "dokku_0.34.9_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.8",
+   "name": "v0.34.8",
+   "published_at": "2024-08-19T06:03:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.8",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.8_amd64.deb",
+    "dokku_0.34.8_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.7",
+   "name": "v0.34.7",
+   "published_at": "2024-08-19T06:03:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.7",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.7_amd64.deb",
+    "dokku_0.34.7_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.6",
+   "name": "v0.34.6",
+   "published_at": "2024-08-19T06:03:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.6_amd64.deb",
+    "dokku_0.34.6_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.5",
+   "name": "v0.34.5",
+   "published_at": "2024-06-13T22:50:12Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.5_amd64.deb",
+    "dokku_0.34.5_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.4",
+   "name": "v0.34.4",
+   "published_at": "2024-04-08T05:32:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.4_amd64.deb",
+    "dokku_0.34.4_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.3",
+   "name": "v0.34.3",
+   "published_at": "2024-04-04T04:45:43Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.3_amd64.deb",
+    "dokku_0.34.3_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.2",
+   "name": "v0.34.2",
+   "published_at": "2024-04-04T04:22:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.2_amd64.deb",
+    "dokku_0.34.2_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.1",
+   "name": "v0.34.1",
+   "published_at": "2024-03-29T00:42:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.1_amd64.deb",
+    "dokku_0.34.1_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.34.0",
+   "name": "v0.34.0",
+   "published_at": "2024-03-18T20:37:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.34.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.34.0_amd64.deb",
+    "dokku_0.34.0_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.9",
+   "name": "v0.33.9",
+   "published_at": "2024-03-14T02:13:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.9",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.9_amd64.deb",
+    "dokku_0.33.9_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.8",
+   "name": "v0.33.8",
+   "published_at": "2024-03-06T17:35:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.8",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.8_amd64.deb",
+    "dokku_0.33.8_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.7",
+   "name": "v0.33.7",
+   "published_at": "2024-02-24T23:18:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.7",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.7_amd64.deb",
+    "dokku_0.33.7_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.6",
+   "name": "v0.33.6",
+   "published_at": "2024-02-13T05:11:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.6",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.6_amd64.deb",
+    "dokku_0.33.6_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.5",
+   "name": "v0.33.5",
+   "published_at": "2024-02-13T05:11:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.5",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.5_amd64.deb",
+    "dokku_0.33.5_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.4",
+   "name": "v0.33.4",
+   "published_at": "2024-02-13T05:11:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.4_amd64.deb",
+    "dokku_0.33.4_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.3",
+   "name": "v0.33.3",
+   "published_at": "2024-01-29T18:19:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.3_amd64.deb",
+    "dokku_0.33.3_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.2",
+   "name": "v0.33.2",
+   "published_at": "2024-01-29T17:08:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.2_amd64.deb",
+    "dokku_0.33.2_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.1",
+   "name": "v0.33.1",
+   "published_at": "2024-01-25T04:11:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.1_amd64.deb",
+    "dokku_0.33.1_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.33.0",
+   "name": "v0.33.0",
+   "published_at": "2024-01-23T18:19:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.33.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.33.0_amd64.deb",
+    "dokku_0.33.0_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.32.4",
+   "name": "v0.32.4",
+   "published_at": "2024-01-19T11:25:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.32.4",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.32.4_amd64.deb",
+    "dokku_0.32.4_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.32.3",
+   "name": "v0.32.3",
+   "published_at": "2023-11-13T20:55:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.32.3",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.32.3_amd64.deb",
+    "dokku_0.32.3_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.32.2",
+   "name": "v0.32.2",
+   "published_at": "2023-11-13T20:54:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.32.2",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.32.2_amd64.deb",
+    "dokku_0.32.2_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.32.1",
+   "name": "v0.32.1",
+   "published_at": "2023-10-28T02:58:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.32.1",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.32.1_amd64.deb",
+    "dokku_0.32.1_arm64.deb"
+   ]
+  },
+  {
+   "tag": "v0.32.0",
+   "name": "v0.32.0",
+   "published_at": "2023-10-17T12:18:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/dokku/dokku/releases/tag/v0.32.0",
+   "platforms": [
+    "linux"
+   ],
+   "formats": [
+    "deb"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "dokku_0.32.0_amd64.deb",
+    "dokku_0.32.0_arm64.deb"
+   ]
+  }
+ ]
+}
