@@ -1,0 +1,667 @@
+{
+ "slug": "n8n-io-n8n",
+ "id": "n8n-io/n8n",
+ "name": "n8n",
+ "repo_name": "n8n",
+ "owner": "n8n-io",
+ "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+ "homepage": "https://n8n.io",
+ "repo_url": "https://github.com/n8n-io/n8n",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/45487711?v=4",
+ "icon_url": "https://github.com/n8n-io.png?size=200",
+ "stars": 213665,
+ "forks": 61795,
+ "watchers": 1202,
+ "open_issues": 1173,
+ "language": "TypeScript",
+ "license": "",
+ "topics": [
+  "ai",
+  "apis",
+  "automation",
+  "cli",
+  "data-flow",
+  "development",
+  "integration-framework",
+  "integrations",
+  "ipaas",
+  "low-code",
+  "low-code-platform",
+  "mcp",
+  "mcp-client",
+  "mcp-server",
+  "n8n",
+  "no-code",
+  "self-hosted",
+  "typescript",
+  "workflow",
+  "workflow-automation"
+ ],
+ "tags": [
+  "ai",
+  "apis",
+  "automation",
+  "cli",
+  "data-flow",
+  "development",
+  "integration-framework",
+  "integrations",
+  "ipaas",
+  "low-code",
+  "low-code-platform",
+  "mcp",
+  "mcp-client",
+  "mcp-server",
+  "n8n",
+  "no-code",
+  "self-hosted",
+  "typescript",
+  "workflow",
+  "workflow-automation"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2019-06-22T09:24:21Z",
+ "updated_at": "2026-12-10T13:30:10Z",
+ "pushed_at": "2026-12-10T13:30:59Z",
+ "releases_count": 30,
+ "assets_count": 4,
+ "total_downloads": 62,
+ "platforms": [
+  "linux",
+  "any"
+ ],
+ "formats": [
+  "tar.gz"
+ ],
+ "arches": [
+  "arm64"
+ ],
+ "platform_formats": {
+  "any": [
+   "tar.gz"
+  ],
+  "linux": [
+   "tar.gz"
+  ]
+ },
+ "platform_arches": {
+  "linux": [
+   "arm64"
+  ]
+ },
+ "latest_release": {
+  "tag": "n8n@3.6.1",
+  "name": "n8n@3.6.1",
+  "published_at": "2026-12-10T08:24:04Z",
+  "prerelease": true,
+  "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.1",
+  "assets": [
+   {
+    "name": "n8n-assistant-3.6.1-linux-arm64.tar.gz",
+    "size": 34867376,
+    "downloads": 3,
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/n8n-assistant-3.6.1-linux-arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "n8n-assistant-3.6.1.tar.gz",
+    "size": 36171617,
+    "downloads": 8,
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/n8n-assistant-3.6.1.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "sbom-source.cdx.json",
+    "size": 8312327,
+    "downloads": 3,
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/sbom-source.cdx.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "THIRD_PARTY_LICENSES.md",
+    "size": 142020,
+    "downloads": 2,
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/THIRD_PARTY_LICENSES.md",
+    "kind": "metadata",
+    "format": "md",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "vex.openvex.json",
+    "size": 328,
+    "downloads": 2,
+    "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/vex.openvex.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-11-26T07:23:34Z",
+ "last_release_at": "2026-12-10T08:24:04Z",
+ "releases": [
+  {
+   "tag": "n8n@3.6.1",
+   "name": "n8n@3.6.1",
+   "published_at": "2026-12-10T08:24:04Z",
+   "created_at": "2026-12-10T07:56:18Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.1",
+   "body": "## [3.6.1](https://github.com/n8n-io/n8n/compare/n8n@3.6.0...n8n@3.6.1) (2026-12-10) ### Bug Fixes * **core:** Warn at startup when endpoint paths overlap ([#46873](https://github.com/n8n-io/n8n/issues/46873)) ([e21a27b](https://github.com/n8n-io/n8n/commit/e21a27b73d69f8a4d3a49a0c7639d0122166a0a3)) * **editor:** Collapse resolved rules in the migration report by default ([#46703](https://github.com/n8n-io/n8n/issues/46703)) ([decb781](https://github.com/n8n-io/n8n/commit/decb781403f4e6ead783094166c150ae41125652)) <!-- This is an auto-generated description by cubic. --> <a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46983?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46983?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46983&source=descripti…",
+   "assets": [
+    {
+     "name": "n8n-assistant-3.6.1-linux-arm64.tar.gz",
+     "size": 34867376,
+     "downloads": 3,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/n8n-assistant-3.6.1-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "n8n-assistant-3.6.1.tar.gz",
+     "size": 36171617,
+     "downloads": 8,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/n8n-assistant-3.6.1.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sbom-source.cdx.json",
+     "size": 8312327,
+     "downloads": 3,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/sbom-source.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "THIRD_PARTY_LICENSES.md",
+     "size": 142020,
+     "downloads": 2,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/THIRD_PARTY_LICENSES.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vex.openvex.json",
+     "size": 328,
+     "downloads": 2,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.1/vex.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v2",
+   "name": "v2",
+   "published_at": "2026-12-10T08:11:15Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.9",
+   "name": "n8n@2.50.9",
+   "published_at": "2026-12-10T08:11:13Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@1.123.106",
+   "name": "n8n@1.123.106",
+   "published_at": "2026-12-10T08:10:00Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.106",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@1.123.105",
+   "name": "n8n@1.123.105",
+   "published_at": "2026-12-09T08:38:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.5",
+   "name": "n8n@3.5.5",
+   "published_at": "2026-12-09T08:33:42Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.6.0",
+   "name": "n8n@3.6.0",
+   "published_at": "2026-12-08T10:16:47Z",
+   "created_at": "2026-12-08T08:49:12Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+   "body": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08) ### Bug Fixes * **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92)) * **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n8n/commit/6ef994a550bf612991f9351027bdffc045a4fab4)) * **ai-builder:** Block temperature with a reasoning effort on OpenAI reasoning models ([#45962](https://github.com/n8n-io/n8n/issues/45962)) ([f927159](https://github.com/n8n-io/n8n/commit/f927159dee8f3e423d4ae856b1d5453d952101bb)) * **ai-builder:** Clarify the credential destination card and its denial reason ([#46086](https://github.com/n8n-io/n8n/issues/46086)) ([7cae58d](https://github.com/n8n-io/n8n/commit/7cae58d8cbb8d332661024aee300c30d80c971b7)) * **ai-builder:** Create Assistant workflows through the workflow creation service ([#46543](https://github.com/n8n-io/n8n/issues/46543)) ([25a74b7](https://github.com/n8n-io/n8n/commit/25a7…",
+   "assets": [
+    {
+     "name": "n8n-assistant-3.6.0-linux-arm64.tar.gz",
+     "size": 34863223,
+     "downloads": 20,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.0/n8n-assistant-3.6.0-linux-arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "n8n-assistant-3.6.0.tar.gz",
+     "size": 36165465,
+     "downloads": 31,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.0/n8n-assistant-3.6.0.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "sbom-source.cdx.json",
+     "size": 8308414,
+     "downloads": 14,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.0/sbom-source.cdx.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "THIRD_PARTY_LICENSES.md",
+     "size": 142020,
+     "downloads": 13,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.0/THIRD_PARTY_LICENSES.md",
+     "kind": "metadata",
+     "format": "md",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "vex.openvex.json",
+     "size": 328,
+     "downloads": 12,
+     "url": "https://github.com/n8n-io/n8n/releases/download/n8n%403.6.0/vex.openvex.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "linux"
+   ],
+   "formats": [
+    "tar.gz"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "n8n@1.123.104",
+   "name": "n8n@1.123.104",
+   "published_at": "2026-12-07T08:46:08Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.8",
+   "name": "n8n@2.50.8",
+   "published_at": "2026-12-07T08:20:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.4.5",
+   "name": "n8n@3.4.5",
+   "published_at": "2026-12-07T08:19:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.4",
+   "name": "n8n@3.5.4",
+   "published_at": "2026-12-07T08:19:14Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.3",
+   "name": "n8n@3.5.3",
+   "published_at": "2026-12-04T08:19:52Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.4.4",
+   "name": "n8n@3.4.4",
+   "published_at": "2026-12-04T08:19:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.7",
+   "name": "n8n@2.50.7",
+   "published_at": "2026-12-04T08:19:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.4.3",
+   "name": "n8n@3.4.3",
+   "published_at": "2026-12-03T09:05:19Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.2",
+   "name": "n8n@3.5.2",
+   "published_at": "2026-12-03T08:20:42Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@1.123.103",
+   "name": "n8n@1.123.103",
+   "published_at": "2026-12-02T08:38:51Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.103",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.4.2",
+   "name": "n8n@3.4.2",
+   "published_at": "2026-12-02T08:19:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.6",
+   "name": "n8n@2.50.6",
+   "published_at": "2026-12-02T08:19:03Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.6",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.1",
+   "name": "n8n@3.5.1",
+   "published_at": "2026-12-02T08:17:56Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.5.0",
+   "name": "n8n@3.5.0",
+   "published_at": "2026-12-01T08:55:20Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.0",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.5",
+   "name": "n8n@2.50.5",
+   "published_at": "2026-11-30T16:59:49Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.5",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.4",
+   "name": "n8n@2.50.4",
+   "published_at": "2026-11-30T08:19:27Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.4",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.49.9",
+   "name": "n8n@2.49.9",
+   "published_at": "2026-11-30T08:18:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.9",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.49.8",
+   "name": "n8n@2.49.8",
+   "published_at": "2026-11-27T08:18:25Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.8",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.3",
+   "name": "n8n@2.50.3",
+   "published_at": "2026-11-27T08:18:03Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.3",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@3.4.1",
+   "name": "n8n@3.4.1",
+   "published_at": "2026-11-26T07:47:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@1.123.102",
+   "name": "n8n@1.123.102",
+   "published_at": "2026-11-26T07:31:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.102",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.50.2",
+   "name": "n8n@2.50.2",
+   "published_at": "2026-11-26T07:24:35Z",
+   "prerelease": true,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.2",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  },
+  {
+   "tag": "n8n@2.49.7",
+   "name": "n8n@2.49.7",
+   "published_at": "2026-11-26T07:23:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.7",
+   "platforms": [],
+   "formats": [],
+   "asset_count": 0,
+   "assets": []
+  }
+ ]
+}
