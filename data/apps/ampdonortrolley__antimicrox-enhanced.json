@@ -1,0 +1,186 @@
+{
+ "slug": "ampdonortrolley-antimicrox-enhanced",
+ "id": "ampdonortrolley/antimicrox-Enhanced",
+ "name": "antimicrox-Enhanced",
+ "repo_name": "antimicrox-Enhanced",
+ "owner": "ampdonortrolley",
+ "description": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64.",
+ "homepage": "",
+ "repo_url": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/361027153?v=4",
+ "icon_url": "https://github.com/ampdonortrolley.png?size=200",
+ "stars": 477,
+ "forks": 58,
+ "watchers": 9,
+ "open_issues": 0,
+ "language": "",
+ "license": "GPL-3.0",
+ "topics": [
+  "controller",
+  "gamepad",
+  "gamepad-mapper",
+  "gyro",
+  "keybinds",
+  "macros",
+  "portable",
+  "windows",
+  "xinput"
+ ],
+ "tags": [
+  "controller",
+  "gamepad",
+  "gamepad-mapper",
+  "gyro",
+  "keybinds",
+  "macros",
+  "portable",
+  "windows",
+  "xinput"
+ ],
+ "category": "games",
+ "archived": false,
+ "created_at": "2026-12-10T23:55:23Z",
+ "updated_at": "2026-12-11T01:10:41Z",
+ "pushed_at": "2026-12-11T00:27:56Z",
+ "releases_count": 1,
+ "assets_count": 2,
+ "total_downloads": 6,
+ "platforms": [
+  "windows",
+  "any"
+ ],
+ "formats": [
+  "exe",
+  "zip"
+ ],
+ "arches": [],
+ "platform_formats": {
+  "any": [
+   "zip"
+  ],
+  "windows": [
+   "exe"
+  ]
+ },
+ "platform_arches": {},
+ "latest_release": {
+  "tag": "3.5.1",
+  "name": "AntiMicroX - Enhanced 3.5.1",
+  "published_at": "2026-12-11T00:27:57Z",
+  "prerelease": false,
+  "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/tag/3.5.1",
+  "assets": [
+   {
+    "name": "AntiMicroX-Enhanced-3.5.1-portable.zip",
+    "size": 11445401,
+    "downloads": 3,
+    "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/AntiMicroX-Enhanced-3.5.1-portable.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "AntiMicroX-Enhanced-Setup-3.5.1.exe",
+    "size": 10155392,
+    "downloads": 3,
+    "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/AntiMicroX-Enhanced-Setup-3.5.1.exe",
+    "kind": "executable",
+    "format": "exe",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "SHA256SUMS.txt",
+    "size": 206,
+    "downloads": 2,
+    "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/SHA256SUMS.txt",
+    "kind": "metadata",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-12-11T00:27:57Z",
+ "last_release_at": "2026-12-11T00:27:57Z",
+ "releases": [
+  {
+   "tag": "3.5.1",
+   "name": "AntiMicroX - Enhanced 3.5.1",
+   "published_at": "2026-12-11T00:27:57Z",
+   "created_at": "2026-12-10T23:55:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/tag/3.5.1",
+   "body": "# AntiMicroX - Enhanced 3.5.1 > **Patch release** · Windows 10/11 x64 · 2026-12-05 > Unofficial fork of AntiMicroX 3.4.1 (GPL-3.0). ## Downloads | Package | File | Size | SHA-256 | |---|---|---|---| | Installer | `AntiMicroX-Enhanced-Setup-3.5.1.exe` | 9.7 MB | `a39d1bad664f269331cd4e4a7504cb69dc8ada8791808a295e89f4bf8d465f2a` | | Portable | `AntiMicroX-Enhanced-3.5.1-portable.zip` | 10.9 MB | `6b6ea0808129f50b77ea9ff1a5e6066498ecd10bf96ea749f3fc0b0487804e23` | ## New * **Macro test pass** - `Run test` plays a macro and reports timing drift plus dropped events before you bind it. Macros with drift over 15 ms are flagged. * **Battery saver** - wireless pads drop to 250 Hz when unplugged. Wired stays at 1 000 Hz. ## Fixed * Gyro recalibration ran before the pad's first frame on cold boot, so drift survived until a manual recalibration. * Auto-apply fired twice when alt-tabbing quickly between two bound games, leaving the wrong profile on the second focus. * Adaptive trigger effects could stick after a profile change in one racing title. ## Changed * Installer is signed (self-signed - one *Run anyway* on first download). * The driver prompt now lists each component and what it instal…",
+   "assets": [
+    {
+     "name": "AntiMicroX-Enhanced-3.5.1-portable.zip",
+     "size": 11445401,
+     "downloads": 3,
+     "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/AntiMicroX-Enhanced-3.5.1-portable.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "AntiMicroX-Enhanced-Setup-3.5.1.exe",
+     "size": 10155392,
+     "downloads": 3,
+     "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/AntiMicroX-Enhanced-Setup-3.5.1.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 206,
+     "downloads": 2,
+     "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced/releases/download/3.5.1/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any",
+    "windows"
+   ],
+   "formats": [
+    "exe",
+    "zip"
+   ],
+   "asset_count": 2
+  }
+ ]
+}
