@@ -1,0 +1,6181 @@
+{
+ "slug": "guohuiyuan-go-music-dl",
+ "id": "guohuiyuan/go-music-dl",
+ "name": "go-music-dl",
+ "repo_name": "go-music-dl",
+ "owner": "guohuiyuan",
+ "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+ "homepage": "https://music.zkkp.nyc.mn",
+ "repo_url": "https://github.com/guohuiyuan/go-music-dl",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/54976075?v=4",
+ "icon_url": "https://github.com/guohuiyuan.png?size=200",
+ "stars": 7569,
+ "forks": 719,
+ "watchers": 25,
+ "open_issues": 43,
+ "language": "Go",
+ "license": "AGPL-3.0",
+ "topics": [
+  "ai-agent",
+  "apple-music",
+  "bilibili",
+  "cli",
+  "cross-platform",
+  "desktop-app",
+  "go",
+  "golang",
+  "kugou",
+  "kuwo",
+  "migu",
+  "music",
+  "music-downloader",
+  "music-player",
+  "music-search",
+  "netease-music",
+  "qq-music",
+  "spotify",
+  "tui",
+  "web"
+ ],
+ "tags": [
+  "ai-agent",
+  "apple-music",
+  "bilibili",
+  "cli",
+  "cross-platform",
+  "desktop-app",
+  "go",
+  "golang",
+  "kugou",
+  "kuwo",
+  "migu",
+  "music",
+  "music-downloader",
+  "music-player",
+  "music-search",
+  "netease-music",
+  "qq-music",
+  "spotify",
+  "tui",
+  "web"
+ ],
+ "category": "developer-tools",
+ "archived": false,
+ "created_at": "2026-01-18T16:29:10Z",
+ "updated_at": "2026-12-17T08:32:00Z",
+ "pushed_at": "2026-12-15T14:20:52Z",
+ "releases_count": 30,
+ "assets_count": 1404,
+ "total_downloads": 156730,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "android",
+  "ios"
+ ],
+ "formats": [
+  "apk",
+  "appimage",
+  "deb",
+  "dmg",
+  "ipa",
+  "pkg",
+  "rpm",
+  "tar.gz",
+  "zip"
+ ],
+ "arches": [
+  "arm",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "android": [
+   "apk"
+  ],
+  "ios": [
+   "ipa"
+  ],
+  "linux": [
+   "appimage",
+   "deb",
+   "rpm",
+   "tar.gz"
+  ],
+  "macos": [
+   "dmg",
+   "pkg",
+   "tar.gz"
+  ],
+  "windows": [
+   "zip"
+  ]
+ },
+ "platform_arches": {
+  "android": [
+   "arm64",
+   "x86_64"
+  ],
+  "linux": [
+   "arm",
+   "arm64",
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "arm64",
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v1.1.10",
+  "name": "v1.1.10",
+  "published_at": "2026-12-15T14:15:26Z",
+  "prerelease": false,
+  "url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10",
+  "assets": [
+   {
+    "name": "go-music-dl_checksums.txt",
+    "size": 1711,
+    "downloads": 208,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_checksums.txt",
+    "kind": "checksum",
+    "format": "txt",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_darwin_amd64.dmg",
+    "size": 15344276,
+    "downloads": 65,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_darwin_amd64.pkg",
+    "size": 13704746,
+    "downloads": 43,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_darwin_amd64.tar.gz",
+    "size": 13910838,
+    "downloads": 55,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_darwin_arm64.dmg",
+    "size": 14223269,
+    "downloads": 43,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_darwin_arm64.pkg",
+    "size": 12810632,
+    "downloads": 29,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_darwin_arm64.tar.gz",
+    "size": 13066564,
+    "downloads": 79,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_linux_386.deb",
+    "size": 12966056,
+    "downloads": 26,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_386.rpm",
+    "size": 13333227,
+    "downloads": 6,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_386.tar.gz",
+    "size": 13003181,
+    "downloads": 27,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_linux_amd64.deb",
+    "size": 13689232,
+    "downloads": 40,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_amd64.rpm",
+    "size": 14113065,
+    "downloads": 7,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_amd64.tar.gz",
+    "size": 13725291,
+    "downloads": 112,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_linux_arm64.deb",
+    "size": 12590374,
+    "downloads": 25,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_arm64.rpm",
+    "size": 12944750,
+    "downloads": 8,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_arm64.tar.gz",
+    "size": 12621733,
+    "downloads": 43,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_linux_armv6.deb",
+    "size": 13081480,
+    "downloads": 24,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_armv6.rpm",
+    "size": 13428591,
+    "downloads": 6,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_armv6.tar.gz",
+    "size": 13114370,
+    "downloads": 29,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_linux_armv7.deb",
+    "size": 13066460,
+    "downloads": 23,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_armv7.rpm",
+    "size": 13381933,
+    "downloads": 6,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "go-music-dl_linux_armv7.tar.gz",
+    "size": 13097821,
+    "downloads": 35,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "arm"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "go-music-dl_windows_amd64.zip",
+    "size": 14028349,
+    "downloads": 323,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-go-linux-amd64.AppImage",
+    "size": 86866424,
+    "downloads": 14,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-linux-amd64.deb",
+    "size": 13279464,
+    "downloads": 27,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-linux-amd64.rpm",
+    "size": 13664800,
+    "downloads": 6,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-macos-amd64.dmg",
+    "size": 14383148,
+    "downloads": 33,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-amd64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-macos-amd64.pkg",
+    "size": 14424056,
+    "downloads": 23,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-amd64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-macos-arm64.dmg",
+    "size": 13281708,
+    "downloads": 47,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go-macos-arm64.pkg",
+    "size": 13297989,
+    "downloads": 24,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-arm64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "size": 14421250,
+    "downloads": 40,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_darwin_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "size": 13295524,
+    "downloads": 46,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_darwin_arm64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-go_linux_amd64.tar.gz",
+    "size": 13152409,
+    "downloads": 36,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_linux_amd64.tar.gz",
+    "kind": "archive",
+    "format": "tar.gz",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-go_windows_amd64.zip",
+    "size": 13359255,
+    "downloads": 211,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_windows_amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-rust-linux-amd64.AppImage",
+    "size": 88750584,
+    "downloads": 10,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.AppImage",
+    "kind": "executable",
+    "format": "appimage",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-linux-amd64.deb",
+    "size": 11186956,
+    "downloads": 53,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-linux-amd64.rpm",
+    "size": 12099944,
+    "downloads": 7,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.rpm",
+    "kind": "package",
+    "format": "rpm",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-macos-amd64.dmg",
+    "size": 16727870,
+    "downloads": 50,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-amd64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-macos-amd64.pkg",
+    "size": 16746616,
+    "downloads": 37,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-amd64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-macos-arm64.dmg",
+    "size": 15529429,
+    "downloads": 104,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-arm64.dmg",
+    "kind": "installer",
+    "format": "dmg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-macos-arm64.pkg",
+    "size": 15550554,
+    "downloads": 40,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-arm64.pkg",
+    "kind": "installer",
+    "format": "pkg",
+    "platforms": [
+     "macos"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-desktop-rust-windows-386.zip",
+    "size": 14643463,
+    "downloads": 103,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-386.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-rust-windows-amd64.zip",
+    "size": 15191132,
+    "downloads": 792,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-amd64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-desktop-rust-windows-arm64.zip",
+    "size": 13825352,
+    "downloads": 81,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-arm64.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "windows"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "music-dl-ios-unsigned.ipa",
+    "size": 15638047,
+    "downloads": 216,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+    "kind": "package",
+    "format": "ipa",
+    "platforms": [
+     "ios"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl-ios-unsigned.ipa.sha256",
+    "size": 92,
+    "downloads": 27,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "music-dl.apk",
+    "size": 189159848,
+    "downloads": 221,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl_arm64-v8a.apk",
+    "size": 45844062,
+    "downloads": 937,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl_arm64-v8a.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "arm64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "music-dl_x86_64.apk",
+    "size": 50525778,
+    "downloads": 112,
+    "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl_x86_64.apk",
+    "kind": "package",
+    "format": "apk",
+    "platforms": [
+     "android"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-04-13T00:57:47Z",
+ "last_release_at": "2026-12-15T14:15:26Z",
+ "releases": [
+  {
+   "tag": "v1.1.10",
+   "name": "v1.1.10",
+   "published_at": "2026-12-15T14:15:26Z",
+   "created_at": "2026-12-15T14:08:03Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.10",
+   "body": "## Changelog * 46eaa110a5e7931387efb52a5001456b375fb23d chore：更新应用版本至 1.1.10 * 74ced73cdf37279d76700e9f00dc2d09898d722d feat(web): 独立「AI 接口需要密钥」开关 (#303) * e00f3f5b1b492216cc7e038a8a347d9a383e762e feat: select platform music folders and open native file browsers * ae7a6e380fdba358bb47f7cdcfa4306d4d985fbb fix(core): inspect payload after ID3v2 header and validate MPEG sync in DetectAudioExtBySignature (#304) * d01843f3aea8d6a86249804aee6a9c804178eb0e fix(ios): confirm directory opening after picker presentation * cb7b5a99290cc1b4c923d16332e5a8136685845c fix(ios): recover stalled WebViews on foreground without refreshing healthy pages * 634f18bbb9f07c47b5e82228c95ed833fe2ab850 fix(ios): restore the local listener on resume and load settings without provider delays * 44595bc9784a80bafd1e13f784e1118c5bfa3a0f fix(ios): save MusicDL downloads in the Files app * c76efdb51ccaceaeca8314aa732a9decbf15e6c1 fix(safefetch): reject IPv6 zone IDs, trailing dots, and non-public IPv6 ranges (#297) * 4056a5ff1446f0f6d0dfc39633b2f92d8e5ac825 fix(web): ignore empty album names and prefer exact artist matches (#294) * a02d8209f68c27fa2c73e64838457589cb268a23 fix(web): make listener cancellation explic…",
+   "assets": [
+    {
+     "name": "go-music-dl_checksums.txt",
+     "size": 1711,
+     "downloads": 208,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.dmg",
+     "size": 15344276,
+     "downloads": 65,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.pkg",
+     "size": 13704746,
+     "downloads": 43,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.tar.gz",
+     "size": 13910838,
+     "downloads": 55,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.dmg",
+     "size": 14223269,
+     "downloads": 43,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.pkg",
+     "size": 12810632,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.tar.gz",
+     "size": 13066564,
+     "downloads": 79,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_386.deb",
+     "size": 12966056,
+     "downloads": 26,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.rpm",
+     "size": 13333227,
+     "downloads": 6,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.tar.gz",
+     "size": 13003181,
+     "downloads": 27,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_386.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_amd64.deb",
+     "size": 13689232,
+     "downloads": 40,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.rpm",
+     "size": 14113065,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.tar.gz",
+     "size": 13725291,
+     "downloads": 112,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_arm64.deb",
+     "size": 12590374,
+     "downloads": 25,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.rpm",
+     "size": 12944750,
+     "downloads": 8,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.tar.gz",
+     "size": 12621733,
+     "downloads": 43,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv6.deb",
+     "size": 13081480,
+     "downloads": 24,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.rpm",
+     "size": 13428591,
+     "downloads": 6,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.tar.gz",
+     "size": 13114370,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv7.deb",
+     "size": 13066460,
+     "downloads": 23,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.rpm",
+     "size": 13381933,
+     "downloads": 6,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.tar.gz",
+     "size": 13097821,
+     "downloads": 35,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_linux_armv7.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_windows_amd64.zip",
+     "size": 14028349,
+     "downloads": 323,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/go-music-dl_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.AppImage",
+     "size": 86866424,
+     "downloads": 14,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.deb",
+     "size": 13279464,
+     "downloads": 27,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.rpm",
+     "size": 13664800,
+     "downloads": 6,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.dmg",
+     "size": 14383148,
+     "downloads": 33,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.pkg",
+     "size": 14424056,
+     "downloads": 23,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.dmg",
+     "size": 13281708,
+     "downloads": 47,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.pkg",
+     "size": 13297989,
+     "downloads": 24,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_amd64.tar.gz",
+     "size": 14421250,
+     "downloads": 40,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_arm64.tar.gz",
+     "size": 13295524,
+     "downloads": 46,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_linux_amd64.tar.gz",
+     "size": 13152409,
+     "downloads": 36,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_windows_amd64.zip",
+     "size": 13359255,
+     "downloads": 211,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-go_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.AppImage",
+     "size": 88750584,
+     "downloads": 10,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.deb",
+     "size": 11186956,
+     "downloads": 53,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.rpm",
+     "size": 12099944,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.dmg",
+     "size": 16727870,
+     "downloads": 50,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.pkg",
+     "size": 16746616,
+     "downloads": 37,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.dmg",
+     "size": 15529429,
+     "downloads": 104,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.pkg",
+     "size": 15550554,
+     "downloads": 40,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-386.zip",
+     "size": 14643463,
+     "downloads": 103,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-amd64.zip",
+     "size": 15191132,
+     "downloads": 792,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-arm64.zip",
+     "size": 13825352,
+     "downloads": 81,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-desktop-rust-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa",
+     "size": 15638047,
+     "downloads": 216,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa",
+     "kind": "package",
+     "format": "ipa",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa.sha256",
+     "size": 92,
+     "downloads": 27,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl-ios-unsigned.ipa.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "music-dl.apk",
+     "size": 189159848,
+     "downloads": 221,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_arm64-v8a.apk",
+     "size": 45844062,
+     "downloads": 937,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl_arm64-v8a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_x86_64.apk",
+     "size": 50525778,
+     "downloads": 112,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "ipa",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 47
+  },
+  {
+   "tag": "v1.1.9",
+   "name": "v1.1.9",
+   "published_at": "2026-12-05T15:34:44Z",
+   "created_at": "2026-12-05T15:06:31Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.9",
+   "body": "## Changelog * cd90f1c1df233eecb990c992b8c57e67db849e66 功能：WebDAV 直传模式，音频不落本地直接上传云端 (#279) * 3590cf238b390a9b518ae685cfab093dcadbd643 新增功能：支持 WebDAV 直传模式，优化下载记录处理逻辑，添加相关测试 * d5e3fe30bcdc86c6dad01d3e2413c152a3dd5125 新增功能：支持蓝牙歌词显示，优化媒体会话同步逻辑，添加相关设置和测试 * 098b8800d29f5c5bcbb36c64804f2886b6228824 更新版本号至 1.1.9，调整依赖项版本",
+   "assets": [
+    {
+     "name": "go-music-dl_checksums.txt",
+     "size": 1711,
+     "downloads": 1309,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.dmg",
+     "size": 15205685,
+     "downloads": 320,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.pkg",
+     "size": 13578082,
+     "downloads": 190,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.tar.gz",
+     "size": 13783921,
+     "downloads": 282,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.dmg",
+     "size": 14098642,
+     "downloads": 197,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.pkg",
+     "size": 12691431,
+     "downloads": 132,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.tar.gz",
+     "size": 12946292,
+     "downloads": 405,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_386.deb",
+     "size": 12843860,
+     "downloads": 125,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_386.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.rpm",
+     "size": 13196228,
+     "downloads": 37,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_386.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.tar.gz",
+     "size": 12872918,
+     "downloads": 131,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_386.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_amd64.deb",
+     "size": 13568262,
+     "downloads": 123,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.rpm",
+     "size": 13966935,
+     "downloads": 34,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.tar.gz",
+     "size": 13600242,
+     "downloads": 540,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_arm64.deb",
+     "size": 12471924,
+     "downloads": 105,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.rpm",
+     "size": 12834162,
+     "downloads": 20,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.tar.gz",
+     "size": 12500958,
+     "downloads": 225,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv6.deb",
+     "size": 12953478,
+     "downloads": 100,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv6.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.rpm",
+     "size": 13298589,
+     "downloads": 27,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv6.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.tar.gz",
+     "size": 12984650,
+     "downloads": 110,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv7.deb",
+     "size": 12934808,
+     "downloads": 95,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv7.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.rpm",
+     "size": 13266550,
+     "downloads": 25,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv7.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.tar.gz",
+     "size": 12965753,
+     "downloads": 129,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_linux_armv7.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_windows_amd64.zip",
+     "size": 13909085,
+     "downloads": 1760,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/go-music-dl_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.AppImage",
+     "size": 86747640,
+     "downloads": 64,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.deb",
+     "size": 13159114,
+     "downloads": 138,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.rpm",
+     "size": 13541226,
+     "downloads": 26,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.dmg",
+     "size": 14285854,
+     "downloads": 138,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.pkg",
+     "size": 14307705,
+     "downloads": 94,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.dmg",
+     "size": 13186410,
+     "downloads": 144,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.pkg",
+     "size": 13188088,
+     "downloads": 96,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_amd64.tar.gz",
+     "size": 14305506,
+     "downloads": 161,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_arm64.tar.gz",
+     "size": 13185080,
+     "downloads": 182,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_linux_amd64.tar.gz",
+     "size": 13032294,
+     "downloads": 158,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_windows_amd64.zip",
+     "size": 13251242,
+     "downloads": 1212,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-go_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.AppImage",
+     "size": 88652280,
+     "downloads": 88,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.deb",
+     "size": 11093512,
+     "downloads": 162,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.rpm",
+     "size": 12002091,
+     "downloads": 26,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.dmg",
+     "size": 16583416,
+     "downloads": 245,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.pkg",
+     "size": 16620165,
+     "downloads": 157,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.dmg",
+     "size": 15440055,
+     "downloads": 468,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.pkg",
+     "size": 15441121,
+     "downloads": 185,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-386.zip",
+     "size": 14524598,
+     "downloads": 638,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-amd64.zip",
+     "size": 15074345,
+     "downloads": 4106,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-arm64.zip",
+     "size": 13722945,
+     "downloads": 415,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-desktop-rust-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa",
+     "size": 15530502,
+     "downloads": 854,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa",
+     "kind": "package",
+     "format": "ipa",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa.sha256",
+     "size": 92,
+     "downloads": 331,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl-ios-unsigned.ipa.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "music-dl.apk",
+     "size": 188709288,
+     "downloads": 1150,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_arm64-v8a.apk",
+     "size": 45737566,
+     "downloads": 3867,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl_arm64-v8a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_x86_64.apk",
+     "size": 50411090,
+     "downloads": 504,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.9/music-dl_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "ipa",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 47
+  },
+  {
+   "tag": "v1.1.8",
+   "name": "v1.1.8",
+   "published_at": "2026-12-04T16:32:36Z",
+   "created_at": "2026-12-04T16:22:54Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.8",
+   "body": "## Changelog * f67ed6516018612134da8825110792e68b38a368 chore: credit YupenBob for NetEase client identity fix * a987a3ded81704d7f05dac4c21f9825a3c62fcfa fix(netease): 自动降级跳过 AV3A 音质，避免下载到无法播放的 M4A (#276) * 8779d1fb40a4d01fcce908a229c93b6966ddc110 功能：新增桌面局域网控制设置并优化界面 - 在modals.html模板中新增桌面局域网设置板块，支持用户配置最小化到托盘、开机自启以及局域网远程控制相关选项。 - 更新CSS样式以适配新增的局域网控制界面元素，包含链接与提示横幅的布局和样式。 - 扩充JavaScript逻辑用于处理新增设置，支持复制局域网访问地址，以及在局域网接入时展示控制横幅。 - 将新增设置并入现有网页设置体系，保证配置持久保存并与界面同步更新。 * 375192549b8b9a0461dd3724f5c285528bf79405 搜索源自动记忆 (#282) * 5951764639dc12bf15994b12db1afce9cc6d164b 新功能：增加导航进度条与品牌标题交互效果，优化界面 * b1c2b73697ec3281aa756c8ad0e9537dd6801ac3 新增功能：增加网易云音乐试听歌曲权限处理与增强器 * 157d2ddb71d27704388df25434fb2236aa844ce9 新增功能：改进搜索源选择逻辑，确保显式选择优先于存储选择，并更新相关测试 * 48b86fdb6dfabf143331c55b71cff9fc444de792 新增功能：更新 inspectSuccessPayload 函数以支持预览源标识，并在相关测试中添加对新源的验证 * bed860b2eb7b3e086c6bd854bd53a6d8d9c333e9 新增功能：添加播放音量归一化功能以及界面对应设置项 * c3a77f6522295c5a1e21f0d9778d4e4b3d6e0c76 新增功能：添加本地下载权限控制，要求用户登录后才能保存到本地目录 * 51af97dc4c3f7ceeae1c6753e4a9aa7e02f490e6 新增功能：添加测试以验证 list-header 在 local-music 提示上方的堆叠上下文 * 18f934b1ae2cf3128bd73351c0e78b1d00a5f918 更新 README.md 以反映缓存管理和临时文件处理的改进，确保后端二进制文件在应用数据目录中保持稳定路径",
+   "assets": [
+    {
+     "name": "go-music-dl_checksums.txt",
+     "size": 1711,
+     "downloads": 355,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.dmg",
+     "size": 15188096,
+     "downloads": 51,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.pkg",
+     "size": 13562905,
+     "downloads": 44,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.tar.gz",
+     "size": 13768940,
+     "downloads": 55,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.dmg",
+     "size": 14081758,
+     "downloads": 37,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.pkg",
+     "size": 12684802,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.tar.gz",
+     "size": 12925880,
+     "downloads": 72,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_386.deb",
+     "size": 12830232,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_386.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.rpm",
+     "size": 13194154,
+     "downloads": 9,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_386.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.tar.gz",
+     "size": 12863435,
+     "downloads": 27,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_386.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_amd64.deb",
+     "size": 13554306,
+     "downloads": 23,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.rpm",
+     "size": 13948393,
+     "downloads": 5,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.tar.gz",
+     "size": 13585911,
+     "downloads": 76,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_arm64.deb",
+     "size": 12457256,
+     "downloads": 21,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.rpm",
+     "size": 12794321,
+     "downloads": 4,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.tar.gz",
+     "size": 12489284,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv6.deb",
+     "size": 12938798,
+     "downloads": 20,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv6.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.rpm",
+     "size": 13266171,
+     "downloads": 5,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv6.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.tar.gz",
+     "size": 12965948,
+     "downloads": 21,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv7.deb",
+     "size": 12918564,
+     "downloads": 22,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv7.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.rpm",
+     "size": 13279931,
+     "downloads": 4,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv7.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.tar.gz",
+     "size": 12951367,
+     "downloads": 21,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_linux_armv7.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_windows_amd64.zip",
+     "size": 13887990,
+     "downloads": 294,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/go-music-dl_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.AppImage",
+     "size": 86764024,
+     "downloads": 14,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.deb",
+     "size": 13147266,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.rpm",
+     "size": 13532766,
+     "downloads": 5,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.dmg",
+     "size": 14271831,
+     "downloads": 22,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.pkg",
+     "size": 14292784,
+     "downloads": 22,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.dmg",
+     "size": 13178265,
+     "downloads": 23,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.pkg",
+     "size": 13178506,
+     "downloads": 22,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_amd64.tar.gz",
+     "size": 14289430,
+     "downloads": 32,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_arm64.tar.gz",
+     "size": 13176239,
+     "downloads": 37,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_linux_amd64.tar.gz",
+     "size": 13020785,
+     "downloads": 34,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_windows_amd64.zip",
+     "size": 13237726,
+     "downloads": 147,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-go_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.AppImage",
+     "size": 88635896,
+     "downloads": 14,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.deb",
+     "size": 11083200,
+     "downloads": 35,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.rpm",
+     "size": 11993331,
+     "downloads": 5,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.dmg",
+     "size": 16577624,
+     "downloads": 34,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.pkg",
+     "size": 16604702,
+     "downloads": 28,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.dmg",
+     "size": 15426976,
+     "downloads": 60,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.pkg",
+     "size": 15424984,
+     "downloads": 30,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-386.zip",
+     "size": 14513891,
+     "downloads": 68,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-amd64.zip",
+     "size": 15059874,
+     "downloads": 588,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-arm64.zip",
+     "size": 13705209,
+     "downloads": 59,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-desktop-rust-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa",
+     "size": 15520999,
+     "downloads": 124,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa",
+     "kind": "package",
+     "format": "ipa",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa.sha256",
+     "size": 92,
+     "downloads": 214,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl-ios-unsigned.ipa.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "music-dl.apk",
+     "size": 188647848,
+     "downloads": 88,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_arm64-v8a.apk",
+     "size": 45721182,
+     "downloads": 359,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl_arm64-v8a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_x86_64.apk",
+     "size": 50394706,
+     "downloads": 46,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.8/music-dl_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "ipa",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 47
+  },
+  {
+   "tag": "v1.1.7",
+   "name": "v1.1.7",
+   "published_at": "2026-11-26T11:31:35Z",
+   "created_at": "2026-11-26T11:23:49Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.7",
+   "body": "## Changelog * 933ae7b1fe1fef68e55cc8a007626fd11b5aa0c4 fix: surface download queue warnings (#270) * 056b10a6fc5f0be8aca207ec2d319bba51efbd51 为第240号问题新增测试并实现相关功能 - 为视频生成弹窗、外观预览、播放列表空状态以及下载记录新增了UI测试。 - 修改弹窗关闭逻辑，改用独立的关闭处理函数。 - 优化歌曲列表模板，可根据播放列表状态进行条件渲染。 - 改进视频生成弹窗内的音量控件，保证宽度稳定，并增加收藏与下载操作按钮。 - 重构外观设置相关的JavaScript代码，支持无需保存即可预览效果。 - 更新CSS样式，统一各组件样式，包含播放速度控件和下载记录模块。 * 3c1f265b88e5d439f58dc43434d493f2a32b8f4d 优化收藏和下载功能，增加错误提示，调整模态框样式 * 2153b85f09b5f305469c0b82d58cc99909e63d58 优化设置模态框的行为，确保用户选择的设置标签在配置请求完成前保持不变 * a796e6115040df153748ba6b952c974429083f88 优化音源顺序，新增音质设置功能，更新相关测试和前端逻辑 * a4741b44952bbd8ea6d5cc1466a6e3ce5697840e 修复依赖版本，更新音乐库至 v1.1.2 * f6a5a5835f3aacd8e3b640cd8dae10ba9912bc10 修复：将 music-lib 依赖更新至最新版本 * 5ae60ab2e2939d1be8746e7a34b8cf00b68da0a3 修复：确保在 FetchImage 函数中安全关闭响应体 * 6dc08cd8ae62de78caf21d242883887d24ca6923 功能：新增下载记录的文件定位功能，并优化文件打开逻辑 - 新增用于定位下载记录文件的接口。 - 优化文件打开机制，可根据操作系统分别处理文件夹与单个文件。 - 更新界面，移除独立的打开文件夹按钮，替换为下载文件定位操作。 - 完善文件解析的异常处理，并为新增功能补充测试用例。 - 更新页面模板与样式，适配下载管理界面的改动。 * bb5c19e13dd2ca60a2993caa9c29276c94f76b49 功能：新增音频音质配置以及降级机制 * e396bfb09572f7f0c0ec612168d1ee35bf979666 功能：新增预览歌曲筛选功能，并更新界面文字以提升可读性 * 31a111787e9898e2537506406179749f254e4a2b 新功能：实现安全图片拉取以及封面代理处理 * 0634f7b12c…",
+   "assets": [
+    {
+     "name": "go-music-dl_checksums.txt",
+     "size": 1711,
+     "downloads": 569,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_checksums.txt",
+     "kind": "checksum",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.dmg",
+     "size": 15137379,
+     "downloads": 88,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.pkg",
+     "size": 13519455,
+     "downloads": 62,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_amd64.tar.gz",
+     "size": 13725605,
+     "downloads": 75,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.dmg",
+     "size": 14038680,
+     "downloads": 60,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.pkg",
+     "size": 12644743,
+     "downloads": 38,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_darwin_arm64.tar.gz",
+     "size": 12889577,
+     "downloads": 115,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_386.deb",
+     "size": 12790522,
+     "downloads": 33,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_386.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.rpm",
+     "size": 13151686,
+     "downloads": 8,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_386.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_386.tar.gz",
+     "size": 12819635,
+     "downloads": 32,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_386.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_amd64.deb",
+     "size": 13507246,
+     "downloads": 36,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.rpm",
+     "size": 13908908,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_amd64.tar.gz",
+     "size": 13539278,
+     "downloads": 190,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_arm64.deb",
+     "size": 12416512,
+     "downloads": 35,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_arm64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.rpm",
+     "size": 12748544,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_arm64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_arm64.tar.gz",
+     "size": 12446647,
+     "downloads": 52,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv6.deb",
+     "size": 12896284,
+     "downloads": 30,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv6.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.rpm",
+     "size": 13225578,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv6.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv6.tar.gz",
+     "size": 12928468,
+     "downloads": 29,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv6.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_linux_armv7.deb",
+     "size": 12874990,
+     "downloads": 30,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv7.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.rpm",
+     "size": 13206055,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv7.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "go-music-dl_linux_armv7.tar.gz",
+     "size": 12902791,
+     "downloads": 34,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_linux_armv7.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "arm"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "go-music-dl_windows_amd64.zip",
+     "size": 13845445,
+     "downloads": 529,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/go-music-dl_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.AppImage",
+     "size": 86714872,
+     "downloads": 20,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.deb",
+     "size": 13099128,
+     "downloads": 52,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-linux-amd64.rpm",
+     "size": 13504966,
+     "downloads": 8,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.dmg",
+     "size": 14219656,
+     "downloads": 42,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-amd64.pkg",
+     "size": 14241859,
+     "downloads": 30,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.dmg",
+     "size": 13116433,
+     "downloads": 57,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go-macos-arm64.pkg",
+     "size": 13132137,
+     "downloads": 30,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_amd64.tar.gz",
+     "size": 14238916,
+     "downloads": 52,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go_darwin_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_darwin_arm64.tar.gz",
+     "size": 13129251,
+     "downloads": 59,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go_darwin_arm64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_linux_amd64.tar.gz",
+     "size": 12976933,
+     "downloads": 54,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go_linux_amd64.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-go_windows_amd64.zip",
+     "size": 13168992,
+     "downloads": 358,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-go_windows_amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.AppImage",
+     "size": 88582648,
+     "downloads": 23,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-linux-amd64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.deb",
+     "size": 11050496,
+     "downloads": 53,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-linux-amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-linux-amd64.rpm",
+     "size": 11954622,
+     "downloads": 7,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-linux-amd64.rpm",
+     "kind": "package",
+     "format": "rpm",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.dmg",
+     "size": 16532839,
+     "downloads": 68,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-macos-amd64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-amd64.pkg",
+     "size": 16555350,
+     "downloads": 48,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-macos-amd64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.dmg",
+     "size": 15388066,
+     "downloads": 133,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-macos-arm64.pkg",
+     "size": 15378231,
+     "downloads": 50,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-macos-arm64.pkg",
+     "kind": "installer",
+     "format": "pkg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-386.zip",
+     "size": 14454511,
+     "downloads": 123,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-windows-386.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-amd64.zip",
+     "size": 15001318,
+     "downloads": 1195,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-windows-amd64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-desktop-rust-windows-arm64.zip",
+     "size": 13654933,
+     "downloads": 107,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-desktop-rust-windows-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa",
+     "size": 15481420,
+     "downloads": 161,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-ios-unsigned.ipa",
+     "kind": "package",
+     "format": "ipa",
+     "platforms": [
+      "ios"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl-ios-unsigned.ipa.sha256",
+     "size": 92,
+     "downloads": 220,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl-ios-unsigned.ipa.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "music-dl.apk",
+     "size": 188475816,
+     "downloads": 243,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_arm64-v8a.apk",
+     "size": 45676126,
+     "downloads": 1049,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl_arm64-v8a.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "music-dl_x86_64.apk",
+     "size": 50353746,
+     "downloads": 111,
+     "url": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.7/music-dl_x86_64.apk",
+     "kind": "package",
+     "format": "apk",
+     "platforms": [
+      "android"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "android",
+    "ios",
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "apk",
+    "appimage",
+    "deb",
+    "dmg",
+    "ipa",
+    "pkg",
+    "rpm",
+    "tar.gz",
+    "zip"
+   ],
+   "asset_count": 47
+  },
+  {
+   "tag": "v1.1.6",
+   "name": "v1.1.6",
+   "published_at": "2026-11-15T13:01:26Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.6",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.5",
+   "name": "v1.1.5",
+   "published_at": "2026-11-09T06:57:02Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.5",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.4",
+   "name": "v1.1.4",
+   "published_at": "2026-11-05T02:39:18Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.4",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.3",
+   "name": "v1.1.3",
+   "published_at": "2026-10-19T10:06:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.3",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.2",
+   "name": "v1.1.2",
+   "published_at": "2026-10-13T05:55:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.2",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.1",
+   "name": "v1.1.1",
+   "published_at": "2026-09-17T02:35:29Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.1",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.1.0",
+   "name": "v1.1.0",
+   "published_at": "2026-08-30T08:54:35Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.1.0",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.34",
+   "name": "v1.0.34",
+   "published_at": "2026-08-27T10:26:44Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.34",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.33",
+   "name": "v1.0.33",
+   "published_at": "2026-07-31T01:02:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.33",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.32",
+   "name": "v1.0.32",
+   "published_at": "2026-07-18T03:44:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.32",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.31",
+   "name": "v1.0.31",
+   "published_at": "2026-06-30T18:19:50Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.31",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.30",
+   "name": "v1.0.30",
+   "published_at": "2026-06-03T05:12:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.30",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.29",
+   "name": "v1.0.29",
+   "published_at": "2026-05-30T09:52:23Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.29",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.28",
+   "name": "v1.0.28",
+   "published_at": "2026-05-27T09:41:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.28",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.27",
+   "name": "v1.0.27",
+   "published_at": "2026-05-24T08:48:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.27",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.26",
+   "name": "v1.0.26",
+   "published_at": "2026-05-21T11:53:45Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.26",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.25",
+   "name": "v1.0.25",
+   "published_at": "2026-05-16T15:04:28Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.25",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.24",
+   "name": "v1.0.24",
+   "published_at": "2026-05-13T14:24:39Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.24",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.23",
+   "name": "v1.0.23",
+   "published_at": "2026-05-08T10:19:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.23",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.22",
+   "name": "v1.0.22",
+   "published_at": "2026-05-07T03:24:07Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.22",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.21",
+   "name": "v1.0.21",
+   "published_at": "2026-05-06T13:03:17Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.21",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.20",
+   "name": "v1.0.20",
+   "published_at": "2026-05-04T08:23:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.20",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.19",
+   "name": "v1.0.19",
+   "published_at": "2026-05-02T03:50:36Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.19",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.18",
+   "name": "v1.0.18",
+   "published_at": "2026-04-30T17:24:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.18",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 47,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk",
+    "music-dl_arm64-v8a.apk",
+    "music-dl_x86_64.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.17",
+   "name": "v1.0.17",
+   "published_at": "2026-04-26T12:26:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.17",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows",
+    "ios",
+    "android"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage",
+    "ipa",
+    "apk"
+   ],
+   "asset_count": 45,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip",
+    "music-dl-ios-unsigned.ipa",
+    "music-dl.apk"
+   ]
+  },
+  {
+   "tag": "v1.0.16",
+   "name": "v1.0.16",
+   "published_at": "2026-04-13T00:57:47Z",
+   "prerelease": false,
+   "html_url": "https://github.com/guohuiyuan/go-music-dl/releases/tag/v1.0.16",
+   "platforms": [
+    "macos",
+    "linux",
+    "windows"
+   ],
+   "formats": [
+    "dmg",
+    "pkg",
+    "tar.gz",
+    "deb",
+    "rpm",
+    "zip",
+    "appimage"
+   ],
+   "asset_count": 43,
+   "assets": [
+    "go-music-dl_darwin_amd64.dmg",
+    "go-music-dl_darwin_amd64.pkg",
+    "go-music-dl_darwin_amd64.tar.gz",
+    "go-music-dl_darwin_arm64.dmg",
+    "go-music-dl_darwin_arm64.pkg",
+    "go-music-dl_darwin_arm64.tar.gz",
+    "go-music-dl_linux_386.deb",
+    "go-music-dl_linux_386.rpm",
+    "go-music-dl_linux_386.tar.gz",
+    "go-music-dl_linux_amd64.deb",
+    "go-music-dl_linux_amd64.rpm",
+    "go-music-dl_linux_amd64.tar.gz",
+    "go-music-dl_linux_arm64.deb",
+    "go-music-dl_linux_arm64.rpm",
+    "go-music-dl_linux_arm64.tar.gz",
+    "go-music-dl_linux_armv6.deb",
+    "go-music-dl_linux_armv6.rpm",
+    "go-music-dl_linux_armv6.tar.gz",
+    "go-music-dl_linux_armv7.deb",
+    "go-music-dl_linux_armv7.rpm",
+    "go-music-dl_linux_armv7.tar.gz",
+    "go-music-dl_windows_amd64.zip",
+    "music-dl-desktop-go-linux-amd64.AppImage",
+    "music-dl-desktop-go-linux-amd64.deb",
+    "music-dl-desktop-go-linux-amd64.rpm",
+    "music-dl-desktop-go-macos-amd64.dmg",
+    "music-dl-desktop-go-macos-amd64.pkg",
+    "music-dl-desktop-go-macos-arm64.dmg",
+    "music-dl-desktop-go-macos-arm64.pkg",
+    "music-dl-desktop-go_darwin_amd64.tar.gz",
+    "music-dl-desktop-go_darwin_arm64.tar.gz",
+    "music-dl-desktop-go_linux_amd64.tar.gz",
+    "music-dl-desktop-go_windows_amd64.zip",
+    "music-dl-desktop-rust-linux-amd64.AppImage",
+    "music-dl-desktop-rust-linux-amd64.deb",
+    "music-dl-desktop-rust-linux-amd64.rpm",
+    "music-dl-desktop-rust-macos-amd64.dmg",
+    "music-dl-desktop-rust-macos-amd64.pkg",
+    "music-dl-desktop-rust-macos-arm64.dmg",
+    "music-dl-desktop-rust-macos-arm64.pkg",
+    "music-dl-desktop-rust-windows-386.zip",
+    "music-dl-desktop-rust-windows-amd64.zip",
+    "music-dl-desktop-rust-windows-arm64.zip"
+   ]
+  }
+ ]
+}
