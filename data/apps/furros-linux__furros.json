@@ -9,10 +9,10 @@
  "repo_url": "https://github.com/FurrOS-linux/FurrOS",
  "owner_avatar": "https://avatars.githubusercontent.com/u/365162016?v=4",
  "icon_url": "https://github.com/FurrOS-linux.png?size=200",
- "stars": 682,
- "forks": 12,
- "watchers": 60,
- "open_issues": 20,
+ "stars": 683,
+ "forks": 13,
+ "watchers": 57,
+ "open_issues": 19,
  "language": "Python",
  "license": "GPL-3.0",
  "topics": [
@@ -42,20 +42,22 @@
  "category": "operating-systems",
  "archived": false,
  "created_at": "2026-10-21T14:20:20Z",
- "updated_at": "2026-12-17T18:34:28Z",
- "pushed_at": "2026-12-18T07:52:56Z",
+ "updated_at": "2026-12-22T23:35:05Z",
+ "pushed_at": "2026-12-24T08:37:51Z",
  "releases_count": 5,
- "assets_count": 100,
- "total_downloads": 5543,
+ "assets_count": 113,
+ "total_downloads": 6505,
  "platforms": [
   "windows",
   "linux",
   "any"
  ],
  "formats": [
+  "deb",
   "exe",
   "iso",
   "sh",
+  "tar",
   "tar.gz",
   "tar.zst"
  ],
@@ -65,9 +67,11 @@
  ],
  "platform_formats": {
   "any": [
+   "tar",
    "tar.zst"
   ],
   "linux": [
+   "deb",
    "exe",
    "iso",
    "sh",
@@ -89,17 +93,51 @@
   ]
  },
  "latest_release": {
-  "tag": "v1.0-beta.4.5",
-  "name": "FurrOS 4.5 Preview",
-  "published_at": "2026-12-16T20:17:58Z",
+  "tag": "v1.0-beta.4.6-rc2",
+  "name": "FurrOS 1.0 Beta 4.6 RC3",
+  "published_at": "2026-12-21T01:29:31Z",
   "prerelease": true,
-  "url": "https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.5",
+  "url": "https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.6-rc2",
   "assets": [
+   {
+    "name": "arch-lite-4.6-rc2.tar",
+    "size": 30545920,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/arch-lite-4.6-rc2.tar",
+    "kind": "archive",
+    "format": "tar",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "arch-offline-4.6-rc2.tar",
+    "size": 574904320,
+    "downloads": 8,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/arch-offline-4.6-rc2.tar",
+    "kind": "archive",
+    "format": "tar",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
    {
     "name": "furrboot-0.2.0-11-x86_64.pkg.tar.zst",
     "size": 1297756,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furrboot-0.2.0-11-x86_64.pkg.tar.zst",
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-11-x86_64.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -117,8 +155,8 @@
    {
     "name": "furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -127,10 +165,57 @@
     "notes": []
    },
    {
-    "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part1",
+    "name": "furrboot-0.2.0-13-x86_64.pkg.tar.zst",
+    "size": 964831,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-13-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furrboot-0.2.0-13-x86_64.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-13-x86_64.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furrboot_1.0.202612200200_amd64.deb",
+    "size": 1096792,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot_1.0.202612200200_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part1",
     "size": 734003200,
     "downloads": 7,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part1",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part1",
     "kind": "metadata",
     "format": "part1",
     "platforms": [
@@ -143,10 +228,10 @@
     "notes": []
    },
    {
-    "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part2",
+    "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part2",
     "size": 734003200,
-    "downloads": 10,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part2",
+    "downloads": 13,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part2",
     "kind": "metadata",
     "format": "part2",
     "platforms": [
@@ -159,10 +244,10 @@
     "notes": []
    },
    {
-    "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part3",
-    "size": 644907008,
-    "downloads": 5,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part3",
+    "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part3",
+    "size": 651853824,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part3",
     "kind": "metadata",
     "format": "part3",
     "platforms": [
@@ -175,10 +260,10 @@
     "notes": []
    },
    {
-    "name": "furros-1.0-beta.4.5-x86_64.iso.sha256",
-    "size": 98,
-    "downloads": 6,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.sha256",
+    "name": "furros-1.0-beta.4.6-x86_64.iso.sha256",
+    "size": 97,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.sha256",
     "kind": "checksum",
     "format": "sha256",
     "platforms": [],
@@ -187,139 +272,10 @@
     "notes": []
    },
    {
-    "name": "furros-1.0-beta.4.5-x86_64.iso.sig",
-    "size": 119,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "furros-academy-1.0.r202612150306-4-any.pkg.tar.zst",
-    "size": 805160,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-academy-1.0.r202612150306-4-any.pkg.tar.zst",
-    "kind": "archive",
-    "format": "tar.zst",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "any"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "furros-academy-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-    "size": 119,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-academy-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "furros-branding-1.0.r202612150306-3-any.pkg.tar.zst",
-    "size": 9769086,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-3-any.pkg.tar.zst",
-    "kind": "archive",
-    "format": "tar.zst",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "any"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "furros-branding-1.0.r202612150306-3-any.pkg.tar.zst.sig",
-    "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-3-any.pkg.tar.zst.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "furros-branding-1.0.r202612150306-4-any.pkg.tar.zst",
-    "size": 9770386,
-    "downloads": 1,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-4-any.pkg.tar.zst",
-    "kind": "archive",
-    "format": "tar.zst",
-    "platforms": [
-     "linux"
-    ],
-    "arches": [
-     "any"
-    ],
-    "is_binary": true,
-    "notes": [
-     "archive, platform inferred from the file name"
-    ]
-   },
-   {
-    "name": "furros-branding-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-    "size": 119,
-    "downloads": 1,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
-    "size": 44676736,
-    "downloads": 7,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows",
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sha256",
-    "size": 100,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sha256",
-    "kind": "checksum",
-    "format": "sha256",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sig",
+    "name": "furros-1.0-beta.4.6-x86_64.iso.sig",
     "size": 228,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sig",
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -328,37 +284,28 @@
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
-    "size": 44696920,
+    "name": "furros-academy-1.0.r202612190000-3-any.pkg.tar.zst",
+    "size": 808076,
     "downloads": 4,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
-    "kind": "executable",
-    "format": "exe",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-3-any.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
     "platforms": [
-     "windows",
      "linux"
     ],
-    "arches": [],
+    "arches": [
+     "any"
+    ],
     "is_binary": true,
-    "notes": []
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
    },
    {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
-    "size": 103,
-    "downloads": 1,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
-    "kind": "checksum",
-    "format": "sha256",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sig",
-    "size": 228,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sig",
+    "name": "furros-academy-1.0.r202612190000-3-any.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-3-any.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -367,25 +314,88 @@
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe",
-    "size": 44722032,
+    "name": "furros-academy-1.0.r202612190000-5-any.pkg.tar.zst",
+    "size": 442789,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-5-any.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-academy-1.0.r202612190000-5-any.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-5-any.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-academy_1.0.202612200200_all.deb",
+    "size": 757604,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy_1.0.202612200200_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "furros-archive-keyring.gpg",
+    "size": 229,
     "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe",
-    "kind": "executable",
-    "format": "exe",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-archive-keyring.gpg",
+    "kind": "metadata",
+    "format": "gpg",
     "platforms": [
-     "windows",
      "linux"
     ],
     "arches": [],
-    "is_binary": true,
+    "is_binary": false,
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sha256",
-    "size": 103,
+    "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst",
+    "size": 14879319,
+    "downloads": 8,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sha256",
+    "size": 122,
     "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sha256",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sha256",
     "kind": "checksum",
     "format": "sha256",
     "platforms": [],
@@ -394,100 +404,126 @@
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sig",
-    "size": 228,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe",
-    "size": 44726112,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows",
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sha256",
-    "size": 103,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sha256",
-    "kind": "checksum",
-    "format": "sha256",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sig",
-    "size": 228,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5.exe",
-    "size": 44726112,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe",
-    "kind": "executable",
-    "format": "exe",
-    "platforms": [
-     "windows",
-     "linux"
-    ],
-    "arches": [],
-    "is_binary": true,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
-    "size": 100,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
-    "kind": "checksum",
-    "format": "sha256",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-4.3.2.1-4.5.exe.sig",
-    "size": 228,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe.sig",
-    "kind": "checksum",
-    "format": "sig",
-    "platforms": [],
-    "arches": [],
-    "is_binary": false,
-    "notes": []
-   },
-   {
-    "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe",
-    "size": 44491576,
+    "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sig",
+    "size": 119,
     "downloads": 7,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst",
+    "size": 13174344,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst",
+    "size": 14869609,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sha256",
+    "size": 121,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-branding_1.0.202612200200_amd64.deb",
+    "size": 12279900,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding_1.0.202612200200_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "furros-branding_1.0.202612240630_amd64.deb",
+    "size": 12285704,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding_1.0.202612240630_amd64.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "x86_64"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Downloader-4.3.2.1-4.6.exe",
+    "size": 44728840,
+    "downloads": 82,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe",
     "kind": "executable",
     "format": "exe",
     "platforms": [
@@ -499,10 +535,10 @@
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sha256",
-    "size": 107,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sha256",
+    "name": "FurrOS-Downloader-4.3.2.1-4.6.exe.sha256",
+    "size": 100,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe.sha256",
     "kind": "checksum",
     "format": "sha256",
     "platforms": [],
@@ -511,10 +547,10 @@
     "notes": []
    },
    {
-    "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sig",
+    "name": "FurrOS-Downloader-4.3.2.1-4.6.exe.sig",
     "size": 228,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sig",
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -525,8 +561,8 @@
    {
     "name": "furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
     "size": 10532,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -543,8 +579,8 @@
    {
     "name": "furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -553,10 +589,56 @@
     "notes": []
    },
    {
+    "name": "furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst",
+    "size": 10557,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-drivers_1.0.202612200200_all.deb",
+    "size": 5132,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers_1.0.202612200200_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
     "name": "furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
     "size": 3681,
-    "downloads": 1,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -573,8 +655,152 @@
    {
     "name": "furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "size": 119,
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-keyring_1.0.202612200200_all.deb",
+    "size": 1032,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring_1.0.202612200200_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-bios-test.sh",
+    "size": 66789,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-bios-test.sh",
+    "kind": "metadata",
+    "format": "sh",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": [
+     "not a software release"
+    ]
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-bios-test.sh.sha256",
+    "size": 101,
     "downloads": 1,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-bios-test.sh.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-hotfix2.sh",
+    "size": 66846,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix2.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-hotfix2.sh.sha256",
+    "size": 99,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix2.sh.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-hotfix3.sh",
+    "size": 66258,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-hotfix3.sh.sha256",
+    "size": 99,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6-hotfix3.sh.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6.sh",
+    "size": 63952,
+    "downloads": 30,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh",
+    "kind": "script",
+    "format": "sh",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6.sh.sha256",
+    "size": 91,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh.sha256",
+    "kind": "checksum",
+    "format": "sha256",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-Migrate-to-4.6.sh.sig",
+    "size": 228,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -585,8 +811,8 @@
    {
     "name": "furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
     "size": 3003,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
+    "downloads": 10,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -603,8 +829,8 @@
    {
     "name": "furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "downloads": 10,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -613,10 +839,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part1",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part1",
     "size": 734003200,
-    "downloads": 5,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part1",
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part1",
     "kind": "metadata",
     "format": "part1",
     "platforms": [
@@ -629,10 +855,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part2",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part2",
     "size": 734003200,
-    "downloads": 6,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part2",
+    "downloads": 17,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part2",
     "kind": "metadata",
     "format": "part2",
     "platforms": [
@@ -645,10 +871,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part3",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part3",
     "size": 734003200,
-    "downloads": 4,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part3",
+    "downloads": 12,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part3",
     "kind": "metadata",
     "format": "part3",
     "platforms": [
@@ -661,10 +887,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part4",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part4",
     "size": 734003200,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part4",
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part4",
     "kind": "metadata",
     "format": "part4",
     "platforms": [
@@ -677,10 +903,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part5",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part5",
     "size": 734003200,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part5",
+    "downloads": 11,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part5",
     "kind": "metadata",
     "format": "part5",
     "platforms": [
@@ -693,10 +919,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part6",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part6",
     "size": 734003200,
-    "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part6",
+    "downloads": 13,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part6",
     "kind": "metadata",
     "format": "part6",
     "platforms": [
@@ -709,10 +935,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part7",
-    "size": 426942464,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part7",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part7",
+    "size": 436232192,
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part7",
     "kind": "metadata",
     "format": "part7",
     "platforms": [
@@ -725,10 +951,10 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.sha256",
-    "size": 106,
-    "downloads": 5,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.sha256",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.sha256",
+    "size": 105,
+    "downloads": 6,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.sha256",
     "kind": "checksum",
     "format": "sha256",
     "platforms": [],
@@ -737,10 +963,82 @@
     "notes": []
    },
    {
-    "name": "furros-offline-1.0-beta.4.5-x86_64.iso.sig",
+    "name": "furros-offline-1.0-beta.4.6-x86_64.iso.sig",
+    "size": 228,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.before-hotfix3.json",
+    "size": 19800,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.before-hotfix3.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.before-hotfix3.json.sig",
     "size": 119,
     "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.sig",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.before-hotfix3.json.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.json",
+    "size": 22502,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.json.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.json.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.rc2-original.json",
+    "size": 18238,
+    "downloads": 8,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.rc2-original.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "FurrOS-preview.rc2-original.json.sig",
+    "size": 228,
+    "downloads": 7,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.rc2-original.json.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -751,8 +1049,8 @@
    {
     "name": "furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
     "size": 3407,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -769,8 +1067,8 @@
    {
     "name": "furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "downloads": 9,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -779,10 +1077,26 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.sig",
-    "size": 119,
+    "name": "furros-staya_1.0.202612200200_all.deb",
+    "size": 1196,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya_1.0.202612200200_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.sig",
+    "size": 228,
     "downloads": 2,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.sig",
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -791,10 +1105,10 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part1-of-4",
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part1-of-4",
     "size": 734003200,
-    "downloads": 5,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part1-of-4",
+    "downloads": 11,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part1-of-4",
     "kind": "metadata",
     "format": "part1-of-4",
     "platforms": [
@@ -807,10 +1121,10 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part2-of-4",
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part2-of-4",
     "size": 734003200,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part2-of-4",
+    "downloads": 22,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part2-of-4",
     "kind": "metadata",
     "format": "part2-of-4",
     "platforms": [
@@ -823,10 +1137,10 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part3-of-4",
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part3-of-4",
     "size": 734003200,
-    "downloads": 5,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part3-of-4",
+    "downloads": 10,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part3-of-4",
     "kind": "metadata",
     "format": "part3-of-4",
     "platforms": [
@@ -839,10 +1153,10 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part4-of-4",
-    "size": 638976000,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part4-of-4",
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part4-of-4",
+    "size": 664092672,
+    "downloads": 12,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part4-of-4",
     "kind": "metadata",
     "format": "part4-of-4",
     "platforms": [
@@ -855,10 +1169,10 @@
     "notes": []
    },
    {
-    "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.sha256",
-    "size": 105,
-    "downloads": 3,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.sha256",
+    "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.sha256",
+    "size": 104,
+    "downloads": 6,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.sha256",
     "kind": "checksum",
     "format": "sha256",
     "platforms": [],
@@ -869,8 +1183,8 @@
    {
     "name": "furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
     "size": 15208124,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -887,8 +1201,8 @@
    {
     "name": "furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -897,10 +1211,56 @@
     "notes": []
    },
    {
+    "name": "furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst",
+    "size": 14277014,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst",
+    "kind": "archive",
+    "format": "tar.zst",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": [
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst.sig",
+    "size": 119,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros-wallpapers_1.0.202612200200_all.deb",
+    "size": 7153924,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers_1.0.202612200200_all.deb",
+    "kind": "package",
+    "format": "deb",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
     "name": "furros.db",
-    "size": 3407,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.db",
+    "size": 3317,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.db",
     "kind": "metadata",
     "format": "db",
     "platforms": [
@@ -913,8 +1273,8 @@
    {
     "name": "furros.db.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.db.sig",
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.db.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -924,9 +1284,9 @@
    },
    {
     "name": "furros.files",
-    "size": 12206,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.files",
+    "size": 10839,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.files",
     "kind": "metadata",
     "format": "files",
     "platforms": [
@@ -939,8 +1299,8 @@
    {
     "name": "furros.files.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.files.sig",
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.files.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -951,8 +1311,8 @@
    {
     "name": "furros.fingerprint",
     "size": 41,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.fingerprint",
+    "downloads": 8,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.fingerprint",
     "kind": "metadata",
     "format": "fingerprint",
     "platforms": [
@@ -965,8 +1325,8 @@
    {
     "name": "furros.gpg",
     "size": 229,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.gpg",
+    "downloads": 8,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.gpg",
     "kind": "metadata",
     "format": "gpg",
     "platforms": [
@@ -977,10 +1337,282 @@
     "notes": []
    },
    {
+    "name": "furros.rc2-original.db",
+    "size": 3451,
+    "downloads": 5,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros.rc2-original.db.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros.rc2-original.files",
+    "size": 12335,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "furros.rc2-original.files.sig",
+    "size": 119,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "InRelease",
+    "size": 1216,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/InRelease",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-lite-furros.db",
+    "size": 2455,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-lite-furros.db.sig",
+    "size": 119,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-lite-furros.files",
+    "size": 5699,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-lite-furros.files.sig",
+    "size": 119,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-offline-furros.db",
+    "size": 3332,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-offline-furros.db.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-offline-furros.files",
+    "size": 10859,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-offline-furros.files.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-lite-furros.db",
+    "size": 2476,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-lite-furros.db.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-lite-furros.files",
+    "size": 5658,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-lite-furros.files.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-offline-furros.db",
+    "size": 3357,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-offline-furros.db.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-offline-furros.files",
+    "size": 10836,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "iso-refresh2-offline-furros.files.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
     "name": "lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
     "size": 77803630,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -998,8 +1630,8 @@
    {
     "name": "lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -1010,8 +1642,8 @@
    {
     "name": "nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
     "size": 89715185,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -1029,8 +1661,8 @@
    {
     "name": "nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
     "platforms": [],
@@ -1041,8 +1673,8 @@
    {
     "name": "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
     "size": 376826410,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
     "kind": "archive",
     "format": "tar.zst",
     "platforms": [
@@ -1060,10 +1692,194 @@
    {
     "name": "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "size": 119,
-    "downloads": 0,
-    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
     "kind": "checksum",
     "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Packages",
+    "size": 4667,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Packages",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Packages.gz",
+    "size": 1974,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Packages.gz",
+    "kind": "metadata",
+    "format": "gz",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-FurrOS-preview.json",
+    "size": 20394,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-FurrOS-preview.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-FurrOS-preview.json.sig",
+    "size": 119,
+    "downloads": 1,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-FurrOS-preview.json.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-furros.db",
+    "size": 3321,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.db",
+    "kind": "metadata",
+    "format": "db",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-furros.db.sig",
+    "size": 119,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.db.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-furros.files",
+    "size": 10820,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.files",
+    "kind": "metadata",
+    "format": "files",
+    "platforms": [
+     "linux"
+    ],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-furros.files.sig",
+    "size": 119,
+    "downloads": 2,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.files.sig",
+    "kind": "checksum",
+    "format": "sig",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-InRelease",
+    "size": 1219,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-InRelease",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-Packages",
+    "size": 4638,
+    "downloads": 4,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Packages",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-Packages.gz",
+    "size": 1948,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Packages.gz",
+    "kind": "metadata",
+    "format": "gz",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-Release",
+    "size": 941,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Release",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "previous-latest-Release.gpg",
+    "size": 228,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Release.gpg",
+    "kind": "metadata",
+    "format": "gpg",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Release",
+    "size": 939,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Release",
+    "kind": "metadata",
+    "format": "unknown",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   },
+   {
+    "name": "Release.gpg",
+    "size": 228,
+    "downloads": 3,
+    "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Release.gpg",
+    "kind": "metadata",
+    "format": "gpg",
     "platforms": [],
     "arches": [],
     "is_binary": false,
@@ -1072,23 +1888,57 @@
   ]
  },
  "first_release_at": "2026-12-09T20:25:09Z",
- "last_release_at": "2026-12-16T20:17:58Z",
+ "last_release_at": "2026-12-21T01:29:31Z",
  "releases": [
   {
-   "tag": "v1.0-beta.4.5",
-   "name": "FurrOS 4.5 Preview",
-   "published_at": "2026-12-16T20:17:58Z",
-   "created_at": "2026-12-16T19:20:58Z",
+   "tag": "v1.0-beta.4.6-rc2",
+   "name": "FurrOS 1.0 Beta 4.6 RC3",
+   "published_at": "2026-12-21T01:29:31Z",
+   "created_at": "2026-12-20T23:40:34Z",
    "prerelease": true,
    "draft": false,
-   "html_url": "https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.5",
-   "body": "## FurrOS 4.5 · Preview Предварительный выпуск FurrOS Beta для x86_64. Он объединяет Ubuntu 26.04 LTS и Arch Linux. Для повседневной установки доступен стабильный канал 4.3.2.1 R4b на Arch. [Стабильный выпуск](https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.3.2.1-r4) ### Готовые ISO на зеркалах Скачайте один образ и проверьте его по SHA-256 и подписи перед записью. - **Ubuntu LTS** — [furros.ru](https://furros.ru/downloads/releases/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso) · [furros.online](https://furros.online/downloads/releases/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso) · [furros.xyz](https://furros.xyz/downloads/releases/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso) · [SHA-256](https://furros.ru/downloads/releases/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.sha256) · [Подпись](https://furros.ru/downloads/releases/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.sig) - **Arch Lite** — [furros.ru](https://furros.ru/downloads/releases/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso) · [furros.online](https://furros.online/downloads/releases/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso) · [furros.xyz](https://furros.xyz/downloads…",
+   "html_url": "https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.6-rc2",
+   "body": "# FurrOS 1.0 Beta 4.6 RC2 Это предрелиз для проверки. Перед установкой или обновлением сохраните важные файлы на другом носителе. Для повседневной работы по-прежнему доступна [стабильная 4.3.2.1 R4b](https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.3.2.1-r4). ## Что изменилось - **Единый установщик на Rust.** Ubuntu и Arch встречают одним мастером. Исправили светлые окна в Ubuntu Live, обрезанные подсказки на небольших экранах, положение выбранного часового пояса и раскладки. Добавили немецкий язык. На экране условий согласие всегда видно под текстом, даже на маленьком дисплее. - **Проверка сети.** Мастер объясняет, когда можно продолжить без интернета и какие выбранные программы требуют подключения. После повторной проверки сохраняется выбор диска. - **Установка рядом с Windows.** Мастер показывает будущую разметку и помогает выбрать EFI-раздел. При невозможности уменьшить NTFS он объясняет причину и подсказывает, что проверить. - **FurrOS Control Center.** Откройте центр из меню приложений или командой `furros-control-center`. Здесь можно проверить обновления, установить программы и драйверы, добавить рабочий стол, настроить FurrBoot и открыть диагностику. Доступн…",
    "assets": [
+    {
+     "name": "arch-lite-4.6-rc2.tar",
+     "size": 30545920,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/arch-lite-4.6-rc2.tar",
+     "kind": "archive",
+     "format": "tar",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "arch-offline-4.6-rc2.tar",
+     "size": 574904320,
+     "downloads": 8,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/arch-offline-4.6-rc2.tar",
+     "kind": "archive",
+     "format": "tar",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
     {
      "name": "furrboot-0.2.0-11-x86_64.pkg.tar.zst",
      "size": 1297756,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furrboot-0.2.0-11-x86_64.pkg.tar.zst",
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-11-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1106,8 +1956,8 @@
     {
      "name": "furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-11-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1116,10 +1966,57 @@
      "notes": []
     },
     {
-     "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part1",
+     "name": "furrboot-0.2.0-13-x86_64.pkg.tar.zst",
+     "size": 964831,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-13-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furrboot-0.2.0-13-x86_64.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot-0.2.0-13-x86_64.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furrboot_1.0.202612200200_amd64.deb",
+     "size": 1096792,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furrboot_1.0.202612200200_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part1",
      "size": 734003200,
      "downloads": 7,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part1",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part1",
      "kind": "metadata",
      "format": "part1",
      "platforms": [
@@ -1132,10 +2029,10 @@
      "notes": []
     },
     {
-     "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part2",
+     "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part2",
      "size": 734003200,
-     "downloads": 10,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part2",
+     "downloads": 13,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part2",
      "kind": "metadata",
      "format": "part2",
      "platforms": [
@@ -1148,10 +2045,10 @@
      "notes": []
     },
     {
-     "name": "furros-1.0-beta.4.5-x86_64.iso.preview.part3",
-     "size": 644907008,
-     "downloads": 5,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.preview.part3",
+     "name": "furros-1.0-beta.4.6-x86_64.iso.preview.part3",
+     "size": 651853824,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.preview.part3",
      "kind": "metadata",
      "format": "part3",
      "platforms": [
@@ -1164,10 +2061,10 @@
      "notes": []
     },
     {
-     "name": "furros-1.0-beta.4.5-x86_64.iso.sha256",
-     "size": 98,
-     "downloads": 6,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.sha256",
+     "name": "furros-1.0-beta.4.6-x86_64.iso.sha256",
+     "size": 97,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
      "platforms": [],
@@ -1176,139 +2073,10 @@
      "notes": []
     },
     {
-     "name": "furros-1.0-beta.4.5-x86_64.iso.sig",
-     "size": 119,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-1.0-beta.4.5-x86_64.iso.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "furros-academy-1.0.r202612150306-4-any.pkg.tar.zst",
-     "size": 805160,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-academy-1.0.r202612150306-4-any.pkg.tar.zst",
-     "kind": "archive",
-     "format": "tar.zst",
-     "platforms": [
-      "linux"
-     ],
-     "arches": [
-      "any"
-     ],
-     "is_binary": true,
-     "notes": [
-      "archive, platform inferred from the file name"
-     ]
-    },
-    {
-     "name": "furros-academy-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-     "size": 119,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-academy-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "furros-branding-1.0.r202612150306-3-any.pkg.tar.zst",
-     "size": 9769086,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-3-any.pkg.tar.zst",
-     "kind": "archive",
-     "format": "tar.zst",
-     "platforms": [
-      "linux"
-     ],
-     "arches": [
-      "any"
-     ],
-     "is_binary": true,
-     "notes": [
-      "archive, platform inferred from the file name"
-     ]
-    },
-    {
-     "name": "furros-branding-1.0.r202612150306-3-any.pkg.tar.zst.sig",
-     "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-3-any.pkg.tar.zst.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "furros-branding-1.0.r202612150306-4-any.pkg.tar.zst",
-     "size": 9770386,
-     "downloads": 1,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-4-any.pkg.tar.zst",
-     "kind": "archive",
-     "format": "tar.zst",
-     "platforms": [
-      "linux"
-     ],
-     "arches": [
-      "any"
-     ],
-     "is_binary": true,
-     "notes": [
-      "archive, platform inferred from the file name"
-     ]
-    },
-    {
-     "name": "furros-branding-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-     "size": 119,
-     "downloads": 1,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-branding-1.0.r202612150306-4-any.pkg.tar.zst.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
-     "size": 44676736,
-     "downloads": 7,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
-     "kind": "executable",
-     "format": "exe",
-     "platforms": [
-      "windows",
-      "linux"
-     ],
-     "arches": [],
-     "is_binary": true,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sha256",
-     "size": 100,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sha256",
-     "kind": "checksum",
-     "format": "sha256",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sig",
+     "name": "furros-1.0-beta.4.6-x86_64.iso.sig",
      "size": 228,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r1.exe.sig",
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-1.0-beta.4.6-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1317,37 +2085,28 @@
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
-     "size": 44696920,
+     "name": "furros-academy-1.0.r202612190000-3-any.pkg.tar.zst",
+     "size": 808076,
      "downloads": 4,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
-     "kind": "executable",
-     "format": "exe",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-3-any.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
      "platforms": [
-      "windows",
       "linux"
      ],
-     "arches": [],
+     "arches": [
+      "any"
+     ],
      "is_binary": true,
-     "notes": []
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
     },
     {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
-     "size": 103,
-     "downloads": 1,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
-     "kind": "checksum",
-     "format": "sha256",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sig",
-     "size": 228,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sig",
+     "name": "furros-academy-1.0.r202612190000-3-any.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-3-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1356,25 +2115,88 @@
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe",
-     "size": 44722032,
+     "name": "furros-academy-1.0.r202612190000-5-any.pkg.tar.zst",
+     "size": 442789,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-5-any.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-academy-1.0.r202612190000-5-any.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy-1.0.r202612190000-5-any.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-academy_1.0.202612200200_all.deb",
+     "size": 757604,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-academy_1.0.202612200200_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "furros-archive-keyring.gpg",
+     "size": 229,
      "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe",
-     "kind": "executable",
-     "format": "exe",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-archive-keyring.gpg",
+     "kind": "metadata",
+     "format": "gpg",
      "platforms": [
-      "windows",
       "linux"
      ],
      "arches": [],
-     "is_binary": true,
+     "is_binary": false,
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sha256",
-     "size": 103,
+     "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst",
+     "size": 14879319,
+     "downloads": 8,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sha256",
+     "size": 122,
      "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sha256",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sha256",
      "kind": "checksum",
      "format": "sha256",
      "platforms": [],
@@ -1383,100 +2205,126 @@
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sig",
-     "size": 228,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r3.exe.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe",
-     "size": 44726112,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe",
-     "kind": "executable",
-     "format": "exe",
-     "platforms": [
-      "windows",
-      "linux"
-     ],
-     "arches": [],
-     "is_binary": true,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sha256",
-     "size": 103,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sha256",
-     "kind": "checksum",
-     "format": "sha256",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sig",
-     "size": 228,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5-r4.exe.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5.exe",
-     "size": 44726112,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe",
-     "kind": "executable",
-     "format": "exe",
-     "platforms": [
-      "windows",
-      "linux"
-     ],
-     "arches": [],
-     "is_binary": true,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
-     "size": 100,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
-     "kind": "checksum",
-     "format": "sha256",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-4.3.2.1-4.5.exe.sig",
-     "size": 228,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-4.3.2.1-4.5.exe.sig",
-     "kind": "checksum",
-     "format": "sig",
-     "platforms": [],
-     "arches": [],
-     "is_binary": false,
-     "notes": []
-    },
-    {
-     "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe",
-     "size": 44491576,
+     "name": "furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sig",
+     "size": 119,
      "downloads": 7,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-10-x86_64.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst",
+     "size": 13174344,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-3-x86_64.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst",
+     "size": 14869609,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sha256",
+     "size": 121,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding-1.0.r202612190000-9-x86_64.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-branding_1.0.202612200200_amd64.deb",
+     "size": 12279900,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding_1.0.202612200200_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "furros-branding_1.0.202612240630_amd64.deb",
+     "size": 12285704,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-branding_1.0.202612240630_amd64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Downloader-4.3.2.1-4.6.exe",
+     "size": 44728840,
+     "downloads": 82,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe",
      "kind": "executable",
      "format": "exe",
      "platforms": [
@@ -1488,10 +2336,10 @@
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sha256",
-     "size": 107,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sha256",
+     "name": "FurrOS-Downloader-4.3.2.1-4.6.exe.sha256",
+     "size": 100,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe.sha256",
      "kind": "checksum",
      "format": "sha256",
      "platforms": [],
@@ -1500,10 +2348,10 @@
      "notes": []
     },
     {
-     "name": "FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sig",
+     "name": "FurrOS-Downloader-4.3.2.1-4.6.exe.sig",
      "size": 228,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/FurrOS-Downloader-Rust-1.0-beta.4.5.exe.sig",
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Downloader-4.3.2.1-4.6.exe.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1514,8 +2362,8 @@
     {
      "name": "furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
      "size": 10532,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1532,8 +2380,8 @@
     {
      "name": "furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1542,10 +2390,56 @@
      "notes": []
     },
     {
+     "name": "furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst",
+     "size": 10557,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers-1.0.r202612150306-3-any.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-drivers_1.0.202612200200_all.deb",
+     "size": 5132,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-drivers_1.0.202612200200_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
      "name": "furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
      "size": 3681,
-     "downloads": 1,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1562,8 +2456,152 @@
     {
      "name": "furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "size": 119,
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-keyring_1.0.202612200200_all.deb",
+     "size": 1032,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-keyring_1.0.202612200200_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-bios-test.sh",
+     "size": 66789,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-bios-test.sh",
+     "kind": "metadata",
+     "format": "sh",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": [
+      "not a software release"
+     ]
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-bios-test.sh.sha256",
+     "size": 101,
      "downloads": 1,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-keyring-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-bios-test.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-hotfix2.sh",
+     "size": 66846,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix2.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-hotfix2.sh.sha256",
+     "size": 99,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix2.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-hotfix3.sh",
+     "size": 66258,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-hotfix3.sh.sha256",
+     "size": 99,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6-hotfix3.sh.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6-hotfix3.sh.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6.sh",
+     "size": 63952,
+     "downloads": 30,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh",
+     "kind": "script",
+     "format": "sh",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6.sh.sha256",
+     "size": 91,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-Migrate-to-4.6.sh.sig",
+     "size": 228,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-Migrate-to-4.6.sh.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1574,8 +2612,8 @@
     {
      "name": "furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
      "size": 3003,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
+     "downloads": 10,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1592,8 +2630,8 @@
     {
      "name": "furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "downloads": 10,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-mirrorlist-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1602,10 +2640,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part1",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part1",
      "size": 734003200,
-     "downloads": 5,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part1",
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part1",
      "kind": "metadata",
      "format": "part1",
      "platforms": [
@@ -1618,10 +2656,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part2",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part2",
      "size": 734003200,
-     "downloads": 6,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part2",
+     "downloads": 17,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part2",
      "kind": "metadata",
      "format": "part2",
      "platforms": [
@@ -1634,10 +2672,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part3",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part3",
      "size": 734003200,
-     "downloads": 4,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part3",
+     "downloads": 12,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part3",
      "kind": "metadata",
      "format": "part3",
      "platforms": [
@@ -1650,10 +2688,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part4",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part4",
      "size": 734003200,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part4",
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part4",
      "kind": "metadata",
      "format": "part4",
      "platforms": [
@@ -1666,10 +2704,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part5",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part5",
      "size": 734003200,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part5",
+     "downloads": 11,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part5",
      "kind": "metadata",
      "format": "part5",
      "platforms": [
@@ -1682,10 +2720,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part6",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part6",
      "size": 734003200,
-     "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part6",
+     "downloads": 13,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part6",
      "kind": "metadata",
      "format": "part6",
      "platforms": [
@@ -1698,10 +2736,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.preview.part7",
-     "size": 426942464,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.preview.part7",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.preview.part7",
+     "size": 436232192,
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.preview.part7",
      "kind": "metadata",
      "format": "part7",
      "platforms": [
@@ -1714,10 +2752,10 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.sha256",
-     "size": 106,
-     "downloads": 5,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.sha256",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.sha256",
+     "size": 105,
+     "downloads": 6,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
      "platforms": [],
@@ -1726,10 +2764,82 @@
      "notes": []
     },
     {
-     "name": "furros-offline-1.0-beta.4.5-x86_64.iso.sig",
+     "name": "furros-offline-1.0-beta.4.6-x86_64.iso.sig",
+     "size": 228,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-offline-1.0-beta.4.6-x86_64.iso.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.before-hotfix3.json",
+     "size": 19800,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.before-hotfix3.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.before-hotfix3.json.sig",
      "size": 119,
      "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-offline-1.0-beta.4.5-x86_64.iso.sig",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.before-hotfix3.json.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.json",
+     "size": 22502,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.json.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.json.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.rc2-original.json",
+     "size": 18238,
+     "downloads": 8,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.rc2-original.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "FurrOS-preview.rc2-original.json.sig",
+     "size": 228,
+     "downloads": 7,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/FurrOS-preview.rc2-original.json.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1740,8 +2850,8 @@
     {
      "name": "furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
      "size": 3407,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1758,8 +2868,8 @@
     {
      "name": "furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "downloads": 9,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1768,10 +2878,26 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.sig",
-     "size": 119,
+     "name": "furros-staya_1.0.202612200200_all.deb",
+     "size": 1196,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-staya_1.0.202612200200_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.sig",
+     "size": 228,
      "downloads": 2,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.sig",
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1780,10 +2906,10 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part1-of-4",
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part1-of-4",
      "size": 734003200,
-     "downloads": 5,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part1-of-4",
+     "downloads": 11,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part1-of-4",
      "kind": "metadata",
      "format": "part1-of-4",
      "platforms": [
@@ -1796,10 +2922,10 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part2-of-4",
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part2-of-4",
      "size": 734003200,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part2-of-4",
+     "downloads": 22,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part2-of-4",
      "kind": "metadata",
      "format": "part2-of-4",
      "platforms": [
@@ -1812,10 +2938,10 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part3-of-4",
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part3-of-4",
      "size": 734003200,
-     "downloads": 5,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part3-of-4",
+     "downloads": 10,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part3-of-4",
      "kind": "metadata",
      "format": "part3-of-4",
      "platforms": [
@@ -1828,10 +2954,10 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part4-of-4",
-     "size": 638976000,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.part4-of-4",
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part4-of-4",
+     "size": 664092672,
+     "downloads": 12,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.part4-of-4",
      "kind": "metadata",
      "format": "part4-of-4",
      "platforms": [
@@ -1844,10 +2970,10 @@
      "notes": []
     },
     {
-     "name": "furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.sha256",
-     "size": 105,
-     "downloads": 3,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-ubuntu-1.0-beta.4.5-x86_64.iso.ubuntu.sha256",
+     "name": "furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.sha256",
+     "size": 104,
+     "downloads": 6,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-ubuntu-1.0-beta.4.6-x86_64.iso.ubuntu.sha256",
      "kind": "checksum",
      "format": "sha256",
      "platforms": [],
@@ -1858,8 +2984,8 @@
     {
      "name": "furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
      "size": 15208124,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1876,8 +3002,8 @@
     {
      "name": "furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-2-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1886,10 +3012,56 @@
      "notes": []
     },
     {
+     "name": "furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst",
+     "size": 14277014,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst",
+     "kind": "archive",
+     "format": "tar.zst",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst.sig",
+     "size": 119,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers-1.0.r202612150306-4-any.pkg.tar.zst.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros-wallpapers_1.0.202612200200_all.deb",
+     "size": 7153924,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros-wallpapers_1.0.202612200200_all.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
      "name": "furros.db",
-     "size": 3407,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.db",
+     "size": 3317,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.db",
      "kind": "metadata",
      "format": "db",
      "platforms": [
@@ -1902,8 +3074,8 @@
     {
      "name": "furros.db.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.db.sig",
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.db.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1913,9 +3085,9 @@
     },
     {
      "name": "furros.files",
-     "size": 12206,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.files",
+     "size": 10839,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.files",
      "kind": "metadata",
      "format": "files",
      "platforms": [
@@ -1928,8 +3100,8 @@
     {
      "name": "furros.files.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.files.sig",
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.files.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1940,8 +3112,8 @@
     {
      "name": "furros.fingerprint",
      "size": 41,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.fingerprint",
+     "downloads": 8,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.fingerprint",
      "kind": "metadata",
      "format": "fingerprint",
      "platforms": [
@@ -1954,8 +3126,8 @@
     {
      "name": "furros.gpg",
      "size": 229,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/furros.gpg",
+     "downloads": 8,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.gpg",
      "kind": "metadata",
      "format": "gpg",
      "platforms": [
@@ -1966,10 +3138,282 @@
      "notes": []
     },
     {
+     "name": "furros.rc2-original.db",
+     "size": 3451,
+     "downloads": 5,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros.rc2-original.db.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros.rc2-original.files",
+     "size": 12335,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "furros.rc2-original.files.sig",
+     "size": 119,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/furros.rc2-original.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "InRelease",
+     "size": 1216,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/InRelease",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-lite-furros.db",
+     "size": 2455,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-lite-furros.db.sig",
+     "size": 119,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-lite-furros.files",
+     "size": 5699,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-lite-furros.files.sig",
+     "size": 119,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-lite-furros.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-offline-furros.db",
+     "size": 3332,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-offline-furros.db.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-offline-furros.files",
+     "size": 10859,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-offline-furros.files.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-offline-furros.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-lite-furros.db",
+     "size": 2476,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-lite-furros.db.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-lite-furros.files",
+     "size": 5658,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-lite-furros.files.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-lite-furros.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-offline-furros.db",
+     "size": 3357,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-offline-furros.db.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-offline-furros.files",
+     "size": 10836,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "iso-refresh2-offline-furros.files.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/iso-refresh2-offline-furros.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
      "name": "lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
      "size": 77803630,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -1987,8 +3431,8 @@
     {
      "name": "lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/lib32-nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -1999,8 +3443,8 @@
     {
      "name": "nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
      "size": 89715185,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -2018,8 +3462,8 @@
     {
      "name": "nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-dkms-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
      "platforms": [],
@@ -2030,8 +3474,8 @@
     {
      "name": "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
      "size": 376826410,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
      "platforms": [
@@ -2049,10 +3493,194 @@
     {
      "name": "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 0,
-     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.5/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Packages",
+     "size": 4667,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Packages",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Packages.gz",
+     "size": 1974,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Packages.gz",
+     "kind": "metadata",
+     "format": "gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-FurrOS-preview.json",
+     "size": 20394,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-FurrOS-preview.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-FurrOS-preview.json.sig",
+     "size": 119,
+     "downloads": 1,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-FurrOS-preview.json.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-furros.db",
+     "size": 3321,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.db",
+     "kind": "metadata",
+     "format": "db",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-furros.db.sig",
+     "size": 119,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.db.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-furros.files",
+     "size": 10820,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.files",
+     "kind": "metadata",
+     "format": "files",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-furros.files.sig",
+     "size": 119,
+     "downloads": 2,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-furros.files.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-InRelease",
+     "size": 1219,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-InRelease",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-Packages",
+     "size": 4638,
+     "downloads": 4,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Packages",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-Packages.gz",
+     "size": 1948,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Packages.gz",
+     "kind": "metadata",
+     "format": "gz",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-Release",
+     "size": 941,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Release",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "previous-latest-Release.gpg",
+     "size": 228,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/previous-latest-Release.gpg",
+     "kind": "metadata",
+     "format": "gpg",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Release",
+     "size": 939,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Release",
+     "kind": "metadata",
+     "format": "unknown",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Release.gpg",
+     "size": 228,
+     "downloads": 3,
+     "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.6-rc2/Release.gpg",
+     "kind": "metadata",
+     "format": "gpg",
      "platforms": [],
      "arches": [],
      "is_binary": false,
@@ -2065,10 +3693,13 @@
     "windows"
    ],
    "formats": [
+    "deb",
     "exe",
+    "sh",
+    "tar",
     "tar.zst"
    ],
-   "asset_count": 18
+   "asset_count": 31
   },
   {
    "tag": "v1.0-beta.4.3.2.1-r4",
@@ -2083,7 +3714,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part1",
      "size": 734003200,
-     "downloads": 42,
+     "downloads": 58,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part1",
      "kind": "metadata",
      "format": "part1",
@@ -2099,7 +3730,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part2",
      "size": 734003200,
-     "downloads": 36,
+     "downloads": 43,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part2",
      "kind": "metadata",
      "format": "part2",
@@ -2115,7 +3746,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part3",
      "size": 734003200,
-     "downloads": 35,
+     "downloads": 42,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part3",
      "kind": "metadata",
      "format": "part3",
@@ -2131,7 +3762,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part4",
      "size": 136052736,
-     "downloads": 35,
+     "downloads": 42,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part4",
      "kind": "metadata",
      "format": "part4",
@@ -2147,7 +3778,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.sha256",
      "size": 105,
-     "downloads": 4,
+     "downloads": 12,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2159,7 +3790,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.sig",
      "size": 119,
-     "downloads": 2,
+     "downloads": 10,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4a-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2171,7 +3802,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part1",
      "size": 734003200,
-     "downloads": 8,
+     "downloads": 49,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part1",
      "kind": "metadata",
      "format": "part1",
@@ -2187,7 +3818,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part2",
      "size": 734003200,
-     "downloads": 6,
+     "downloads": 78,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part2",
      "kind": "metadata",
      "format": "part2",
@@ -2203,7 +3834,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part3",
      "size": 734003200,
-     "downloads": 6,
+     "downloads": 43,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part3",
      "kind": "metadata",
      "format": "part3",
@@ -2219,7 +3850,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part4",
      "size": 243466240,
-     "downloads": 5,
+     "downloads": 52,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part4",
      "kind": "metadata",
      "format": "part4",
@@ -2235,7 +3866,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.sha256",
      "size": 105,
-     "downloads": 4,
+     "downloads": 23,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2259,7 +3890,7 @@
     {
      "name": "furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.sig",
      "size": 228,
-     "downloads": 3,
+     "downloads": 6,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-1.0-beta.4.3.2.1-r4b-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2271,7 +3902,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
      "size": 44676736,
-     "downloads": 17,
+     "downloads": 30,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-4.5-r1.exe",
      "kind": "executable",
      "format": "exe",
@@ -2310,7 +3941,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
      "size": 44696920,
-     "downloads": 5,
+     "downloads": 73,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-4.5-r2.exe",
      "kind": "executable",
      "format": "exe",
@@ -2325,7 +3956,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
      "size": 103,
-     "downloads": 0,
+     "downloads": 1,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-4.5-r2.exe.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2349,7 +3980,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-4.5.exe",
      "size": 44696920,
-     "downloads": 19,
+     "downloads": 50,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-4.5.exe",
      "kind": "executable",
      "format": "exe",
@@ -2364,7 +3995,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
      "size": 100,
-     "downloads": 1,
+     "downloads": 3,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-4.5.exe.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2415,7 +4046,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-R4-dual.exe",
      "size": 41604768,
-     "downloads": 2,
+     "downloads": 6,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-R4-dual.exe",
      "kind": "executable",
      "format": "exe",
@@ -2442,7 +4073,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-R4-main.exe",
      "size": 41424615,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-R4-main.exe",
      "kind": "executable",
      "format": "exe",
@@ -2496,7 +4127,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-R4-USB-free.exe",
      "size": 41425469,
-     "downloads": 6,
+     "downloads": 9,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-R4-USB-free.exe",
      "kind": "executable",
      "format": "exe",
@@ -2626,7 +4257,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-R4b.exe",
      "size": 41633330,
-     "downloads": 11,
+     "downloads": 18,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-R4b.exe",
      "kind": "executable",
      "format": "exe",
@@ -2641,7 +4272,7 @@
     {
      "name": "FurrOS-Downloader-4.3.2.1-R4b.exe.sig",
      "size": 228,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Downloader-4.3.2.1-R4b.exe.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2680,7 +4311,7 @@
     {
      "name": "FurrOS-Live-Rust-source-R4b.tar.gz",
      "size": 436439,
-     "downloads": 2,
+     "downloads": 20,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Live-Rust-source-R4b.tar.gz",
      "kind": "source",
      "format": "tar.gz",
@@ -2708,7 +4339,7 @@
     {
      "name": "FurrOS-Migrate-4.3-to-R4b.tar.gz",
      "size": 5141,
-     "downloads": 7,
+     "downloads": 22,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3-to-R4b.tar.gz",
      "kind": "archive",
      "format": "tar.gz",
@@ -2724,7 +4355,7 @@
     {
      "name": "FurrOS-Migrate-4.3-to-R4b.tar.gz.sha256",
      "size": 99,
-     "downloads": 0,
+     "downloads": 3,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3-to-R4b.tar.gz.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2736,7 +4367,7 @@
     {
      "name": "FurrOS-Migrate-4.3-to-R4b.tar.gz.sig",
      "size": 228,
-     "downloads": 0,
+     "downloads": 1,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3-to-R4b.tar.gz.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2748,7 +4379,7 @@
     {
      "name": "FurrOS-Migrate-4.3.2-to-R4.tar.gz",
      "size": 3281,
-     "downloads": 13,
+     "downloads": 15,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3.2-to-R4.tar.gz",
      "kind": "archive",
      "format": "tar.gz",
@@ -2788,7 +4419,7 @@
     {
      "name": "FurrOS-Migrate-4.3.2-to-R4b.tar.gz",
      "size": 3608,
-     "downloads": 0,
+     "downloads": 1,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3.2-to-R4b.tar.gz",
      "kind": "archive",
      "format": "tar.gz",
@@ -2804,7 +4435,7 @@
     {
      "name": "FurrOS-Migrate-4.3.2-to-R4b.tar.gz.sha256",
      "size": 101,
-     "downloads": 0,
+     "downloads": 1,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3.2-to-R4b.tar.gz.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2816,7 +4447,7 @@
     {
      "name": "FurrOS-Migrate-4.3.2-to-R4b.tar.gz.sig",
      "size": 228,
-     "downloads": 0,
+     "downloads": 1,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-4.3.2-to-R4b.tar.gz.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2828,7 +4459,7 @@
     {
      "name": "FurrOS-Migrate-Legacy-to-4.3.sh",
      "size": 36336,
-     "downloads": 2,
+     "downloads": 8,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-Legacy-to-4.3.sh",
      "kind": "script",
      "format": "sh",
@@ -2842,7 +4473,7 @@
     {
      "name": "FurrOS-Migrate-Legacy-to-4.3.sh.sha256",
      "size": 99,
-     "downloads": 1,
+     "downloads": 2,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-Legacy-to-4.3.sh.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -2854,7 +4485,7 @@
     {
      "name": "FurrOS-Migrate-Legacy-to-4.3.sh.sig",
      "size": 228,
-     "downloads": 1,
+     "downloads": 3,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Migrate-Legacy-to-4.3.sh.sig",
      "kind": "checksum",
      "format": "sig",
@@ -2866,7 +4497,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part1",
      "size": 734003200,
-     "downloads": 102,
+     "downloads": 104,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part1",
      "kind": "metadata",
      "format": "part1",
@@ -2882,7 +4513,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part2",
      "size": 734003200,
-     "downloads": 70,
+     "downloads": 71,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part2",
      "kind": "metadata",
      "format": "part2",
@@ -2898,7 +4529,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part3",
      "size": 734003200,
-     "downloads": 61,
+     "downloads": 62,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part3",
      "kind": "metadata",
      "format": "part3",
@@ -2914,7 +4545,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part4",
      "size": 734003200,
-     "downloads": 61,
+     "downloads": 62,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part4",
      "kind": "metadata",
      "format": "part4",
@@ -2930,7 +4561,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part5",
      "size": 734003200,
-     "downloads": 62,
+     "downloads": 63,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part5",
      "kind": "metadata",
      "format": "part5",
@@ -2946,7 +4577,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part6",
      "size": 734003200,
-     "downloads": 60,
+     "downloads": 61,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part6",
      "kind": "metadata",
      "format": "part6",
@@ -2962,7 +4593,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part7",
      "size": 468254720,
-     "downloads": 61,
+     "downloads": 62,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4a-x86_64.iso.r4a.part7",
      "kind": "metadata",
      "format": "part7",
@@ -3002,7 +4633,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part1",
      "size": 734003200,
-     "downloads": 26,
+     "downloads": 137,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part1",
      "kind": "metadata",
      "format": "part1",
@@ -3018,7 +4649,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part2",
      "size": 734003200,
-     "downloads": 24,
+     "downloads": 227,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part2",
      "kind": "metadata",
      "format": "part2",
@@ -3034,7 +4665,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part3",
      "size": 734003200,
-     "downloads": 19,
+     "downloads": 137,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part3",
      "kind": "metadata",
      "format": "part3",
@@ -3050,7 +4681,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part4",
      "size": 734003200,
-     "downloads": 21,
+     "downloads": 158,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part4",
      "kind": "metadata",
      "format": "part4",
@@ -3066,7 +4697,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part5",
      "size": 734003200,
-     "downloads": 16,
+     "downloads": 132,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part5",
      "kind": "metadata",
      "format": "part5",
@@ -3082,7 +4713,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part6",
      "size": 734003200,
-     "downloads": 17,
+     "downloads": 125,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part6",
      "kind": "metadata",
      "format": "part6",
@@ -3098,7 +4729,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part7",
      "size": 461897728,
-     "downloads": 16,
+     "downloads": 114,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.r4b.part7",
      "kind": "metadata",
      "format": "part7",
@@ -3114,7 +4745,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.sha256",
      "size": 113,
-     "downloads": 3,
+     "downloads": 22,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -3138,7 +4769,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.sig",
      "size": 228,
-     "downloads": 2,
+     "downloads": 3,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-r4b-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -3166,7 +4797,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-x86_64.iso.preview.part2",
      "size": 734003200,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-x86_64.iso.preview.part2",
      "kind": "metadata",
      "format": "part2",
@@ -3262,7 +4893,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2.1-x86_64.iso.sha256",
      "size": 109,
-     "downloads": 5,
+     "downloads": 6,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/furros-offline-1.0-beta.4.3.2.1-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -3286,7 +4917,7 @@
     {
      "name": "FurrOS-repository-4.3.2.1-rc4.tar.gz",
      "size": 580940316,
-     "downloads": 5,
+     "downloads": 8,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-repository-4.3.2.1-rc4.tar.gz",
      "kind": "archive",
      "format": "tar.gz",
@@ -3690,7 +5321,7 @@
     {
      "name": "FurrOS-Windows-4.3.2.1-R4-USB-free.tar.gz",
      "size": 41143635,
-     "downloads": 3,
+     "downloads": 5,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/FurrOS-Windows-4.3.2.1-R4-USB-free.tar.gz",
      "kind": "archive",
      "format": "tar.gz",
@@ -3921,7 +5552,7 @@
     {
      "name": "SHA256SUMS-R4b.txt",
      "size": 1853,
-     "downloads": 5,
+     "downloads": 11,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/SHA256SUMS-R4b.txt",
      "kind": "metadata",
      "format": "txt",
@@ -3933,7 +5564,7 @@
     {
      "name": "SHA256SUMS-R4b.txt.sig",
      "size": 228,
-     "downloads": 2,
+     "downloads": 15,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2.1-r4/SHA256SUMS-R4b.txt.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4066,7 +5697,7 @@
     {
      "name": "furros-1.0-beta.4.3.2-x86_64.iso.part1",
      "size": 805306368,
-     "downloads": 168,
+     "downloads": 182,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-1.0-beta.4.3.2-x86_64.iso.part1",
      "kind": "disk_image",
      "format": "iso",
@@ -4084,7 +5715,7 @@
     {
      "name": "furros-1.0-beta.4.3.2-x86_64.iso.part2",
      "size": 805306368,
-     "downloads": 140,
+     "downloads": 152,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-1.0-beta.4.3.2-x86_64.iso.part2",
      "kind": "disk_image",
      "format": "iso",
@@ -4102,7 +5733,7 @@
     {
      "name": "furros-1.0-beta.4.3.2-x86_64.iso.part3",
      "size": 519995392,
-     "downloads": 130,
+     "downloads": 142,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-1.0-beta.4.3.2-x86_64.iso.part3",
      "kind": "disk_image",
      "format": "iso",
@@ -4120,7 +5751,7 @@
     {
      "name": "furros-1.0-beta.4.3.2-x86_64.iso.sha256",
      "size": 99,
-     "downloads": 233,
+     "downloads": 247,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-1.0-beta.4.3.2-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -4132,7 +5763,7 @@
     {
      "name": "furros-1.0-beta.4.3.2-x86_64.iso.sig",
      "size": 119,
-     "downloads": 6,
+     "downloads": 8,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-1.0-beta.4.3.2-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4299,7 +5930,7 @@
     {
      "name": "furros-iso-signing.gpg",
      "size": 225,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-iso-signing.gpg",
      "kind": "metadata",
      "format": "gpg",
@@ -4373,7 +6004,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part1",
      "size": 805306368,
-     "downloads": 55,
+     "downloads": 60,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part1",
      "kind": "disk_image",
      "format": "iso",
@@ -4391,7 +6022,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part2",
      "size": 805306368,
-     "downloads": 46,
+     "downloads": 55,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part2",
      "kind": "disk_image",
      "format": "iso",
@@ -4409,7 +6040,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part3",
      "size": 805306368,
-     "downloads": 42,
+     "downloads": 47,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part3",
      "kind": "disk_image",
      "format": "iso",
@@ -4427,7 +6058,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part4",
      "size": 805306368,
-     "downloads": 41,
+     "downloads": 47,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part4",
      "kind": "disk_image",
      "format": "iso",
@@ -4445,7 +6076,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part5",
      "size": 805306368,
-     "downloads": 42,
+     "downloads": 49,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part5",
      "kind": "disk_image",
      "format": "iso",
@@ -4463,7 +6094,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part6",
      "size": 805306368,
-     "downloads": 41,
+     "downloads": 47,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part6",
      "kind": "disk_image",
      "format": "iso",
@@ -4481,7 +6112,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.part7",
      "size": 22347776,
-     "downloads": 40,
+     "downloads": 45,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.part7",
      "kind": "disk_image",
      "format": "iso",
@@ -4499,7 +6130,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.sha256",
      "size": 107,
-     "downloads": 61,
+     "downloads": 68,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -4511,7 +6142,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3.2-x86_64.iso.sig",
      "size": 119,
-     "downloads": 4,
+     "downloads": 5,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-offline-1.0-beta.4.3.2-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4581,7 +6212,7 @@
     {
      "name": "furros-wallpapers-1.0.r202612131156-1-any.pkg.tar.zst",
      "size": 26382321,
-     "downloads": 7,
+     "downloads": 8,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros-wallpapers-1.0.r202612131156-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -4611,7 +6242,7 @@
     {
      "name": "furros.db",
      "size": 4057,
-     "downloads": 16,
+     "downloads": 19,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros.db",
      "kind": "metadata",
      "format": "db",
@@ -4625,7 +6256,7 @@
     {
      "name": "furros.db.sig",
      "size": 119,
-     "downloads": 15,
+     "downloads": 18,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/furros.db.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4803,7 +6434,7 @@
     {
      "name": "nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 1,
+     "downloads": 2,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/nvidia-580xx-utils-580.196.11-1-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4815,7 +6446,7 @@
     {
      "name": "plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst",
      "size": 110866,
-     "downloads": 3,
+     "downloads": 4,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -4834,7 +6465,7 @@
     {
      "name": "plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 1,
+     "downloads": 2,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3.2/plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4902,7 +6533,7 @@
     {
      "name": "furros-1.0-beta.4.3-x86_64.iso.part1",
      "size": 2050000000,
-     "downloads": 250,
+     "downloads": 261,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-1.0-beta.4.3-x86_64.iso.part1",
      "kind": "disk_image",
      "format": "iso",
@@ -4920,7 +6551,7 @@
     {
      "name": "furros-1.0-beta.4.3-x86_64.iso.part2",
      "size": 172260224,
-     "downloads": 128,
+     "downloads": 140,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-1.0-beta.4.3-x86_64.iso.part2",
      "kind": "disk_image",
      "format": "iso",
@@ -4938,7 +6569,7 @@
     {
      "name": "furros-1.0-beta.4.3-x86_64.iso.sha256",
      "size": 97,
-     "downloads": 138,
+     "downloads": 141,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-1.0-beta.4.3-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -4950,7 +6581,7 @@
     {
      "name": "furros-1.0-beta.4.3-x86_64.iso.sig",
      "size": 119,
-     "downloads": 18,
+     "downloads": 20,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-1.0-beta.4.3-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -4988,7 +6619,7 @@
     {
      "name": "FurrOS-4.3-Migrate.sh",
      "size": 27023,
-     "downloads": 72,
+     "downloads": 82,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/FurrOS-4.3-Migrate.sh",
      "kind": "script",
      "format": "sh",
@@ -5026,7 +6657,7 @@
     {
      "name": "furros-academy-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 799361,
-     "downloads": 146,
+     "downloads": 195,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-academy-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5044,7 +6675,7 @@
     {
      "name": "furros-academy-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 143,
+     "downloads": 190,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-academy-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5056,7 +6687,7 @@
     {
      "name": "furros-branding-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 9759944,
-     "downloads": 143,
+     "downloads": 192,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-branding-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5074,7 +6705,7 @@
     {
      "name": "furros-branding-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 143,
+     "downloads": 188,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-branding-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5086,7 +6717,7 @@
     {
      "name": "FurrOS-Downloader-1.0-beta.4.3-source.zip",
      "size": 1920310,
-     "downloads": 10,
+     "downloads": 12,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/FurrOS-Downloader-1.0-beta.4.3-source.zip",
      "kind": "source",
      "format": "zip",
@@ -5114,7 +6745,7 @@
     {
      "name": "FurrOS-Downloader-1.0-beta.4.3.exe",
      "size": 40792267,
-     "downloads": 64,
+     "downloads": 73,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/FurrOS-Downloader-1.0-beta.4.3.exe",
      "kind": "executable",
      "format": "exe",
@@ -5141,7 +6772,7 @@
     {
      "name": "furros-drivers-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 13373,
-     "downloads": 143,
+     "downloads": 189,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-drivers-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5159,7 +6790,7 @@
     {
      "name": "furros-drivers-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 143,
+     "downloads": 189,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-drivers-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5185,7 +6816,7 @@
     {
      "name": "furros-keyring-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 6657,
-     "downloads": 141,
+     "downloads": 185,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-keyring-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5203,7 +6834,7 @@
     {
      "name": "furros-keyring-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 143,
+     "downloads": 186,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-keyring-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5215,7 +6846,7 @@
     {
      "name": "furros-mirrorlist-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 5990,
-     "downloads": 142,
+     "downloads": 189,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-mirrorlist-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5233,7 +6864,7 @@
     {
      "name": "furros-mirrorlist-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 141,
+     "downloads": 189,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-mirrorlist-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5245,7 +6876,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3-x86_64.iso.part1",
      "size": 2050000000,
-     "downloads": 107,
+     "downloads": 110,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-offline-1.0-beta.4.3-x86_64.iso.part1",
      "kind": "disk_image",
      "format": "iso",
@@ -5263,7 +6894,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3-x86_64.iso.part2",
      "size": 1887533952,
-     "downloads": 56,
+     "downloads": 59,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-offline-1.0-beta.4.3-x86_64.iso.part2",
      "kind": "disk_image",
      "format": "iso",
@@ -5281,7 +6912,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3-x86_64.iso.sha256",
      "size": 105,
-     "downloads": 61,
+     "downloads": 62,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-offline-1.0-beta.4.3-x86_64.iso.sha256",
      "kind": "checksum",
      "format": "sha256",
@@ -5293,7 +6924,7 @@
     {
      "name": "furros-offline-1.0-beta.4.3-x86_64.iso.sig",
      "size": 119,
-     "downloads": 10,
+     "downloads": 15,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-offline-1.0-beta.4.3-x86_64.iso.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5305,7 +6936,7 @@
     {
      "name": "furros-staya-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 6364,
-     "downloads": 140,
+     "downloads": 188,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-staya-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5323,7 +6954,7 @@
     {
      "name": "furros-staya-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 142,
+     "downloads": 188,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-staya-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5363,7 +6994,7 @@
     {
      "name": "furros-wallpapers-1.0.r202612110425-1-any.pkg.tar.zst",
      "size": 30629308,
-     "downloads": 143,
+     "downloads": 190,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-wallpapers-1.0.r202612110425-1-any.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5381,7 +7012,7 @@
     {
      "name": "furros-wallpapers-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 140,
+     "downloads": 177,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros-wallpapers-1.0.r202612110425-1-any.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5393,7 +7024,7 @@
     {
      "name": "furros.db",
      "size": 3090,
-     "downloads": 487,
+     "downloads": 794,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros.db",
      "kind": "metadata",
      "format": "db",
@@ -5407,7 +7038,7 @@
     {
      "name": "furros.db.sig",
      "size": 119,
-     "downloads": 485,
+     "downloads": 793,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/furros.db.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5445,7 +7076,7 @@
     {
      "name": "mpvpaper-1.9-2-x86_64.pkg.tar.zst",
      "size": 41108,
-     "downloads": 138,
+     "downloads": 177,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/mpvpaper-1.9-2-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5464,7 +7095,7 @@
     {
      "name": "mpvpaper-1.9-2-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 140,
+     "downloads": 178,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/mpvpaper-1.9-2-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5476,7 +7107,7 @@
     {
      "name": "plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst",
      "size": 110866,
-     "downloads": 145,
+     "downloads": 185,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5495,7 +7126,7 @@
     {
      "name": "plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 147,
+     "downloads": 187,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/plasma6-wallpapers-smart-video-wallpaper-reborn-2.16.0-2-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
@@ -5507,7 +7138,7 @@
     {
      "name": "xwinwrap-git-r20.539fc47-2-x86_64.pkg.tar.zst",
      "size": 15787,
-     "downloads": 140,
+     "downloads": 180,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/xwinwrap-git-r20.539fc47-2-x86_64.pkg.tar.zst",
      "kind": "archive",
      "format": "tar.zst",
@@ -5526,7 +7157,7 @@
     {
      "name": "xwinwrap-git-r20.539fc47-2-x86_64.pkg.tar.zst.sig",
      "size": 119,
-     "downloads": 141,
+     "downloads": 181,
      "url": "https://github.com/FurrOS-linux/FurrOS/releases/download/v1.0-beta.4.3/xwinwrap-git-r20.539fc47-2-x86_64.pkg.tar.zst.sig",
      "kind": "checksum",
      "format": "sig",
