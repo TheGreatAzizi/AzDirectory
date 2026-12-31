@@ -1,0 +1,1389 @@
+{
+ "slug": "rlaope-oh-my-hermes",
+ "id": "rlaope/oh-my-hermes",
+ "name": "oh-my-hermes",
+ "repo_name": "oh-my-hermes",
+ "owner": "rlaope",
+ "description": "⚚ The coding agent, memory and desktop built for hermes",
+ "homepage": "https://omher.app/",
+ "repo_url": "https://github.com/rlaope/oh-my-hermes",
+ "owner_avatar": "https://avatars.githubusercontent.com/u/105429536?v=4",
+ "icon_url": "https://github.com/rlaope.png?size=200",
+ "stars": 6982,
+ "forks": 600,
+ "watchers": 19,
+ "open_issues": 62,
+ "language": "Python",
+ "license": "MIT",
+ "topics": [
+  "agent",
+  "ai",
+  "ai-agent",
+  "ai-tools",
+  "claude-code",
+  "codex",
+  "coding-agent",
+  "deepseek",
+  "desktop-app",
+  "hermes-agent",
+  "hermes-skill",
+  "multi-agent",
+  "ollama",
+  "qwen",
+  "skills",
+  "tauri"
+ ],
+ "tags": [
+  "agent",
+  "ai",
+  "ai-agent",
+  "ai-tools",
+  "claude-code",
+  "codex",
+  "coding-agent",
+  "deepseek",
+  "desktop-app",
+  "hermes-agent",
+  "hermes-skill",
+  "multi-agent",
+  "ollama",
+  "qwen",
+  "skills",
+  "tauri"
+ ],
+ "category": "ai-ml",
+ "archived": false,
+ "created_at": "2026-06-03T13:00:34Z",
+ "updated_at": "2026-12-31T09:20:55Z",
+ "pushed_at": "2026-12-31T06:26:43Z",
+ "releases_count": 30,
+ "assets_count": 159,
+ "total_downloads": 12222,
+ "platforms": [
+  "windows",
+  "linux",
+  "macos",
+  "any"
+ ],
+ "formats": [
+  "appimage",
+  "deb",
+  "dmg",
+  "exe",
+  "msi",
+  "tar.gz",
+  "whl",
+  "zip"
+ ],
+ "arches": [
+  "any",
+  "arm64",
+  "x86_64"
+ ],
+ "platform_formats": {
+  "any": [
+   "whl",
+   "zip"
+  ],
+  "linux": [
+   "appimage",
+   "deb"
+  ],
+  "macos": [
+   "dmg",
+   "tar.gz",
+   "zip"
+  ],
+  "windows": [
+   "exe",
+   "msi"
+  ]
+ },
+ "platform_arches": {
+  "any": [
+   "any"
+  ],
+  "linux": [
+   "x86_64"
+  ],
+  "macos": [
+   "arm64",
+   "x86_64"
+  ],
+  "windows": [
+   "x86_64"
+  ]
+ },
+ "latest_release": {
+  "tag": "v7.0.3",
+  "name": "v7.0.3",
+  "published_at": "2026-12-30T07:44:43Z",
+  "prerelease": false,
+  "url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v7.0.3",
+  "assets": [
+   {
+    "name": "oh_my_hermes-7.0.3-py3-none-any.whl",
+    "size": 10497900,
+    "downloads": 288,
+    "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/oh_my_hermes-7.0.3-py3-none-any.whl",
+    "kind": "package",
+    "format": "whl",
+    "platforms": [
+     "any"
+    ],
+    "arches": [
+     "any"
+    ],
+    "is_binary": true,
+    "notes": []
+   },
+   {
+    "name": "omh-celestials.zip",
+    "size": 268465,
+    "downloads": 12,
+    "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/omh-celestials.zip",
+    "kind": "archive",
+    "format": "zip",
+    "platforms": [
+     "any"
+    ],
+    "arches": [],
+    "is_binary": true,
+    "notes": [
+     "platform neutral build",
+     "archive, platform inferred from the file name"
+    ]
+   },
+   {
+    "name": "omh-release-evidence-7.0.3.json",
+    "size": 6082163,
+    "downloads": 15,
+    "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/omh-release-evidence-7.0.3.json",
+    "kind": "metadata",
+    "format": "json",
+    "platforms": [],
+    "arches": [],
+    "is_binary": false,
+    "notes": []
+   }
+  ]
+ },
+ "first_release_at": "2026-11-30T06:26:11Z",
+ "last_release_at": "2026-12-30T07:44:43Z",
+ "releases": [
+  {
+   "tag": "v7.0.3",
+   "name": "v7.0.3",
+   "published_at": "2026-12-30T07:44:43Z",
+   "created_at": "2026-12-30T07:34:32Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v7.0.3",
+   "body": "- **Check the current edit before finishing.** OMH can flag stale test runs, a failing command hidden by a pipeline, or a run that skipped every test. Feature edits get prompts for boundary cases and unchanged behavior. Single-query runs can suggest related files from earlier reads in the same turn, even in a fresh workspace. (#4359) - **Keep long coding runs on track.** OMH can flag repeated results and help the next turn resume after an interrupted response. Operators can set a time budget or limit which tools can fetch external material. See [coding checks](https://github.com/rlaope/oh-my-hermes/blob/v7.0.3/docs/INSTALLATION.md#coding-checks-for-interactive-and-single-query-runs) for the optional settings and their limits. (#4359) - **OMH Desktop skips up-to-date tools.** Settings offers only verified upgrades when checking online. Packaged Hermes can read its release channel, and OMH prints update results in UTF-8 even without a console on Windows. - **Keep a conversation open while checking other work.** Choose Lead in Appearance to pin a Bot Chat and peek at a thread, Space, board or another bot without losing your draft (#4184). - **Send answers to the intended worker.** Am…",
+   "assets": [
+    {
+     "name": "oh_my_hermes-7.0.3-py3-none-any.whl",
+     "size": 10497900,
+     "downloads": 288,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/oh_my_hermes-7.0.3-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omh-celestials.zip",
+     "size": 268465,
+     "downloads": 12,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/omh-celestials.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "omh-release-evidence-7.0.3.json",
+     "size": 6082163,
+     "downloads": 15,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.3/omh-release-evidence-7.0.3.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "v7.0.2",
+   "name": "v7.0.2",
+   "published_at": "2026-12-29T06:39:56Z",
+   "created_at": "2026-12-29T05:19:08Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v7.0.2",
+   "body": "Version 7.0.2 carries forward the changes in the [7.0.1 release notes](https://github.com/rlaope/oh-my-hermes/blob/v7.0.1/CHANGELOG.md#701---2026-12-29). The 7.0.1 tag was superseded before stable publication. If you're upgrading from 7.0.0, the following changes are especially useful. - **Handover replaces `/persistent outcome` for measured goals.** Existing watches end at their next check. With `omh handover on`, describe the target in chat and review the proposed measurement and token budget before approving it. To enable handover in Discord, Telegram or Slack after a 7.0.0 install, run `omh handover off` and then `omh handover on` once after updating. - **Project memory reuses checks within a lookup.** Each result still has to meet its review and access rules. - **The code graph follows TypeScript and TSX imports.** After a graph build, an edit request can show likely callers and a related test. - **DAG checks can compare a failing test with a passing control.** OMH records what ran before and after the fix and flags results when the workspace changes.",
+   "assets": [
+    {
+     "name": "oh_my_hermes-7.0.2-py3-none-any.whl",
+     "size": 10559576,
+     "downloads": 326,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.2/oh_my_hermes-7.0.2-py3-none-any.whl",
+     "kind": "package",
+     "format": "whl",
+     "platforms": [
+      "any"
+     ],
+     "arches": [
+      "any"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omh-celestials.zip",
+     "size": 268465,
+     "downloads": 16,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.2/omh-celestials.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "any"
+     ],
+     "arches": [],
+     "is_binary": true,
+     "notes": [
+      "platform neutral build",
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "omh-release-evidence-7.0.2.json",
+     "size": 6082163,
+     "downloads": 15,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.2/omh-release-evidence-7.0.2.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2
+  },
+  {
+   "tag": "omh-desktop-latest",
+   "name": "Oh-My-Hermes Desktop",
+   "published_at": "2026-12-28T12:35:42Z",
+   "created_at": "2026-12-28T11:52:07Z",
+   "prerelease": true,
+   "draft": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omh-desktop-latest",
+   "body": "OMH Desktop for macOS (Apple Silicon and Intel), Windows x64 and Linux x64. Both Mac apps are ad hoc signed and have not been notarized by Apple. macOS may prevent them from opening. Windows installers are unsigned. On Linux, make the AppImage executable or install the Debian package.",
+   "assets": [
+    {
+     "name": "desktop-latest.json",
+     "size": 1676,
+     "downloads": 54,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/desktop-latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-linux-x86_64.AppImage",
+     "size": 82188792,
+     "downloads": 5,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-linux-x86_64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-linux-x86_64.AppImage.sha256",
+     "size": 101,
+     "downloads": 2,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-linux-x86_64.AppImage.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-linux-x86_64.deb",
+     "size": 3834630,
+     "downloads": 3,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-linux-x86_64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-linux-x86_64.deb.sha256",
+     "size": 96,
+     "downloads": 2,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-linux-x86_64.deb.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-macos-arm64.zip",
+     "size": 3729911,
+     "downloads": 7,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-macos-arm64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Oh-My-Hermes-macos-arm64.zip.sha256",
+     "size": 95,
+     "downloads": 3,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-macos-arm64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-macos-x86_64.zip",
+     "size": 3952599,
+     "downloads": 2,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-macos-x86_64.zip",
+     "kind": "archive",
+     "format": "zip",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "Oh-My-Hermes-macos-x86_64.zip.sha256",
+     "size": 96,
+     "downloads": 2,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-macos-x86_64.zip.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-windows-x86_64.exe",
+     "size": 2613830,
+     "downloads": 13,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-windows-x86_64.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "Oh-My-Hermes-windows-x86_64.exe.sha256",
+     "size": 98,
+     "downloads": 2,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omh-desktop-latest/Oh-My-Hermes-windows-x86_64.exe.sha256",
+     "kind": "checksum",
+     "format": "sha256",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "exe",
+    "zip"
+   ],
+   "asset_count": 5
+  },
+  {
+   "tag": "omher-v1.4.0",
+   "name": "omher 1.4.0",
+   "published_at": "2026-12-28T04:38:42Z",
+   "created_at": "2026-12-28T03:59:40Z",
+   "prerelease": false,
+   "draft": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.4.0",
+   "body": "omher 1.4.0, the desktop app for your Hermes bots. If Hermes Agent is not installed yet, omher offers to install it (with oh-my-hermes) on first launch. - **macOS:** run `curl -fsSL https://omher.app/omher | sh` in Terminal. It installs this build with no security prompt. - macOS dmg (Apple Silicon / Intel): `omher-1.4.0-macos-arm64.dmg`, `omher-1.4.0-macos-x64.dmg` - **Windows:** `omher-1.4.0-windows-x64-setup.exe` (or the `.msi`) - **Linux (x86_64):** `omher-1.4.0-linux-x64.AppImage` (`chmod +x` it, then run it; or the `.deb`) These builds are open source and not notarized. A dmg opened from a browser download is stopped on first launch; the curl line above avoids that. For a dmg on macOS 15 or later, close the warning, open **System Settings › Privacy & Security** and click **Open Anyway** next to omher (macOS 14 or earlier: right-click omher in Applications and choose **Open**). Or run `xattr -dr com.apple.quarantine /Applications/omher.app` once. On Windows, if SmartScreen appears, choose **More info**, then **Run anyway**. Checksums are in `SHA256SUMS.txt`.",
+   "assets": [
+    {
+     "name": "latest.json",
+     "size": 2504,
+     "downloads": 10,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/latest.json",
+     "kind": "metadata",
+     "format": "json",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-linux-x64.AppImage",
+     "size": 98793976,
+     "downloads": 137,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-linux-x64.AppImage",
+     "kind": "executable",
+     "format": "appimage",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-linux-x64.AppImage.sig",
+     "size": 436,
+     "downloads": 3,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-linux-x64.AppImage.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-linux-x64.deb",
+     "size": 21326746,
+     "downloads": 14,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-linux-x64.deb",
+     "kind": "package",
+     "format": "deb",
+     "platforms": [
+      "linux"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-macos-arm64.app.tar.gz",
+     "size": 19039885,
+     "downloads": 83,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-arm64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "omher-1.4.0-macos-arm64.app.tar.gz.sig",
+     "size": 420,
+     "downloads": 5,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-arm64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-macos-arm64.dmg",
+     "size": 19145454,
+     "downloads": 53,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-arm64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "arm64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-macos-x64.app.tar.gz",
+     "size": 19686518,
+     "downloads": 9,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-x64.app.tar.gz",
+     "kind": "archive",
+     "format": "tar.gz",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": [
+      "archive, platform inferred from the file name"
+     ]
+    },
+    {
+     "name": "omher-1.4.0-macos-x64.app.tar.gz.sig",
+     "size": 420,
+     "downloads": 3,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-x64.app.tar.gz.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-macos-x64.dmg",
+     "size": 19895958,
+     "downloads": 13,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-macos-x64.dmg",
+     "kind": "installer",
+     "format": "dmg",
+     "platforms": [
+      "macos"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-windows-x64-setup.exe",
+     "size": 15369639,
+     "downloads": 201,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-windows-x64-setup.exe",
+     "kind": "executable",
+     "format": "exe",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-windows-x64-setup.exe.sig",
+     "size": 432,
+     "downloads": 7,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-windows-x64-setup.exe.sig",
+     "kind": "checksum",
+     "format": "sig",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    },
+    {
+     "name": "omher-1.4.0-windows-x64.msi",
+     "size": 18587648,
+     "downloads": 17,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/omher-1.4.0-windows-x64.msi",
+     "kind": "installer",
+     "format": "msi",
+     "platforms": [
+      "windows"
+     ],
+     "arches": [
+      "x86_64"
+     ],
+     "is_binary": true,
+     "notes": []
+    },
+    {
+     "name": "SHA256SUMS.txt",
+     "size": 1260,
+     "downloads": 97,
+     "url": "https://github.com/rlaope/oh-my-hermes/releases/download/omher-v1.4.0/SHA256SUMS.txt",
+     "kind": "metadata",
+     "format": "txt",
+     "platforms": [],
+     "arches": [],
+     "is_binary": false,
+     "notes": []
+    }
+   ],
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "dmg",
+    "exe",
+    "msi",
+    "tar.gz"
+   ],
+   "asset_count": 8
+  },
+  {
+   "tag": "main-latest",
+   "name": "Main rolling wheel (f4d6ce19)",
+   "published_at": "2026-12-25T08:03:10Z",
+   "prerelease": true,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/main-latest",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-7.0.3-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.10",
+   "name": "omher 1.3.10",
+   "published_at": "2026-12-25T05:14:06Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.10",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.10-linux-x64.AppImage",
+    "omher-1.3.10-linux-x64.deb",
+    "omher-1.3.10-macos-arm64.app.tar.gz",
+    "omher-1.3.10-macos-arm64.dmg",
+    "omher-1.3.10-macos-x64.app.tar.gz",
+    "omher-1.3.10-macos-x64.dmg",
+    "omher-1.3.10-windows-x64-setup.exe",
+    "omher-1.3.10-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v7.0.0",
+   "name": "v7.0.0",
+   "published_at": "2026-12-25T05:07:21Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v7.0.0",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "oh_my_hermes-7.0.0-py3-none-any.whl",
+    "omh-celestials.zip"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.9",
+   "name": "omher 1.3.9",
+   "published_at": "2026-12-24T03:55:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.9",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.9-linux-x64.AppImage",
+    "omher-1.3.9-linux-x64.deb",
+    "omher-1.3.9-macos-arm64.app.tar.gz",
+    "omher-1.3.9-macos-arm64.dmg",
+    "omher-1.3.9-macos-x64.app.tar.gz",
+    "omher-1.3.9-macos-x64.dmg",
+    "omher-1.3.9-windows-x64-setup.exe",
+    "omher-1.3.9-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.8",
+   "name": "omher 1.3.8",
+   "published_at": "2026-12-23T06:50:52Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.8",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.8-linux-x64.AppImage",
+    "omher-1.3.8-linux-x64.deb",
+    "omher-1.3.8-macos-arm64.app.tar.gz",
+    "omher-1.3.8-macos-arm64.dmg",
+    "omher-1.3.8-macos-x64.app.tar.gz",
+    "omher-1.3.8-macos-x64.dmg",
+    "omher-1.3.8-windows-x64-setup.exe",
+    "omher-1.3.8-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v6.0.1",
+   "name": "v6.0.1",
+   "published_at": "2026-12-21T10:38:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v6.0.1",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "oh_my_hermes-6.0.1-py3-none-any.whl",
+    "omh-celestials.zip"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.7",
+   "name": "omher 1.3.7",
+   "published_at": "2026-12-21T04:22:32Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.7",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.7-linux-x64.AppImage",
+    "omher-1.3.7-linux-x64.deb",
+    "omher-1.3.7-macos-arm64.app.tar.gz",
+    "omher-1.3.7-macos-arm64.dmg",
+    "omher-1.3.7-macos-x64.app.tar.gz",
+    "omher-1.3.7-macos-x64.dmg",
+    "omher-1.3.7-windows-x64-setup.exe",
+    "omher-1.3.7-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.8",
+   "name": "v5.0.8",
+   "published_at": "2026-12-19T08:41:20Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.8",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "oh_my_hermes-5.0.8-py3-none-any.whl",
+    "omh-celestials.zip"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.6",
+   "name": "omher 1.3.6",
+   "published_at": "2026-12-16T08:08:57Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.6",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.6-linux-x64.AppImage",
+    "omher-1.3.6-linux-x64.deb",
+    "omher-1.3.6-macos-arm64.app.tar.gz",
+    "omher-1.3.6-macos-arm64.dmg",
+    "omher-1.3.6-macos-x64.app.tar.gz",
+    "omher-1.3.6-macos-x64.dmg",
+    "omher-1.3.6-windows-x64-setup.exe",
+    "omher-1.3.6-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.7",
+   "name": "v5.0.7",
+   "published_at": "2026-12-15T06:53:09Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.7",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl",
+    "zip"
+   ],
+   "asset_count": 2,
+   "assets": [
+    "oh_my_hermes-5.0.7-py3-none-any.whl",
+    "omh-celestials.zip"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.5",
+   "name": "omher 1.3.5",
+   "published_at": "2026-12-15T04:48:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.5-linux-x64.AppImage",
+    "omher-1.3.5-linux-x64.deb",
+    "omher-1.3.5-macos-arm64.app.tar.gz",
+    "omher-1.3.5-macos-arm64.dmg",
+    "omher-1.3.5-macos-x64.app.tar.gz",
+    "omher-1.3.5-macos-x64.dmg",
+    "omher-1.3.5-windows-x64-setup.exe",
+    "omher-1.3.5-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.4",
+   "name": "omher 1.3.4",
+   "published_at": "2026-12-15T01:48:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.4",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.4-linux-x64.AppImage",
+    "omher-1.3.4-linux-x64.deb",
+    "omher-1.3.4-macos-arm64.app.tar.gz",
+    "omher-1.3.4-macos-arm64.dmg",
+    "omher-1.3.4-macos-x64.app.tar.gz",
+    "omher-1.3.4-macos-x64.dmg",
+    "omher-1.3.4-windows-x64-setup.exe",
+    "omher-1.3.4-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.3",
+   "name": "omher 1.3.3",
+   "published_at": "2026-12-14T13:04:48Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.3",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.3-linux-x64.AppImage",
+    "omher-1.3.3-linux-x64.deb",
+    "omher-1.3.3-macos-arm64.app.tar.gz",
+    "omher-1.3.3-macos-arm64.dmg",
+    "omher-1.3.3-macos-x64.app.tar.gz",
+    "omher-1.3.3-macos-x64.dmg",
+    "omher-1.3.3-windows-x64-setup.exe",
+    "omher-1.3.3-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.6",
+   "name": "v5.0.6",
+   "published_at": "2026-12-13T08:35:54Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.6",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-5.0.6-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.2",
+   "name": "omher 1.3.2",
+   "published_at": "2026-12-13T06:51:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.2",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.2-linux-x64.AppImage",
+    "omher-1.3.2-linux-x64.deb",
+    "omher-1.3.2-macos-arm64.app.tar.gz",
+    "omher-1.3.2-macos-arm64.dmg",
+    "omher-1.3.2-macos-x64.app.tar.gz",
+    "omher-1.3.2-macos-x64.dmg",
+    "omher-1.3.2-windows-x64-setup.exe",
+    "omher-1.3.2-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.1",
+   "name": "omher 1.3.1",
+   "published_at": "2026-12-12T08:08:27Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.1",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.1-linux-x64.AppImage",
+    "omher-1.3.1-linux-x64.deb",
+    "omher-1.3.1-macos-arm64.app.tar.gz",
+    "omher-1.3.1-macos-arm64.dmg",
+    "omher-1.3.1-macos-x64.app.tar.gz",
+    "omher-1.3.1-macos-x64.dmg",
+    "omher-1.3.1-windows-x64-setup.exe",
+    "omher-1.3.1-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.3.0",
+   "name": "omher 1.3.0",
+   "published_at": "2026-12-12T01:23:01Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.3.0",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.3.0-linux-x64.AppImage",
+    "omher-1.3.0-linux-x64.deb",
+    "omher-1.3.0-macos-arm64.app.tar.gz",
+    "omher-1.3.0-macos-arm64.dmg",
+    "omher-1.3.0-macos-x64.app.tar.gz",
+    "omher-1.3.0-macos-x64.dmg",
+    "omher-1.3.0-windows-x64-setup.exe",
+    "omher-1.3.0-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.5",
+   "name": "v5.0.5",
+   "published_at": "2026-12-11T03:06:37Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.5",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-5.0.5-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.2.9",
+   "name": "omher 1.2.9",
+   "published_at": "2026-12-11T02:50:40Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.2.9",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.2.9-linux-x64.AppImage",
+    "omher-1.2.9-linux-x64.deb",
+    "omher-1.2.9-macos-arm64.app.tar.gz",
+    "omher-1.2.9-macos-arm64.dmg",
+    "omher-1.2.9-macos-x64.app.tar.gz",
+    "omher-1.2.9-macos-x64.dmg",
+    "omher-1.2.9-windows-x64-setup.exe",
+    "omher-1.2.9-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.4",
+   "name": "v5.0.4",
+   "published_at": "2026-12-07T12:03:04Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.4",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-5.0.4-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.2.8",
+   "name": "omher 1.2.8",
+   "published_at": "2026-12-07T09:41:16Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.2.8",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.2.8-linux-x64.AppImage",
+    "omher-1.2.8-linux-x64.deb",
+    "omher-1.2.8-macos-arm64.app.tar.gz",
+    "omher-1.2.8-macos-arm64.dmg",
+    "omher-1.2.8-macos-x64.app.tar.gz",
+    "omher-1.2.8-macos-x64.dmg",
+    "omher-1.2.8-windows-x64-setup.exe",
+    "omher-1.2.8-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.3",
+   "name": "v5.0.3",
+   "published_at": "2026-12-04T08:05:38Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.3",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-5.0.3-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.2.7",
+   "name": "omher 1.2.7",
+   "published_at": "2026-12-04T07:39:53Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.2.7",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.2.7-linux-x64.AppImage",
+    "omher-1.2.7-linux-x64.deb",
+    "omher-1.2.7-macos-arm64.app.tar.gz",
+    "omher-1.2.7-macos-arm64.dmg",
+    "omher-1.2.7-macos-x64.app.tar.gz",
+    "omher-1.2.7-macos-x64.dmg",
+    "omher-1.2.7-windows-x64-setup.exe",
+    "omher-1.2.7-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "v5.0.2",
+   "name": "v5.0.2",
+   "published_at": "2026-12-01T07:58:34Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.2",
+   "platforms": [
+    "any"
+   ],
+   "formats": [
+    "whl"
+   ],
+   "asset_count": 1,
+   "assets": [
+    "oh_my_hermes-5.0.2-py3-none-any.whl"
+   ]
+  },
+  {
+   "tag": "omher-v1.2.6",
+   "name": "omher 1.2.6",
+   "published_at": "2026-12-01T07:23:56Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.2.6",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.2.6-linux-x64.AppImage",
+    "omher-1.2.6-linux-x64.deb",
+    "omher-1.2.6-macos-arm64.app.tar.gz",
+    "omher-1.2.6-macos-arm64.dmg",
+    "omher-1.2.6-macos-x64.app.tar.gz",
+    "omher-1.2.6-macos-x64.dmg",
+    "omher-1.2.6-windows-x64-setup.exe",
+    "omher-1.2.6-windows-x64.msi"
+   ]
+  },
+  {
+   "tag": "omher-v1.2.5",
+   "name": "omher 1.2.5",
+   "published_at": "2026-11-30T06:26:11Z",
+   "prerelease": false,
+   "html_url": "https://github.com/rlaope/oh-my-hermes/releases/tag/omher-v1.2.5",
+   "platforms": [
+    "linux",
+    "macos",
+    "windows"
+   ],
+   "formats": [
+    "appimage",
+    "deb",
+    "tar.gz",
+    "dmg",
+    "exe",
+    "msi"
+   ],
+   "asset_count": 8,
+   "assets": [
+    "omher-1.2.5-linux-x64.AppImage",
+    "omher-1.2.5-linux-x64.deb",
+    "omher-1.2.5-macos-arm64.app.tar.gz",
+    "omher-1.2.5-macos-arm64.dmg",
+    "omher-1.2.5-macos-x64.app.tar.gz",
+    "omher-1.2.5-macos-x64.dmg",
+    "omher-1.2.5-windows-x64-setup.exe",
+    "omher-1.2.5-windows-x64.msi"
+   ]
+  }
+ ]
+}
